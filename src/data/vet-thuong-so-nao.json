@@ -1,0 +1,1221 @@
+{
+  "id": "vet-thuong-so-nao",
+  "title": "Vết thương sọ não",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/VẾT_THƯƠNG_SỌ_NÃO_Ngoại_bệnh_lý_III_101_câu_hỏi.pdf",
+  "totalQuestions": 101,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Ở Việt Nam, vết thương sọ não do hỏa khí trong thời bình chiếm:",
+      "options": {
+        "A": "2%",
+        "B": "20%",
+        "C": "12%",
+        "D": "17%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Vết thương sọ não chia làm mấy loại:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Định nghĩa vết thương sọ não:",
+      "options": {
+        "A": "Là những tổn thương gây ra do vật nhọn tốc độ thấp (như dao, đinh, chĩa) hoặc tốc độ cao (như đạn bắn, bom, mìn). Những tác nhân này làm tổn thương da đầu, hộp sọ, màng não và nhu mô não",
+        "B": "Là tổn thương ở phần mềm, hộp sọ, màng não và nhu mô não thường gặp trong lao động",
+        "C": "Là những tổn thương ngoài da đầu không bao gồm nhu mô não",
+        "D": "Là một tình trạng tổn thương tổn thương mô mềm quanh da đầu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Phát biểu đúng về tần suất vết thương sọ não:",
+      "options": {
+        "A": "Ở Mỹ, tỷ lệ VTSN khoảng 120/100.000 dân, cao hơn các quốc gia phát triển khác",
+        "B": "Khoảng 15 – 20% các trường hợp tử vong do chấn thương không liên quan đến chiến tranh là VTSN do hỏa khí, là nguyên nhân thường gặp nhất trong các trường hợp VTSN trong thời bình",
+        "C": "VTSN xảy ra ở tất cả mọi người, có tần suất nam nhiều hơn nữ, tuy nhiên người trẻ lại có xu hướng ít hơn",
+        "D": "VTSN xảy ra ở tất cả mọi người, có tần suất nam nữ ngang nhau, tuy nhiên người trẻ có xu hướng nhiều hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Mục đích điều trị vết thương sọ não, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dự phòng",
+        "B": "Giảm thiểu tổn thương não thứ phát",
+        "C": "Phòng tránh nhiễm trùng",
+        "D": "Thẩm mỹ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Vào thế kỷ V trước Công Nguyên người nước nào đã sử dụng khoan và cưa để điều trị chấn thương sọ não:",
+      "options": {
+        "A": "Ai Cập",
+        "B": "Hy Lạp",
+        "C": "Anh",
+        "D": "Mỹ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Người đầu tiên sử dụng tia X trong phòng mổ để lấy bỏ hết dị vật trong não:",
+      "options": {
+        "A": "Harvey Cushing",
+        "B": "Joseph Lister",
+        "C": "Richard Wiseman",
+        "D": "Galen"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Người đưa ra kỹ thuật tiệt trùng và được sử dụng điều trị VTSN:",
+      "options": {
+        "A": "Harvey Cushing",
+        "B": "Joseph Lister",
+        "C": "Richard Wiseman",
+        "D": "Galen"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Sinh lý bệnh của VTSN được chia làm mấy dạng:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Dạng nguyên phát có đặc điểm:",
+      "options": {
+        "A": "Gián tiếp gây ra bởi tác động của ngoại lực bên ngoài",
+        "B": "Gây ra do các biến chứng của tổn thương đầu tiên",
+        "C": "Phụ thuộc vào 4 yếu tố: hình dạng của vật tác động (nhọn hay tù), đường đi vào sọ, động năng và nhiệt năng của vật và yếu tố nhạy cảm tổn thương của BN",
+        "D": "Hầu hết các tổn thương nguyên phát xuất hiện trong vòng 12 – 24 giờ đầu sau chấn thương, có thể kéo dài trong nhiều ngày, thậm chí nhiều tuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Hộp sọ chịu tác động bởi lực bao nhiêu ở vùng trán:",
+      "options": {
+        "A": "1000 N/cm²",
+        "B": "2000 N/cm²",
+        "C": "3000 N/cm²",
+        "D": "5000 N/cm²"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Hộp sọ chịu tác động bởi lực bao nhiêu ở vùng thái dương:",
+      "options": {
+        "A": "1000 N/cm²",
+        "B": "2000 N/cm²",
+        "C": "3000 N/cm²",
+        "D": "5000 N/cm²"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Các tổn thương thứ phát vết thương sọ não có đặc điểm:",
+      "options": {
+        "A": "Trực tiếp gây ra bởi tác động của ngoại lực bên ngoài",
+        "B": "Hầu hết các tổn thương thứ phát xuất hiện trong vòng 12 - 24 giờ đầu sau chấn thương, có thể kéo dài trong nhiều giờ thậm chí nhiều tuần",
+        "C": "Sau những tổn thương nhu mô não do trực tiếp bị xé rách hoặc gián tiếp do sóng chấn động xuất hiện ngay sau chấn thương và có hồi phục",
+        "D": "Các quá trình xảy ra sau những thương tổn này có thể là thiếu máu cục bộ, kích hoạt quá trình viêm, độc tế bào"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Tác động do hỏa khí:",
+      "options": {
+        "A": "Hầu hết các súng quân sự có tốc độ ban đầu của đầu đạn cao, vượt quá 750m/s trong khi các súng tay có tốc độ đầu đạn thấp, trong khoảng 250 – 400m/s. Năng lượng được truyền qua nơi tổn thương phụ thuộc vào tốc độ đi vào và đi ra của đầu đạn, có thể được ước tính bằng công thức ½M (V đi vào – V đi ra)",
+        "B": "Đường đi của vật vào hộp sọ tương đối đơn giản và khu trú hơn so với tổn thương do hỏa khí",
+        "C": "Da đầu, hộp sọ, màng cứng, xé rách nhu mô não gồm chất xám, chất trắng dưới vỏ, hạch nền, gian não hoặc thân não và những mạch máu nội sọ có thể bị tổn thương tùy thuộc vào giới hạn đường đi của vật",
+        "D": "Các dấu thần kinh khu trú, rối loạn nhận thức, hành vi tùy thuộc vào vùng não nào bị tác động xé rách, đâm thủng hoặc tổn thương mạch máu chi phối Các tổn thương mạch máu có thể gây xuất huyết dưới nhện (XHDN), máu tụ trong não, phình động mạch não chấn thương hoặc rò động – tĩnh mạch trực tiếp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Hậu quả cuối cùng của các tổn thương thứ phát sau vết thương sọ não:",
+      "options": {
+        "A": "Máu tụ trong não",
+        "B": "Tổn thương hàng rào máu não",
+        "C": "Phóng thích các tác nhân gây co mạch",
+        "D": "Phù não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Tăng áp lực nội sọ thường gây tăng huyết áp vì:",
+      "options": {
+        "A": "Đáp ứng lưu lượng tưới máu não",
+        "B": "Thường sử dụng thuốc Mannitol 20%",
+        "C": "Ức chế hô hấp",
+        "D": "Gây tổn thương ở thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Khám lâm sàng vết thương sọ não gồm bao nhiêu bước:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Lâm sàng tri giác là bước đánh giá thứ mấy:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Đánh giá các chức năng thân não là bước:",
+      "options": {
+        "A": "Đánh giá mức độ tỉnh táo của bệnh nhân",
+        "B": "Đánh giá: bất thường về đồng tử, phản xạ ánh sáng, phản xạ mắt đầu ngang, phản xạ ho và nôn",
+        "C": "Đánh giá về liệt thần kinh sọ, rối loạn ngôn ngữ, mất thị trường, thiếu hụt vận động",
+        "D": "Đánh giá về những thương tổn ở phần da đầu và hộp sọ: có thể phát hiện xương sọ bị vỡ hay không"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Đối với tổn thương vật sắc nhọn mức độ thấp, bệnh nhân giảm tri giác hoặc hôn mê sau chấn thương sọ não thường do:",
+      "options": {
+        "A": "Đứt các sợi trục thần kinh ở mái thân não hoặc các sợi hoạt hóa hướng lên của hệ lưới",
+        "B": "Thiếu oxy não",
+        "C": "Tổn thương tiểu não",
+        "D": "Tổn thương cột sống cổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đối với tổn thương hỏa khí, thương tổn dân dụng theo nghiên cứu của Grahm và cộng sự, đánh giá thang điểm GCS chiếm tỉ lệ cao nhất là:",
+      "options": {
+        "A": "13 - 15",
+        "B": "9 - 12",
+        "C": "6 - 8",
+        "D": "3 - 5"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Đối với tổn thương hỏa khí, thương tổn quân sự trong chiến tranh Iran - Iraq (1990) theo nghiên cứu của Aarabi, đánh giá thang điểm GCS chiếm tỉ lệ cao nhất là:",
+      "options": {
+        "A": "13 - 15",
+        "B": "9 - 12",
+        "C": "6 - 8",
+        "D": "3 - 5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Đánh giá tri giác xếp bệnh nhân vào hôn mê khi GCS:",
+      "options": {
+        "A": "GCS < 8 điểm",
+        "B": "GCS 9 - 12 điểm",
+        "C": "GCS 12 - 15 điểm",
+        "D": "GCS 3 - 8 điểm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Đánh giá dấu thần kinh khu trú là bước:",
+      "options": {
+        "A": "Đánh giá mức độ tỉnh táo của bệnh nhân",
+        "B": "Đánh giá: bất thường về đồng tử, phản xạ ánh sáng, phản xạ mắt đầu ngang, phản xạ ho và nôn",
+        "C": "Đánh giá về liệt thần kinh sọ, rối loạn ngôn ngữ, mất thị trường, thiếu hụt vận động",
+        "D": "Đánh giá về những thương tổn ở phần da đầu và hộp sọ: có thể phát hiện xương sọ bị vỡ hay không"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Đánh giá da đầu và hộp sọ là đánh giá:",
+      "options": {
+        "A": "Đánh giá mức độ tỉnh táo của bệnh nhân",
+        "B": "Đánh giá: bất thường về đồng tử, phản xạ ánh sáng, phản xạ mắt đầu ngang, phản xạ ho và nôn",
+        "C": "Đánh giá về liệt thần kinh sọ, rối loạn ngôn ngữ, mất thị trường, thiếu hụt vận động",
+        "D": "Đánh giá về những thương tổn ở phần da đầu và hộp sọ: có thể phát hiện xương sọ bị vỡ hay không"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Các bước tiếp cận bệnh nhân có vết thương sọ não: 1. Tri giác; 2. Dấu thần kinh khu trú; 3. Đánh giá thân não; 4: Da đầu và hộp sọ",
+      "options": {
+        "A": "1 - 2 - 3 - 4",
+        "B": "4 - 1 - 2 - 3",
+        "C": "4 - 3 - 1 - 2",
+        "D": "1 - 3 - 2 - 4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Các bước đánh giá bệnh nhân có vết thương sọ não, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tri giác",
+        "B": "Đánh giá lượng máu chảy",
+        "C": "Đánh giá thân não",
+        "D": "Đánh giá da đầu và hộp sọ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Các bước đánh giá bệnh nhân có vết thương sọ não, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tri giác",
+        "B": "Hô hấp",
+        "C": "Đồng tử",
+        "D": "Da đầu và hộp sọ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Hình ảnh học chẩn đoán trong VTSN gồm mấy loại:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Hình ảnh học nào là phương tiện tốt nhất đánh giá sau mổ trong VTSN:",
+      "options": {
+        "A": "CT scan đầu",
+        "B": "X quang sọ",
+        "C": "MRI",
+        "D": "Chụp CT mạch máu hoặc chụp mạch máu xóa nền"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Hình ảnh học được ứng dụng nhiều trong CTSN và VTSN là:",
+      "options": {
+        "A": "CT scan đầu",
+        "B": "X quang sọ",
+        "C": "MRI",
+        "D": "Chụp CT mạch máu hoặc chụp mạch máu xóa nền"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Theo Aarabi nếu cơ sở không có máy CT hoặc tình trạng bệnh nhân không cho phép chụp CT scan thì hình ảnh học nào là tiêu chuẩn cần thiết:",
+      "options": {
+        "A": "MRI",
+        "B": "Chụp mạch máu xóa nền",
+        "C": "X quang sọ",
+        "D": "Không có hình ảnh học nào là tiêu chuẩn cần thiết"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Trong VTSN có tổn thương mạch máu thì cận lâm sàng nào là tiêu chuẩn vàng để chẩn đoán:",
+      "options": {
+        "A": "MRI",
+        "B": "CT scan",
+        "C": "CT mạch máu",
+        "D": "Chụp mạch máu xóa nền"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Các hình ảnh học có vai trò ứng dụng trong cấp cứu, NGOẠI TRỪ:",
+      "options": {
+        "A": "MRI",
+        "B": "CT scan",
+        "C": "X quang sọ",
+        "D": "CT mạch máu hoặc chụp mạch máu xóa nền"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Chụp CT mạch máu hoặc chụp mạch máu xóa nền khi nào:",
+      "options": {
+        "A": "Chụp cấp cứu thường quy",
+        "B": "Vết thương sọ não nặng",
+        "C": "Nghi ngờ tổn thương mạch máu nội sọ",
+        "D": "Chẩn đoán đột quỵ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Hình ảnh thấy được trên X quang sọ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đường nứt sọ",
+        "B": "Tụ khí nội sọ",
+        "C": "Đẩy lệch điểm vôi hóa tuyến tùng",
+        "D": "Dập não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Hình ảnh thấy được trên X quang sọ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dị vật như sắt, đinh, mãnh đạn",
+        "B": "Dị vật hạt gỗ, cát đá nhỏ, mảnh thủy tinh",
+        "C": "Vị trí và hướng của vật tác động",
+        "D": "Những cấu trúc có thể bị tổn thương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Hình ảnh chẩn đoán được trên CT Scan sọ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sự xuất hiện của các máu tụ nội sọ",
+        "B": "Tổn thương bất thường mạch máu",
+        "C": "Tổn thương thân não",
+        "D": "Phù não lan tỏa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Vết thương sọ não do bạch khí thường chống chỉ định cận lâm sàng nào sau đây:",
+      "options": {
+        "A": "MRI",
+        "B": "CT scan",
+        "C": "X quang sọ",
+        "D": "CT mạch máu hoặc chụp mạch máu xóa nền"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Khám bệnh nhân chấn thương sọ não phần da đầu và hộp sọ, chẩn đoán xác định VTSN khi:",
+      "options": {
+        "A": "Xương sọ bể lún nhiều mảnh",
+        "B": "Dị vật cát đá, mãnh thủy tinh",
+        "C": "Chảy dịch não tủy",
+        "D": "Vết rách da đầu phức tạp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Khám bệnh nhân tổn thương dây III, có biểu hiện:",
+      "options": {
+        "A": "Dãn đồng tử, mất phản xạ ánh sáng",
+        "B": "Giảm thị lực",
+        "C": "Bán manh đồng danh",
+        "D": "Lé trong"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Bệnh nhân chấn thương sọ não, sau đó yếu nửa người dưới có thể do tổn thương vùng nào của não:",
+      "options": {
+        "A": "Tiểu não",
+        "B": "Thùy thái dương",
+        "C": "Rãnh liên bán cầu",
+        "D": "Thùy trán"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Xác định dịch chảy ra có phải dịch não tủy hay không để chẩn đoán dựa vào:",
+      "options": {
+        "A": "Định lượng Glucose",
+        "B": "Nghiệm pháp Halo",
+        "C": "Định lượng LDH",
+        "D": "Dựa vào màu sắc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Nếu VTSN do hỏa khí, da đầu thường:",
+      "options": {
+        "A": "Ít bị tổn thương",
+        "B": "Lóc da đầu toàn bộ",
+        "C": "Rách da hình sao, vùng lân cận không rách",
+        "D": "Tổn thương nặng cháy da toàn bộ da đầu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Bệnh nhân bị đạn bắn vào đầu do chiến tranh, khoảng 30 năm sau, chấn thương đầu vô tình chụp phim CT đầu thấy 1 phần mảnh đạn vẫn còn trong đầu, không thấy tổn thương do chấn thương, xử trí tiếp theo:",
+      "options": {
+        "A": "Chụp phim MRI để khảo sát rõ hơn",
+        "B": "Chụp phim CT Scan",
+        "C": "Chụp CT mạch máu",
+        "D": "Không can thiệp gì thêm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Bệnh nhân bị đạn bắn vào đầu do chiến tranh, khoảng 30 năm sau, bệnh nhân động kinh vô tình chụp phim CT đầu thấy 1 phần mảnh đạn vẫn còn trong đầu, theo dõi khối u ở não, xử trí tốt nhất cho bệnh nhân:",
+      "options": {
+        "A": "Chụp phim MRI sọ não có bơm thuốc cản từ",
+        "B": "Chụp phim MRI sọ não không bơm thuốc cản từ",
+        "C": "Chụp CT Scan sọ não có bơm thuốc cản quang",
+        "D": "Không can thiệp gì thêm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Trong VTSN, Dấu thần kinh khu trú phụ thuộc vào:",
+      "options": {
+        "A": "Vị trí tiếp xúc",
+        "B": "Đường đi của vết thương",
+        "C": "Mức độ tổn thương",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong VTSN, mất phản xạ nôn, ho do tổn thương vùng:",
+      "options": {
+        "A": "Hành não",
+        "B": "Tiểu não",
+        "C": "Cầu não",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Số phát biểu đúng về điều trị cấp cứu: 1. Đánh giá thần kinh càng nhanh, càng đầy đủ càng tốt. Quyết định điều trị tùy thuộc vào kinh nghiệm các nhà phẫu thuật thần kinh, khi đã có quyết định điều trị, các bước cần thiết sẽ được xác định 2. Nếu BN nặng nề, mê sâu, mất phản xạ thân não thì việc điều trị phẫu thuật không mang lại lợi ích. Điều trị nâng đỡ được chỉ định cho những trường hợp này, giải thích gia đình và theo dõi cho đến khi xác định chết não 3. Đảm bảo hô hấp: đặt nội khí quản cho tất cả những BN có GCS < 10, cho thở oxy hoặc thở máy 4. Duy trì huyết áp tâm thu ≥ 90mmHg, bằng truyền dịch hoặc vận mạch vì huyết áp tụt là yếu tố tiên lượng nặng trên BN VTSN:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Điều trị cấp cứu vết thương sọ não trong thời gian cho phép cần tiến hành theo mấy bước:",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trong điều trị cấp cứu cần làm:",
+      "options": {
+        "A": "Lấy máu tụ: NMC, DMC, trong nhu mô não,.",
+        "B": "Lấy dị vật, mảnh xương, đầu đạn ở những vị trí có thể tiếp cận",
+        "C": "Xử lí vết thương phần mềm và vá màng cứng nếu tổn thương",
+        "D": "Đảm bảo hô hấp: đặt nội khí quản cho tất cả những BN có GCS < 9, cho thở oxy hoặc thở máy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong điều trị tăng áp lực nội sọ:",
+      "options": {
+        "A": "Nằm đầu cao 30 - 60o",
+        "B": "Mannitol 20% liều tải 10g/kg chảy nhanh",
+        "C": "Tăng thông khí: duy trì PaCO² = 30 - 35 mmHg nếu có chỉ định",
+        "D": "Dùng dexamethasone 100mg tiêm mạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong điều trị tăng áp lực nội sọ:",
+      "options": {
+        "A": "Nằm đầu cao 30 - 45o",
+        "B": "Mannitol 20% liều tải 1g/kg chảy chậm",
+        "C": "Tăng thông khí: duy trì PaCO² = 10 - 30 mmHg nếu có chỉ định",
+        "D": "Dùng dexamethasone 100 mg tiêm mạch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong điều trị tăng áp lực nội sọ:",
+      "options": {
+        "A": "Nằm đầu cao 60o",
+        "B": "Mannitol 20% liều tải 1g/kg chảy nhanh",
+        "C": "Tăng thông khí: duy trì PaCO² = 10 - 30 mmHg nếu có chỉ định",
+        "D": "Dùng dexamethasone 100mg tiêm mạch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Sử dụng kháng sinh dự phòng trong VTSN:",
+      "options": {
+        "A": "Dùng kháng sinh phổ rộng trong 7 ngày được khuyến cáo",
+        "B": "Nhiễm trùng thường do Gram (-)",
+        "C": "Kháng sinh đầu tay được sử dụng là penicillin",
+        "D": "Sử dụng kháng sinh dự phòng chủ yếu phòng các nhiễm khuẩn từ bệnh viện"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Sử dụng kháng sinh dự phòng trong VTSN:",
+      "options": {
+        "A": "Dùng kháng sinh phổ rộng trong 5 ngày được khuyến cáo",
+        "B": "Nhiễm trùng thường do Gram (-)",
+        "C": "Kháng sinh được dùng đầu tay là kháng sinh nhóm tetracylin",
+        "D": "Sử dụng kháng sinh dự phòng chủ yếu phòng các nhiễm khuẩn từ bệnh viện"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trong mục tiêu phẫu thuật, ý nào sau đây đúng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Cắt lọc mô hoại tử",
+        "B": "Cầm máu da đầu bằng kẹp tạm hoặc cột mạch máu đang chảy, cạo tóc để thấy được đường vào của thương tổn và tiết kiệm thời gian phẫu thuật",
+        "C": "Lấy máu tụ: DMC, NDC.",
+        "D": "Vá kín màng cứng bằng cân cơ thái dương hoặc màng xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Kĩ thuật trong phẫu thuật VTSN là:",
+      "options": {
+        "A": "Khi có tổn thương các xoang hơi, nên xử lý xoang bằng cách lấy hết niêm mạc xoang, nhồi cơ vào và phủ lại bằng cân cơ hoặc màng xương để biệt lặp với mô não, dự phòng nhiễm trùng sau mổ",
+        "B": "Biệt lặp các thành phần trong sọ với xoang hơi mà mảnh đạn xuyên qua",
+        "C": "Lấy dị vật, mảnh xương, đầu đạn ở những vị trí có thể tiếp cận",
+        "D": "Mở màng cứng theo hình tam giác"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Số phát biểu đúng về kỹ thuật phẫu thuật trong vết thương sọ não: 1. Đặt tư thế, sát trùng vết mổ và trải khăn phải bộc lộ được cả lỗ vào và lỗ ra của đầu đạn 2. Cắt lọc mô hoại tử quanh lỗ vào và lỗ ra, mở rộng vết thương 3. Các xương vỡ nên được lấy ra bằng cách mở sọ xung quanh bằng các lỗ khoan hoặc gặm xương. Trong trường hợp vết thương còn dị vật sắc nhọn thì khoan các lỗ quanh dị vật và cưa sọ, riêng đường cuối cùng để lấy sọ nên gặm bằng ronguer 4. Khi có tổn thương các xoang hơi, nên xử lý xoang bằng cách lấy hết niêm mạc xoang, nhồi cơ vào và phủ lại bằng cân cơ hoặc màng xương để biệt lặp với mô não, dự phòng nhiễm trùng sau mổ",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Số phát biểu đúng về kỹ thuật phẫu thuật trong vết thương sọ não: 1. Đặt tư thế, sát trùng vết mổ và trải khăn phải bộc lộ được cả lỗ vào và lỗ ra của đầu đạn; 2. Cắt lọc mô hoại tử quanh lỗ vào và lỗ ra, mở rộng vết thương; 3.Các xương vỡ nên được lấy ra bằng cách mở sọ xung quanh bằng các lỗ khoan hoặc gặm xương; 4.Trong trường hợp vết thương còn dị vật sắc nhọn thì khoan các lỗ quanh dị vật và cưa sọ, riêng đường cuối cùng để lấy sọ nên gặm bằng ronguer; 5.Khi có tổn thương các xoang hơi, nên xử lý xoang bằng cách lấy hết niêm mạc xoang, nhồi cơ vào và phủ lại bằng cân cơ hoặc màng xương để biệt lặp với mô não, dự phòng nhiễm trùng sau mổ",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Phát biểu đúng về kĩ thuật phẫu thuật trong vết thương sọ não:",
+      "options": {
+        "A": "Mở màng cứng theo hình tam giác",
+        "B": "Hút não dập, dùng bipolar để mở rộng khoang vào của dị vật và lấy cho đến mô não lành (nếu tổn thương sâu đến các cấu trúc đường giữa thì nên hạn chế và dừng lại trong khoang đường đạn)",
+        "C": "Nếu rò dịch não tủy sau mổ, theo dõi tiếp hoặc đặt dẫn lưu thắt lưng Trong trường hợp rò dịch não tủy kéo dài > 4 tuần nên phẫu thuật đóng lỗ rò",
+        "D": "Vá sọ sau 12 - 24 tháng để giảm nguy cơ nhiễm trùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Trong điều trị cấp cứu vết thương sọ não cần duy trì huyết áp tâm thu:",
+      "options": {
+        "A": "≤130 mmHg",
+        "B": "≤140 mmHg",
+        "C": "≥90 mmHg",
+        "D": "≥100 mmHg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Thuốc điều trị ít có bằng chứng hiệu quả trong VTSN:",
+      "options": {
+        "A": "Mannitol 20%",
+        "B": "Dexamethason 4mg",
+        "C": "Vancomycin 1g",
+        "D": "Diazepam 5mg"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Phát biểu đúng về kỹ thuật phẫu thuật trong vết thương sọ não:",
+      "options": {
+        "A": "Mở màng cứng theo sao",
+        "B": "Vá chùng màng cứng bằng mảnh ghép nhân tạo",
+        "C": "Nếu rò dịch não tủy sau mổ, theo dõi tiếp hoặc đặt dẫn lưu thắt lưng Trong trường hợp rò dịch não tủy kéo dài > 1 tuần nên phẫu thuật đóng lỗ rò",
+        "D": "Vá sọ sau 3 - 6 tháng để giảm nguy cơ teo xương sọ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Tiên lượng nặng của đường đạn đạo khi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viên đạn đi qua đường giữa",
+        "B": "Viên đạn đi qua vùng trung tâm của não",
+        "C": "Viên đạn nằm trong hoặc xuyên qua não thất",
+        "D": "Viên đạn xuyên qua thùy trán"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Tỷ lệ phình động mạch não chấn thương sau VTSN:",
+      "options": {
+        "A": "< 3%",
+        "B": "30 - 40%",
+        "C": "3 - 40%",
+        "D": "31 - 78 %"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Phát biểu đúng về biến chứng tổn thương mạch máu sau VTSN:",
+      "options": {
+        "A": "Co thắt mạch xuất hiện sau XHDN do co thắt cơ vân thành mạch",
+        "B": "Về kết quả điều trị thì khác nhau không có ý nghĩa giữa nhóm có co thắt mạch và nhóm không có co thắt mạch",
+        "C": "Xuất huyết dưới nhện: tần suất XHDN sau VTSN 3 - 40 %",
+        "D": "Khoảng 40% phình động mạch não sau chấn thương sọ não gây ra do VTSN"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Phát biểu đúng về biến chứng nhiễm trùng sau VTSN, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm màng não sau chấn thương thường liên quan đến vỡ hộp sọ hoặc rò dịch não tủy",
+        "B": "Áp xe ngoài màng cứng là biến chứng nhiễm trùng ít gặp, thường xuất hiện sau viêm tủy xương hoặc dị vật ngoài màng cứng",
+        "C": "Áp xe não thường xuất hiện sau chấn thương khoảng 1 - 2 tuần",
+        "D": "Tụ mủ dưới màng cứng thường liên quan đến các nhiễm trùng ở các cấu trúc lân cận như xoang cạnh mũi, viêm tai xương chũm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Tỷ lệ rò dịch não tủy sau VTSN:",
+      "options": {
+        "A": "0.2",
+        "B": "0.3",
+        "C": "0.28",
+        "D": "0.38"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Nguy cơ động kinh sau VTSN là do:",
+      "options": {
+        "A": "Rối loạn điện giải kéo dài dai dẳng",
+        "B": "Chấn động não",
+        "C": "Tác dụng phụ của thuốc chống phù não",
+        "D": "Tạo sẹo ở vỏ não do chấn thương trực tiếp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Phát biểu đúng về biến chứng bệnh nhân sau VTSN sẽ có động kinh, NGOẠI TRỪ:",
+      "options": {
+        "A": "Khoảng 10 – 30% BN sau VTSN sẽ có động kinh",
+        "B": "18% sẽ xuất hiện động kinh sớm (7 ngày đầu sau chấn thương)",
+        "C": "80% trong vòng 2 năm",
+        "D": "10% không có cơn động kinh đầu tiên trong vòng 5 năm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Biến chứng rò dịch não tủy sau VTSN thường liên quan:",
+      "options": {
+        "A": "Biến chứng nhiễm trùng",
+        "B": "Biến chứng tổn thương mạch máu",
+        "C": "Biến chứng động kinh",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Phát biểu đúng về biến chứng nhiễm trùng sau VTSN, NGOẠI TRỪ:",
+      "options": {
+        "A": "Staphylococcus aureus thường gặp nhất, vi trùng gram (–) cũng hay gặp sau VTSN",
+        "B": "Viêm màng não sau chấn thương thường liên quan đến vỡ hộp sọ hoặc rò dịch não tủy",
+        "C": "Áp xe ngoài màng cứng là biến chứng nhiễm trùng thường gặp nhất",
+        "D": "Nhiễm trùng là biến chứng thường gặp sau VTSN, liên quan đến tỷ lệ tử vong và tàn phế cao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Tỷ lệ nhiễm trùng sau VTSN hỏa khí do vũ khí quân sự:",
+      "options": {
+        "A": "1 - 5%",
+        "B": "4 - 11%",
+        "C": "12 - 20%",
+        "D": "31 - 78%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Phát biểu đúng về kỹ thuật phẫu thuật trong vết thương sọ não:",
+      "options": {
+        "A": "Mở màng cứng theo hình tam giác",
+        "B": "Hút não dập, dùng bipolar để mở rộng khoang vào của dị vật và lấy cho đến mô não lành (nếu tổn thương sâu đến các cấu trúc đường giữa thì nên hút hết não dập để tránh lan ra vùng khác)",
+        "C": "Nếu rò dịch não tủy sau mổ, theo dõi tiếp hoặc đặt dẫn lưu thắt lưng Trong trường hợp rò dịch não tủy kéo dài > 2 tuần nên phẫu thuật đóng lỗ rò",
+        "D": "Vá sọ sau 12 – 24 tháng để giảm nguy cơ nhiễm trùng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Phát biểu đúng về kỹ thuật phẫu thuật trong vết thương sọ não:",
+      "options": {
+        "A": "Mở màng cứng theo hình tam giác",
+        "B": "Hút não dập, dùng bipolar để mở rộng khoang vào của dị vật và lấy cho đến mô não lành (nếu tổn thương sâu đến các cấu trúc đường giữa thì nên hút hết não dập để tránh lan ra vùng khác)",
+        "C": "Nếu rò dịch não tủy sau mổ, theo dõi tiếp hoặc đặt dẫn lưu thắt lưng Trong trường hợp rò dịch não tủy kéo dài > 4 tuần nên phẫu thuật đóng lỗ rò",
+        "D": "Vá sọ sau 6 - 12 tháng để giảm nguy cơ nhiễm trùng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Phát biểu đúng về kỹ thuật phẫu thuật trong vết thương sọ não:",
+      "options": {
+        "A": "Mở màng cứng theo hình sao",
+        "B": "Hút não dập, dùng bipolar để mở rộng khoang vào của dị vật và lấy cho đến mô não lành (nếu tổn thương sâu đến các cấu trúc đường giữa thì nên hút hết não dập để tránh lan ra vùng khác)",
+        "C": "Nếu rò dịch não tủy sau mổ, theo dõi tiếp hoặc đặt dẫn lưu thắt lưng Trong trường hợp rò dịch não tủy kéo dài > 4 tuần nên phẫu thuật đóng lỗ rò",
+        "D": "Vá sọ sau 12 - 24 tháng để giảm nguy cơ nhiễm trùng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Có bao nhiêu mục tiêu phẫu thuật:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Yếu tố giúp tiên lượng có ý nghĩa nhất:",
+      "options": {
+        "A": "Tri giác",
+        "B": "Đạo đạn",
+        "C": "Máu tụ trên CT scan",
+        "D": "Thời gian chấn thương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Tiên lượng nặng khi, tìm phát biểu sai:",
+      "options": {
+        "A": "Viên đạn đi qua đường giữa",
+        "B": "Viên đạn đi qua vùng trung tâm của não",
+        "C": "Viên đạn nằm trong hoặc xuyên qua hành não",
+        "D": "Viên đạn xuyên qua nhiều thùy của não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "có mấy loại biến chứng sau phẫu thuật VTSN:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Biến chứng của VTSN, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổn thương mạch máu",
+        "B": "Tổn thương thần kinh",
+        "C": "Nhiễm trùng",
+        "D": "Rò dịch não tủy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Biến chứng của VTSN bao gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổn thương mạch máu và thần kinh",
+        "B": "Nhiễm trùng",
+        "C": "Rò dịch não tủy",
+        "D": "Động kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Biến chứng liên quan đến tình trạng tử vong và tàn phế cao:",
+      "options": {
+        "A": "Tổn thương mạch máu",
+        "B": "Nhiễm trùng",
+        "C": "Rò dịch não tủy",
+        "D": "Động kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Yếu tố tiên lượng nặng trong vết thương sọ não:",
+      "options": {
+        "A": "Huyết áp 80/60 mmHg",
+        "B": "PaCO² 35 - 40 mmHg",
+        "C": "PaO² 70 mmHg",
+        "D": "Áp lực nội sọ ICP 10mmHg"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Các cận lâm sàng cần thiết trong vết thương sọ não, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổng phân tích tế bào máu ngoại vi, glucose, urea, creatinin",
+        "B": "APTT, PT, INR",
+        "C": "Định nhóm máu ABO/ Rh (D)",
+        "D": "Triglyceride, LDH, HDH"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Bệnh nhân VTSN không phẫu thuật trong trường hợp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gia đình không đồng ý phẫu thuật",
+        "B": "GCS < 5đ, đồng tử 2 bên 2mm, pxas (+)",
+        "C": "GCS 15đ, không yếu liệt",
+        "D": "Đánh giá nguy cơ ASA V"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Kháng sinh dự phòng sử dụng trong VTSN là:",
+      "options": {
+        "A": "Vancomycin 1g",
+        "B": "Ceftazidim 1g",
+        "C": "Ofloxacin 0, 2g",
+        "D": "Cephalexin 1g"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Sử dụng Mannitol điều trị cho bệnh nhân tăng áp lực nội sọ do VTSN liều tấn công với bệnh nhân nam 50 tuổi 50kg:",
+      "options": {
+        "A": "Mannitol 20% 250ml 1/2 chai (TTM) C g/p",
+        "B": "Mannitol 20% 250ml 1/2 chai (TTM) XL g/p",
+        "C": "Mannitol 20% 250ml 1 chai (TTM) XL g/p",
+        "D": "Mannitol 20% 250ml 1 chai (TTM) C g/p"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Sử dụng SAT dự phòng trong VTSN với bệnh nhân nam 50 tuổi 50kg:",
+      "options": {
+        "A": "SAT 1500 1 ống (TDD)",
+        "B": "SAT 1500 1 ống (TMC)",
+        "C": "SAT 1500 4 ống (TDD)",
+        "D": "SAT 1500 4 ống (TMC)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Nguyên tắc điều trị cấp cứu VTSN:",
+      "options": {
+        "A": "Lấy dị vật tối khẩn tại hiện trường hoặc tại phòng cấp cứu",
+        "B": "Ưu tiên khám tri giác trước, sau đó mới khám xử lý hô hấp, tuần hoàn",
+        "C": "Quyết định điều trị tùy thuộc vào kinh nghiệm các nhà phẫu thuật thần kinh",
+        "D": "Phẫu thuật khẩn trong tất cả các trường hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Hạn chế sử dụng Mannitol điều trị tăng áp lực nội sọ trong các trường hợp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Suy thận",
+        "B": "Suy tim",
+        "C": "Suy gan",
+        "D": "Huyết áp thấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Trong mục tiêu phẫu thuật, ý nào sau đây đúng:",
+      "options": {
+        "A": "Cắt lọc mô hoại tử",
+        "B": "Lấy hết dị vật, mảnh xương, đầu đạn, … không để sót dị vật",
+        "C": "Mở rộng các thành phần trong sọ với xoang hơi mà mảnh đạn xuyên qua để tránh sót dị vật",
+        "D": "Vá kín màng cứng bằng mảnh ghép nhân tạo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Trong điều trị cấp cứu VTSN, cầm máu da đầu hiệu quả nhất bằng cách:",
+      "options": {
+        "A": "Băng ép",
+        "B": "Sử dụng tiêm ngay vết thương Adrenalin tiêm dưới da",
+        "C": "Sử dụng thuốc cầm máu Acid Tranexamic",
+        "D": "Cầm máu da đầu bằng kẹp tạm hoặc cột mạch máu đang chảy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Bệnh nhân nam 20 tuổi vào viện vì hôn mê sau tai nạn giao thông. Khám ghi nhận, bệnh nhân mê 4 điểm, sưng bầm 2 mắt, không quan sát được đồng tử, vết thương lóc da 5x5cm lộ nhu mô não kèm 1 mảnh kim loại ngay vết lóc da, xử lý phù hợp tại tuyến chuyên khoa:",
+      "options": {
+        "A": "Chuyển lên phòng mổ, phẫu thuật khẩn",
+        "B": "Cho chụp phim CT Scan đánh giá sau đó chuyển mổ",
+        "C": "Giải thích gia đình tình trạng bệnh nặng, hồi sức nội khoa",
+        "D": "Lấy dị vật ra ngay tại phòng thủ thuật cấp cứu, sau đó thám sát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Trong khám vết thương sọ não, khám đồng tử là đang đánh giá:",
+      "options": {
+        "A": "Tri giác",
+        "B": "Dấu thần kinh khu trú",
+        "C": "Chức năng thân não",
+        "D": "Liệt các dây vận nhãn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Hình ảnh học ít sử dụng trong vết thương sọ:",
+      "options": {
+        "A": "CT scan đầu",
+        "B": "X-quang sọ",
+        "C": "Siêu âm",
+        "D": "CT mạch máu hoặc chụp mạch máu xóa nền"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trong điều trị cấp cứu vết thương sọ não cần, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đảm bảo hô hấp",
+        "B": "Duy trì huyết áp tâm trương >90 mmHg",
+        "C": "Điều trị tăng áp lực nội sọ",
+        "D": "Chống động kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Bệnh nhân vết thương sọ não không phẫu thuật trong trường hợp:",
+      "options": {
+        "A": "Đẩy lệch đường giữa 3mm",
+        "B": "GCS 10đ, đồng tử 2 bên 1mm, pxas (+)",
+        "C": "Vết thương hoà khí qua nhiều thuỷ não",
+        "D": "Gồng cứng mất não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Mục đích phẫu thuật của vết thương sọ não là:",
+      "options": {
+        "A": "Kiểm soát chảy máu",
+        "B": "Làm sạch vết thương",
+        "C": "Vá kín màng cứng",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Trong phẫu thuật chấn thương sọ do hỏa khí, mục tiêu cơ bản và quan trọng nhất là",
+      "options": {
+        "A": "Vá kín màng cứng bằng vật liệu nhân tạo",
+        "B": "Cắt lọc mô hoại tử",
+        "C": "Lấy hết toàn bộ dị vật và đầu đạn",
+        "D": "Mở rộng xoang trán để kiểm tra dị vật"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

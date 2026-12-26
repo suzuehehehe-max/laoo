@@ -1,0 +1,1281 @@
+{
+  "id": "dai-cuong-u-tuy",
+  "title": "Đại cương U tủy",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/ĐẠI_CƯƠNG_U_TỦY_Ngoại_bệnh_lý_III_106_câu_hỏi.pdf",
+  "totalQuestions": 106,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Yếu tố nào sau đây KHÔNG phải là nguyên nhân gây gãy xương cột sống bệnh lý:",
+      "options": {
+        "A": "Loãng xương",
+        "B": "Hội chứng chuyển hóa",
+        "C": "Lymphoma",
+        "D": "Nhiễm trùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Bệnh lý nào sau đây có hình ảnh học điển hình “Cột sống cây tre”:",
+      "options": {
+        "A": "Viêm thân sống đĩa đệm",
+        "B": "Viêm cột sống dính khớp",
+        "C": "Lao cột sống",
+        "D": "U di căn nhiều đốt sống"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Nguyên nhân nào ngoài cột sống sau đây gây tổn thương hủy thân đốt sống:",
+      "options": {
+        "A": "Viêm tụy",
+        "B": "Suy thận mạn",
+        "C": "Đái tháo đường",
+        "D": "Lao phổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Triệu chứng nào sau đây là đúng với u màng tủy cột sống ngực, NGOẠI TRỪ:",
+      "options": {
+        "A": "Là dạng u màng tủy thường gặp nhất ở phụ nữ",
+        "B": "Triệu chứng thường gặp nhất là đau",
+        "C": "Thường gặp vôi hóa trên phim x quang",
+        "D": "Bơm thuốc cản quang tăng khả năng phát hiện u"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "U nào sau đây ÍT gây di căn đến cột sống nhất:",
+      "options": {
+        "A": "Ung thư phổi",
+        "B": "Ung thư Vú",
+        "C": "Ung thư đại tràng",
+        "D": "Ung thư thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong các loại u tủy, u ngoài màng cứng chiếm tỷ lệ bao nhiêu:",
+      "options": {
+        "A": "0.35",
+        "B": "0.45",
+        "C": "0.55",
+        "D": "0.65"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong các loại u tủy, u trong màng cứng ngoài tủy chiếm tỷ lệ bao nhiêu:",
+      "options": {
+        "A": "0.15",
+        "B": "0.25",
+        "C": "0.35",
+        "D": "0.4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Cách phân loại u tủy thường áp dụng dựa vào yếu tố nào:",
+      "options": {
+        "A": "Vị trí của u đối với cột sống",
+        "B": "Theo kích thước u, số hạch, di căn xa (TNM)",
+        "C": "Vị trí u đối với màng tủy và tủy sống",
+        "D": "Theo số lượng u"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Trong u ngoài màng tủy, thường gặp nhất là:",
+      "options": {
+        "A": "U sụn",
+        "B": "U nguyên sống",
+        "C": "Sarcoma sụn",
+        "D": "U di căn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "U di căn cột sống ở nam thường gặp nhất từ cơ quan nào:",
+      "options": {
+        "A": "Phổi",
+        "B": "Thận",
+        "C": "Lách",
+        "D": "Tuyến tiền liệt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "U di căn thường gặp nhất ở nữ từ cơ quan nào:",
+      "options": {
+        "A": "Phổi",
+        "B": "Vú",
+        "C": "Thận",
+        "D": "Ống tiêu hóa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "U tủy nào thường gặp ở giới nữ:",
+      "options": {
+        "A": "U màng tủy",
+        "B": "U nội tủy",
+        "C": "U sợi thần kinh",
+        "D": "U di căn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "U tủy nào thường gặp ở giới nam:",
+      "options": {
+        "A": "U màng tủy",
+        "B": "U nội tủy",
+        "C": "U sợi thần kinh",
+        "D": "U di căn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Lứa tuổi mắc u tủy:",
+      "options": {
+        "A": "30 - 40",
+        "B": "40 - 50",
+        "C": "trên 50",
+        "D": "Bất kỳ tuổi nào"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Mốc thang điểm Karnofski để tiên lượng u di căn cột sống là:",
+      "options": {
+        "A": "50",
+        "B": "60",
+        "C": "70",
+        "D": "80"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Thang điểm Karnofski trong u cột sống là gì:",
+      "options": {
+        "A": "Thang điểm đánh giá chức năng thần kinh",
+        "B": "Thang điểm đánh giá chức năng sống",
+        "C": "Thang điểm tiên lượng khả năng sống còn",
+        "D": "Thang điểm tiên lượng mức độ nặng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "U nào di căn cột sống tiến triển chậm:",
+      "options": {
+        "A": "Ung thư vú",
+        "B": "Ung thư phổi",
+        "C": "Ung thư thận",
+        "D": "Ung thư dạ dày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "U nào di căn cột sống tiến triển nhanh:",
+      "options": {
+        "A": "Ung thư vú",
+        "B": "Ung thư tuyến giáp",
+        "C": "Ung thư thận",
+        "D": "Ung thư dạ dày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "U nào di căn cột sống tiến triển nhanh:",
+      "options": {
+        "A": "Ung thư vú",
+        "B": "Ung thư tuyến giáp",
+        "C": "Ung thư thận",
+        "D": "Ung thư phổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "U nào di căn cột sống tiến triển chậm:",
+      "options": {
+        "A": "Ung thư tuyến giáp",
+        "B": "Ung thư phổi",
+        "C": "Ung thư thận",
+        "D": "Ung thư dạ dày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "U nào di căn cột sống tiến triển chậm:",
+      "options": {
+        "A": "Ung thư tuyến giáp",
+        "B": "Ung thư gan",
+        "C": "Ung thư thận",
+        "D": "Ung thư bàng quang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "U nào di căn cột sống tiên lượng sống tốt nhất:",
+      "options": {
+        "A": "Ung thư phổi",
+        "B": "Ung thư gan",
+        "C": "Ung thư thận",
+        "D": "Ung thư tiền liệt tuyến"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "U nào di căn cột sống tiên lượng sống xấu nhất:",
+      "options": {
+        "A": "Ung thư phổi",
+        "B": "Ung thư gan",
+        "C": "Ung thư thận",
+        "D": "Ung thư tiền liệt tuyến"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "“U tủy là những khối u cột sống và trong_______”, từ còn thiếu là:",
+      "options": {
+        "A": "Màng tủy",
+        "B": "Tủy sống",
+        "C": "Ống sống",
+        "D": "Màng cứng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Về tính chất mô học của u tủy:",
+      "options": {
+        "A": "U ngoài màng cứng chiếm đa số",
+        "B": "U trong màng cứng - ngoài tủy xếp thứ 2",
+        "C": "75% u tủy nguyên phát là u màng tủy hay u rễ thần kinh",
+        "D": "U tủy đa số là ác tính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Trong các u ngoài màng cứng u não thường lành tính:",
+      "options": {
+        "A": "U nguyên bào xương",
+        "B": "U màng tủy",
+        "C": "U nguyên sống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Trong các u ngoài màng cứng u não thường lành tính:",
+      "options": {
+        "A": "Chordoma",
+        "B": "U màng tủy",
+        "C": "U nguyên sống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Trong các u ngoài màng cứng u não thường ác tính:",
+      "options": {
+        "A": "U nguyên bào xương",
+        "B": "U màng tủy",
+        "C": "U nguyên sống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Trong các u ngoài màng cứng u não thường ác tính:",
+      "options": {
+        "A": "Chordoma",
+        "B": "U màng tủy",
+        "C": "U xương sụn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Trong các u ngoài màng cứng u não thường lành tính:",
+      "options": {
+        "A": "Chordoma",
+        "B": "U màng tủy",
+        "C": "U xương sụn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Trong các u trong màng cứng u não thường lành tính:",
+      "options": {
+        "A": "Chordoma",
+        "B": "U màng tủy",
+        "C": "U xương sụn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Trong các u trong màng cứng u não thường lành tính:",
+      "options": {
+        "A": "Chordoma",
+        "B": "U hủy cốt bào",
+        "C": "U xương sụn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Trong các u trong màng cứng u não thường lành tính:",
+      "options": {
+        "A": "U tế bào sao",
+        "B": "U màng nội tủy",
+        "C": "U sợi thần kinh",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong các u trong màng cứng u nào thường ác tính:",
+      "options": {
+        "A": "U nguyên bào đệm",
+        "B": "U màng nội tủy",
+        "C": "U sợi thần kinh",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Hình ảnh học nào tốt nhất trong chẩn đoán u tủy sống:",
+      "options": {
+        "A": "CT scan",
+        "B": "MRI",
+        "C": "PET/CT scan",
+        "D": "Xạ hình xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Điều trị nào sau đây KHÔNG phù hợp với u di căn cột sống:",
+      "options": {
+        "A": "Giảm đau bằng Corticoid",
+        "B": "Xạ trị khu trú",
+        "C": "Phẫu thuật vi phẫu lấy u",
+        "D": "Phẫu thuật giải áp làm cứng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Sinh thiết u thân sống thường được thực hiện dưới sự hỗ trợ hình ảnh nào:",
+      "options": {
+        "A": "X - quang",
+        "B": "C - arm",
+        "C": "CT scan",
+        "D": "MRI"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Phương pháp khảo sát mạch máu tủy nào thường áp dụng:",
+      "options": {
+        "A": "Khảo sát mạch máu tủy cản quang bằng phương pháp Seldinger",
+        "B": "Chụp CT scan mạch máu tủy cản quang",
+        "C": "Chụp MRI dựng hình mạch máu",
+        "D": "Phương pháp khảo sát mạch máu với Doppler"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Chụp X quang tiêu chuẩn khảo sát cột sống gồm có mấy tư thế:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Chụp Myelogram trong u tủy được áp dụng khi nào:",
+      "options": {
+        "A": "Chống chỉ định CT scan cản quang",
+        "B": "Chống chỉ định MRI",
+        "C": "Không thể chụp mạch máu tủy cản quang",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Các bệnh sau ở thân đốt sống là do nguyên nhân chuyển hóa, NGOẠI TRỪ:",
+      "options": {
+        "A": "bệnh Paget",
+        "B": "Thoái hóa mỡ thân đốt sống",
+        "C": "Loãng xương",
+        "D": "Viêm cột sống dính khớp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Biểu hiện u di căn thân đốt sống trên cộng hưởng từ thường gặp nhất là loại nào:",
+      "options": {
+        "A": "Hủy xương khu trú",
+        "B": "Hoại tử khu trú",
+        "C": "Tổn thương lan tỏa không đồng nhất",
+        "D": "Tổn thương lan tỏa đồng nhất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Tổn thương u di căn đốt sống dạng hủy xương khu trú trên cộng hưởng từ có hình ảnh đặc trưng là gì:",
+      "options": {
+        "A": "Tăng tín hiệu trên T1WI, giảm trên T2WI",
+        "B": "Giảm tín hiệu trên T1WI, tăng trên T2WI",
+        "C": "Giảm trên T1WI và T2WI",
+        "D": "Tăng trên T1WI và T2WI"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Tổn thương u di căn đốt sống dạng hoại tử khu trú trên cộng hưởng từ có hình ảnh đặc trưng là gì:",
+      "options": {
+        "A": "Tăng tín hiệu trên T1WI, giảm trên T2WI",
+        "B": "Giảm tín hiệu trên T1WI, tăng trên T2WI",
+        "C": "Giảm trên T1WI và T2WI",
+        "D": "Tăng trên T1WI và T2WI"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Tổn thương u di căn đốt sống dạng lan tỏa đồng nhất trên cộng hưởng từ có hình ảnh đặc trưng là gì:",
+      "options": {
+        "A": "Tăng tín hiệu trên T1WI, giảm trên T2WI",
+        "B": "Giảm tín hiệu trên T1WI, tăng trên T2WI",
+        "C": "Giảm trên T1WI và T2WI",
+        "D": "Tăng trên T1WI và T2WI"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Biểu hiện lâm sàng u cột sống do di căn thường gặp là gì:",
+      "options": {
+        "A": "Đau bụng",
+        "B": "Rối loạn cơ vòng",
+        "C": "Đau lưng về đêm",
+        "D": "Yếu 2 chi dưới"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Triệu chứng chính của bệnh nhân u tủy đến khám:",
+      "options": {
+        "A": "Yếu chi",
+        "B": "Giảm cảm giác",
+        "C": "Đau lưng",
+        "D": "Bí tiểu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trên phim X quang cột sống hủy chân cung đốt sống có dấu hiệu:",
+      "options": {
+        "A": "Đốt sống ngà voi",
+        "B": "Đốt sống khuyết eo",
+        "C": "Đốt sống chột",
+        "D": "Dấu Elsberg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trên X quang cột sống biến dạng tăng khoảng cách giữa hai chân cung có dấu hiệu:",
+      "options": {
+        "A": "Đốt sống ngà voi",
+        "B": "Đốt sống dãn",
+        "C": "Đốt sống chột",
+        "D": "Dấu Elsberg"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Trên X quang cột sống biến dạng rộng lỗ liên hợp có thể nghĩ tới u gì:",
+      "options": {
+        "A": "U lỗ liên hợp",
+        "B": "U dây thần kinh",
+        "C": "U sụn gây hủy xương vùng lỗ liên hợp",
+        "D": "U hủy cốt bào"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Cận lâm sàng quan trọng nhất trong u ngoài màng cứng:",
+      "options": {
+        "A": "X quang",
+        "B": "CT scan",
+        "C": "MRI",
+        "D": "Xạ hình xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Cận lâm sàng quan trọng nhất trong u tủy:",
+      "options": {
+        "A": "X quang",
+        "B": "CT scan",
+        "C": "MRI",
+        "D": "Xạ hình xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Các xung MRI thường dùng trong u tủy:",
+      "options": {
+        "A": "T1w",
+        "B": "T1w, T2w",
+        "C": "T1w + GADO",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Các phim MRI thường dùng trong u tủy:",
+      "options": {
+        "A": "T1w axial",
+        "B": "T1w, T2w axial",
+        "C": "T1w + GADO axial",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Chất phóng xạ dùng trong xạ hình xương:",
+      "options": {
+        "A": "Technetium 99m",
+        "B": "Cobalt 60",
+        "C": "Uranium 235",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Phân loại mô học u di căn cột sống ít gặp nhất là gì:",
+      "options": {
+        "A": "Adenocarcinoma tuyến vú",
+        "B": "Adenocarcinoma tuyến tiền liệt",
+        "C": "Adenocarcinoma phổi dạng tế bào nhỏ",
+        "D": "Carcinoma tế bào của bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Yếu tố tiên lượng quan trọng trong u tủy là gì:",
+      "options": {
+        "A": "Có di căn tới cơ quan khác không",
+        "B": "Phân loại mô học của khối u",
+        "C": "Vị trí tủy sống bị ảnh hưởng chức năng",
+        "D": "Xâm lấn mô cạnh cột sống"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Chỉ định phẫu thuật u ngoài màng cứng di căn trong trường hợp nào:",
+      "options": {
+        "A": "Nhiều tổn thương ở nhiều mức độ",
+        "B": "Liệt > 8 giờ, không đi được > 24 giờ",
+        "C": "thời gian sống còn < 3 tháng",
+        "D": "U tái phát sau xạ trị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "U dây thần kinh đoạn L3 - L4 thường gặp hội chứng nào:",
+      "options": {
+        "A": "Hội chứng cột sống",
+        "B": "Hội chứng tại nơi tổn thương",
+        "C": "Hội chứng dưới nơi tổn thương",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "U tủy ngực D5 - D6 do di căn thường gặp hội chứng nào:",
+      "options": {
+        "A": "Hội chứng cột sống",
+        "B": "Hội chứng tại nơi tổn thương",
+        "C": "Hội chứng dưới nơi tổn thương",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "U tủy cổ C3 - C4 thường gặp hội chứng nào:",
+      "options": {
+        "A": "Hội chứng cột sống",
+        "B": "Hội chứng tại nơi tổn thương",
+        "C": "Hội chứng dưới nơi tổn thương",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Câu nào sau đây ĐÚNG khi nói về hội chứng tại nơi tổn thương:",
+      "options": {
+        "A": "Đau tê 2 chân thường kèm theo dị cảm",
+        "B": "Dấu hiệu tháp dương tính",
+        "C": "đau nhiều về đêm và ít hay không giảm khi nghỉ",
+        "D": "Triệu chứng tùy thuộc vị trí u"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Câu nào sau đây ĐÚNG khi nói về hội chứng dưới tổn thương:",
+      "options": {
+        "A": "Đau dữ dội kèm theo biến dạng cột sống tại vị trí đau",
+        "B": "Vùng mất hay giảm cảm giác sẽ kèm theo liệt vận động của rễ thần kinh tương ứng",
+        "C": "Chèn ép tủy với dấu hiệu tổn thương các đường dẫn truyền dài hướng tâm và ly tâm",
+        "D": "Lúc đầu chỉ biểu hiện đau, yếu 1 bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Câu nào sau đây ĐÚNG khi nói về hội chứng cột sống:",
+      "options": {
+        "A": "Đau dữ dội kèm theo biến dạng cột sống tại vị trí đau",
+        "B": "Vùng mất hay giảm cảm giác sẽ kèm theo liệt vận động của rễ thần kinh tương ứng",
+        "C": "Chèn ép tủy với dấu hiệu tổn thương các đường dẫn truyền dài hướng tâm và ly tâm",
+        "D": "Lúc đầu chỉ biểu hiện đau, yếu 1 bên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Câu nào sau đây đúng khi nói về hội chứng tại nơi tổn thương:",
+      "options": {
+        "A": "Đau dữ dội kèm theo biến dạng cột sống tại vị trí đau",
+        "B": "Vùng mất hay giảm cảm giác sẽ kèm theo liệt vận động của rễ thần kinh tương ứng",
+        "C": "Chèn ép tủy với dấu hiệu tổn thương các đường dẫn truyền dài hướng tâm và ly tâm",
+        "D": "Dấu hiệu tháp dương tính"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Trong các loại u tủy sau, u nào là u ngoài màng tủy:",
+      "options": {
+        "A": "Chordoma L5 - S1",
+        "B": "U bao dây thần kinh L4",
+        "C": "U màng nội tủy C5 - C6",
+        "D": "Teratoma D4 - D5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Teratoma D1 - D2 là loại u tủy nào:",
+      "options": {
+        "A": "U ngoài màng tủy",
+        "B": "U trong màng cứng ngoài tủy",
+        "C": "U nội tủy",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "U màng nội tủy C4 - C5 là u tủy loại nào:",
+      "options": {
+        "A": "U ngoài màng tủy",
+        "B": "U trong màng cứng ngoài tủy",
+        "C": "U nội tủy",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Điều trị u ngoài màng tủy nguyên phát:",
+      "options": {
+        "A": "Xạ trị đối với Sarcoma xương",
+        "B": "Phẫu thuật lấy toàn bộ u đối với u tương bào",
+        "C": "Yếu tố tiên lượng quan trọng là phân loại mô học của u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Trên phim MRI có cản từ thấy hình ảnh u trong màng cứng, đồng tín hiệu trên T1 và tăng tín hiệu trên T2, có “hình quả tạ”, là đặc trưng của u:",
+      "options": {
+        "A": "U màng tủy",
+        "B": "U bao dây thần kinh",
+        "C": "U mỡ",
+        "D": "U khác"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Mục tiêu điều trị của u di căn cột sống:",
+      "options": {
+        "A": "Kéo dài thời gian sống",
+        "B": "Giảm đau",
+        "C": "Điều trị nâng đỡ",
+        "D": "Ngăn ngừa lan rộng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Dụng cụ nào không thể thiếu trong phẫu thuật u tủy:",
+      "options": {
+        "A": "Kính vi phẫu",
+        "B": "Dụng cụ vi phẫu",
+        "C": "Kính lúp",
+        "D": "Miếng vá màng cứng nhân tạo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Trong phẫu thuật u nội tủy, để hạn chế tổn thương tủy thì cần làm gì:",
+      "options": {
+        "A": "Chỉ nên mở giải áp không nên đụng vào tủy sống",
+        "B": "Chạm vào tủy sống nhẹ nhàng tránh rách màng cứng",
+        "C": "Cầm máu kỹ bằng dao đốt lưỡng cực",
+        "D": "Cho thuốc chống kháng viêm mạnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Vật liệu cầm máu trong phẫu thuật u tủy thường dùng là gì:",
+      "options": {
+        "A": "Dao đốt điện đơn cực",
+        "B": "Dao đốt điện lưỡng cực",
+        "C": "Spongel tẩm betadine",
+        "D": "Cellulose oxi hóa tái tổ hợp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Điều trị nào được lựa chọn cho u di căn cột sống:",
+      "options": {
+        "A": "Dùng thuốc giảm đau khi u chèn ép",
+        "B": "Điều trị u nguyên phát khi u chèn ép",
+        "C": "Xạ trị khi u chèn ép",
+        "D": "Hóa trị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Phương pháp nào điều trị cho u di căn cột sống khi u chèn ép tủy:",
+      "options": {
+        "A": "Thuốc giảm đau",
+        "B": "Phẫu thuật là tiêu chuẩn vàng",
+        "C": "Xạ trị",
+        "D": "Điều trị u nguyên phát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Thuốc giảm đau trong u di căn cột sống là:",
+      "options": {
+        "A": "Meloxicam",
+        "B": "Paracetamol",
+        "C": "Ibuprofen",
+        "D": "Dexamethason"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Liều dùng của Dexamethasone trong u di căn:",
+      "options": {
+        "A": "4 - 6 mg / 6 giờ",
+        "B": "6 - 8 mg/ 6 giờ",
+        "C": "8 - 10 mg/ 6 giờ",
+        "D": "10 - 15mg/ 6 giờ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Yếu tố gợi ý chỉ định phẫu thuật u di căn cột sống là:",
+      "options": {
+        "A": "Điểm Karnofsky",
+        "B": "U chèn ép nhiều gây liệt 2 chân",
+        "C": "Điều trị bằng các phương pháp khác không cải thiện",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Yếu tố để lựa chọn phẫu thuật u di căn là:",
+      "options": {
+        "A": "Chức năng thần kinh sau mổ",
+        "B": "Tiên lượng sống ít nhất 1 năm",
+        "C": "Giảm đau sau mổ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Phương pháp phẫu thuật ít xâm lấn u di căn là:",
+      "options": {
+        "A": "Cắt bản sống đơn thuần",
+        "B": "Giải áp ống sống đơn thuần",
+        "C": "Làm cứng cột sống không giải áp",
+        "D": "Tạo hình đốt sống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Phương pháp Tạo hình đốt sống là thế nào:",
+      "options": {
+        "A": "Nắn chỉnh lại đốt sống",
+        "B": "Làm cứng cột sống bằng vít và nắn chỉnh",
+        "C": "Bơm cement đốt sống",
+        "D": "Đặt khung cố định cột sống"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Tiên lượng sống của u tế bào sao grade cao như thế nào:",
+      "options": {
+        "A": "Tử vong 50% trong vòng 6 tháng",
+        "B": "Tử vong 60% trong vòng 6 tháng",
+        "C": "Tử vong 70% trong vòng 6 tháng",
+        "D": "Tử vong 80% trong vòng 6 tháng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Chỉ định điều trị thường thực hiện đối với u tủy nguyên phát là gì:",
+      "options": {
+        "A": "Phẫu thuật vi phẫu lấy toàn bộ u",
+        "B": "Phẫu thuật vi phẫu lấy 1 phần u sinh thiết",
+        "C": "Xạ trị kết hợp hóa trị",
+        "D": "Phẫu thuật giải ép tủy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "U tủy nào nhạy với hóa trị:",
+      "options": {
+        "A": "U nguyên tủy bào",
+        "B": "Sarcoma Ewing",
+        "C": "U tế bào sao",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "U tủy nào KHÔNG nhạy với xạ trị:",
+      "options": {
+        "A": "U nguyên tủy bào",
+        "B": "Sarcoma sụn",
+        "C": "Sarcoma Ewing",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "U tủy nào thường khó lấy toàn bộ u:",
+      "options": {
+        "A": "U tế bào sao",
+        "B": "U màng nội tủy",
+        "C": "U bao dây thần kinh",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "U tủy nào thường dễ lấy toàn bộ u:",
+      "options": {
+        "A": "U tế bào sao",
+        "B": "U màng nội tủy",
+        "C": "U sợi dây thần kinh",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "U tủy nào thường dễ lấy toàn bộ u:",
+      "options": {
+        "A": "U tế bào sao",
+        "B": "U bao dây thần kinh",
+        "C": "U sợi dây thần kinh",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Phương pháp điều trị ít xâm lấn tạo hình đốt sống có thể áp dụng đối với trường hợp nào:",
+      "options": {
+        "A": "Chordoma thân sống thắt lưng cùng",
+        "B": "U phổi di căn cột sống ngực",
+        "C": "Lao cột sống ngực",
+        "D": "Bệnh Kahler"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Các bước mổ u cột sống nội tủy theo thứ tự như thế nào: 1. Xé màng cứng, 2. Tách vào ống trung tâm, 3. Lấy u, 4. Treo màng cứng",
+      "options": {
+        "A": "1 - 2 - 3 - 4",
+        "B": "1 - 4 - 2 - 3",
+        "C": "4 - 1 - 2 - 3",
+        "D": "2 - 4 - 1 - 3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Bệnh lý nào sau đây có hình ảnh dịch ngoài màng cứng tủy, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm thân sống đĩa đệm",
+        "B": "U di căn nhiều đốt sống",
+        "C": "Lao cột sống",
+        "D": "Máu tụ ngoài màng tủy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Dấu hiệu để phân biệt tổn thương tủy sống và dây thần kinh cột sống cổ cấp tính là gì:",
+      "options": {
+        "A": "Tăng cảm giác da",
+        "B": "Phản xạ Brudzinski",
+        "C": "Độ chắc cơ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Mục đích của dùng Dexamethason trong u di căn cột sống là:",
+      "options": {
+        "A": "Giảm đau",
+        "B": "Giảm hủy xương",
+        "C": "Cải thiện tiên lượng",
+        "D": "Chống phù tủy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Thuốc được dùng để chống phù tủy trong u nội tủy là:",
+      "options": {
+        "A": "Hydrocortison",
+        "B": "Prednisolon",
+        "C": "Methylprednisolon",
+        "D": "Dexamethason"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Thuốc được dùng để chống phù tủy trong u nội tủy là:",
+      "options": {
+        "A": "Methylprednisolon",
+        "B": "Sulfentanyl",
+        "C": "Propofon",
+        "D": "Dexamethason"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Bệnh nhân nam 40 tuổi vào viện vì tê 2 chân tăng dần, khám có phản xạ tăng ở 2 chân, sức cơ bình thường, tiền sử thoái hóa cột sống thắt lưng vừa được cho xuất viện Bạn nghĩ bệnh nhân bị tổn thương ở vùng nào:",
+      "options": {
+        "A": "Cột sống thắt lưng",
+        "B": "Cột sống ngực",
+        "C": "Thần kinh ngoại biên",
+        "D": "Bệnh lý mạch máu chi dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Phẫu thuật làm vững cột sống trong u di căn cột sống chèn ép tủy:",
+      "options": {
+        "A": "Phẫu thuật bắt vít qua da",
+        "B": "Phẫu thuật cắt thân sống đặt lồng ghép có nhồi xương",
+        "C": "Phẫu thuật tạo hình đốt sống",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Bệnh nhân u di căn cột sống nếu có tổng trạng tốt, bệnh nguyên phát tiến triển chậm, có hủy xương đốt sống thì chọn phương pháp phẫu thuật nào:",
+      "options": {
+        "A": "Mổ giải ép lối sau + bắt vít cố định",
+        "B": "Mổ lối trước thay thân sống di căn",
+        "C": "A và B sai",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Bệnh nhân u di căn cột sống nếu có thể trạng kém, đau tại chỗ dữ dội thì chọn phương pháp phẫu thuật nào:",
+      "options": {
+        "A": "Mổ giải ép lối sau + bắt vít cố định",
+        "B": "Chỉ mổ giải ép không bắt vít",
+        "C": "Mổ ít xâm lấn giải áp",
+        "D": "Bơm cement thân sống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân K phổi di căn cột sống nếu có thể trạng kém, liệt 2 chân cho u chèn ép, đau lưng tại chỗ nhiều thì chọn phương pháp phẫu thuật nào:",
+      "options": {
+        "A": "Mổ giải ép lối sau + bắt vít cố định",
+        "B": "Chỉ mổ giải ép không bắt vít",
+        "C": "Mổ ít xâm lấn giải ép",
+        "D": "Bơm cement thân sống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Bệnh nhân u di căn cột sống nếu có u tăng sinh xương gây khối ngoài màng cứng chèn ép tủy/rễ thì chọn phương pháp phẫu thuật nào:",
+      "options": {
+        "A": "Mổ giải ép lối sau + bắt vít cố định",
+        "B": "Chỉ mổ giải ép không bắt vít",
+        "C": "Đốt u bằng sóng cao tần",
+        "D": "Bơm cement thân sống"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Bệnh nhân u di căn cột sống nếu có thể trạng kém, đau tại chỗ dữ dội, thân sống xẹp hủy xương thì chọn phương pháp phẫu thuật nào:",
+      "options": {
+        "A": "Mổ giải ép thay thân sống",
+        "B": "Vertebroplasty",
+        "C": "Kyphoplasty",
+        "D": "Sinh thiết"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân u cột sống nếu có thể trạng kém, đau tại chỗ dữ dội, thân sống xẹp hủy xương thì chọn phương pháp phẫu thuật nào:",
+      "options": {
+        "A": "Đốt hủy u bằng sóng cao tần",
+        "B": "Sinh thiết",
+        "C": "Kyphoplasty",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Biểu hiện lâm sàng u cột sống do di căn thường gặp là:",
+      "options": {
+        "A": "Đau cổ và lưng",
+        "B": "Rối loạn cơ vòng",
+        "C": "Đau về đêm hoặc khi nghỉ ngơi.",
+        "D": "Viêm xương lan tỏa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "U tủy di căn thường gặp nhất ở nữ từ cơ quan nào:",
+      "options": {
+        "A": "Phổi",
+        "B": "Vú",
+        "C": "Thận",
+        "D": "Ống tiêu hóa"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

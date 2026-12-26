@@ -1,0 +1,1233 @@
+{
+  "id": "thoat-vi-dia-dem",
+  "title": "Thoát vị đĩa đệm",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/THOÁT_VỊ_ĐĨA_ĐỆM_Ngoại_bệnh_lý_III_102_câu_hỏi.pdf",
+  "totalQuestions": 102,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Đĩa đệm chiếm bao nhiêu % so với chiều cao thân đốt sống:",
+      "options": {
+        "A": "0.15",
+        "B": "0.2",
+        "C": "0.25",
+        "D": "0.3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Đĩa đệm bao gồm các thành phần:",
+      "options": {
+        "A": "Tấm sụn",
+        "B": "Nhân nhầy đĩa đệm",
+        "C": "Hệ thống vòng sợi bao bọc xung quanh",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Tần suất mắc bệnh thoát vị đĩa đệm ở người trưởng thành mỗi năm:",
+      "options": {
+        "A": "5 - 20/100 người",
+        "B": "5 - 20/1.000 người",
+        "C": "5 - 20/10.000 người",
+        "D": "5 - 20/100.000 người"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Thoát vị đĩa đệm thường gặp ở lứa tuổi:",
+      "options": {
+        "A": "20 - 30",
+        "B": "30 - 50",
+        "C": "50 - 60",
+        "D": "60 - 70"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Phát biểu đúng về thoát vị đĩa đệm:",
+      "options": {
+        "A": "Tỉ lệ nam:nữ là 1:2",
+        "B": "Tỉ lể thoát vị đĩa đệm thắt lưng có triệu chứng là 1-3%",
+        "C": "Tần suất mắc bệnh thoát vị đĩa đệm ở người trưởng thành mỗi năm là 5 - 20/100 người mỗi năm",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Phát biểu đúng về thoát vị đĩa đệm, NGOẠI TRỪ",
+      "options": {
+        "A": "Tỉ lệ nam:nữ là 2:1",
+        "B": "Tỉ lệ thoát vị đĩa đệm thắt lưng có triệu chứng là 1-3%",
+        "C": "Tần suất mắc bệnh thoát vị đĩa đệm ở người trưởng thành mỗi năm là 5 - 20/100 người mỗi năm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Phát biểu đúng về thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tỉ lệ nam:nữ là 2:1",
+        "B": "Tỉ lể thoát vị đĩa đệm thắt lưng có triệu chứng là 1-3%",
+        "C": "Khi phát hiện thoát vị đĩa đệm cần điều trị sớm",
+        "D": "Việc điều trị thoát vị đĩa đệm chủ yếu là điều trị nội khoa và theo dõi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Thoát vị đĩa đệm thường gặp ở khoảng gian đốt:",
+      "options": {
+        "A": "L4 - L5, L5 - S1",
+        "B": "L3- L4, L4 - L5",
+        "C": "D11 - D12, D12 - L1",
+        "D": "D12 - L1, L1 - L2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Thoát vị đĩa đệm thường có mấy giai đoạn:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phân loại theo hướng thoát vị của nhân nhầy đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Trung tâm",
+        "B": "Bên",
+        "C": "Schmorl",
+        "D": "Mảnh rời đĩa đệm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Phân loại theo hình thái của thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Lồi đĩa đệm",
+        "B": "Bong đĩa đệm",
+        "C": "Mảnh rời đĩa đệm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Phân loại theo hình thái của thoát vị đĩa đệm chia làm mấy loại:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Phân loại theo định khu giải phẫu, thoát vị đĩa đệm chia làm mấy loại:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Phân loại theo hướng thoát vị của nhân nhầy đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ngay lỗ liên hợp",
+        "B": "Ngoài lỗ liên hợp",
+        "C": "Schmorl",
+        "D": "Bong đĩa đệm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Phân loại theo định khu giải phẫu, thoát vị đĩa đệm chia làm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đoạn cột sống cổ",
+        "B": "Đoạn cột sống ngực",
+        "C": "Đoạn cột sống thắt lưng - cùng",
+        "D": "Đoạn cột sống thắt lưng cùng - cụt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Các giai đoạn của thoát vị đĩa đệm bao gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Căng phồng đĩa đệm",
+        "B": "Lồi đĩa đệm",
+        "C": "Thoát vị đĩa đệm",
+        "D": "Bong đĩa đệm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Các giai đoạn của thoát vị đĩa đệm bao gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Căng phồng đĩa đệm",
+        "B": "Lồi đĩa đệm",
+        "C": "Thoát vị đĩa đệm",
+        "D": "Mảnh nhân nhầy đĩa đệm chạy vào khoang dưới màng cứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Phân loại theo hình thái của thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Căng phồng đĩa đệm",
+        "B": "Lồi đĩa đệm",
+        "C": "Bong đĩa đệm",
+        "D": "Mảnh rời đĩa đệm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Phân loại theo hướng thoát vị của nhân nhầy đĩa đệm chia làm mấy loại:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Phân loại theo hướng thoát vị của nhân nhầy đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ngay lỗ liên hợp",
+        "B": "Ngoài lỗ liên hợp",
+        "C": "Schmorl",
+        "D": "Phía bên lỗ liên hợp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Khi nói đến thoát vị đĩa đệm, thì vùng nào ít được đề cập đến:",
+      "options": {
+        "A": "Cổ",
+        "B": "Ngực",
+        "C": "Thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Nguyên nhân của thoát vị đĩa đệm:",
+      "options": {
+        "A": "Quá trình thoái hóa của đĩa đệm",
+        "B": "Chấn thương",
+        "C": "Tác động lực nặng lên cột sống kéo dài",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Phát biểu đúng về thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Khi bị thoát vị đĩa đệm thì cần nên nằm nghỉ 1 chỗ trong khoảng thời gian ít nhất 3 tuần",
+        "B": "Tỉ lệ thoát vị đĩa đệm có triệu chứng là 1-3%",
+        "C": "Tần suất mắc bệnh thoát vị đĩa đệm ở dân số chung mỗi năm là 5 - 20/1000 người mỗi năm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Thành phần của đĩa đệm:",
+      "options": {
+        "A": "Tấm sụn",
+        "B": "Tấm tận",
+        "C": "Tấm cùng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Sự thoái hóa đĩa đệm thường bắt đầu ở lứa tuổi:",
+      "options": {
+        "A": "20 - 30",
+        "B": "30 - 50",
+        "C": "50 - 60",
+        "D": "60 - 70"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Quá trình thoái hóa đĩa đệm thường bắt đầu từ:",
+      "options": {
+        "A": "Nhân mất dần nước",
+        "B": "Teo và thoái hóa sợi",
+        "C": "Khe nứt hình nan hoa ở vòng sợi",
+        "D": "Mãnh nhân nhầy đĩa đệm chạy vào khoang ngoài màng cứng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Đặc điểm nào sau đây không phù hợp với đặc điểm của đau lưng do thoát vị đĩa đệm:",
+      "options": {
+        "A": "Đau lưng dữ dội liên tục nằm nghỉ không giảm",
+        "B": "Đau lưng tăng lên khi cúi người hoặc gắng sức",
+        "C": "Có thể kèm theo đau rễ thần kinh",
+        "D": "Tăng lên khi bệnh nhân duy trì một tư thế nhất định trong thời gian dài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Biểu hiện rối loạn chức năng bàng Quang ở bệnh nhân thoát vị đĩa đệm là:",
+      "options": {
+        "A": "Tiểu khó",
+        "B": "Tiểu lắt nhắt",
+        "C": "Bí tiểu",
+        "D": "Tất cả các biểu hiện trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Rối loạn phản xạ trong thoát vị đĩa đệm cổ thường là:",
+      "options": {
+        "A": "Tăng phản xạ",
+        "B": "Giảm phản xạ",
+        "C": "Bình thường",
+        "D": "Không khám được"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Rối loạn phản xạ trong thoát vị đĩa đệm vùng thắt lưng thường là:",
+      "options": {
+        "A": "Tăng phản xạ",
+        "B": "Giảm phản xạ",
+        "C": "Bình thường",
+        "D": "Không khám được"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Triệu chứng nào sau đây là biểu hiện rối loạn thần kinh tự động trong thoát vị đĩa đệm:",
+      "options": {
+        "A": "Da khô tróc vẩy",
+        "B": "Tăng tiết mồ hôi",
+        "C": "Móng giòn dễ gãy",
+        "D": "Tất cả các biểu hiện trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Bệnh nhân bị thoát vị đĩa đệm gây đau lan chân bên trái. Mô tả nào sau đây phù hợp với Nghiệm pháp Lasegue chéo ở bệnh nhân:",
+      "options": {
+        "A": "A.Nâng cao chân trái gây đau chân trái",
+        "B": "B. Nâng cao chân trái gây đau chân phải",
+        "C": "C. Nâng cao chân phải gây đau chân trái",
+        "D": "D. Nâng cao chân phải gây đau chân phải"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Nghiệm pháp nào sau đây được dùng để phân biệt đau rễ thần kinh và đau ở khớp háng:",
+      "options": {
+        "A": "Nghiệm pháp Cram",
+        "B": "Nghiệm pháp Bowstring",
+        "C": "Nghiệm pháp Schober",
+        "D": "Nghiệm pháp Wassermann"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Tam chứng Barr gợi ý thoát vị đĩa đệm trong phim X-Quang thường qui không bao gồm biểu hiện nào:",
+      "options": {
+        "A": "Trượt đốt sống",
+        "B": "Vẹo cột sống",
+        "C": "Hẹp khoang gian đốt sống",
+        "D": "Mất ưỡn cột sống"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Trên phim chụp bao rễ cản quang, thoát vị đĩa đệm cạnh lỗ liên hợp có thể phát hiện trên phim chụp chiếu thế nào:",
+      "options": {
+        "A": "Phim thẳng",
+        "B": "Phim nghiên",
+        "C": "Phim chếch 3/4",
+        "D": "Phim cúi ngửa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Thoát vị địa đệm trong lỗ liên hợp có thể phát hiện trên phim chụp bao rễ cản quang chiếu thế nào:",
+      "options": {
+        "A": "Phim thẳng",
+        "B": "Phim nghiên",
+        "C": "Phim chếch 3/4",
+        "D": "Không thể đánh giá trên phim chụp bao rễ cản quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Chỉ định chụp cắt lớp vi tính cột sống trong chẩn đoán thoát vị đĩa đệm thường được chỉ định ở những bệnh nhân nào:",
+      "options": {
+        "A": "Có mang máy tạo nhịp",
+        "B": "Đánh giá cốt hoá dây chằng dọc sau",
+        "C": "Đánh giá thoát vị đĩa đệm có vôi hoá",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Phương tiên chẩn đoán hình ảnh nào sau đây là tốt nhất để chẩn đoán thoát vị đĩa đệm:",
+      "options": {
+        "A": "Chụp cộng hưởng từ cột sống",
+        "B": "Chụp cắt lớp vi tính cột sống",
+        "C": "Siêu âm cột sống",
+        "D": "Chụp xạ hình"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Hình ảnh thoát hoá nhân nhầy của đĩa đệm trên phim chụp cộng hưởng từ là:",
+      "options": {
+        "A": "Nhân nhầy giảm tín hiệu trên phim T2",
+        "B": "Nhân nhầy tăng tín hiệu trên phim T2",
+        "C": "Nhân nhầy đồng đậm độ với dịch não tuỷ trên phim T2",
+        "D": "Không phải hình ảnh nào bên trên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trên phim T2, tín hiệu của nhân nhầy và bao xơ ở đĩa đệm bình thường chưa thoái hoá là:",
+      "options": {
+        "A": "Bao xơ có tín hiệu cao hơn nhân nhầy",
+        "B": "Bao xơ có tính hiệu thấp hơn nhân nhầy",
+        "C": "Bao xơ đồng tín hiệu với nhân nhầy",
+        "D": "Bao xơ và nhân nhầy đồng tín hiệu với dịch não tuỷ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Mảnh thoát vị đĩa đệm chui vào lỗ liên hợp L4-L5 sẽ gây chèn ép rễ thần kinh nào sau đây:",
+      "options": {
+        "A": "L3",
+        "B": "L4",
+        "C": "L5",
+        "D": "S1"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Bệnh nhân thoát vị đĩa đệm biểu hiện yếu cơ chày trước, cơ chày sau là tổn thương rễ thần kinh nào:",
+      "options": {
+        "A": "L3",
+        "B": "L4",
+        "C": "L5",
+        "D": "S1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Bệnh nhân thoát vị đĩa đệm biểu hiện giảm hoặc mất phản xạ gân gót là biểu hiện tổn thương rễ nào:",
+      "options": {
+        "A": "L3",
+        "B": "L4",
+        "C": "L5",
+        "D": "S1"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Bệnh nhân thoát vị đĩa đệm gây yếu động tác duỗi khuỷu là tổn thương liên quan khoanh tuỷ nào:",
+      "options": {
+        "A": "C4",
+        "B": "C5",
+        "C": "C6",
+        "D": "C7"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Bệnh nhân thoát vị đĩa đệm có biểu hiện tê ngón tay cái là biểu hiện tổn thương liên quan khoan tủy nào:",
+      "options": {
+        "A": "C4",
+        "B": "C5",
+        "C": "C6",
+        "D": "C7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Bệnh nhân thoát vị đĩa đệm gây tê ngón tay út là biểu hiện tổn thương khoan tuỷ nào:",
+      "options": {
+        "A": "C6",
+        "B": "C7",
+        "C": "C8",
+        "D": "T1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Bệnh nhân bị giảm phản xạ cơ cánh tay quay là liên quan đến khoan tuỷ nào:",
+      "options": {
+        "A": "C6",
+        "B": "C7",
+        "C": "C8",
+        "D": "T1"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Bệnh nhân bị thoát vị đĩa đệm biểu hiện giảm phản xạ gân gối là liên quan đến rễ thần kinh nào:",
+      "options": {
+        "A": "L4",
+        "B": "L5",
+        "C": "S1",
+        "D": "S2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trên phim chụp cộng hưởng từ cột sống biểu hiện của thoái hoá đĩa đệm là:",
+      "options": {
+        "A": "Giảm chiều cao đĩa đệm",
+        "B": "Mất nước nhân nhầy",
+        "C": "Lồi đĩa đệm",
+        "D": "Tất cả các hình ảnh trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Phim chụp cắt lớp vi tính ưu thế hơn phim chụp cộng hưởng từ cột sống trong loại tổn thương nào sau đây:",
+      "options": {
+        "A": "Thoát vị đĩa đệm",
+        "B": "Cốt hoá dây chằng dọc sau",
+        "C": "Hẹp ống sống",
+        "D": "U tuỷ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trên chuỗi xung T2 của phim chụp cộng hưởng từ cột sống dịch não tuỷ có màu gì:",
+      "options": {
+        "A": "Màu xám",
+        "B": "Màu đen",
+        "C": "Màu trắng",
+        "D": "Không nhìn thấy được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Phương pháp điều trị nội khoa thoát vị đĩa đệm là gì:",
+      "options": {
+        "A": "Thuốc giảm đau, kháng viêm",
+        "B": "Thuốc tại chỗ",
+        "C": "Châm cứu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Phương pháp điều trị nội khoa thoát vị đĩa đệm là gì:",
+      "options": {
+        "A": "Thuốc kháng viêm NSAID",
+        "B": "Tiêm phong bế giảm đau",
+        "C": "Châm cứu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Phương pháp điều trị nội khoa thoát vị đĩa đệm là gì:",
+      "options": {
+        "A": "Thuốc giảm đau, kháng viêm",
+        "B": "Thuốc tại chỗ",
+        "C": "Kéo giãn cột sống",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Phương pháp điều trị ít xâm lấn thoát vị đĩa đệm là gì, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiêm chất tiêu nhân",
+        "B": "Tiêm phong bế giảm đau",
+        "C": "Giảm áp đĩa đệm bằng laser",
+        "D": "Tiêm dịch ưu trương đĩa đệm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Phương pháp điều trị ít xâm lấn thoát vị đĩa đệm là gì, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiêm oxygen đĩa đệm",
+        "B": "Tiêm Hydrocortison vào đĩa đệm",
+        "C": "Giảm áp đĩa đệm bằng laser",
+        "D": "Tiêm dịch ưu trương đĩa đệm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Phương pháp điều trị nào áp dụng cho đa số các trường hợp thoát vị đĩa đệm:",
+      "options": {
+        "A": "Nội khoa",
+        "B": "Phương pháp ít xâm lấn",
+        "C": "Phẫu thuật lấy nhân đệm",
+        "D": "Phẫu thuật hàn xương lối sau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Phương pháp điều trị nào ít được áp dụng nhất trong điều trị thoát vị đĩa đệm:",
+      "options": {
+        "A": "Nội khoa",
+        "B": "Phương pháp ít xâm lấn",
+        "C": "Phẫu thuật lấy nhân đệm",
+        "D": "Phẫu thuật hàn xương lối sau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Chỉ định phẫu thuật cấp cứu thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thất bại với điều trị nội khoa",
+        "B": "Bệnh nhân bí tiểu",
+        "C": "Yếu chi tiến triển",
+        "D": "Giảm phản xạ gân cơ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Chống chỉ định phẫu thuật thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bệnh lý nội khoa",
+        "B": "Nhiễm trùng tại chỗ",
+        "C": "Bệnh nhân chưa muốn phẫu thuật",
+        "D": "Lao mới phát hiện"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Dấu hiệu nào cho biết cần chỉ định phẫu thuật thoát vị đĩa đệm:",
+      "options": {
+        "A": "Đau không thể chịu đựng được",
+        "B": "Đau nhiều khi đi lại, giảm khi nằm nghỉ",
+        "C": "Đau nhiều khi ngồi lâu, giảm khi nằm nghỉ",
+        "D": "Đau không giảm khi dùng thuốc giảm đau kháng viêm NSAID đơn thuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Phương pháp phẫu thuật thoát vị đĩa đệm trung tâm phù hợp là gì:",
+      "options": {
+        "A": "Cắt cung sau lấy nhân nhầy đĩa đệm",
+        "B": "Mở cửa sổ xương lấy nhân nhày đĩa đệm",
+        "C": "Hàn xương liên thân đốt sống đường sau",
+        "D": "Hàn xương liên thân đốt sống qua lỗ liên hợp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Phương pháp phẫu thuật thoát vị đĩa đệm di trú phù hợp là gì:",
+      "options": {
+        "A": "Cắt cung sau lấy nhân nhầy đĩa đệm",
+        "B": "Mở cửa sổ xương lấy nhân nhày đĩa đệm",
+        "C": "Hàn xương liên thân đốt sống đường sau",
+        "D": "Hàn xương liên thân đốt sống qua lỗ liên hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "phẫu thuật thoát vị đĩa đệm vi phẫu và mổ thường khác nhau là gì, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đường mổ nhỏ hơn",
+        "B": "Dễ thao tác hơn",
+        "C": "Cần có kinh nghiệm hơn",
+        "D": "Nhìn rõ chi tiết giải phẫu hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Chỉ định phẫu thuật cấp cứu thoát vị đĩa đệm:",
+      "options": {
+        "A": "Thất bại với điều trị nội khoa",
+        "B": "Bệnh nhân bí tiểu",
+        "C": "Bệnh nhân không muốn điều trị nội",
+        "D": "Bệnh nhân yêu cầu mổ ngay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Chỉ định phẫu thuật cấp cứu thoát vị đĩa đệm:",
+      "options": {
+        "A": "Thất bại với điều trị nội khoa",
+        "B": "Bệnh nhân yếu chi tiến triển",
+        "C": "Bệnh nhân teo cơ",
+        "D": "Thất bại sau tiêm phong bế thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Chỉ định phẫu thuật thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thất bại với điều trị nội khoa",
+        "B": "Bệnh nhân di chứng liệt nửa người",
+        "C": "Bệnh nhân tê chân và teo cơ",
+        "D": "Thất bại sau tiêm phong bế thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Mục đích phẫu thuật thoát vị đĩa đệm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Giảm đau lưng",
+        "B": "Lấy nhân nhày đĩa đệm",
+        "C": "Giảm tê chân",
+        "D": "Giảm đau chân"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Mục đích phẫu thuật thoát vị đĩa đệm vi phẫu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đường mổ nhỏ hơn",
+        "B": "Nhìn rõ chi tiết giải phẫu",
+        "C": "Lấy nhân nhày đĩa đệm sâu hơn",
+        "D": "Bệnh nhân mau hồi phục"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Phương pháp phẫu thuật thoát vị đĩa đệm nào ít gây biến chứng thần kinh nhất:",
+      "options": {
+        "A": "Cắt cung sau lấy nhân nhầy đĩa đệm",
+        "B": "Lấy nhân nhày đĩa đệm qua ống nong",
+        "C": "Hàn xương liên thân đốt sống đường sau",
+        "D": "Hàn xương liên thân đốt sống qua lỗ liên hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Phương pháp phẫu thuật thoát vị đĩa đệm nào phù hợp với thoát vị đĩa đệm tái phát:",
+      "options": {
+        "A": "Lấy nhân nhày đĩa đệm vi phẫu",
+        "B": "Lấy nhân nhày đĩa đệm qua ống nong",
+        "C": "Lấy nhân nhày đĩa đệm qua nội soi",
+        "D": "Hàn xương liên thân đốt sống qua lỗ liên hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Phương pháp tiêm phong bế giảm đau trong thoát vị đĩa đệm là:",
+      "options": {
+        "A": "Tiêm vào ống sống",
+        "B": "Tiêm vào đĩa đệm",
+        "C": "Tiêm vào rễ thần kinh",
+        "D": "Tiêm vào khớp liên mấu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Phương pháp tiêm phong bế giảm đau trong thoát vị đĩa đệm là:",
+      "options": {
+        "A": "Tiêm dưới hướng dẫn của siêu âm",
+        "B": "Tiêm dưới hướng dẫn của X quang",
+        "C": "Tiêm dưới hướng dẫn của CT",
+        "D": "Câu B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Phương pháp tiêm phong bế giảm đau trong thoát vị đĩa đệm là:",
+      "options": {
+        "A": "Tiêm dưới hướng dẫn của C-arm",
+        "B": "Tiêm dưới hướng dẫn của DSA",
+        "C": "Tiêm dưới hướng dẫn của CT",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Phương pháp tiêm phong bế giảm đau trong thoát vị đĩa đệm là, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiêm vào ống sống",
+        "B": "Tiêm vào bao rễ thần kinh",
+        "C": "Tiêm vào lỗ liên hợp",
+        "D": "Tiêm vào khớp liên mấu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Phương pháp hóa tiêu nhân trong thoát vị đĩa đệm là:",
+      "options": {
+        "A": "Áp dụng trong trường hợp lồi đĩa đệm",
+        "B": "Áp dụng trong trường hợp bong đĩa đệm",
+        "C": "Áp dụng trong trường hợp đĩa đệm thoát vị",
+        "D": "Áp dụng trong trường hợp đĩa đệm di trú"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Phương pháp hóa tiêu nhân trong thoát vị đĩa đệm được thực hiện:",
+      "options": {
+        "A": "Tiêm dưới hướng dẫn của siêu âm",
+        "B": "Tiêm dưới hướng dẫn của DSA",
+        "C": "Tiêm dưới hướng dẫn của CT",
+        "D": "Câu B và C"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Phương pháp mổ thích hợp thoát vị đĩa đệm cổ đa tầng và cốt hóa dây chằng dọc sau:",
+      "options": {
+        "A": "Lấy nhân nhày đĩa đệm đa tầng lối trước",
+        "B": "Lấy nhân đệm và cắt dây chằng dọc sau",
+        "C": "Tạo hình bản sống",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Phương pháp mổ thích hợp thoát vị đĩa đệm cổ:",
+      "options": {
+        "A": "Lấy nhân nhày đĩa đệm lối trước, không hàn xương",
+        "B": "Lấy nhân đệm và hàn xương lối trước",
+        "C": "Tạo hình bản sống",
+        "D": "Lấy nhân nhày đĩa đệm và hàn xương lối sau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Phương pháp thay đĩa đệm động trong thoát vị đĩa đệm cổ có ưu điểm gì:",
+      "options": {
+        "A": "Chi phí thấp",
+        "B": "Dễ thực hiện",
+        "C": "Bảo tồn chức năng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Phương pháp thích hợp trong thoát vị đĩa đệm cổ qua lỗ liên hợp là gì:",
+      "options": {
+        "A": "Lấy nhân đệm, hàn xương lối trước",
+        "B": "Mở lỗ liên hợp đường sau",
+        "C": "Tạo hình bản sống",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Phương pháp thích hợp trong thoát vị đĩa đệm thắt lưng qua lỗ liên hợp là gì:",
+      "options": {
+        "A": "Lấy nhân đệm, hàn xương qua lỗ liên hợp",
+        "B": "Mở lỗ liên hợp đường sau",
+        "C": "Tạo hình bản sống",
+        "D": "A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Thứ tự đúng các bước tiến hành phẫu thuật thoát vị đĩa đệm cổ: 1 - Cắt dây chằng dọc trước và bao xơ, 2 - Bóc tách vào mặt trước thân sống 3 - Cắt dây chằng dọc sau, 4 - Làm sạch mặt đĩa, 5 - Đặt mảnh ghép",
+      "options": {
+        "A": "1-2-3-4-5",
+        "B": "2-1-3-4-5",
+        "C": "2-3-1-4-5",
+        "D": "2-4-1-3-5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Mục đích khi là sạch mặt đĩa trong thoát vị đĩa đệm cổ là gì:",
+      "options": {
+        "A": "Để hàn xương tốt",
+        "B": "Để mảnh ghép bám chắc vào xương",
+        "C": "Để tránh thoát vị tái phát",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Vấn đề nào cần khảo sát thêm trước mổ thoát vị đĩa đệm:",
+      "options": {
+        "A": "Xquang cột sống thẳng - nghiêng",
+        "B": "Xquang cột sống cúi - ngửa",
+        "C": "Xquang tư thế chếch",
+        "D": "A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Vấn đề nào quyết định mổ lấy thoát vị đĩa đệm đơn thuần hay hàn xương, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mức độ thoái hóa theo Modic",
+        "B": "Mức độ mất vững của khớp liên mấu",
+        "C": "Mức độ mất vững trên phim X quang động",
+        "D": "Mức độ chèn ép thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Mổ thoát vị đĩa đệm kết hợp hàn xương qua lỗ liên hợp khi nào:",
+      "options": {
+        "A": "Trên phim MRI có hẹp ống sống",
+        "B": "Bệnh nhân đau dữ dội khi đi lại",
+        "C": "Thoát vị đĩa đệm qua lỗ liên hợp",
+        "D": "Mất vững trên hình ảnh học"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Ưu điểm của mổ thoát vị đĩa đệm nội soi là, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đường mổ nhỏ",
+        "B": "Ít biến chứng",
+        "C": "Phục hồi nhanh",
+        "D": "Ít tái phát"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Bệnh nhân nam 41 tuổi đau lưng dữ dội đột ngột sau khi khiêng vật nặng, đau thắt lưng và lan xuống mông trái, đi lại khó khăn. Kết quả chụp MRI cột sống thắt lưng không cản từ ghi nhận rách đĩa đệm L5S1. Hướng xử trí tiếp theo là gì:",
+      "options": {
+        "A": "Nằm bất động 2 tuần",
+        "B": "Lấy nhân nhày đĩa đệm cấp cứu",
+        "C": "Tiêm phong bế mấu liên khớp",
+        "D": "Kéo giãn cột sống"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Thoát vị đĩa đệm trên nền hẹp ống sống là:",
+      "options": {
+        "A": "Thường kết hợp gây hội chứng đuôi ngựa",
+        "B": "Gây đau tăng lên khi xoay người",
+        "C": "Chỉ có thể chẩn đoán qua điện cơ",
+        "D": "Do bất thường bẩm sinh của ống sống"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Phát biểu đúng về Thoát vị đĩa đệm trên nền hẹp ống sống là:",
+      "options": {
+        "A": "Thường kết hợp gây hội chứng đuôi ngựa",
+        "B": "Gây đau tăng lên khi xoay người",
+        "C": "Chỉ có thể chẩn đoán qua điện cơ",
+        "D": "Do bất thường bẩm sinh của ống sống"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Bệnh nhân nam 39 tuổi đau thắt lưng lan theo đường thần kinh tọa phải khoảng 10 ngày, giảm khi dùng NSAId. 5 ngày nay đột ngột yếu 2 chân kèm mất cảm giác, tiểu khó và táo bón. Chẩn đoán nào sau đây là phù hợp nhất:",
+      "options": {
+        "A": "Vỡ thân sống thứ phát do u",
+        "B": "Thoát vị đĩa đệm trung tâm",
+        "C": "Viêm tủy cắt ngang",
+        "D": "Bóc tách túi phình gây tắc dòng cấp máu tủy sống"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Bệnh nhân nam 39 tuổi đau thắt lưng lan theo đường thần kinh tọa phải khoảng 10 ngày, giảm khi dùng NSAId. 3 ngày nay đột ngột yếu 2 chân kèm mất cảm giác, tiểu khó và táo bón. Triệu chứng nào (khi được phát hiện) có thể hỗ trợ chẩn đoán:",
+      "options": {
+        "A": "Yếu cơ gấp ngón cái dài",
+        "B": "Mất cảm giác vùng yên ngựa",
+        "C": "Tăng cảm giác đau",
+        "D": "Mất phản xạ gót 1 bên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Bệnh nhân nam 39 tuổi đau thắt lưng lan theo đường thần kinh tọa phải khoảng 10 ngày, giảm khi dùng NSAId. 3 ngày nay đột ngột yếu 2 chân kèm mất cảm giác, tiểu khó và táo bón. Hướng xử trí nào sau đây là phù hợp:",
+      "options": {
+        "A": "Giảm đau và nghỉ ngơi tại giường",
+        "B": "Chụp X quang cột sống thắt lưng ngay lập tức",
+        "C": "Chọc dò tủy sống thắt lưng",
+        "D": "Xem xét phẫu thuật cấp cứu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Một bệnh nhân trẻ tuổi đột ngột bị đau thắt lưng khi tập tạ. Đau không lan và không có thâm hụt thần kinh. Cột sống thắt lưng ưỡn ra trước đáng kể phát hiện khi sờ ấn ở L5 / S1. Chẩn đoán có khả năng nhất là gì:",
+      "options": {
+        "A": "Thoát vị đĩa đệm",
+        "B": "Trượt đốt sống",
+        "C": "Xẹp đốt sống",
+        "D": "Căng cơ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Một bệnh nhân 40 tuổi là lao động nặng có biểu hiện đau lưng lan từ chân trái xuống bàn chân. Khám thấy chân trái kéo lê, yếu cơ gấp ngón cái dài. Ngoài ra còn có giảm cảm giác mu bàn chân và mặt bên của bắp chân. Chẩn đoán có khả năng là gì:",
+      "options": {
+        "A": "Thoát vị đĩa đệm L5/S1 đè lên rễ thần kinh S1",
+        "B": "Thoát vị đĩa đệm L5/S1 đè lên rễ thần kinh L5",
+        "C": "Viêm khớp mặt",
+        "D": "U rễ thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Mở lỗ liên hợp cột sống cổ lối trước thích hợp cho loại bệnh lý nào:",
+      "options": {
+        "A": "Bệnh lý chèn ép tủy",
+        "B": "Bệnh lý chèn ép rễ",
+        "C": "Bệnh lý cốt hóa dây chằng",
+        "D": "A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Tại sao đánh giá trục cột sống trước mổ cắt bản sống rất quan trọng:",
+      "options": {
+        "A": "Vì nguy cơ tổn thương tủy trong mổ",
+        "B": "Nguy cơ mất vững cột sống sau mổ",
+        "C": "Tất cả đều đúng",
+        "D": "A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Đánh giá trước mổ một trường hợp thoát vị đĩa đệm thắt lưng tái phát cần cận lâm sàng nào giúp loại trừ mất vững:",
+      "options": {
+        "A": "CT Scan cột sống có cản quang",
+        "B": "X quang cột sống cúi - ngửa",
+        "C": "X quang cột sống thẳng nghiêng chếch",
+        "D": "MRI cột sống bơm thuốc cản từ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Một trường hợp phát hiện thoát vị đĩa đệm lâu ngày để loại trừ đĩa đệm vôi hóa thì trước mổ cần cận lâm sàng gì:",
+      "options": {
+        "A": "X quang cột sống thẳng - nghiêng - chếch",
+        "B": "X quang cột sống cúi - ngửa",
+        "C": "CT scan cột sống",
+        "D": "MRI cột sống"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Phương pháp hàn xương liên thân đốt qua lỗ liên hợp cải tiến so với hàn xương liên thân đốt lối sau ở điểm nào:",
+      "options": {
+        "A": "Ít gây mất vững hơn",
+        "B": "Ít gây tổn thương thần kinh hơn",
+        "C": "Ít chảy máu hơn",
+        "D": "Ít xâm lấn hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Trong cơ chế bệnh sinh của thoát vị đĩa đệm, tại sao sự thoái hóa vòng sợi lại làm tăng nguy cơ thoát vị nhân nhầy",
+      "options": {
+        "A": "Giảm áp lực thủy tĩnh trong đĩa đệm, làm nhân nhầy thoát ra ngoài",
+        "B": "Làm suy yếu hàng rào cơ học bảo vệ nhân nhầy, tạo điều kiện cho sự di trú ra ngoài khi có áp lực cơ học",
+        "C": "Gây mất nước trong đĩa đệm, làm vòng sợi bị xơ hóa",
+        "D": "Làm giảm tính đàn hồi của đĩa đệm, khiến nhân nhầy dễ dịch chuyển"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

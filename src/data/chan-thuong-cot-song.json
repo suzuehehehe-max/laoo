@@ -1,0 +1,2529 @@
+{
+  "id": "chan-thuong-cot-song",
+  "title": "Chấn thương cột sống",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/CHẤN_THƯƠNG_CỘT_SỐNG_Ngoại_bệnh_lý_III_210_câu_hỏi.pdf",
+  "totalQuestions": 210,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tần suất chấn thương cột sống vào khoảng:",
+      "options": {
+        "A": "10 - 50/1.000.000 dân",
+        "B": "10 - 50/100.000 dân",
+        "C": "50 - 70/1.000.000 dân",
+        "D": "50 - 70/100.000 dân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Chấn thương cột sống cổ, thường gặp nhất ở:",
+      "options": {
+        "A": "C3.",
+        "B": "C4.",
+        "C": "C5.",
+        "D": "C6."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Chấn thương cột sống lưng – thắt lưng, thường gặp nhất ở:",
+      "options": {
+        "A": "T11.",
+        "B": "T12.",
+        "C": "L1.",
+        "D": "L2."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Chấn thương cột sống thường xuất hiện nhất ở đoạn:",
+      "options": {
+        "A": "Cổ",
+        "B": "Ngực.",
+        "C": "Lưng – thắt lưng",
+        "D": "Thắt lưng – cùng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Chấn thương cột sống vùng lưng – thắt lưng thường xuất hiện nhất ở đoạn:",
+      "options": {
+        "A": "Ngực cao",
+        "B": "Ngực thấp",
+        "C": "Bản lề lưng – thắt lưng",
+        "D": "Thắt lưng – cùng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong chấn thương cột sống, tổn thương tủy hoàn toàn thường gặp nhất ở đoạn:",
+      "options": {
+        "A": "Cổ cao",
+        "B": "Cổ thấp",
+        "C": "Ngực.",
+        "D": "Thắt lưng cao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Nguyên nhân thường gặp nhất của chấn thương cột sống:",
+      "options": {
+        "A": "Tai nạn giao thông",
+        "B": "Té cao",
+        "C": "Ẩu đả.",
+        "D": "Tại nạn thể thao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Phát biểu về chấn thương cột sống:",
+      "options": {
+        "A": "Phần lớn là do tai nạn giao thông",
+        "B": "20% là đi kèm với các chấn thương nặng khác",
+        "C": "Chỉ 20% là chấn thương cột sống đơn thuần",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Phát biểu về đặc điểm giải phẫu của cột sống cổ:",
+      "options": {
+        "A": "Tất cả các đốt đều có mỏm gai chẻ đôi",
+        "B": "Giữa hai thân đốt sống của tất cả các đốt đều có đĩa đệm",
+        "C": "Tất cả đều đúng",
+        "D": "Tất cả các đốt đều có lỗ mỏm ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phát biểu về đặc điểm giải phẫu của cột sống cổ:",
+      "options": {
+        "A": "Chỉ có đốt đội là có mấu răng",
+        "B": "Đốt trục không có thân đốt sống",
+        "C": "Phần lớn các đốt đều có mỏm gai chẻ đôi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Đặc điểm giải phẫu của cột sống cổ thấp:",
+      "options": {
+        "A": "Thân sống rộng hơn ở đường kính trước sau",
+        "B": "Lỗ sống rộng và có hình tam giác",
+        "C": "Mặt khớp trên hướng lên trên và ra sau, trong khi đó mặt khớp dưới hướng xuống dưới và ra trước",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đặc điểm giải phẫu của cột sống cổ thấp:",
+      "options": {
+        "A": "Chỉ có C7 có mỏm gai ngắn nhô trực tiếp ra phía sau và chẻ đôi",
+        "B": "Đốt sống C7 gọi là đốt sống lồi",
+        "C": "Mặt khớp trên hướng lên trên và ra trước, trong khi đó mặt khớp dưới hướng xuống dưới và ra sau",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Phát biểu về mặt khớp của cột sống cổ thấp:",
+      "options": {
+        "A": "Mặt khớp trên hướng lên trên và ra trước, trong khi đó mặt khớp dưới hướng xuống dưới và ra sau",
+        "B": "Mặt khớp trên hướng lên trên và ra sau, trong khi đó mặt khớp dưới hướng xuống dưới và ra trước",
+        "C": "Mặt khớp trên hướng ra sau và mặt khớp dưới hướng ra trước",
+        "D": "Mặt khớp trên hướng sau trong còn mặt khớp dưới hướng trước ngoài"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Phát biểu về đặc điểm của cột sống cổ cao:",
+      "options": {
+        "A": "Gồm đốt trục và đốt đội",
+        "B": "Gồm lồi cầu xương chẩm, đốt trục và đốt đội",
+        "C": "Gồm lồi cầu xương chẩm, đốt trục, đốt đội và đốt sống cổ C3.",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Phát biểu về đặc điểm đốt sống đội:",
+      "options": {
+        "A": "Khớp với đốt trục qua mấu răng và cung trước đốt đội",
+        "B": "Khớp với đốt trục qua khối bên đốt đội và thân đốt trục.",
+        "C": "Không có thân đốt sống",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Phát biểu về đặc điểm đốt sống đội:",
+      "options": {
+        "A": "Chỗ yếu nhất là cung trước và cung sau",
+        "B": "Dây chằng giữ mấu răng là dây chằng ngang",
+        "C": "Chỉ có khối bên mà không có thân đốt sống",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Phát biểu về đặc điểm của lỗ mỏm ngang:",
+      "options": {
+        "A": "Chỉ có cột sống cổ có.",
+        "B": "Cho động mạch đốt sống đi qua.",
+        "C": "Động mạch đốt sống chỉ đi từ lỗ mỏm ngang từ C6.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Dây chằng nối mấu răng C2 với lồi cầu xương chẩm là:",
+      "options": {
+        "A": "Dây chằng ngang",
+        "B": "Dây chằng alar.",
+        "C": "Dây chằng dọc trên",
+        "D": "Dây chằng dọc dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Dây chằng giữ mấu răng C2 với cung trước C1 là:",
+      "options": {
+        "A": "Dây chằng ngang",
+        "B": "Dây chằng alar",
+        "C": "Dây chằng dọc trên",
+        "D": "Dây chằng dọc dưới"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Đặc điểm của dây chằng Alar:",
+      "options": {
+        "A": "Nối mấu răng C2 với lồi cầu xương chẩm",
+        "B": "Có hai dây chằng alar ở hai bên",
+        "C": "Đóng vai trò quan trọng trong có chế gãy bật của lồi cầu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đặc điểm của dây chằng ngang của cột sống cổ:",
+      "options": {
+        "A": "Nối mấu răng C2 với lồi cầu xương chẩm",
+        "B": "Có hai dây chằng ngang ở hai bên",
+        "C": "Đóng vai trò quan trọng trong cơ chế gãy bật của lồi cầu",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Đặc điểm của dây chằng Alar:",
+      "options": {
+        "A": "Nối mấu răng C2 với lồi cầu xương chẩm",
+        "B": "Giữ mấu răng dính với cung trước C1",
+        "C": "Dính từ đỉnh mấu răng đến bờ trước của lỗ lớn",
+        "D": "Dính từ đỉnh mấu răng đến thân C2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Đặc điểm của dây chằng ngang:",
+      "options": {
+        "A": "Nối mấu răng C2 với lồi cầu xương chẩm",
+        "B": "Giữ mấu răng dính với cung trước C1.",
+        "C": "Dính từ đỉnh mấu răng đến bờ trước của lỗ lớn",
+        "D": "Dính từ đỉnh mấu răng đến thân C2."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Phát biểu về cột sống cổ cao:",
+      "options": {
+        "A": "Giữa các đốt sống không có đĩa đệm",
+        "B": "Gồm 2 đốt C1 và C2.",
+        "C": "Gồm 3 đốt C1; C2 và C3.",
+        "D": "Là đoạn bị tổn thương nhiều nhất của cột sống cổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Đặc điểm giải phẫu thân đốt sống của cột sống ngực:",
+      "options": {
+        "A": "Thân sống nhìn từ trên xuống có hình tim",
+        "B": "Thân sống rộng hơn ở đường kính trước sau",
+        "C": "Thân sống là một khối lớn hình quả thận nếu nhìn từ trên xuống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Đặc điểm giải phẫu thân đốt sống của cột sống thắt lưng:",
+      "options": {
+        "A": "Thân sống nhìn từ trên xuống có hình tim",
+        "B": "Thân sống rộng hơn ở đường kính trước sau",
+        "C": "Thân sống có hình quả thận nếu nhìn từ trên xuống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Đặc điểm giải phẫu thân đốt sống của cột sống cổ:",
+      "options": {
+        "A": "Thân sống nhìn từ trên xuống có hình tim",
+        "B": "Thân sống rộng hơn ở đường kính trước sau",
+        "C": "Thân sống là một khối lớn hình quả thận nếu nhìn từ trên xuống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Phát biểu về mặt khớp của cột sống ngực:",
+      "options": {
+        "A": "Mặt khớp trên hướng lên trên và ra trước, trong khi đó mặt khớp dưới hướng xuống dưới và ra sau",
+        "B": "Mặt khớp trên hướng lên trên và ra sau, trong khi đó mặt khớp dưới hướng xuống dưới và ra trước",
+        "C": "Mặt khớp trên hướng ra sau và mặt khớp dưới hướng ra trước",
+        "D": "Mặt khớp trên hướng sau trong còn mặt khớp dưới hướng trước ngoài"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Phát biểu về mặt khớp của cột sống thắt lưng:",
+      "options": {
+        "A": "Mặt khớp trên hướng lên trên và ra trước, trong khi đó mặt khớp dưới hướng xuống dưới và ra sau",
+        "B": "Mặt khớp trên hướng lên trên và ra sau, trong khi đó mặt khớp dưới hướng xuống dưới và ra trước",
+        "C": "Mặt khớp trên hướng ra sau và mặt khớp dưới hướng ra trước",
+        "D": "Mặt khớp trên hướng sau trong còn mặt khớp dưới hướng trước ngoài"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Đặc điểm mặt khớp trên hướng lên trên và ra sau, trong khi đó mặt khớp dưới hướng xuống dưới và ra trước là của:",
+      "options": {
+        "A": "Cột sống cổ",
+        "B": "Cột sống ngực.",
+        "C": "Cột sống thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Đặc điểm mặt khớp trên hướng lên trên và ra trước, trong khi đó mặt khớp dưới hướng xuống dưới và ra sau là của:",
+      "options": {
+        "A": "Cột sống cổ",
+        "B": "Cột sống ngực",
+        "C": "Cột sống thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Đặc điểm mặt khớp trên hướng ra sau và mặt khớp dưới hướng ra trước là của:",
+      "options": {
+        "A": "Cột sống cổ",
+        "B": "Cột sống ngực.",
+        "C": "Cột sống thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Đặc điểm mặt khớp trên hướng sau trong còn mặt khớp dưới hướng trước ngoài là của:",
+      "options": {
+        "A": "Cột sống cổ",
+        "B": "Cột sống ngực",
+        "C": "Cột sống thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Đặc điểm của cột sống ngực:",
+      "options": {
+        "A": "Tất cả các thân đốt sống đều có hai nửa mặt khớp trên – dưới ở mỗi bên",
+        "B": "Tất cả mỏm ngang của các đốt sống đều có mặt khớp sườn ngang",
+        "C": "Tất cả đều đúng",
+        "D": "Giữa tất cả các đốt sống đều có đĩa đệm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Đặc điểm của cột sống ngực:",
+      "options": {
+        "A": "Thân đốt T10 – T12 chỉ có 1 mặt khớp cho xương sườn tương ứng",
+        "B": "Mỏm ngang của đa phần các đốt sống đều có mặt khớp sườn ngang",
+        "C": "Mỏm ngang của T11 và T12 không có mặt khớp sườn ngang",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Đặc điểm của cột sống thắt lưng:",
+      "options": {
+        "A": "Thân đốt sống to hơn cột sống cổ và ngực",
+        "B": "Vận động xoay vùng này rất rộng",
+        "C": "Vận động cúi ngửa thường bị hạn chế",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong chấn thương cột sống, đoạn cột sống dễ bị tổn thương nhất:",
+      "options": {
+        "A": "Ngực",
+        "B": "Cổ",
+        "C": "Thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong chấn thương cột sống, đoạn cột sống dễ bị tổn thương nhất:",
+      "options": {
+        "A": "Cùng cụt",
+        "B": "Ngực",
+        "C": "Thắt lưng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Trong chấn thương cột sống, độ tuổi thường gặp là:",
+      "options": {
+        "A": "16 - 30",
+        "B": "26 - 40",
+        "C": "36 - 50",
+        "D": "36 - 61"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trong chấn thương cột sống, nguyên nhân thường gặp nhất:",
+      "options": {
+        "A": "Ẩu đả",
+        "B": "Tai nạn sinh hoạt",
+        "C": "Té cao",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong chấn thương cột sống, tỉ lệ nam/ nữ là:",
+      "options": {
+        "A": "1, 1",
+        "B": "2, 1",
+        "C": "3, 1",
+        "D": "4, 1"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Trong chấn thương cột sống thì chấn thương cột sống đơn thuần không kèm khác tổn thương khác chiếm tỉ lệ:",
+      "options": {
+        "A": "0.1",
+        "B": "0.2",
+        "C": "0.3",
+        "D": "0.4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Tỉ lệ tử vong trong thời gian điều trị tại bệnh viện của giai đoạn cấp trong chấn thương cột sống là:",
+      "options": {
+        "A": "0.03",
+        "B": "0.06",
+        "C": "0.09",
+        "D": "0.1"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Vùng cột sống có lỗ ngang ở mỗi bên của mỏm ngang:",
+      "options": {
+        "A": "Cổ",
+        "B": "Ngực",
+        "C": "Thắt lưng",
+        "D": "Cùng cụt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Đoạn cột sống có mỏm gai chẻ đôi:",
+      "options": {
+        "A": "C2 - C6",
+        "B": "N1 - N5",
+        "C": "N6 - N12",
+        "D": "L1 - L5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Trong chấn thương cột sống, đốt sống không có thân sống và mõm gai:",
+      "options": {
+        "A": "C1",
+        "B": "C2",
+        "C": "C3",
+        "D": "C4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Trong chấn thương cột sống, đốt sống không có thân sống và mõm gai:",
+      "options": {
+        "A": "C2",
+        "B": "C3",
+        "C": "C4",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C1:",
+      "options": {
+        "A": "Thân sống nhỏ",
+        "B": "Không có mõm gai",
+        "C": "Mấu răng nhỏ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C1:",
+      "options": {
+        "A": "Thân sống nhỏ",
+        "B": "Mỏm gai chẻ đôi",
+        "C": "Mấu răng nhỏ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C1:",
+      "options": {
+        "A": "Mỏm gai chẻ đôi",
+        "B": "Không có thân sống",
+        "C": "Mấu răng nhỏ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C1:",
+      "options": {
+        "A": "Không có mõm gai",
+        "B": "Không có thân sống",
+        "C": "Không có mấu răng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C2:",
+      "options": {
+        "A": "Không có mõm gai",
+        "B": "Không có thân sống",
+        "C": "Mấu răng nhô cao",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C2:",
+      "options": {
+        "A": "Mỏm gai chẻ đôi",
+        "B": "Có lỗ động mạch đốt sống",
+        "C": "Mấu răng nhô cao",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong chấn thương cột sống, đặc điểm giải phẫu của đốt sống C2:",
+      "options": {
+        "A": "Mỏm gai không chẻ đôi",
+        "B": "Không có thân sống",
+        "C": "Không có mấu răng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong chấn thương cột sống, đốt sống cổ được dùng để định vị:",
+      "options": {
+        "A": "C4",
+        "B": "C5",
+        "C": "C6",
+        "D": "C7"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong chấn thương cột sống, đốt sống cổ được dùng để định vị:",
+      "options": {
+        "A": "C4",
+        "B": "C5",
+        "C": "C6",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trong chấn thương cột sống, đốt sống cổ C7 có đặc điểm khác biệt so với các đốt sống cổ khác:",
+      "options": {
+        "A": "Di động tốt nhất",
+        "B": "Mỏm gai dài nhất",
+        "C": "Chịu lực yếu nhất",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trong chấn thương cột sống, đốt sống cổ C7 có đặc điểm khác biệt so với các đốt sống cổ khác:",
+      "options": {
+        "A": "Di động tốt nhất",
+        "B": "Mỏm gai ngắn nhất",
+        "C": "Chịu lực yếu nhất",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Trong chấn thương cột sống, động tác hạn chế của đốt sống ngực:",
+      "options": {
+        "A": "Cúi",
+        "B": "Ngửa",
+        "C": "Xoay",
+        "D": "Câu A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Trong chấn thương cột sống, động tác hạn chế của đốt sống ngực:",
+      "options": {
+        "A": "Nghiêng trái",
+        "B": "Nghiêng phải",
+        "C": "Xoay",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Trong chấn thương cột sống, động tác hạn chế của đốt sống thắt lưng:",
+      "options": {
+        "A": "Nghiêng",
+        "B": "Cúi",
+        "C": "Xoay",
+        "D": "Ngửa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Trong chấn thương cột sống, động tác hạn chế của đốt sống thắt lưng:",
+      "options": {
+        "A": "Nghiêng",
+        "B": "Cúi",
+        "C": "Ngửa",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Đặc điểm của chấn thương cột sống vùng lưng – thắt lưng:",
+      "options": {
+        "A": "Thắt lưng – cùng là vị trí thường gặp nhất",
+        "B": "Là vị trí thường gặp nhất gây tổn thương tủy hoàn toàn",
+        "C": "Cơ chế dồn nén dọc trục là thường gặp nhất",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Đặc điểm của phù tủy sau chấn thương:",
+      "options": {
+        "A": "Thường xuất hiện ngay sau chấn thương",
+        "B": "Phù tủy xuất hiện và đạt đỉnh điểm sau chấn thương 2 – 3 ngày",
+        "C": "Phù tủy thường lan rộng ra khoảng 1 – 2 tầng quanh vùng tủy bị chấn thương",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Đặc điểm của tổn thương tủy sau chấn thương:",
+      "options": {
+        "A": "Hiện tượng thiếu máu cục bộ ở các tế bào tại vùng trung tâm của tủy bị tổn thương",
+        "B": "Chất xám, nơi tập trung các thân tế bào thần kinh là vùng dễ bị tổn thương do hiện tượng thiếu máu nuôi nhất",
+        "C": "Hai quá trình xảy ra đồng thời là ngăn chặn sự phục hồi và tổn thương thần kinh",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Đặc điểm của chấn thương cột sống cổ cao:",
+      "options": {
+        "A": "Thường gây tổn thương thần kinh",
+        "B": "Bệnh nhân có thể tử vong do ngưng hô hấp sau chấn thương cột sống cổ cao",
+        "C": "Là vị trí bị tổn thương nhiều nhất trong chấn thương cột sống cổ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Gãy bật lồi cầu xương chẩm do lực kéo căng của dây chằng, theo Anderson và Montesano được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Gãy nhiều mảnh, không có mảnh gãy lồi vào trong lỗ lớn, theo Anderson và Montesano được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Gãy dạng đường nứt kéo dài đến sàn sọ, theo Anderson và Montesano được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Gãy lồi cầu xương chẩm type I theo Anderson và Montesano có đặc điểm:",
+      "options": {
+        "A": "Gãy nhiều mảnh, không có mảnh gãy lồi vào trong lỗ lớn",
+        "B": "Gãy dạng đường nứt kéo dài đến sàn sọ",
+        "C": "Gãy bật lồi cầu chẩm do lực kéo căng của dây chằng",
+        "D": "Gãy lún lồi cầu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Gãy lồi cầu xương chẩm type II theo Anderson và Montesano có đặc điểm:",
+      "options": {
+        "A": "Gãy nhiều mảnh, không có mảnh gãy lồi vào trong lỗ lớn",
+        "B": "Gãy dạng đường nứt kéo dài đến sàn sọ",
+        "C": "Gãy bật lồi cầu chẩm do lực kéo căng của dây chằng",
+        "D": "Gãy lún lồi cầu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Gãy lồi cầu xương chẩm type III theo Anderson và Montesano có đặc điểm:",
+      "options": {
+        "A": "Gãy nhiều mảnh, không có mảnh gãy lồi vào trong lỗ lớn",
+        "B": "Gãy dạng đường nứt kéo dài đến sàn sọ",
+        "C": "Gãy bật lồi cầu chẩm do lực kéo căng của dây chằng",
+        "D": "Gãy lún lồi cầu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Gãy cột sống cổ cao C0 là gãy ở:",
+      "options": {
+        "A": "Lồi cầu xương chẩm",
+        "B": "Nền xương chẩm",
+        "C": "Bờ trước lỗ lớn xương chẩm",
+        "D": "Bờ sau lỗ lớn xương chẩm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Đặc điểm của gãy C1 trong chấn thương cột sống cổ cao:",
+      "options": {
+        "A": "Điểm gãy thường nằm ở cung trước hoặc cung sau",
+        "B": "Thường gặp ở người lớn tuổi",
+        "C": "Lâm sàng thường có liệt tứ chi",
+        "D": "Chiếm khoảng 20% các trường hợp chấn thương cột sống cổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Theo phân loại gãy C1 thì trường hợp có hai điểm gãy ở cung trước hoặc cung sau được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Theo phân loại gãy C1 thì trường hợp có hai điểm gãy ở cung trước và cung sau được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Theo phân loại gãy C1 thì trường hợp gãy ở khối bên được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Khoảng cách Spence để đánh giá sự toàn vẹn của dây chằng ngang được tính bằng cách:",
+      "options": {
+        "A": "Từ bờ ngoài giữa C1 và C2 ở 2 bên",
+        "B": "Từ bờ trước mấu răng C2 đến bờ sau cung trước C1",
+        "C": "Từ đỉnh mấu răng đến bờ trước lỗ lớn xương chẩm",
+        "D": "Từ đỉnh mấu răng đến bờ sau lỗ lớn xương chẩm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Theo phân loại gãy C1 thì trường hợp gãy type I có đặc điểm:",
+      "options": {
+        "A": "Gãy ở cung trước hoặc cung sau",
+        "B": "Gãy ở cả cung trước và cung sau",
+        "C": "Gãy ở khối bên",
+        "D": "Gãy C1 kèm trật khớp chẩm đội"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Theo phân loại gãy C1 thì trường hợp gãy type II có đặc điểm:",
+      "options": {
+        "A": "Gãy ở cung trước hoặc cung sau",
+        "B": "Gãy ở cả cung trước và cung sau",
+        "C": "Gãy ở khối bên",
+        "D": "Gãy C1 kèm trật khớp chẩm đội"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Theo phân loại gãy C1 thì trường hợp gãy type III có đặc điểm:",
+      "options": {
+        "A": "Gãy ở cung trước hoặc cung sau",
+        "B": "Gãy ở cả cung trước và cung sau",
+        "C": "Gãy ở khối bên",
+        "D": "Gãy C1 kèm trật khớp chẩm đội"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Đặc điểm của trật khớp chẩm đội:",
+      "options": {
+        "A": "Thường gặp ở trẻ em vì khớp nối chẩm đội tương đối yếu",
+        "B": "Bệnh nhân thường không có triệu chứng đáng kể",
+        "C": "1 – 2% các trường hợp tử vong do chấn thương cột sống cổ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Theo phân loại Traynelis, trong trật khớp chẩm đội thì trường hợp trật ra trước được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Theo phân loại Traynelis, trong trật khớp chẩm đội thì trường hợp trật ra sau được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Theo phân loại Traynelis, trong trật khớp chẩm đội thì trường hợp trật theo trục dọc được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Theo phân loại Traynelis, trong trật khớp chẩm đội thì trật type I có đặc điểm:",
+      "options": {
+        "A": "Trật ra trước",
+        "B": "Trật theo trục dọc",
+        "C": "Trật ra sau",
+        "D": "Trật khớp kèm theo gãy C1"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Theo phân loại Traynelis, trong trật khớp chẩm đội thì trật type II có đặc điểm:",
+      "options": {
+        "A": "Trật ra trước",
+        "B": "Trật theo trục dọc",
+        "C": "Trật ra sau",
+        "D": "Trật khớp kèm theo gãy C1"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Theo phân loại Traynelis, trong trật khớp chẩm đội thì trật type III có đặc điểm:",
+      "options": {
+        "A": "Trật ra trước",
+        "B": "Trật theo trục dọc",
+        "C": "Trật ra sau",
+        "D": "Trật khớp kèm theo gãy C1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Đặc điểm của trật khớp đội trục:",
+      "options": {
+        "A": "Thường gặp ở người lớn tuổi",
+        "B": "Thường gây yếu/liệt tứ chi",
+        "C": "Triệu chứng điển hình với tư thế “cock robin” (nghiêng và xoay 20o gập nhẹ 10o)",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục với trật xoay nhưng không ra trước, mấu răng C2 như là trục xoay, tổn thương mặt khớp 2 bên, khoảng cách từ mấu răng tới cung trước C1 ≤ 3 mm được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục với trật xoay ra trước, một bên khối bên C1 làm trục xoay Tổn thương mặt khớp 1 bên, khoảng cách từ mấu răng tới cung trước C1 từ 3, 1 – 5 mm được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục với trật xoay ra trước, khoảng cách từ mấu răng tới cung trước C1 > 5 mm được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục với trật xoay ra sau được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục thì trật type I có đặc điểm:",
+      "options": {
+        "A": "Trật xoay ra trước, khoảng cách từ mấu răng tới cung trước C1 > 5 mm",
+        "B": "Trật xoay nhưng không ra trước, mấu răng C2 như là trục xoay, tổn thương mặt khớp 2 bên, khoảng cách từ mấu răng tới cung trước C1 ≤ 3 mm",
+        "C": "Trật xoay ra trước, một bên khối bên C1 làm trục xoay Tổn thương mặt khớp 1 bên, khoảng cách từ mấu răng tới cung trước C1 từ 3, 1 – 5 mm",
+        "D": "Trật xoay ra sau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục thì trật type II có đặc điểm:",
+      "options": {
+        "A": "Trật xoay ra trước, khoảng cách từ mấu răng tới cung trước C1 > 5 mm",
+        "B": "Trật xoay nhưng không ra trước, mấu răng C2 như là trục xoay, tổn thương mặt khớp 2 bên, khoảng cách từ mấu răng tới cung trước C1 ≤ 3 mm",
+        "C": "Trật xoay ra trước, một bên khối bên C1 làm trục xoay Tổn thương mặt khớp 1 bên, khoảng cách từ mấu răng tới cung trước C1 từ 3, 1 – 5 mm",
+        "D": "Trật xoay ra sau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục thì trật type III có đặc điểm:",
+      "options": {
+        "A": "Trật xoay ra trước, khoảng cách từ mấu răng tới cung trước C1 > 5 mm",
+        "B": "Trật xoay nhưng không ra trước, mấu răng C2 như là trục xoay, tổn thương mặt khớp 2 bên, khoảng cách từ mấu răng tới cung trước C1 ≤ 3 mm",
+        "C": "Trật xoay ra trước, một bên khối bên C1 làm trục xoay Tổn thương mặt khớp 1 bên, khoảng cách từ mấu răng tới cung trước C1 từ 3, 1 – 5 mm",
+        "D": "Trật xoay ra sau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Theo phân loại Fielding và Hawkins, trong trật khớp đội trục thì trật type IV có đặc điểm:",
+      "options": {
+        "A": "Trật xoay ra trước, khoảng cách từ mấu răng tới cung trước C1 > 5 mm",
+        "B": "Trật xoay nhưng không ra trước, mấu răng C2 như là trục xoay, tổn thương mặt khớp 2 bên, khoảng cách từ mấu răng tới cung trước C1 ≤ 3 mm",
+        "C": "Trật xoay ra trước, một bên khối bên C1 làm trục xoay Tổn thương mặt khớp 1 bên, khoảng cách từ mấu răng tới cung trước C1 từ 3, 1 – 5 mm",
+        "D": "Trật xoay ra sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trong gãy C2, gãy Hangman có đặc điểm:",
+      "options": {
+        "A": "Là gãy mấu răng C2",
+        "B": "Gãy eo C2",
+        "C": "Trật khớp C2 – C3",
+        "D": "Gãy eo C2 kèm trật khớp C2 – C3"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Theo phân loại Effendi, trong C2 kiểu Hangman thì trường hợp gãy eo C2, trật khớp C2 – C3 < 3 mm, không tạo góc được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type IIA",
+        "D": "Type III"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Theo phân loại Effendi, trong C2 kiểu Hangman thì trường hợp đứt đĩa đệm C2 – C3, dây chằng dọc sau, trật C2 – C3 > 3 mm, không tạo góc được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type IIA.",
+        "D": "Type III"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Theo phân loại Effendi, trong C2 kiểu Hangman thì trường hợp gãy chéo từ trước dưới đến sau trên, trật C2 – C3 ≤ 3 mm nhưng tạo góc > 15o được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type IIA",
+        "D": "Type III"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Đặc điểm của gãy mấu răng C2:",
+      "options": {
+        "A": "Tổn thương này có thể gặp ở người lớn tuổi > 70 tuổi sau một chấn thương khá nhẹ",
+        "B": "Cơ chế ưỡn là thường gặp nhất",
+        "C": "Là vị trí thường gặp nhất trong chấn thương cột sống cổ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Theo phân loại Anderson và D’ Alonzo, trong gãy mấu răng C2 thì trường hợp gãy chỏm mấu răng được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Theo phân loại Anderson và D’ Alonzo, trong gãy mấu răng C2 thì trường hợp gãy thân mấu răng được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Theo phân loại Anderson và D’ Alonzo, trong gãy mấu răng C2 thì trường hợp gãy qua thân mấu răng được xếp vào:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type III",
+        "D": "Type IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Theo phân loại Anderson và D’ Alonzo, trong gãy mấu răng C2 thì trường hợp gãy type I có đặc điểm:",
+      "options": {
+        "A": "Gãy qua thân C2",
+        "B": "Gãy thân mấu răng",
+        "C": "Gãy mấu răng kèm vỡ cung trước C1",
+        "D": "Gãy ở chỏm mấu răng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Theo phân loại Anderson và D’ Alonzo, trong gãy mấu răng C2 thì trường hợp gãy type II có đặc điểm:",
+      "options": {
+        "A": "Gãy qua thân C2",
+        "B": "Gãy thân mấu răng",
+        "C": "Gãy mấu răng kèm vỡ cung trước C1",
+        "D": "Gãy ở chỏm mấu răng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Theo phân loại Anderson và D’ Alonzo, trong gãy mấu răng C2 thì trường hợp gãy type III có đặc điểm:",
+      "options": {
+        "A": "Gãy qua thân C2",
+        "B": "Gãy thân mấu răng",
+        "C": "Gãy mấu răng kèm vỡ cung trước C1",
+        "D": "Gãy ở chỏm mấu răng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Đặc điểm của chấn thương cột sống cổ thấp:",
+      "options": {
+        "A": "Hầu hết đều có tổn thương tủy sống",
+        "B": "Gồm các cơ chế: gập, ép bên, xoay, nén dọc trục",
+        "C": "Gãy gập – trật khớp là loại gãy thường gặp nhất",
+        "D": "Gồm 4 loại gãy: gập – trật khớp; kiểu dây đai; lún và vỡ nhiều mảnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Đặc điểm của chấn thương cột sống cổ thấp, gồm các cơ chế chấn thương, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gập",
+        "B": "Gập xoay",
+        "C": "Ép bên",
+        "D": "Dồn nén dọc trục"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Cơ chế chấn thương cột sống cổ thấp:",
+      "options": {
+        "A": "Giằng xé",
+        "B": "Nghiêng xoay",
+        "C": "Ép bên",
+        "D": "Dồn nén dọc trục."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Đặc điểm của gãy gập – trật khớp:",
+      "options": {
+        "A": "Chiếm khoảng 40% trong chấn thương cột sống cổ thấp",
+        "B": "Cơ chế chấn thương do nhiều lực và hướng lực khác nhau như: gập, xoay, căng",
+        "C": "Đốt sống di động là mức độ nặng nề nhất của kiểu gãy này",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Loại gãy thường gặp nhất trong chấn thương cột sống cổ thấp:",
+      "options": {
+        "A": "Gãy gập – trật khớp",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy lún",
+        "D": "Gãy ưỡn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Đặc điểm của gãy lún trong chấn thương cột sống cổ thấp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường gây tổn thương cột trước nên ít gây tổn thương thần kinh",
+        "B": "Đa phần là gãy vững nên chỉ cần điều trị nội khoa",
+        "C": "Gãy kiểu giọt lệ là mức độ nặng nề nhất trong gãy lún",
+        "D": "Lâm sàng có thể có hội chứng tủy trung tâm đặc biệt ở những BN có thoái hóa đốt sống cổ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường ít gây mất vững nhất:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường ít gây tổn thương thần kinh:",
+      "options": {
+        "A": "Gãy lún và gãy nhiều mảnh",
+        "B": "Gãy lún và gãy dây đai",
+        "C": "Gãy lún và gãy trật",
+        "D": "Gãy nhiều mảnh và gãy dây đai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gây tổn thương thần kinh nặng nề nhất:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gây mất vững nhưng ít làm tổn thương thần kinh:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gây mất vững và tổn thương thần kinh:",
+      "options": {
+        "A": "Gãy lún và gãy nhiều mảnh",
+        "B": "Gãy trật và gãy dây đai",
+        "C": "Gãy nhiều mảnh và gãy trật",
+        "D": "Gãy nhiều mảnh và gãy dây đai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gặp trong cơ chế gãy gập:",
+      "options": {
+        "A": "Gãy lún và gãy nhiều mảnh",
+        "B": "Gãy lún và gãy dây đai",
+        "C": "Gãy lún và gãy trật",
+        "D": "Gãy nhiều mảnh và gãy dây đai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gặp trong cơ chế dồn nén dọc trục:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gặp trong cơ chế giằng xé:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Phân loại gãy theo Denis, trong chấn thương cột sống lưng – thắt lưng, loại gãy nào thường gặp trong cơ chế gập căng:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Bệnh nhân lái xe hơi có mang đai an toàn, chạy xe với tốc độ cao thì tông vào cột điện là nửa thân trên và thân dưới gập mạnh về phía trước Với cơ chế như vậy thường gây:",
+      "options": {
+        "A": "Gãy lún",
+        "B": "Gãy nhiều mảnh",
+        "C": "Gãy dây đai",
+        "D": "Gãy trật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Bệnh nhân lái xe hơi có mang đai an toàn, chạy xe với tốc độ cao thì tông vào cột điện là nửa thân trên và thân dưới gập mạnh về phía trước Bệnh nhân này chấn thương cột sống do cơ chế:",
+      "options": {
+        "A": "Dồn nén dọc trục.",
+        "B": "Giằng xé",
+        "C": "Ép trước",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Trong chấn thương cột sống lưng – thắt lưng, đặc điểm của thuyết ba cột của Denis:",
+      "options": {
+        "A": "Gãy phải qua 3 cột sẽ là mất vững",
+        "B": "Gãy phải qua 2 cột sẽ là mất vững",
+        "C": "Gãy phải từ 2 cột trở lên sẽ là mất vững",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Trong chấn thương cột sống lưng – thắt lưng, đặc điểm của thuyết ba cột của Denis:",
+      "options": {
+        "A": "Cột trước gồm: nửa trước đĩa đệm và thân sống, dây chằng dọc trước",
+        "B": "Cột giữa gồm: nửa sau đĩa đệm và thân sống, dây chằng dọc sau",
+        "C": "Cột sau gồm: chân cung, phức hợp cung sau (bản sống và các mỏm sống), phức hợp dây chằng, mặt khớp sau (dây chằng vàng, liên gai, trên gai, các mặt khớp).",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Trong chấn thương cột sống lưng – thắt lưng, cột giữa trong thuyết ba cột của Denis gồm:",
+      "options": {
+        "A": "Nửa sau đĩa đệm và thân sống",
+        "B": "Dây chằng dọc sau",
+        "C": "Chân cung",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Trong chấn thương cột sống lưng – thắt lưng, cột sau trong thuyết ba cột của Denis gồm:",
+      "options": {
+        "A": "Phức hợp cung sau",
+        "B": "Dây chằng dọc sau",
+        "C": "Chân cung",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Gãy mấu răng chiếm bao nhiêu % trong chấn thương cột sống cổ:",
+      "options": {
+        "A": "5 - 10%",
+        "B": "10 - 15%",
+        "C": "15 - 20%",
+        "D": "20 - 25%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Trong chấn thương cột sống cổ có gãy mấu răng, cơ chế nào thường gặp nhất:",
+      "options": {
+        "A": "Xoay quá mức",
+        "B": "Ưỡn quá mức",
+        "C": "Gập quá mức",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Phát biểu đúng trong chấn thương cột sống cổ có gãy mấu răng:",
+      "options": {
+        "A": "Gặp ở người lớn tuổi sau chấn thương nhẹ",
+        "B": "Ít gặp ở người trẻ",
+        "C": "Lâm sàng thường tử vong ngay tại hiện trường nên ít gặp",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Tư thế “cock robin” là:",
+      "options": {
+        "A": "Nghiêng và xoay 300 gập nhẹ 100",
+        "B": "Nghiêng và xoay 300 gập nhẹ 200",
+        "C": "Nghiêng và xoay 200 gập nhẹ 100",
+        "D": "Nghiêng và xoay 200 gập nhẹ 200"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Chấn thương cột sống cổ thấp chiếm tỷ lệ trong chấn thương cột sống cổ là:",
+      "options": {
+        "A": "0.45",
+        "B": "0.55",
+        "C": "0.65",
+        "D": "0.75"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Phát biểu đúng trong chấn thương cột sống cổ thấp:",
+      "options": {
+        "A": "Hầu hết ít tổn thương tủy",
+        "B": "Khoảng 30% trường hợp có mất vững cột sống",
+        "C": "Thường rất ít trường hợp có mất vững cột sống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Cơ chế chấn thương trong chấn thương cột sống cổ thấp:",
+      "options": {
+        "A": "Gập - xoay",
+        "B": "Nén dọc trục",
+        "C": "Ưỡn",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "Cấu trúc nào ở tuỷ sống liên quan đến đường dẫn truyền cảm giác đau nhiệt:",
+      "options": {
+        "A": "Sừng sau chất xám",
+        "B": "Sừng trước chất xám",
+        "C": "Bó vỏ gai bên",
+        "D": "Bó thon"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Cấu trúc nào ở tuỷ sống liên quan đến đường dẫn truyền cảm giác đau nhiệt:",
+      "options": {
+        "A": "Bó chêm",
+        "B": "Sừng bên chất xám",
+        "C": "Bó vỏ gai bên",
+        "D": "Bó gai đồi thị bên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Cấu trúc nào sau đây không liên quan đến đường dẫn truyền vận động:",
+      "options": {
+        "A": "Sừng trước chất xám",
+        "B": "Rễ trước",
+        "C": "Bó vỏ gai bên",
+        "D": "Bó gai đồi thị bên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Đường dẫn truyền thần kinh nào sau đây bắt chéo tại tuỷ:",
+      "options": {
+        "A": "Bó thon",
+        "B": "Bó chêm",
+        "C": "Bó gai đồi thị bên",
+        "D": "Bó vỏ gai bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "Khi khám lâm sàng ghi nhận bệnh bị đau tại mỏm gai đốt sống cổ C5 thì khoảng tuỷ tương ứng có thể bị tổn thương là:",
+      "options": {
+        "A": "C4",
+        "B": "C5",
+        "C": "C6",
+        "D": "C7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "question": "Khi khám lâm sàng ghi nhận bệnh bị đau tại mỏm gai đốt sống cổ C3 thì khoảng tuỷ tương ứng có thể bị tổn thương là:",
+      "options": {
+        "A": "C1",
+        "B": "C2",
+        "C": "C3",
+        "D": "C4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "question": "Khi khám lâm sàng ghi nhận bệnh bị đau tại mỏm gai đốt sống ngực T3 thì khoảng tuỷ tương ứng có thể bị tổn thương là:",
+      "options": {
+        "A": "T3",
+        "B": "T4",
+        "C": "T5",
+        "D": "T6"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "question": "Khi khám lâm sàng ghi nhận bệnh bị đau tại mỏm gai đốt sống ngực T8 thì khoảng tuỷ tương ứng có thể bị tổn thương là:",
+      "options": {
+        "A": "T9",
+        "B": "T10",
+        "C": "T11",
+        "D": "T12"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 145,
+      "question": "Về mặt giải phẫu rễ thần kinh đi trong lỗ liên hợp giữa đốt sống cổ C3 và C4 là rễ:",
+      "options": {
+        "A": "C3",
+        "B": "C4",
+        "C": "C5",
+        "D": "C6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 146,
+      "question": "Về mặt giải phẫu rễ thần kinh đi trong lỗ liên hợp giữa đốt sống ngực T7 và T8:",
+      "options": {
+        "A": "T7",
+        "B": "T8",
+        "C": "T9",
+        "D": "T10"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "question": "Bệnh nhân vào viện vì liệt 2 chi dưới do té cao, khám thấy tổn thương tủy hoàn toàn, CT Scan thấy vỡ lún nhiều mảnh L1, kèm nghi ngờ tổn thương dây chằng phía sau, tổng điểm theo thang điểm TLICS:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 148,
+      "question": "Bệnh nhân vào viện vì liệt 2 chi dưới do té cao, khám thấy tổn thương tủy hoàn toàn, CT Scan thấy vỡ lún nhiều mảnh L1, kèm nghi ngờ tổn thương dây chằng phía sau, tổng điểm theo thang điểm TLICS:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 149,
+      "question": "Bệnh nhân vào viện vì liệt 2 chi dưới do té cao, khám thấy tổn thương tủy hoàn toàn, CT Scan thấy vỡ lún nhiều mảnh L1, kèm nghi ngờ tổn thương dây chằng phía sau, đánh giá đúng về bệnh nhân này:",
+      "options": {
+        "A": "TLICS 7đ, chỉ định mổ",
+        "B": "TLICS 6đ, chỉ định mổ",
+        "C": "TLICS 3đ, điều trị bảo tồn",
+        "D": "TLICS 4đ, điều trị bảo tồn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 150,
+      "question": "Bệnh nhân vào viện vì té cao, sau té đau lưng nhiều, yếu hai chi dưới, chụp CT scan cột sống thắt lưng thì có hình ảnh gãy nhiều mảnh L1, chèn ép tủy và có khả năng tổn thương phức hợp cung sau và dây chằng dọc sau, đánh giá theo thang điểm TLICS ở bệnh nhân này:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 151,
+      "question": "Bệnh nhân lái xe hơi có mang đai an toàn, chạy xe với tốc độ cao thì tông vào cột điện là nửa thân trên và thân dưới gập mạnh về phía trước Lúc vào viện khám: bệnh nhân đau lưng, hai chi dưới vận động bình thường, chụp MRI phát hiện: tổn thương dây chằng dọc sau, bao khớp, đĩa đệm từ sau ra trước, đánh giá theo thang điểm TLICS ở bệnh nhân này:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 152,
+      "question": "Động mạch đốt sống cấp máu cho vòng tuần hoàn sau ở não, động mạch đi vào lỗ mỏm ngang của đốt sống nào đầu tiên:",
+      "options": {
+        "A": "C4",
+        "B": "C5",
+        "C": "C6",
+        "D": "C7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 153,
+      "question": "Phù tủy sau chấn thương cột sống thường kéo dài khoảng:",
+      "options": {
+        "A": "2 – 3 ngày",
+        "B": "Đến những ngày cuối của tuần đầu",
+        "C": "1 tháng",
+        "D": "Có thể kéo dài nhiều tháng, thậm chí nhiều năm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 154,
+      "question": "Trong gãy đốt sống đội, “Spence distance” ≥ 7 mm nói lên điều gì:",
+      "options": {
+        "A": "Gãy đốt sống đội type I",
+        "B": "Gãy đốt sống đội type II",
+        "C": "Gãy đốt sống đội type III",
+        "D": "Tổn thương dây chằng ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 155,
+      "question": "Đối với gãy gập - trật khớp kiểu trật nhẹ mặt khớp trong chấn thương cột sống cổ thấp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đây là tổn thương nhẹ nhất trong kiểu gãy gập – trật khớp",
+        "B": "X – quang cột sống cổ trong giai đoạn cấp có hình ảnh tăng khoảng cách 2 mỏm gai kế cận",
+        "C": "Nên chụp X – quang cột sống cổ sau chấn thương 10 – 14 ngày",
+        "D": "Điều trị với nẹp cổ, halo - vest hoặc phẫu thuật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 156,
+      "question": "Phát biểu về gãy kiểu giọt lệ trong chấn thương cột sống cổ thấp:",
+      "options": {
+        "A": "Là loại gãy nhẹ chỉ ở cột trước",
+        "B": "Đa số gãy vững",
+        "C": "Gây khiếm khuyết thần kinh nặng nề",
+        "D": "Chủ yếu là điều trị nội khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 157,
+      "question": "Bệnh nhân vào viện vì chấn thương cột sống, được chẩn đoán là gãy trật T11 – T12, liệt hoàn toàn 2 chân, trên MRI thấy tổn thương phức hợp dây chằng sau Đánh giá theo thang điểm TLICS:",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 158,
+      "question": "Hội chứng Bown - Séquard, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Yếu/liệt cùng bên tổn thương",
+        "B": "Mất cảm giác sâu cùng bên",
+        "C": "Mất cảm giác đau – nhiệt đối bên",
+        "D": "Mất cảm giác sâu đối bên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 159,
+      "question": "MRI trong chấn thương cột sống:",
+      "options": {
+        "A": "Lựa chọn chụp lý tưởng sau 1 tuần nằm viện",
+        "B": "Nên lựa chọn chụp cấp cứu cho tất cả bệnh nhân có tổn thương tủy hoàn toàn",
+        "C": "Nên chụp cấp cứu khi bệnh nhân có khiếm khuyết thần kinh tiến triển",
+        "D": "Nên lựa chọn chụp cấp cứu cho tất cả bệnh nhân chấn thương cột sống cổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 160,
+      "question": "Bệnh nhân chấn thương cột sống, vào viện với sinh hiệu: mạch (50 lần/phút), huyết áp (80/50 mmHg). Nên:",
+      "options": {
+        "A": "Nghĩ đến có tổn thương phối hợp gây sốc mất máu",
+        "B": "Truyền dịch nhanh",
+        "C": "Cho BN siêu âm bụng, tim khẩn",
+        "D": "Nên nghĩ đến sốc thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 161,
+      "question": "Bệnh nhân vừa vào viện vì liệt hoàn toàn tứ chi, mất hoàn toàn cảm giác do chấn thương cột sống Động tác tiếp theo nên:",
+      "options": {
+        "A": "Khám phản xạ hành hang",
+        "B": "Khám phản xạ da bụng",
+        "C": "Cho BN chụp X – quang cột sống cổ",
+        "D": "Chỉ định chụp MRI cột sống cổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 162,
+      "question": "Nói về choáng tủy, phát biểu sau đây là KHÔNG ĐÚNG:",
+      "options": {
+        "A": "Được mô tả đầu tiên năm 1750 bởi Whytt",
+        "B": "Bệnh nhân mất hoàn toàn vận động và cảm giác sau chấn thương",
+        "C": "Khám phản xạ hành hang vẫn còn",
+        "D": "Thời gian hồi phục kéo dài 4 – 6 tuần, một số trường hợp kéo dài vài tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 163,
+      "question": "Bệnh nhân chấn thương cột sống, gãy C6, khám thấy yếu 2 tay nhiều hơn 2 chân, mất cảm giác đau – nhiệt ở một vài khoanh da, cảm giác sâu còn BN này có:",
+      "options": {
+        "A": "Hội chứng tủy trước",
+        "B": "Hội chứng tủy bên",
+        "C": "Hội chứng tủy trung tâm",
+        "D": "Hội chứng tủy sau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 164,
+      "question": "Bệnh nhân chấn thương cột sống, gãy C5, khám thấy liệt hoàn toàn tứ chi, nhưng vẫn còn cảm giác nhẹ ở 2 tay BN này có tổn thương tủy phân độ theo Frankel:",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 165,
+      "question": "Bệnh nhân chấn thương cột sống, gãy C6, khám thấy mất hoàn toàn vận động và cảm giác ở hai tay và hai chân, phản xạ hành hang còn BN này có tổn thương tủy phân độ theo Frankel:",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 166,
+      "question": "Bệnh nhân chấn thương cột sống, gãy T12, khám thấy hai chân không cử động nhưng vẫn có co cơ. BN này có tổn thương tủy phân độ theo Frankel:",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 167,
+      "question": "Bệnh nhân chấn thương cột sống, gãy T6, khám thấy yếu nhẹ hai chân BN này có tổn thương tủy phân độ theo Frankel:",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 168,
+      "question": "Bệnh nhân chấn thương cột sống, gãy T11, khám thấy yếu hai chi dưới, rối loạn cảm giác đau – nhiệt ở hai chi dưới BN này có:",
+      "options": {
+        "A": "Hội chứng tủy trước",
+        "B": "Hội chứng tủy bên",
+        "C": "Hội chứng tủy trung tâm",
+        "D": "Hội chứng tủy sau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 169,
+      "question": "Bệnh nhân chấn thương cột sống, gãy T11, khám thấy yếu hai chi dưới, rối loạn cảm giác đau – nhiệt và cảm giác sâu ở hai chi dưới BN này có:",
+      "options": {
+        "A": "Tổn thương tủy trước",
+        "B": "Tổn thương tủy trung tâm",
+        "C": "Tổn thương tủy hỗn hợp",
+        "D": "Tổn thương tủy sau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 170,
+      "question": "Trong các tổn thương sau đây, tổn thương nào thường gặp nhất trong vết thương tủy:",
+      "options": {
+        "A": "Tổn thương tủy trước",
+        "B": "Tổn thương tủy trung tâm",
+        "C": "Tổn thương tủy bên",
+        "D": "Tổn thương tủy sau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 171,
+      "question": "Bệnh nhân chấn thương cột sống, gãy D12, khám thấy đau lưng nhiều, không tê chân, không yếu chi BN này có tổn thương tủy phân độ theo Frankel:",
+      "options": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "E"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 172,
+      "question": "Bệnh nhân chấn thương cột sống, khám thấy đau lưng nhiều, liệt 2 chân, mất hoàn toàn cảm giác từ ngang 2 mõm vú xuống dưới 2 chân. BN này có tổn thương tủy phân độ theo Frankel:",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 173,
+      "question": "Bệnh nhân chấn thương cột sống, khám thấy đau lưng nhiều, liệt 2 chân, mất hoàn toàn cảm giác từ ngang 2 mõm vú xuống dưới 2 chân. BN này có tổn thương tủy ngang đoạn nào:",
+      "options": {
+        "A": "N4",
+        "B": "N6",
+        "C": "N10",
+        "D": "N12"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 174,
+      "question": "Khoanh tủy chi phối cảm giác cho ngón út ở bàn tay là:",
+      "options": {
+        "A": "C5",
+        "B": "C6",
+        "C": "C7",
+        "D": "C8"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 175,
+      "question": "Khoanh tủy chi phối cảm giác cho ngón giữa ở bàn tay là:",
+      "options": {
+        "A": "C5",
+        "B": "C6",
+        "C": "C7",
+        "D": "C8"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 176,
+      "question": "Khoanh tủy chi phối cảm giác cho ngón cái bàn tay là:",
+      "options": {
+        "A": "C5",
+        "B": "C6",
+        "C": "C7",
+        "D": "C8"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 177,
+      "question": "Động tác gấp khớp khuỷu là do khoanh tủy nào chi phối:",
+      "options": {
+        "A": "C5",
+        "B": "C6",
+        "C": "C7",
+        "D": "C8"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 178,
+      "question": "Động tác duỗi khớp khuỷu là do khoanh tủy nào chi phối:",
+      "options": {
+        "A": "C5",
+        "B": "C6",
+        "C": "C7",
+        "D": "C8"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 179,
+      "question": "Động tác duỗi gối do khoanh tủy nào chi phối:",
+      "options": {
+        "A": "L2",
+        "B": "L3",
+        "C": "L4",
+        "D": "L5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 180,
+      "question": "Chi phối cảm giác vùng ngang rốn là của khoanh:",
+      "options": {
+        "A": "T9",
+        "B": "T10",
+        "C": "T11",
+        "D": "T12"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 181,
+      "question": "Chi phối cảm giác vùng hố thượng đòn là của khoanh tủy:",
+      "options": {
+        "A": "C3",
+        "B": "C4",
+        "C": "C5",
+        "D": "C6"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 182,
+      "question": "X quang cột sống cổ trong chấn thương cột sống cổ, tư thế nào đặc biệt để có thể quan sát được C7 mà các tư thế thường quy không thấy được:",
+      "options": {
+        "A": "Chếch",
+        "B": "Nghiêng 30 độ.",
+        "C": "Tư thế swimming",
+        "D": "Nghiêng 60 độ."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 183,
+      "question": "Bệnh nhân nữ 80 tuổi, trượt chân té và đập phần mông xuống nền cứng, sau té bệnh nhân đau lưng nhiều Cận lâm sàng nào được cho là đầu tay đối với bệnh nhân này:",
+      "options": {
+        "A": "X quang cột sống thẳng – nghiêng",
+        "B": "X quang cột sống cúi ngửa.",
+        "C": "CT scan cột sống",
+        "D": "MRI cột sống không cản từ."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 184,
+      "question": "Bệnh nhân nam 35 tuổi, leo cây dừa #4m thì té xuống và đập phần mông vào nền cứng, sau té bệnh nhân đau lưng nhiều, yếu và tê hai chi dưới Cận lâm sàng nào được cho là đầu tay đối với bệnh nhân này:",
+      "options": {
+        "A": "X quang cột sống thẳng – nghiêng",
+        "B": "X quang cột sống cúi ngửa",
+        "C": "CT scan cột sống",
+        "D": "MRI cột sống không cản từ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 185,
+      "question": "Cấu trúc nào sau đây thuộc cột sau theo thuyết 3 cột của Denis:",
+      "options": {
+        "A": "Dây chằng gian gai",
+        "B": "Dây chằng dọc trước",
+        "C": "Dây chằng dọc sau",
+        "D": "Đĩa đệm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 186,
+      "question": "Cấu trúc nào sau đây thuộc cột giữa theo thuyết 3 cột của Denis:",
+      "options": {
+        "A": "Dây chằng vàng",
+        "B": "Dây chằng liên gai",
+        "C": "Mỏm gai",
+        "D": "Nửa sau đĩa đệm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 187,
+      "question": "Cấu trúc nào thuộc cột trước theo thuyết 3 cột của Denis:",
+      "options": {
+        "A": "Dây chằng dọc trước",
+        "B": "Dây chằng vàng",
+        "C": "Dây chằng dọc sau",
+        "D": "Dây chằng liên gai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 188,
+      "question": "Cấu trúc nào sau đây không thuộc cột sau theo thuyết 3 cột của Denis:",
+      "options": {
+        "A": "Dây chằng vàng",
+        "B": "Bản sống",
+        "C": "Mỏm gai",
+        "D": "Dây chằng dọc sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 189,
+      "question": "Cấu trúc nào sau đây không thuộc cột giữa theo thuyết 3 cột của Denis:",
+      "options": {
+        "A": "Dây chằng vàng",
+        "B": "Dây chằng dọc sau",
+        "C": "Nửa sau thân sống",
+        "D": "Nửa sau đĩa đệm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 190,
+      "question": "Biến chứng bệnh nhân chấn thương cột sống:",
+      "options": {
+        "A": "Loét dạ dày do stress",
+        "B": "Nhiễm trùng tiểu",
+        "C": "Thuyên tắc phổi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 191,
+      "question": "Trong gãy cột sống ngực - thắt lưng, các phương pháp điều trị phẫu thuật:",
+      "options": {
+        "A": "Phương pháp làm cứng lối sau",
+        "B": "Phương pháp làm cứng lối trước",
+        "C": "Kết hợp cả lối trước và lối sau",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 192,
+      "question": "Trong gãy cột sống cổ thấp, các phương pháp điều trị phẫu thuật:",
+      "options": {
+        "A": "Phương pháp làm cứng lối sau",
+        "B": "Phương pháp làm cứng lối trước",
+        "C": "Kết hợp cả lối trước và lối sau",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 193,
+      "question": "Trong gãy cột sống cổ thấp, điều trị bảo tồn khi:",
+      "options": {
+        "A": "Không yếu chi",
+        "B": "Không rối loạn cảm giác",
+        "C": "Gãy vững",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 194,
+      "question": "Chỉ định điều trị với methyl prednisolon đối với BN có tổn thương tủy sống:",
+      "options": {
+        "A": "Bệnh nhân có tổn thương tủy hoàn toàn",
+        "B": "Bệnh nhân có tổn thương tủy không hoàn toàn đến muộn",
+        "C": "Bệnh nhân chấn thương cột sống nặng",
+        "D": "Bệnh nhân có tổn thương tủy không hoàn toàn đến sớm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 195,
+      "question": "Nên xem xét chỉ định điều trị với methyl prednisolon đối với BN chấn thương cột sống có:",
+      "options": {
+        "A": "Tuổi < 13",
+        "B": "Bệnh nhân có hội chứng chùm đuôi ngựa.",
+        "C": "Bệnh nhân có vết thương tủy sống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 196,
+      "question": "Điều trị với methyl prednisolon cho BN chấn thương cột sống Liều khởi đầu:",
+      "options": {
+        "A": "5,4 mg/kg",
+        "B": "12,5 mg/kg",
+        "C": "25 mg/kg",
+        "D": "30 mg/kg"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 197,
+      "question": "Lựa chọn điều trị với methyl prednisolon đối với BN có tổn thương tủy sống:",
+      "options": {
+        "A": "Liều tải 30 mg/kg bolus trong 15 phút sau đó bắt đầu liều duy trì.",
+        "B": "Liều duy trì 5, 4 mg/kg/giờ trong 23 giờ đối với BN đến viện 3 – 8 giờ sau chấn thương",
+        "C": "Liều duy trì 5, 4 mg/kg/giờ trong 47 giờ đối với BN đến viện trước 3 giờ sau chấn thương",
+        "D": "Liều tải 30 mg/kg bolus trong 15 phút, sau 45 phút bắt đầu liều duy trì."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 198,
+      "question": "Mục đích phẫu thuật trong chấn thương cột sống:",
+      "options": {
+        "A": "Giải áp",
+        "B": "Nắn chỉnh",
+        "C": "Làm cứng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 199,
+      "question": "Bệnh nhân chấn thương cột sống, vỡ thân T12 mất vững, có tổn thương tủy Frankel C, tổn thương phức hợp dây chằng sau, TLICS = 7 điểm Lựa chọn điều trị:",
+      "options": {
+        "A": "Phẫu thuật làm cứng lối trước đơn thuần",
+        "B": "Phẫu thuật làm cứng lối sau đơn thuần",
+        "C": "Phẫu thuật kết hợp 2 lối",
+        "D": "Chỉ giải áp đơn thuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 200,
+      "question": "Bệnh nhân chấn thương cột sống, vỡ thân T12 mất vững, phân độ Frankel E, tổn thương phức hợp dây chằng sau Lựa chọn điều trị:",
+      "options": {
+        "A": "Phẫu thuật làm cứng lối trước đơn thuần",
+        "B": "Phẫu thuật làm cứng lối sau đơn thuần",
+        "C": "Phẫu thuật kết hợp làm cứng và giải áp",
+        "D": "Chỉ giải áp đơn thuần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 201,
+      "question": "Bệnh nhân vào viện vì liệt 2 chi dưới do té cao, khám thấy tổn thương tủy hoàn toàn, CT Scan thấy vỡ lún nhiều mảnh L1, kèm nghi ngờ tổn thương dây chằng phía sau, đánh giá đúng về bệnh nhân này dựa vào TLICS",
+      "options": {
+        "A": "Chỉ định mổ hoặc không",
+        "B": "Điều trị bảo tồn",
+        "C": "Chỉ định mổ",
+        "D": "Không đánh giá được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 202,
+      "question": "Một bệnh nhân nữ 52 tuổi bị tai nạn giao thông, đập vùng thắt lưng vào mặt đường. Sau chấn thương, bệnh nhân đau lưng dữ dội nhưng không yếu chi. CT phát hiện gãy nén thân đốt sống L3 với giảm chiều cao <25%, không có mảnh xương chèn ép vào ống sống. Theo thang điểm Thoracolumbar Injury Classification and Severity Scale (TLICS), tổn thương này có tổng điểm là bao nhiêu?",
+      "options": {
+        "A": "4 điểm.",
+        "B": "3 điểm",
+        "C": "1 điểm",
+        "D": "2 điểm."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 203,
+      "question": "Một bệnh nhân nữ 50 tuổi bị tai nạn xe máy, đập vùng lưng vào cột điện. Sau chấn thương, bệnh nhân đau lưng nhiều, không có dấu thần kinh khu trú. CT phát hiện gãy ngang mảnh bên đốt sống LA, không có di lệch hay chèn ép thần kinh. Theo thang điểm Thoracolumbar Injury Classification and Severity Scale (TLICS), bệnh nhân này có bao nhiêu điểm?",
+      "options": {
+        "A": "5 điểm",
+        "B": "1 điểm",
+        "C": "4 điểm",
+        "D": "3 điểm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 204,
+      "question": "Một bệnh nhân nữ 55 tuổi bị ngã từ cầu thang trong tư thế lưng gập mạnh về phía trước. Sau chấn thương, bệnh nhân không thể cử động hai chân, mất cảm giác đau và nhiệt từ ngang mức rốn trở xuống, nhưng vẫn cảm nhận được rung và cảm giác bản thể. MRI cho thấy phù tủy lan rộng từ T8-T10. Cơ chế chấn thương nào phù hợp nhất?",
+      "options": {
+        "A": "Lực xoay gây tổn thương bán phần tủy.",
+        "B": "Duỗi quá mức gây chấn thương tủy trung tâm.",
+        "C": "Gấp mạnh cột sống gây tổn thương động mạch tủy trước.",
+        "D": "Gãy thân đốt sống gây chèn ép tủy cơ học."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 205,
+      "question": "Một bệnh nhân nam 35 tuổi bị tai nạn giao thông, đầu bệnh nhân đập mạnh vào kính chắn gió. Sau chấn thương, bệnh nhân yếu cả hai tay và hai chân, chi trên yếu hơn chi dưới, mất cảm giác đau và nhiệt ở tay, nhưng cảm giác sâu còn nguyên vẹn. MRI cho thấy phù tủy lan rộng từ C3-C6 mà không có gãy xương. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "Hội chứng tủy trước.",
+        "B": "Hội chứng tủy trung tâm.",
+        "C": "Hội chứng Brown-Séquard.",
+        "D": "Hội chứng chèn ép rễ thần kinh."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 206,
+      "question": "Một bệnh nhân nam 40 tuổi bị tai nạn xe máy, sau đó xuất hiện yếu tứ chi, không kiểm soát được tiểu tiện. MRI cho thấy tổn thương phù tủy từ C4-C6, gãy lún >50% thân đốt sống C5 nhưng không thấy tổn thương cột sau. Cơ chế chấn thương nào phù hợp nhất?",
+      "options": {
+        "A": "Lực xoay mạnh gây đứt một phần tủy.",
+        "B": "Lực căng giãn do duỗi cổ quá mức.",
+        "C": "Lực tác động trực tiếp vào vùng cổ từ phía sau.",
+        "D": "Lực nén trục dọc kết hợp gập mạnh cổ."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 207,
+      "question": "Sau chấn thương, bệnh nhân yếu hai chân, mất cảm giác từ ngang mức rốn trở xuống, không kiểm soát được đại tiểu tiện. CT phát hiện gãy vỡ thân đốt sống L1. Dựa vào cơ chế chấn thương, tổn thương nào dưới đây có khả năng cao nhất?",
+      "options": {
+        "A": "Hội chứng tủy trung tâm.",
+        "B": "Chèn ép rễ thắt lưng.",
+        "C": "Tổn thương chóp tủy",
+        "D": "Hội chứng Brown-Séquard."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 208,
+      "question": "Một bệnh nhân nam 50 tuổi bị ngã từ giàn giáo cao 4m xuống đất trong tư thế tiếp đất bằng hai chân. Sau chấn thương, bệnh nhân đau lưng nhiều, yếu hai chân mức độ trung bình. CT cột sống cho thấy gãy nhiều mảnh thân đốt sống L2 với mãnh xương chèn ép vào ống sống, MRI ghi nhận tổn thương dây chằng dọc sau. Theo thang điểm Thoracolumbar Injury Classification and Severity Scale (TLICS), tổn thương này có bao nhiêu điểm?",
+      "options": {
+        "A": "5 điểm",
+        "B": "3 điểm",
+        "C": "8 điểm",
+        "D": "6 điểm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 209,
+      "question": "Một bệnh nhân 30 tuổi bị tai nạn khi chơi thể thao, bị đối phương đẩy mạnh về phía sau khiến cổ duỗi quá mức. Sau chấn thương, bệnh nhân có yếu nhẹ tứ chi, chi trên bị ảnh hưởng nhiều hơn chi dưới, mất cảm giác đau nhiệt nhưng vẫn còn cảm giác rung. MRI không thấy gãy xương nhưng có phù tuỷ nhẹ tại C4-C6. Hội chứng nào phù hợp nhất?",
+      "options": {
+        "A": "Hội chứng tủy trung tâm.",
+        "B": "Hội chứng tuỷ nước.",
+        "C": "Hội chứng chèn ép rễ thần kinh.",
+        "D": "Hội chứng Brown-Séquard."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 210,
+      "question": "Bệnh nhân chấn thương sọ não, sau té tỉnh táo không đau đầu nhiều, liệt tứ chi, mất cảm giác tứ chi, thở co kéo, chẩn đoán được nghĩ đến nhiều nhất:",
+      "options": {
+        "A": "Chấn thương sọ não",
+        "B": "Chấn thương cột sống cổ cao",
+        "C": "Chấn thương cột sống ngực cao",
+        "D": "Chấn thương cột sống ngực thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

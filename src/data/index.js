@@ -3,6 +3,11 @@ import laoSoNhiem from './lao-so-nhiem.json';
 import laoPhoiChung from './lao-phoi-chung.json';
 import dieuTriLao from './dieu-tri-lao.json';
 
+import daiCuongUTuy from './dai-cuong-u-tuy.json';
+import thoatViDiaDem from './thoat-vi-dia-dem.json';
+import vetThuongSoNao from './vet-thuong-so-nao.json';
+import chanThuongCotSong from './chan-thuong-cot-song.json';
+
 /**
  * Registry of all medical quiz datasets in the application.
  * To add a new quiz extracted from raw_pdfs/, import its JSON file above
@@ -10,10 +15,17 @@ import dieuTriLao from './dieu-tri-lao.json';
  * Subject -> Lesson menu grouped by `category`.
  */
 export const QUIZ_SETS = [
+  // Môn: Lao
   daiCuongBenhLao,
   laoSoNhiem,
   laoPhoiChung,
   dieuTriLao,
+
+  // Môn: Ngoại bệnh lý III
+  daiCuongUTuy,
+  thoatViDiaDem,
+  vetThuongSoNao,
+  chanThuongCotSong,
 ];
 
 /**
