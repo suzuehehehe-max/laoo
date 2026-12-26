@@ -1865,3 +1865,62 @@ button {
     display: none;
   }
 }
+
+
+/* Inline auth error popover anchored right below the Sign-In button */
+.auth-error-popover {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 310px;
+  max-width: calc(100vw - 2rem);
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--wrong-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-elevated);
+  z-index: 75;
+  overflow: hidden;
+}
+
+.auth-error-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background-color: var(--wrong-bg);
+  border-bottom: 1px solid var(--wrong-border);
+}
+
+.auth-error-popover-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--wrong);
+}
+
+.auth-error-close {
+  border: none;
+  background: transparent;
+  color: var(--wrong);
+  padding: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.auth-error-close:hover {
+  background-color: rgba(200, 30, 30, 0.12);
+}
+
+.auth-error-popover-body {
+  margin: 0;
+  padding: 0.65rem 0.78rem;
+  font-size: 0.79rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  word-break: break-word;
+}

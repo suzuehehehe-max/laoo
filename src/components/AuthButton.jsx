@@ -1,5 +1,16 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Cloud, CloudOff, Loader2, LogOut, RefreshCw, ChevronDown } from 'lucide-react';
+import {
+  Cloud,
+  CloudOff,
+  Loader2,
+  LogOut,
+  RefreshCw,
+  ChevronDown,
+  AlertCircle,
+  X,
+} from 'lucide-react';
+import { signInWithPopup } from 'firebase/auth';
+import { auth, googleProvider, formatFirebaseError } from '../utils/firebase';
 
 function GoogleGIcon() {
   return (
@@ -29,27 +40,36 @@ export default function AuthButton({
   authLoading,
   syncStatus, // 'idle' | 'syncing' | 'synced' | 'error'
   syncError,
-  onSignIn,
+  onSignedIn,
   onSignOut,
   onManualSync,
 }) {
   const [open, setOpen] = useState(false);
   const [imgError, setImgError] = useState(false);
+  const [signingIn, setSigningIn] = useState(false);
+  const [signInError, setSignInError] = useState('');
   const wrapRef = useRef(null);
 
   useEffect(() => {
     setImgError(false);
-  }, [user?.photoURL]);
+    if (user) {
+      setSignInError('');
+      setSigningIn(false);
+    }
+  }, [user]);
 
   useEffect(() => {
-    if (!open) return undefined;
+    if (!open && !signInError) return undefined;
     const handleOutside = (e) => {
       if (wrapRef.current && !wrapRef.current.contains(e.target)) {
         setOpen(false);
       }
     };
     const handleEsc = (e) => {
-      if (e.key === 'Escape') setOpen(false);
+      if (e.key === 'Escape') {
+        setOpen(false);
+        setSignInError('');
+      }
     };
     document.addEventListener('mousedown', handleOutside);
     document.addEventListener('keydown', handleEsc);
@@ -57,7 +77,29 @@ export default function AuthButton({
       document.removeEventListener('mousedown', handleOutside);
       document.removeEventListener('keydown', handleEsc);
     };
-  }, [open]);
+  }, [open, signInError]);
+
+  /**
+   * Call signInWithPopup synchronously inside the click event with ZERO awaits beforehand
+   * so browsers preserve user activation and do not block the popup.
+   */
+  const handleDirectPopupSignIn = () => {
+    setSignInError('');
+    setSigningIn(true);
+
+    signInWithPopup(auth, googleProvider)
+      .then((result) => {
+        setSigningIn(false);
+        setSignInError('');
+        if (onSignedIn && result?.user) {
+          onSignedIn(result.user);
+        }
+      })
+      .catch((err) => {
+        setSigningIn(false);
+        setSignInError(formatFirebaseError(err));
+      });
+  };
 
   if (authLoading) {
     return (
@@ -69,16 +111,39 @@ export default function AuthButton({
 
   if (!user) {
     return (
-      <button
-        type="button"
-        id="btn-google-signin"
-        className="icon-btn auth-btn"
-        onClick={onSignIn}
-        title="Đăng nhập Google để đồng bộ Ghi chú, Đánh dấu và Tiến độ giữa nhiều thiết bị theo thời gian thực"
-      >
-        <GoogleGIcon />
-        <span className="tool-label">Đăng nhập</span>
-      </button>
+      <div className="auth-menu-wrap" ref={wrapRef}>
+        <button
+          type="button"
+          id="btn-google-signin"
+          className="icon-btn auth-btn"
+          onClick={handleDirectPopupSignIn}
+          disabled={signingIn}
+          title="Đăng nhập Google (cửa sổ popup) để đồng bộ Ghi chú, Đánh dấu và Tiến độ nhiều thiết bị"
+        >
+          {signingIn ? <Loader2 size={14} className="spin" /> : <GoogleGIcon />}
+          <span className="tool-label">{signingIn ? 'Đang mở...' : 'Đăng nhập'}</span>
+        </button>
+
+        {signInError && (
+          <div className="auth-error-popover" id="auth-error-popover" role="alert">
+            <div className="auth-error-popover-head">
+              <span className="auth-error-popover-title">
+                <AlertCircle size={14} />
+                Không thể đăng nhập Google
+              </span>
+              <button
+                type="button"
+                className="auth-error-close"
+                onClick={() => setSignInError('')}
+                aria-label="Đóng thông báo lỗi"
+              >
+                <X size={13} />
+              </button>
+            </div>
+            <p className="auth-error-popover-body">{signInError}</p>
+          </div>
+        )}
+      </div>
     );
   }
 
@@ -113,10 +178,7 @@ export default function AuthButton({
           ) : (
             <span className="auth-avatar-fallback">{initial}</span>
           )}
-          <span
-            className={`sync-dot ${syncStatus}`}
-            aria-label={statusLabel}
-          />
+          <span className={`sync-dot ${syncStatus}`} aria-label={statusLabel} />
         </span>
         <ChevronDown size={13} />
       </button>
@@ -148,9 +210,7 @@ export default function AuthButton({
               type="button"
               id="btn-force-sync"
               className="auth-action-item"
-              onClick={() => {
-                onManualSync();
-              }}
+              onClick={onManualSync}
               disabled={syncStatus === 'syncing'}
             >
               <RefreshCw size={14} />

@@ -2,9 +2,9 @@ import { initializeApp } from 'firebase/app';
 import {
   getAuth,
   GoogleAuthProvider,
+  setPersistence,
+  browserLocalPersistence,
   signInWithPopup,
-  signInWithRedirect,
-  getRedirectResult,
   signOut,
   onAuthStateChanged,
 } from 'firebase/auth';
@@ -31,6 +31,11 @@ const firebaseConfig = {
 export const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const db = getFirestore(app);
+
+// Configure local persistence once at initialization (never inside the click handler)
+setPersistence(auth, browserLocalPersistence).catch(() => {
+  // Ignore persistence setup error in restricted storage modes
+});
 
 export const googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({ prompt: 'select_account' });
@@ -79,28 +84,11 @@ export function mergeLocalAndCloudEntry(localEntry, cloudEntry) {
 }
 
 /**
- * Sign in with Google via popup (automatically falls back to redirect if browser blocks popups).
+ * Direct popup sign-in with zero prior awaits and no redirect fallback.
+ * Must be invoked synchronously inside the button's onClick event.
  */
-export async function signInWithGoogle() {
-  try {
-    const result = await signInWithPopup(auth, googleProvider);
-    return result.user;
-  } catch (err) {
-    if (err?.code === 'auth/popup-blocked') {
-      await signInWithRedirect(auth, googleProvider);
-      return null;
-    }
-    throw err;
-  }
-}
-
-export async function completeRedirectSignIn() {
-  try {
-    const result = await getRedirectResult(auth);
-    return result?.user || null;
-  } catch (err) {
-    throw err;
-  }
+export function signInWithGoogle() {
+  return signInWithPopup(auth, googleProvider);
 }
 
 export async function signOutUser() {
@@ -167,11 +155,9 @@ export async function syncInitialCloudState(uid, localQuizMap, localPrefs) {
     const cld = cloudQuizzes[quizId];
 
     if (!cld && isQuizEntryNonEmpty(loc)) {
-      // Cloud doesn't have this quiz yet -> push local progress to cloud
       mergedQuizzes[quizId] = loc;
       writes.push(saveQuizToCloud(uid, quizId, loc));
     } else if (cld && isQuizEntryNonEmpty(loc)) {
-      // Both exist -> non-destructive merge (cloud wins per question key)
       const merged = mergeLocalAndCloudEntry(loc, cld);
       mergedQuizzes[quizId] = merged;
       if (JSON.stringify(merged) !== JSON.stringify(cld)) {
@@ -260,24 +246,30 @@ export function subscribeToCloudData(uid, { onQuizzesChange, onPrefsChange, onEr
 }
 
 /**
- * Translate common Firebase Auth / Firestore error codes into clear Vietnamese messages.
+ * Translate Firebase Auth / Firestore error codes into clear Vietnamese messages with `error.code`.
  */
 export function formatFirebaseError(err) {
-  const code = err?.code || '';
-  if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
-    return null; // User cancelled intentionally
+  const code = err?.code || 'unknown';
+  if (code === 'auth/popup-blocked') {
+    return `Trình duyệt đang chặn cửa sổ bật lên (popup). Hãy cho phép popup cho trang này trên thanh địa chỉ rồi bấm Đăng nhập lại (${code}).`;
+  }
+  if (code === 'auth/popup-closed-by-user') {
+    return `Bạn đã đóng cửa sổ đăng nhập Google trước khi hoàn tất (${code}).`;
+  }
+  if (code === 'auth/cancelled-popup-request') {
+    return `Yêu cầu đăng nhập trước đó đã bị hủy do mở nhiều cửa sổ cùng lúc (${code}).`;
   }
   if (code === 'auth/unauthorized-domain') {
-    return 'Tên miền này chưa được thêm vào Authorized domains trong Firebase Console (Authentication → Settings).';
+    return `Tên miền hiện tại chưa được cấp phép trong Firebase Console → Authentication → Authorized domains (${code}).`;
   }
   if (code === 'auth/operation-not-allowed') {
-    return 'Bạn cần bật nhà cung cấp Google Sign-In trong Firebase Console (Authentication → Sign-in method).';
+    return `Google Sign-In chưa được bật trong Firebase Console → Authentication → Sign-in method (${code}).`;
   }
   if (code === 'permission-denied' || code === 'firestore/permission-denied') {
-    return 'Firestore từ chối quyền ghi. Hãy kiểm tra Firestore Rules cho phép user đã đăng nhập đọc/ghi users/{uid}.';
+    return `Firestore từ chối quyền đọc/ghi. Kiểm tra lại Firestore Rules cho users/{uid} (${code}).`;
   }
   if (code === 'auth/network-request-failed') {
-    return 'Lỗi kết nối mạng khi liên hệ Firebase. Dữ liệu vẫn được lưu an toàn trên máy.';
+    return `Lỗi kết nối mạng khi liên hệ Firebase. Dữ liệu vẫn được lưu trên máy (${code}).`;
   }
-  return err?.message || 'Đã xảy ra lỗi khi đồng bộ Firebase.';
+  return `${err?.message || 'Đăng nhập / đồng bộ Firebase thất bại'} (${code}).`;
 }

@@ -29,8 +29,6 @@ import {
   restoreBackupPayload,
 } from './utils/storage';
 import {
-  signInWithGoogle,
-  completeRedirectSignIn,
   signOutUser,
   subscribeAuthState,
   syncInitialCloudState,
@@ -200,19 +198,14 @@ export default function App() {
     cancelAutoNext();
   }, [mode, cancelAutoNext]);
 
-  // Subscribe to Firebase Auth state & handle redirect fallback result
+  // Subscribe to Firebase Auth state
   useEffect(() => {
-    completeRedirectSignIn().catch((err) => {
-      const msg = formatFirebaseError(err);
-      if (msg) showToast('error', msg);
-    });
-
     const unsub = subscribeAuthState((firebaseUser) => {
       setUser(firebaseUser);
       setAuthLoading(false);
     });
     return unsub;
-  }, [showToast]);
+  }, []);
 
   // Real-time Firestore initial merge + onSnapshot subscription when signed in
   useEffect(() => {
@@ -401,20 +394,17 @@ export default function App() {
     }, 500);
   }, [theme, fontScale, autoNext, user]);
 
-  const handleGoogleSignIn = async () => {
-    try {
-      const signedInUser = await signInWithGoogle();
+  const handleSignedIn = useCallback(
+    (signedInUser) => {
       if (signedInUser) {
         showToast(
           'success',
           `Đã đăng nhập: ${signedInUser.displayName || signedInUser.email}. Đang đồng bộ dữ liệu đám mây...`
         );
       }
-    } catch (err) {
-      const msg = formatFirebaseError(err);
-      if (msg) showToast('error', msg);
-    }
-  };
+    },
+    [showToast]
+  );
 
   const handleGoogleSignOut = async () => {
     try {
@@ -1075,7 +1065,7 @@ export default function App() {
               authLoading={authLoading}
               syncStatus={syncStatus}
               syncError={syncError}
-              onSignIn={handleGoogleSignIn}
+              onSignedIn={handleSignedIn}
               onSignOut={handleGoogleSignOut}
               onManualSync={handleManualSync}
             />
