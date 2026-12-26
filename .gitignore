@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Raw / rendered PDFs & uploads
+rendered_pdfs/
+raw_pdfs/
+upload/
+
+# Environment & local metadata
+.env
+.env.*
+*.url.json
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# VM home dotfiles (project lives in /home/antigravity)
+/.android/
+/.bash_logout
+/.bashrc
+/.cache/
+/.config/
+/.gemini/
+/.gradle/
+/.local/
+/.npm/
+/.profile
+/.gitconfig
+/.python_history

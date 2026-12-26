@@ -1,0 +1,1769 @@
+{
+  "id": "dieu-tri-lao",
+  "title": "Điều trị Lao",
+  "category": "Lao",
+  "source": "raw_pdfs/ĐIỀU TRỊ LAO Lao 147c.pdf",
+  "totalQuestions": 147,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Khi biểu hiện nào sau đây phải dừng ngay và không bao giờ sử dụng lại RIF",
+      "options": {
+        "A": "Viêm gan ứ mật",
+        "B": "Hủy tế bào gan do dùng chung với INH",
+        "C": "Viêm da",
+        "D": "Xuất huyết giảm tiểu cầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Khi bệnh nhân có triệu chứng giả Goutte khi điều trị lao, cần sử dụng thuốc nào:",
+      "options": {
+        "A": "Aspirine",
+        "B": "Corticoid",
+        "C": "Paracetamol",
+        "D": "Statin"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Thuốc nào sau đây chỉ có tác dụng diệt khuẩn ngoại bào khi đang điều trị lao:",
+      "options": {
+        "A": "RIF",
+        "B": "INH",
+        "C": "EMB",
+        "D": "SM"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Bệnh nhân đang điều trị lao phổi, xét nghiệm Bilirubin TP: 40 µmol/l, Bilirubin TT: 25 µmol/l, có thể là tác dụng phụ của thuốc kháng lao nào được nghĩ đến nhiều nhất",
+      "options": {
+        "A": "INH",
+        "B": "R",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Trong điều trị lao, giai đoạn tấn công nhằm mục đích:",
+      "options": {
+        "A": "Diệt khuẩn còn sót lại để tránh tái phát",
+        "B": "Tiêu diệt nhanh số lượng lớn vi khuẩn để ngăn chặn đột biến kháng thuốc",
+        "C": "Bồi bổ cơ thể",
+        "D": "Chỉ để bệnh nhân làm quen với thuốc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong 10.000.000 BK, có bao nhiêu con kháng tự nhiên với RIF",
+      "options": {
+        "A": "1",
+        "B": "10",
+        "C": "100",
+        "D": "0,1"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Cơ sở khoa học của việc điều trị cách quãng",
+      "options": {
+        "A": "Hệ số vượt",
+        "B": "Thời gian tiềm ẩn",
+        "C": "Hệ số an toàn",
+        "D": "Câu B và C đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Phác đồ 2REHZ/ 4RH",
+      "options": {
+        "A": "Chỉ định cho lao phổi mới ở trẻ em.",
+        "B": "Chỉ định cho lao phổi.",
+        "C": "Chỉ định cho lao phổi trẻ em, không có bằng chứng kháng thuốc",
+        "D": "Câu A và C đều đúng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Phát đồ điều trị ở bệnh nhân lao phổi và ngoài phổi mới",
+      "options": {
+        "A": "2RHZ /4RH",
+        "B": "4RHZ/2RH",
+        "C": "2SRHZE/HRZE/5R3H3E3",
+        "D": "2SHRZ/6HE"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Bệnh nhân đang điều trị lao phổi tháng thứ nhất xuất hiện vàng da, vàng mắt. Có thể là tác dụng phụ của thuốc kháng lao nào được nghĩ đến nhiều nhất:",
+      "options": {
+        "A": "INH",
+        "B": "R",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Liều dùng EMB ở người lao phổi có xơ gan:",
+      "options": {
+        "A": "10mg/kg/ngày",
+        "B": "20mg/kg/ngày",
+        "C": "3mg/kg/ngày",
+        "D": "Tuyệt đối không sử dụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Cơ chế tác động của thuốc kháng lao nào sau đây trên protein vận chuyển",
+      "options": {
+        "A": "Streptomycine",
+        "B": "Isoniazide",
+        "C": "Ethambutol",
+        "D": "Rifampicine"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Trong quần thể 10⁶ trực khuẩn lao, số con kháng rifampicin là:",
+      "options": {
+        "A": "40",
+        "B": "400",
+        "C": "5",
+        "D": "0.1"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong quần thể 1 triệu trực khuẩn lao có:",
+      "options": {
+        "A": "40 con kháng isoniazid",
+        "B": "40 con kháng streptomycin",
+        "C": "0.1 con kháng isoniazid",
+        "D": "0.1 con kháng streptomycin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Vitamin được chỉ định dùng kèm với Isoniazid để phòng viêm thần kinh ngoại biên là:",
+      "options": {
+        "A": "Vitamin C",
+        "B": "Vitamin B1",
+        "C": "Vitamin B6",
+        "D": "Vitamin B12"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Bệnh nhân đang điều trị lao phổi tháng thứ nhất xuất hiện vàng da, vàng mắt, có thể là tác dụng phụ của các thuốc kháng lao nào sắp theo thứ tự được nghĩ đến nhiều nhất đến thấp nhất là:",
+      "options": {
+        "A": "S > E > Z > R > INH",
+        "B": "INH > PZA > R",
+        "C": "R > PZA > INH",
+        "D": "R > INH > PZA"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Rifampicin được đưa vào điều trị năm nào:",
+      "options": {
+        "A": "1867",
+        "B": "1967",
+        "C": "1969",
+        "D": "1979"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Bệnh nhân đang điều trị lao màng não được 70 ngày, dị ứng với INH. Phác đồ được đề nghị thay thế tốt nhất là",
+      "options": {
+        "A": "Duyệt điều trị củng cố với 4R.E.Lfx",
+        "B": "Duyệt điều trị củng cố với 10Z.E.Lfx",
+        "C": "Duyệt điều trị củng cố với 10R.E.Lfx",
+        "D": "Duyệt điều trị 2S.E.Lfx"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Thuốc nào sau đây sử dụng trong điều trị dự phòng bệnh lao:",
+      "options": {
+        "A": "INH.",
+        "B": "RIF.",
+        "C": "PZA.",
+        "D": "EMB."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Bệnh lao phổi điều trị thất bại:",
+      "options": {
+        "A": "Sau 2 tháng điều trị, soi đàm trực tiếp trở nên dương tính.",
+        "B": "Sau 3 tháng điều trị, soi đàm trực tiếp vẫn dương tính.",
+        "C": "Sau 4 tháng điều trị, soi đàm trực tiếp vẫn dương tính.",
+        "D": "Câu A và C đều đúng."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Liều dùng INH ở người lao phổi có xơ gan",
+      "options": {
+        "A": "10mg/kg/ngày",
+        "B": "5mg/kg/ngày",
+        "C": "3mg/kg/ngày",
+        "D": "Tuyệt đối không sử dụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Liều dùng SM cho người lao phổi có xơ gan",
+      "options": {
+        "A": "30mg/kg/ngày.",
+        "B": "15mg/kg/ngày.",
+        "C": "20mg/kg/ngày.",
+        "D": "Chống chỉ định tuyệt đối"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Thuốc nào qua hàng rào máu não tốt nhất:",
+      "options": {
+        "A": "Rifampicine",
+        "B": "Ethambutol",
+        "C": "Isoniazide",
+        "D": "Pyrazynamide"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Bệnh nhân được chẩn đoán lao màng não, Glasgow 10đ, yếu 1/2 người phải, xét nghiệm Ast: 300 UI/L, ALT: 320 UI/L, Bilirubin TP: 10 µmol/l, Bilirubin TT: 5,4 µmol/l. Phác đồ lao được lựa chọn tạm thời phù hợp nhất là",
+      "options": {
+        "A": "S.R.E.Lfx sau đó 3 - 5 ngày xét nghiệm lại chức năng gan",
+        "B": "S.H.E.Lfx sau đó 3 - 5 ngày xét nghiệm lại chức năng gan",
+        "C": "S.H.Z.E.Lfx sau đó 3 - 5 ngày xét nghiệm lại chức năng gan",
+        "D": "Tạm thời chưa sử dụng thuốc kháng lao chờ chức năng gan trở về bình thường"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Thuốc kháng lao tác dụng trong môi trường axit",
+      "options": {
+        "A": "RIF",
+        "B": "PZA",
+        "C": "INH",
+        "D": "SM"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Thuốc có tác dụng diệt trực khuẩn lao ở nội bào. Chọn câu đúng nhất:",
+      "options": {
+        "A": "PZA, RIF, SM",
+        "B": "RIF, PZA, EMB",
+        "C": "EMB, SM, INH",
+        "D": "PZA, RIF, INH"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Bệnh nhân nam 62 tuổi, vào viện vì ho kéo dài, AFB đàm dương tÍnh. Tiền căn: được chẩn đoán lao phổi cách đây 1 năm nhưng điều trị được 2 tuần thì bệnh nhân tự ý ngưng thuốc lao. Chọn phác đồ điều trị nào sau đây cho bệnh nhân trên:",
+      "options": {
+        "A": "Phác đồ A1.",
+        "B": "Phác đồ A2.",
+        "C": "Phác đồ B1.",
+        "D": "Phác đồ B2."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Trong lao đa kháng thuốc, trực khuẩn lao chắc chắn kháng:",
+      "options": {
+        "A": "Rifampicin và Isoniazide",
+        "B": "Rifampicin và Streptomycin",
+        "C": "Streptomycin và Isoniazide",
+        "D": "Isoniazide và Ethambutol"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Bệnh nhân đang điều trị lao hạch được 30 ngày, dị ứng với PZA. Phác đồ được đề nghị thay thế tốt nhất là",
+      "options": {
+        "A": "1 tháng R.H.E/10R.H",
+        "B": "1 tháng R.H.E.Lfx/4R.H.E",
+        "C": "1 tháng R.H.E.Lfx/4R.H.Lfx",
+        "D": "1 tháng R.H.E.Lfx/10R.H.E"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Điều nào sau đây là đúng khi nói về LDH:",
+      "options": {
+        "A": "Men tham gia trong chu trình chuyển hóa yếm khí",
+        "B": "Men tham gia trong chu trình chuyển hóa hiếu khí",
+        "C": "Tăng lên trong bệnh phẩm do tác nhân vi sinh vật gây ra",
+        "D": "Câu A, C đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Cơ sở khoa học của việc điều trị lao.",
+      "options": {
+        "A": "Cơ sở vi trùng học.",
+        "B": "Cơ sở vi trùng học + Cơ sở các dạng tổn thương lao.",
+        "C": "Cơ sở vi trùng học + Cơ sở các dạng tổn thương lao + Các thuốc kháng lao.",
+        "D": "Cơ sở vi trùng học + Cơ sở các dạng tổn thương lao + Các thuốc kháng lao + Mạng lưới y tế."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Thế nào là đa kháng thuốc",
+      "options": {
+        "A": "Kháng với duy nhất RIF và INH",
+        "B": "Kháng với 2 loại thuốc kháng lao hàng 1",
+        "C": "Kháng với 2 loại thuốc kháng lao trong đó có RIF",
+        "D": "Kháng với ít nhất 2 loại thuốc kháng lao hàng 1 nhưng phải có cả INH và RIF"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Đâu là cơ sở của việc sử dụng thuốc kháng lao cách khoảng trong điều trị lao:",
+      "options": {
+        "A": "Hệ số vượt Canetti",
+        "B": "Hệ số an toàn",
+        "C": "Thời gian tiềm ẩn",
+        "D": "Thời gian đào thải"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Thuốc nào sau đây ở dưới dạng hoạt động:",
+      "options": {
+        "A": "INH",
+        "B": "PZA",
+        "C": "EMB",
+        "D": "RIF"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Nhóm thuốc điều trị đái tháo đường nào sau đây ít tương tác với rifampicine:",
+      "options": {
+        "A": "Sulphonylurea.",
+        "B": "Biguanide.",
+        "C": "Insulin.",
+        "D": "Câu A và C đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Ở người suy thận có độ thanh thải creatinine 10 đến dưới 50ml/phút, thì dùng Streptomycine liều:",
+      "options": {
+        "A": "Liều bình thường",
+        "B": "½ liều điều trị",
+        "C": "1/3 liều điều trị",
+        "D": "¼ liều điều trị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Thuốc kháng lao nào sau đây ở dạng hoạt động khi vừa hấp thụ",
+      "options": {
+        "A": "INH",
+        "B": "RIF",
+        "C": "PZA",
+        "D": "SM"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Bệnh nhân nam 62 tuổi, vào viện vì ho kéo dài, AFB đàm dương tÍnh. Tiền căn: được chẩn đoán lao phổi cách đây 1 năm nhưng điều trị được 2 tuần thì bệnh nhân tự ý ngưng thuốc lao. Chọn phác đồ điều trị nào sau đây cho bệnh nhân trên:",
+      "options": {
+        "A": "Phác đồ A1",
+        "B": "Phác đồ A2",
+        "C": "Phác đồ B1",
+        "D": "Phác đồ B2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Điều trị dự phòng lao sơ nhiễm ở trẻ em dưới 5 tuổi",
+      "options": {
+        "A": "INH 5mg/kg trong 6 tháng",
+        "B": "INH 10mg/kg trong 6 tháng",
+        "C": "2RHZE/4RH",
+        "D": "2RHZE/2RH"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Thuốc nào sau đây không tạo ra thời gian tiềm ẩn:",
+      "options": {
+        "A": "INH.",
+        "B": "RIF",
+        "C": "Tbl.",
+        "D": "SM."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Đang sử dụng PZA, nếu xuất hiện sự tăng acide uric máu, cần phải:",
+      "options": {
+        "A": "Ngưng ngay PZA, không dùng trở lại lần nào nữa",
+        "B": "Ngưng ngay PZA, có thể sử dụng trở lại",
+        "C": "Tiếp tục dùng nhưng giảm liều",
+        "D": "Sử dụng bình thường kèm theo thuốc giảm a.urique máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Trong thời gian điều trị lao AFB(+) bệnh nhân được xét nghiệm đàm bao nhiêu lần",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Tại sao trong phác đồ điều trị lao cho trẻ em, người ta thường không sử dụng Ethambutol trong giai đoạn duy trì như ở người lớn:",
+      "options": {
+        "A": "Do trẻ em không bị lao kháng thuốc",
+        "B": "Do khó theo dõi và phát hiện sớm tác dụng phụ gây viêm dây thần kinh thị giác ở trẻ nhỏ",
+        "C": "Do cơ thể trẻ em hấp thu Ethambutol kém hơn người lớn",
+        "D": "Do Ethambutol gây ảnh hưởng đến sự phát triển của sụn khớp ở trẻ em"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Để có một con trực khuẩn lao đề kháng cả INH và SM, cần phải có một quần thể AFB với số lượng tối thiểu là:",
+      "options": {
+        "A": "2.10¹⁰",
+        "B": "30.10¹⁰",
+        "C": "5.10⁹",
+        "D": "35.10¹⁰"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Một bệnh nhân 40 tuổi có tiền sử điều trị lao phổi được 5 tuần thì tự ý ngưng thuốc kháng lao. Sau 5 tháng xuất hiện AFB trong đàm. Phác đồ điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "2RHZE/4RHE",
+        "B": "Chờ kết quả xét nghiệm Gene Xpert MTB/RIF, MGIT",
+        "C": "Chờ kết quả xét nghiệm cấy MGIT",
+        "D": "Chờ kết quả xét nghiệm Gene Xpert MTB/RIF"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Trong quần thể 10 trực khuẩn lao, số con kháng Rifampicin là:",
+      "options": {
+        "A": "5",
+        "B": "400",
+        "C": "50",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Bệnh nhân đang điều trị lao cột sống được 30 ngày, dị ứng với PZA. Phác đồ được đề nghị thay thế tốt nhất là",
+      "options": {
+        "A": "1 tháng R.H.E/4R.H",
+        "B": "1 tháng R.H.E.Lfx/10R.H.E",
+        "C": "1 tháng R.H.E.Lfx/4R.H.Lfx",
+        "D": "1 tháng R.H.E.Lfx/10R.H.Lfx"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Bệnh nhân đang điều trị lao phổi, xét nghiệm AST 210UI/L, ALT 250UI/L, có thể là tác dụng phụ của các thuốc kháng lao nào sắp theo thứ tự được nghĩ đến nhiều nhất đến thấp nhất là:",
+      "options": {
+        "A": "S > E > Z > R > INH",
+        "B": "INH > R",
+        "C": "PZA > INH > R",
+        "D": "R > INH > PZA"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Khi dùng RIF, biểu hiện nào sau đây ít gặp, nhưng nếu có phải ngưng ngay thuốc:",
+      "options": {
+        "A": "Xuất huyết dạ dày",
+        "B": "Viêm hoại tử ruột cấp",
+        "C": "Hội chứng giả cúm",
+        "D": "Suy thận cấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Trong điều trị lao đa kháng thuốc, thuốc nào sau đây không được sử dụng:",
+      "options": {
+        "A": "KM",
+        "B": "Lfx",
+        "C": "INH",
+        "D": "Pto"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Thuốc nào sau đây KHÔNG CÓ hoạt tính diệt khuẩn trên trực khuẩn lao trong hang lao:",
+      "options": {
+        "A": "Streptomycin",
+        "B": "Pyrazinamide",
+        "C": "Isoniazid",
+        "D": "Rifampicin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Thuốc kháng lao nào sau đây sử dụng hữu hiệu trong lao màng não:",
+      "options": {
+        "A": "Isoniazid",
+        "B": "Pyrazinamid",
+        "C": "Rifampicin",
+        "D": "Streptomycin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong hang lao có đường kính 2cm số lượng trực khuẩn lao có thể lên tới:",
+      "options": {
+        "A": "10⁵",
+        "B": "10⁶",
+        "C": "10⁷",
+        "D": "10⁸"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Thuốc đi qua hàng rào máu não tốt nhất:",
+      "options": {
+        "A": "Rifapicine",
+        "B": "Ethambutol",
+        "C": "Isoniazide",
+        "D": "Pyrazynamide"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Thuốc kháng lao không tác dụng lên vi khuẩn lao sinh sản nhanh ngoại bào:",
+      "options": {
+        "A": "RIF",
+        "B": "INH",
+        "C": "PZA",
+        "D": "SM"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Bệnh nhân nam được chẩn đoán lao phổi, 55 tuổi, nặng 50kg, ure: 20mmol/l, Creatinin: 220µmol/l, y lệnh thuốc kháng lao là",
+      "options": {
+        "A": "Turbe (150/75/400mg) 3 viên (uống)",
+        "B": "Turbezid (150/75/400mg) 2.5 viên (uống)",
+        "C": "Turbezid (150/75/400mg) 3 viên, EMB 400mg 1 viên (uống)",
+        "D": "Turbe (150/75/400mg) 2.5 viên, EMB 400mg 2 viên (uống)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Thuốc kháng lao có thể gây bệnh cảnh giả goutte:",
+      "options": {
+        "A": "PZA",
+        "B": "EMB",
+        "C": "RIF",
+        "D": "Thiacetazone"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Thuốc kháng lao chỉ có tác dụng diệt trực khuẩn lao ở nội bào. Chọn câu đúng nhất:",
+      "options": {
+        "A": "RIF, PZA",
+        "B": "PZA",
+        "C": "RIF, INH",
+        "D": "INH, PZA"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Thuốc kháng lao nào sau đây có hoạt tính trên vi khuẩn lao ở ổ bã đậu cứng",
+      "options": {
+        "A": "Streptomycine",
+        "B": "Rifampicine",
+        "C": "Isoniazide",
+        "D": "Pyrazynamide"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Thuốc kháng lao nào sau đây còn tác dụng trên vi khuẩn khác:",
+      "options": {
+        "A": "INH",
+        "B": "RIF",
+        "C": "PZA",
+        "D": "EMB"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Trong quần thể 10¹⁴ vi khuẩn lao có bao nhiêu con kháng tự nhiên đồng thời SM và RIF",
+      "options": {
+        "A": "400",
+        "B": "200",
+        "C": "40",
+        "D": "20"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Khi gặp biểu hiện nào sau đây phải dừng ngay và không bao giờ sử dụng lại RIF:",
+      "options": {
+        "A": "Xuất huyết da niêm",
+        "B": "Tăng men gan >1000 U/L",
+        "C": "Ngứa da toàn thân",
+        "D": "Thiếu máu tán huyết"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Thế nào là siêu kháng thuốc:",
+      "options": {
+        "A": "Là đa kháng thuốc kèm thêm kháng với nhóm quinolone.",
+        "B": "Kháng ít nhất 4 loại thuốc kháng lao.",
+        "C": "Kháng ít nhất 5 loại thuốc kháng lao.",
+        "D": "Kháng tất cả kháng lao nhóm 1 và 2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Bệnh nhân đang điều trị lao phổi, xuất hiện ngứa da vùng tay, chân, mông, lưng, xử trí tiếp theo là:",
+      "options": {
+        "A": "Ngưng ngay thuốc kháng lao đang sử dụng",
+        "B": "Tiếp tục sử dụng thuốc kháng lao + kháng Histamin",
+        "C": "Khám chuyên khoa da liễu để loại trừ các bệnh về da liễu",
+        "D": "Ngưng ngay thuốc kháng lao EMB và các thuốc khác sử dụng bình thường"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Thời kì của hóa trị liệu chống lao là:",
+      "options": {
+        "A": "Thế kỉ nửa đầu XIX",
+        "B": "Thế kỉ nủa sau XIX",
+        "C": "Thế kỉ nửa đầu XX",
+        "D": "Thế kỉ nửa sau XX"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Ethambutol",
+      "options": {
+        "A": "Là chất tổng hợp, chỉ có tác dụng trên trực khuẩn lao",
+        "B": "Là loại kháng sinh diệt khuẩn",
+        "C": "Phản ứng phụ duy nhất là viêm thần kinh hậu nhãn cầu",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Mục đích chính của giai đoạn tấn công trong điều trị lao là:",
+      "options": {
+        "A": "Tiêu diệt triệt để các vi khuẩn lao trong vùng tổn thương để tránh tái phát",
+        "B": "Phục hồi chức năng phổi và cải thiện triệu chứng cho bệnh nhân",
+        "C": "Ngăn ngừa các tác dụng phụ của thuốc kháng lao",
+        "D": "Tiêu diệt nhanh số lượng lớn vi khuẩn để ngăn chặn các đột biến kháng thuốc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Thuốc nào sau đây không thuộc kháng lao hàng một:",
+      "options": {
+        "A": "Isoniazide",
+        "B": "Streptomycin",
+        "C": "Pyrazynamide",
+        "D": "Meropenem"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Bệnh nhân nam 35 tuổi, đang điều trị phác đồ 2RHZE/4RHE tháng thứ nhất. Bệnh nhân than phiền nước tiểu có màu đỏ cam, gây hoang mang lo sợ. Không có tiểu buốt, tiểu rắt hay vàng da. Bác sĩ nên giải thích nguyên nhân gây ra hiện tượng này là do đâu và xử trí như thế nào?",
+      "options": {
+        "A": "Viêm cầu thận cấp do Ethambutol, cần ngưng thuốc ngay lập tức",
+        "B": "Chảy máu đường niệu do Pyrazinamide làm tăng acid uric, cần dùng thuốc hạ acid uric",
+        "C": "Tác dụng phụ vô hại của Isoniazid, chỉ cần uống nhiều nước",
+        "D": "Do sự chuyển hóa và bài tiết bình thường của Rifampicin qua nước tiểu, dịch cơ thể, chỉ cần giải thích để bệnh nhân yên tâm tiếp tục điều trị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Trong quần thể 10⁸ vi khuẩn lao có bao nhiêu con kháng tự nhiên với INH:",
+      "options": {
+        "A": "5 x 10²",
+        "B": "2 x 10³",
+        "C": "5 x 10⁴",
+        "D": "5 x 10⁵"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Phác đồ điều trị lao mới cho trẻ em theo Bộ Y tế 2018:",
+      "options": {
+        "A": "2RHZE/4RHE.",
+        "B": "2RHZE/4RH.",
+        "C": "2RHZE/6HE.",
+        "D": "2SRHZE/4RH."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Thuốc nào có thể được sử dụng rắc vào hạch lao vỡ:",
+      "options": {
+        "A": "INH",
+        "B": "RIF",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Bệnh nhân nữ được chẩn đoán lao phổi, 52 tuổi, nặng 45kg, ure: 20 mmol/l, Creatinin: 200 µmol/l, y lệnh thuốc kháng lao là",
+      "options": {
+        "A": "Turbe (150/75/400 mg) 3 viên (uống)",
+        "B": "Turbezid (150/75/400 mg) 3 viên (uống)",
+        "C": "Turbezid (150/75/400 mg) 3 viên, EMB 400 mg 1 viên (uống)",
+        "D": "Turbe (150/75/400 mg) 3 viên, EMB 400 mg 2 viên (uống)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Thuốc nào sau đây có hoạt tính mạnh nhất trên nhóm vi khuẩn lao sinh sản nhanh:",
+      "options": {
+        "A": "Streptomycine",
+        "B": "Rifampicine",
+        "C": "Isoniazide",
+        "D": "Pyrazynamide"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Một bệnh nhân nam 20 tuổi, nặng 35 kg, vừa được chẩn đoán mắc lao phổi mới (AFB đàm dương tính, GeneXpert MTB dương tính, không kháng Rifampicin). Bệnh nhân đồng nhiễm HIV, xét nghiệm CD4 hiện tại là 80 tế bào/mm³. Quyết định điều trị nào sau đây là chính xác nhất:",
+      "options": {
+        "A": "Điều trị phác đồ 2HPMZ/2HPM",
+        "B": "Điều trị phác đồ 2HRZE/4RHE",
+        "C": "Điều trị phác đồ 2HRZE/4RH",
+        "D": "Điều trị phác đồ BPaLM"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Thuốc kháng lao nào không được sử dụng cho trẻ em dưới 5 tuổi:",
+      "options": {
+        "A": "Ethambutol",
+        "B": "Isonazide",
+        "C": "Rifamycine",
+        "D": "Streptomycine"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Lao đa kháng là kháng thuốc ở người bệnh có vi khuẩn lao kháng với ít nhất 2 loại thuốc kháng lao, bao gồm:",
+      "options": {
+        "A": "INH và R.",
+        "B": "INH và PZA.",
+        "C": "INH và SM.",
+        "D": "INH và EMB."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Thuốc lao nào sau đây có thể gây loạn thần cấp:",
+      "options": {
+        "A": "PZA.",
+        "B": "EMB.",
+        "C": "RIF.",
+        "D": "INH."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Trong quần thể 10¹⁰ vi khuẩn lao có bao nhiêu con kháng tự nhiên đồng thời SM và INH:",
+      "options": {
+        "A": "5.10¹⁵",
+        "B": "2.10¹⁵",
+        "C": "5",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Thuốc kháng lao nào sau đây không sử dụng bằng đường uống",
+      "options": {
+        "A": "Rifampicin",
+        "B": "Streptomycin",
+        "C": "Isoniazid",
+        "D": "Pyrazinamid"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Isonazide được dùng trong trường hợp lao kháng thuốc và trong tất cả các phác đồ điều trị lao:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Chọn câu sai về phác đồ điều trị lao:",
+      "options": {
+        "A": "Bệnh lao mới: 2RHZE/4RH",
+        "B": "Lao mới ở trẻ em: 2RHZE/4RH",
+        "C": "Lao phổi kèm HIV+: 2SRHZ/4RHE",
+        "D": "Lao điều trị lại: 2RHZE/4RHE"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Thuốc có tác dụng kiềm khuẩn:",
+      "options": {
+        "A": "Rifampicin",
+        "B": "Isoniazid",
+        "C": "Ethambutol",
+        "D": "Pyrazinamide"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Thuốc nào sau đây KHÔNG CÓ hoạt tính diệt khuẩn trên trực khuẩn lao sinh sản nhanh:",
+      "options": {
+        "A": "Streptomycin",
+        "B": "Pyrazinamide",
+        "C": "Isoniazid",
+        "D": "Rifampicin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Thuốc nào có tác dụng trên nhóm trực khuẩn nội bào tốt nhất:",
+      "options": {
+        "A": "Rifampicin.",
+        "B": "INH",
+        "C": "Isonazide",
+        "D": "Pyrazynamide"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Lao đa kháng là kháng thuốc ở người bệnh có vi khuẩn lao kháng với 2 loại thuốc kháng lao",
+      "options": {
+        "A": "INH và RIF",
+        "B": "INH và PZA",
+        "C": "INH và SM",
+        "D": "INH và EMB"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Thuốc nào sau đây có độ tập trung qua hàng rào máu não thấp:",
+      "options": {
+        "A": "Ethambutol",
+        "B": "Streptomycin",
+        "C": "Levofloxacin",
+        "D": "Ethionamide"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Bệnh nhân đang điều trị lao phổi, có ALT tăng 800 U/L. Thuốc kháng lao nào sau đây ÍT có khả năng gây ra tình trạng như trên?",
+      "options": {
+        "A": "INH",
+        "B": "RIF",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Thuốc nào sau đây đóng vai trò là chất cảm ứng men (Inducteur enzymatique):",
+      "options": {
+        "A": "SM.",
+        "B": "Rif.",
+        "C": "EMB.",
+        "D": "PZA."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Thuốc nào sau đây hầu như không tác dụng trên trực khuẩn lao trong hạch lao:",
+      "options": {
+        "A": "Streptomycin",
+        "B": "Pyrazynamide",
+        "C": "Isoniazid",
+        "D": "Rifampicin"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Rif làm giảm tác dụng của thuốc",
+      "options": {
+        "A": "Tránh thai",
+        "B": "Chống đông",
+        "C": "Kháng viêm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "LTBI hay LTI là:",
+      "options": {
+        "A": "Latent tuberculosous infection",
+        "B": "Latent tuberculosis infectous",
+        "C": "Latente tuberculosous infection",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Thuốc kháng lao diệt trực khuẩn lao ở nội bào mạnh nhất:",
+      "options": {
+        "A": "Isoniazid",
+        "B": "Rifampicin",
+        "C": "Pyrazinamide",
+        "D": "Ethambutol"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Bệnh nhân nam, 32 tuổi, được chẩn đoán lao phổi AFB (+) và đang sử dụng phác đồ điều trị lao 2RHZE/4RHE ở tuần thứ 3. Gần đây, bệnh nhân than phiền nhìn mờ cả hai mắt, đặc biệt khó phân biệt rõ ràng giữa đèn giao thông màu đỏ và màu xanh lá cây khi lái xe. Khám lâm sàng không có dấu hiệu viêm kết mạc hay đục thủy tinh thể. Quyết định lâm sàng nào sau đây là phù hợp nhất:",
+      "options": {
+        "A": "Ngừng ngay thuốc Ethambutol, hội chẩn bác sĩ chuyên khoa mắt để kiểm tra thị lực",
+        "B": "Tạm ngừng phác đồ, xét nghiệm lại chức năng gan thận, dùng lại phác đồ với liều thấp khi triệu chứng giảm",
+        "C": "Giảm một nửa liều lượng Isoniazid đang dùng và bổ sung thêm vitamin B6 liều cao để bảo vệ thần kinh thị giác",
+        "D": "Duy trì tiếp phác đồ, đây là tác dụng phụ thoáng qua, nhưng cần theo dõi sát tình trạng thị lực mỗi ngày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Vitamin B1 được chỉ định để phòng tác dụng phụ của thuốc kháng lao nào sau đây:",
+      "options": {
+        "A": "INH",
+        "B": "PZA",
+        "C": "RIF",
+        "D": "Các đáp án đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Vitamin B6 được chỉ định để phòng tác dụng phụ của thuốc kháng lao nào sau đây:",
+      "options": {
+        "A": "SM",
+        "B": "PZA",
+        "C": "RIF",
+        "D": "INH"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Liều dùng PZA cho người lao phổi có xơ gan",
+      "options": {
+        "A": "30mg/kg/ngày",
+        "B": "25mg/kg/ngày",
+        "C": "20mg/kg/ngày",
+        "D": "Chống chỉ định tuyệt đối"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trực khuẩn đột biến kháng thuốc (SM) kháng hết tất cả các loại thuốc kháng lao khác:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Để có một con vi khuẩn lao đề kháng cả INH và Streptomycin, cần phải có một quần thể AFB với số lượng:",
+      "options": {
+        "A": "2.102 con",
+        "B": "5.109 con",
+        "C": "30.1010 con",
+        "D": "35.1010 con"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Trong quần thể 10⁸ vi khuẩn lao có bao nhiêu con kháng tự nhiên với RIF:",
+      "options": {
+        "A": "1",
+        "B": "5",
+        "C": "10",
+        "D": "40"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Một bệnh nhân có tiền sử điều trị lao phổi được 2 tuần thì tự ý ngưng thuốc kháng lao. Sau 5 tháng xét nghiệm AFB (+). Phác đồ điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "2SRHZE/RHZE/3RHE",
+        "B": "2RHZE/4RHE",
+        "C": "2RHZS/6RHE",
+        "D": "2RHZS/4RH"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Để có một con trực khuẩn lao đề kháng cả INH và RIF, cần phải có một quần thể AFB với số lượng tối thiểu là bao nhiêu:",
+      "options": {
+        "A": "2.10¹²",
+        "B": "30.10¹⁰",
+        "C": "5.10⁹",
+        "D": "35.10¹⁰"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Thuốc nào sau đây KHÔNG CÓ hoạt tính diệt khuẩn trên trực khuẩn lao ở nội bào:",
+      "options": {
+        "A": "Rifampicin",
+        "B": "Streptomycin",
+        "C": "Ethambutol",
+        "D": "Pyrazinamide"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân được chẩn đoán lao màng não, Glasgow 10đ, yếu ½ người phải, xét nghiệm AST: 100UI/L,ALT: 220UI/L, Bilirubin TP: 70 µmol/l, BilirubinTT: 45 µmol/l. Phác đồ lao được lựa chọn tạm thời phù hợp nhất là",
+      "options": {
+        "A": "S.E.Lfx sau đó 3-5 ngày xét nghiệm lại chức năng gan",
+        "B": "S.H.E.Lfx sau đó 3-5 ngày xét nghiệm lại chức năng gan",
+        "C": "S.R.E.Lfx sau đó 3-5 ngày xét nghiệm lại chức năng gan",
+        "D": "Tạm thời chưa sử dụng thuốc kháng lao chờ chức năng gan trở về bình thường"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Bệnh nhân nam đang điều trị lao màng phổi được 70 ngày, dị ứng với Ethambutol. Phác đồ được đề nghị thay thế tốt nhất là",
+      "options": {
+        "A": "Duyệt điều trị củng cố với 4R.H.Lfx",
+        "B": "Duyệt điều trị 1 tháng H.Z.R.Lfx/4H.E.Lfx",
+        "C": "2R.H.Z/4R.H",
+        "D": "5H.E.Lfx"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Khi sử dụng Streptomycin cần theo dõi:",
+      "options": {
+        "A": "AST, ALT",
+        "B": "Creatinine",
+        "C": "Thính lực",
+        "D": "Creatinine và Thính lực"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Một bệnh nhân nam 60 tuổi, lao phổi điều trị tháng thứ 3 phác đồ hàng 1. Bệnh nhân có thói quen nghiện rượu mạn tính. Tới khám vì đau khớp bàn ngón chân cái bên phải sưng, nóng, đỏ dữ dội. Xét nghiệm acid uric máu tăng cao. Triệu chứng này là tác dụng phụ kinh điển của thuốc kháng lao nào?",
+      "options": {
+        "A": "Rifampicin",
+        "B": "Isoniazid",
+        "C": "Ethambutol",
+        "D": "Pyrazinamide"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Thuốc nào sau đây không thuộc thuốc kháng lao hàng một:",
+      "options": {
+        "A": "Isoniazide.",
+        "B": "Streptomycin.",
+        "C": "Pyrazynamide.",
+        "D": "Ethionamide."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Liều dùng INH ở người chuyển hóa chậm:",
+      "options": {
+        "A": "10mg/kg/ngày.",
+        "B": "5mg/kg/ngày.",
+        "C": "3mg/kg/ngày.",
+        "D": "Tuyệt đối không sử dụng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Tỷ lệ đột biến kháng thuốc trong quần thể 10⁶ là:",
+      "options": {
+        "A": "4 con kháng với Streptomycin",
+        "B": "40 con kháng với Rifampicine",
+        "C": "5 con kháng với Isoniazide",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Trong 1.000.000 BK, có bao nhiêu con kháng tự nhiên với INH:",
+      "options": {
+        "A": "50 BK",
+        "B": "5",
+        "C": "500",
+        "D": "5000"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Bệnh nhân được chẩn đoán lao phổi, bệnh nhân là nữ, nặng 45kg, chức năng gan thận bình thường, y lệnh thuốc kháng lao là:",
+      "options": {
+        "A": "Turbe (150/75/400mg) 3 viên (uống)",
+        "B": "Turbezid (150/75/400mg) 3 viên (uống)",
+        "C": "Turbezid (150/75/400mg) 3 viên, EMB 400mg 2 viên (uống)",
+        "D": "Turbe (150/75/400mg) 3 viên, EMB 400mg 2 viên (uống)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Để có một con trực khuẩn lao đề kháng cả INH và SM, cần phải có một quần thể AFB với số lượng:",
+      "options": {
+        "A": "20 × 10¹⁰ con",
+        "B": "5 × 10⁹ con",
+        "C": "30 × 10¹⁰ con",
+        "D": "35 × 10¹⁰ con"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Bệnh nhân nam 62 tuổi, vào viện vì ho hơn một tháng kèm chán ăn, sụt cân, kết quả X quang ngực tổn thương nghi do lao, AFB đàm dương tính. Tiền căn: cách đây 1 năm bệnh nhân bị phát hiện lao phổi nhưng điều trị được 2 tuần thì bệnh nhân tự ý ngưng thuốc lao đến nay. Chẩn đoán bệnh nhân này là",
+      "options": {
+        "A": "Lao mới",
+        "B": "Lao bỏ trị",
+        "C": "Lao tái phát",
+        "D": "Lao phổi mạn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Thuốc kháng lao chỉ sử dụng đường tiêm, và diệt khuẩn lao mạnh nhất ở ngoại bào:",
+      "options": {
+        "A": "PZA",
+        "B": "SM",
+        "C": "INH",
+        "D": "EMB"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Thuốc qua hàng rào máu não kém nhất:",
+      "options": {
+        "A": "Rifampicin",
+        "B": "Isoniazid",
+        "C": "Ethambutol",
+        "D": "Pyrazynamide"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Các đặc điểm của trực khuẩn lao, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sinh sản chậm",
+        "B": "Sinh được bào tử",
+        "C": "Tỷ lệ đột biến kháng thuốc",
+        "D": "Hiếu khí tuyệt đối"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Ở người bình thường Rifamycin phân bố ở, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Máu",
+        "B": "Dịch não tủy",
+        "C": "Mô",
+        "D": "Hang lao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Thuốc kháng lao nào sau đây gây độc tính ứ đọng acid uric trong máu?",
+      "options": {
+        "A": "Isoniazid",
+        "B": "Pyrazinamid",
+        "C": "Rifampicin",
+        "D": "Streptomycin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Trong các thuốc kháng lao sau, thuốc nào được sử dụng dưới dạng tiêm:",
+      "options": {
+        "A": "D - Cycloserine",
+        "B": "Kanamycin",
+        "C": "Prothionamide",
+        "D": "P.A.S"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Trong phác đồ điều trị lao tái phát, giai đoạn tấn công gồm mấy tháng, chọn một câu đúng:",
+      "options": {
+        "A": "1 tháng",
+        "B": "2 tháng",
+        "C": "3 tháng",
+        "D": "4 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Phác đồ 2RHZ/ 4RH",
+      "options": {
+        "A": "Chỉ định cho lao phổi mới ở trẻ em",
+        "B": "Chỉ định cho lao phổi mới",
+        "C": "Chỉ định cho lao phổi + suy thận mạn",
+        "D": "Câu A và C đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Tại sao trong điều trị bệnh lao phải phối hợp ít nhất 3 loại thuốc trong giai đoạn tấn công:",
+      "options": {
+        "A": "Để giảm chi phí điều trị và rút ngắn thời gian dùng thuốc",
+        "B": "Để giảm độc tính của từng loại thuốc khi dùng riêng lẻ",
+        "C": "Để tăng cường đáp ứng miễn dịch của cơ thể chống lại vi khuẩn",
+        "D": "Vì mỗi loại thuốc có tác dụng khác nhau trên vi khuẩn và ngăn ngừa kháng thuốc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG:",
+      "options": {
+        "A": "Isonazide tác dụng lên trực khuẩn nội bào, không tác dụng lên trực khuẩn ngoại bào",
+        "B": "Isonazide qua được hàng rào máu não",
+        "C": "Isonazide được chuyển hóa ở gan qua 1 cơ chế duy nhất",
+        "D": "Isonazide qua phản ứng acetyl hóa hình thành Axetat Isonazide"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Thuốc có tác dụng diệt trực khuẩn lao ở ngoại bào mạnh nhất:",
+      "options": {
+        "A": "SM",
+        "B": "PZA",
+        "C": "INH",
+        "D": "EMB"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Nguyên tắc điều trị thuốc kháng lao, chọn câu đúng nhất:",
+      "options": {
+        "A": "Liều thuốc trẻ em >5 tuổi, liều dùng tương tự người lớn",
+        "B": "Dùng thuốc đều đặn, cùng với bữa ăn",
+        "C": "Dùng ít nhất 2 loại thuốc chống lao hàng hai trong giai đoạn duy trì",
+        "D": "Dùng ≥ 03 loại thuốc chống lao trong giai đoạn tấn công"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Hệ số vượt của Rif:",
+      "options": {
+        "A": "5.",
+        "B": "10.",
+        "C": "20.",
+        "D": "100."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Thuốc nào sau đây có thể gây bệnh cảnh giả goutte:",
+      "options": {
+        "A": "Ethionamide",
+        "B": "Streptomycine",
+        "C": "Rifamycine",
+        "D": "Pyrazynamide"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Bệnh nhân nam 44 tuổi, nghiện rượu mạn tính, đang điều trị lao phổi bằng phác đồ HRZE được 4 tuần. Bệnh nhân chán ăn, buồn nôn, đau hạ sườn phải và vàng da. Xét nghiệm ALT 444U/L, AST 340U/L, bilirubin toàn phần tăng. Trong các thuốc đang sử dụng, thuốc có nguy cơ cao nhất gây độc tính trên gan là:",
+      "options": {
+        "A": "Rifampicin",
+        "B": "Isoniazid",
+        "C": "Ethambutol",
+        "D": "Pyrazinamide"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Giảm liều EMB trên bệnh nhân suy thận, cụ thể creatinine dưới 10ml/phút thì dùng liều:",
+      "options": {
+        "A": "Liều bình thường",
+        "B": "1/2 liều điều trị",
+        "C": "1/3 liều điều trị",
+        "D": "1/4 liều điều trị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Điều trị lao ở phụ nữ mang thai và cho con bú, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": {
+        "A": "Điều trị phác đồ 2RHZE/4RHE",
+        "B": "Nếu mẹ lao phổi AFB (+) thì trẻ cần dự phòng bằng Rifampicine",
+        "C": "Không được dùng thuốc kháng lao trong giai đoạn cho con bú",
+        "D": "Dùng streptomycin có thể gây điếc bẩm sinh cho trẻ sơ sinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Bệnh nhân nữ 35 tuổi, chẩn đoán lao phổi AFB (+), điều trị phác đồ A1 đến cuối tháng thứ 2. Xét nghiệm AFB đàm (-); GeneXpert đàm MTB (+), và không kháng Rifampicin. Phân tích tình huống này:",
+      "options": {
+        "A": "Đây là trường hợp thất bại điều trị cần cấy MGIT",
+        "B": "Bệnh nhân tuân thủ điều trị kém, cần đổi phác đồ",
+        "C": "Hướng tiếp theo là chuyển sang giai đoạn duy trì",
+        "D": "Cần kéo dài giai đoạn tấn công (RHZE) thêm 1 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Bệnh nhân đang điều trị lao phổi, xét nghiệm AST 200UI/L, ALT 230UI/L, có thể là tác dụng phụ của thuốc kháng lao nào được nghĩ đến nhiều nhất:",
+      "options": {
+        "A": "INH",
+        "B": "R",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Bệnh nhân đang điều trị lao phổi, xét nghiệm Bilirubin TP: 60µmol/L, Bilirubin TT: 45µmol/L, AST: 60UI/L, ALT: 20UI/L. có thể là tác dụng phụ của thuốc kháng lao nào được nghĩ đến nhiều nhất",
+      "options": {
+        "A": "INH",
+        "B": "R",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Trong các thuốc sau, có bao nhiêu thuốc KHÔNG CÓ hoạt tính diệt khuẩn ổ bã đậu cứng: PZA, RIF, SM, EMB, INH?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Người bệnh điều trị lao cần phải được xét nghiệm đàm theo dõi như thế nào:",
+      "options": {
+        "A": "Vào cuối tháng 2, 4, 7 (hoặc 8) với các phác đồ 8 tháng.",
+        "B": "Vào cuối tháng 2, 4 và 6 với các phác đồ 8 tháng.",
+        "C": "Vào cuối tháng 2, 5, 7 (hoặc 8) với các đồ 8 tháng.",
+        "D": "Vào cuối tháng 2, 4 hoặc 6 với các phác đồ 6 tháng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "Bệnh nhân đang điều trị lao phổi, xét nghiệm axit uric: 800 µmol/l, có thể là tác dụng phụ của thuốc kháng lao mà được nghĩ đến nhiều nhất",
+      "options": {
+        "A": "INH",
+        "B": "R",
+        "C": "EMB",
+        "D": "PZA"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Thuốc nào sau đây có thể gây hiệu ứng giả Goutte:",
+      "options": {
+        "A": "RIF",
+        "B": "INH",
+        "C": "PZA",
+        "D": "EMB"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Tác dụng phụ quan trọng nhất của Streptomycin:",
+      "options": {
+        "A": "Viêm gan ứ mật",
+        "B": "Độc tính trên thần kinh",
+        "C": "Viêm thần kinh hậu nhãn cầu",
+        "D": "Độc tính tiền đình, ốc tai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Chọn phát biểu sai của Rifampicine:",
+      "options": {
+        "A": "Hấp thu tốt qua đường uống",
+        "B": "Nồng độ của gan, thận, phổi cao hơn của huyết tương",
+        "C": "vào dịch não tủy khi màng não không bị tổn thương",
+        "D": "Thời gian bán hủy 3 - 4h"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "Trong các thuốc sau, có bao nhiêu thuốc có hoạt tính diệt khuẩn ở hang lao: PZA, RIF, SM, INH?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "question": "Phản ứng nào ở gan làm cho INH trở nên độc với tế bào gan:",
+      "options": {
+        "A": "Acetyl hóa",
+        "B": "Oxy hóa",
+        "C": "Inducteur enzymatique",
+        "D": "A và C đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "question": "Trong thời gian điều trị lao phổi AFB(+), bệnh nhân sẽ được xét nghiệm đàm vào tháng thứ mấy, NGOẠI TRỪ",
+      "options": {
+        "A": "Tháng thứ 2",
+        "B": "Tháng thứ 3",
+        "C": "Tháng thứ 5",
+        "D": "Tháng thứ 7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "question": "Hệ số vượt của thuốc nào cao nhất:",
+      "options": {
+        "A": "SM.",
+        "B": "INH.",
+        "C": "RIF.",
+        "D": "PZA."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 145,
+      "question": "Tác dụng phụ quan trọng nhất của ethambutol:",
+      "options": {
+        "A": "Viêm gan ứ mật",
+        "B": "Độc tính trên thần kinh",
+        "C": "Viêm thần kinh hậu nhãn cầu",
+        "D": "Ban xuất huyết do hủy tiểu cầu máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 146,
+      "question": "Bệnh nhân lao màng não, nam giới, nặng 50kg, Glasgow 10đ, chức năng gan thận bình thường, y lệnh corticoid đúng nhất là:",
+      "options": {
+        "A": "Methylprednisolone 40mg 2 lọ (TMC)",
+        "B": "Methylprednisolone 40mg 3 lọ (TMC)",
+        "C": "Dexamethasone 40mg 5 ống (TMC)",
+        "D": "Dexamethasone 4mg 5 ống (TMC)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "question": "Một bệnh nhân có tiền sử điều trị lao phổi được 2 tuần thì tự ý ngưng thuốc kháng lao. Sau 3 tháng xuất hiện AFB trong đàm. Phác đồ điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "2SRHZE/RHZE/5RHE",
+        "B": "2RHZE/4RHE",
+        "C": "2RHZS/6RHE",
+        "D": "2RHZS/4RH"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

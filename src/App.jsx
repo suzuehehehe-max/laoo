@@ -1,0 +1,1072 @@
+import React, { useEffect, useMemo, useState, useCallback, useRef } from 'react';
+import {
+  Stethoscope,
+  BookOpen,
+  Timer,
+  ListChecks,
+  Moon,
+  Sun,
+  RotateCcw,
+  RefreshCw,
+  Shuffle,
+  CheckCheck,
+  Award,
+  Bookmark,
+  Download,
+  Upload,
+  CheckCircle2,
+  AlertCircle,
+} from 'lucide-react';
+import { QUIZ_SETS, getQuizById } from './data';
+import {
+  THEME_KEY,
+  FONT_SCALE_KEY,
+  loadQuizProgress,
+  saveQuizProgress,
+  buildBackupPayload,
+  restoreBackupPayload,
+} from './utils/storage';
+import QuestionCard from './components/QuestionCard';
+import QuestionPalette from './components/QuestionPalette';
+import ReviewView from './components/ReviewView';
+import LessonMenu from './components/LessonMenu';
+
+function shuffleArray(items) {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function formatClock(totalSeconds) {
+  const s = Math.max(0, totalSeconds);
+  const mins = Math.floor(s / 60);
+  const secs = s % 60;
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
+
+export default function App() {
+  const [activeQuizId, setActiveQuizId] = useState(QUIZ_SETS[0]?.id || '');
+  const quiz = useMemo(() => getQuizById(activeQuizId), [activeQuizId]);
+
+  const [mode, setMode] = useState('practice'); // 'practice' | 'exam' | 'review'
+  const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || 'light');
+  const [fontScale, setFontScale] = useState(() => {
+    const saved = parseFloat(localStorage.getItem(FONT_SCALE_KEY));
+    return Number.isFinite(saved) ? saved : 1;
+  });
+
+  // Persistent practice state per quiz
+  const [answers, setAnswers] = useState({});
+  const [bookmarks, setBookmarks] = useState({});
+  const [notes, setNotes] = useState({});
+  const [hydratedQuizId, setHydratedQuizId] = useState(null);
+
+  const [filter, setFilter] = useState('all'); // 'all' | 'unanswered' | 'wrong' | 'bookmarked'
+  const [practiceIds, setPracticeIds] = useState([]);
+  const [practiceSessionMode, setPracticeSessionMode] = useState('all'); // 'all' | 'wrong' | 'bookmarked'
+  const [currentQId, setCurrentQId] = useState(null);
+  const [revealedIds, setRevealedIds] = useState({});
+
+  // Backup feedback & file input
+  const [backupVersion, setBackupVersion] = useState(0);
+  const [toast, setToast] = useState(null); // { type: 'success'|'error', message: string }
+  const importInputRef = useRef(null);
+  const toastTimerRef = useRef(null);
+
+  const showToast = useCallback((type, message) => {
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    setToast({ type, message });
+    toastTimerRef.current = setTimeout(() => setToast(null), 4200);
+  }, []);
+
+  // Exam mode state
+  const [examConfig, setExamConfig] = useState({
+    count: 40,
+    minutes: 30,
+    shuffleQuestions: true,
+    shuffleOptions: false,
+  });
+  const [examState, setExamState] = useState(null);
+
+  // Apply theme and font scale to root
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem(THEME_KEY, theme);
+  }, [theme]);
+
+  useEffect(() => {
+    document.documentElement.style.setProperty('--q-font-scale', String(fontScale));
+    localStorage.setItem(FONT_SCALE_KEY, String(fontScale));
+  }, [fontScale]);
+
+  // Load saved progress when switching quiz
+  useEffect(() => {
+    if (!quiz) return;
+    const saved = loadQuizProgress(quiz.id);
+    setAnswers(saved.answers);
+    setBookmarks(saved.bookmarks);
+    setNotes(saved.notes);
+    setHydratedQuizId(quiz.id);
+
+    const ids = quiz.questions.map((q) => q.id);
+    setPracticeIds(ids);
+    setPracticeSessionMode('all');
+    setCurrentQId(ids[0] ?? null);
+    setFilter('all');
+    setRevealedIds({});
+    setExamState(null);
+  }, [quiz]);
+
+  // Persist practice progress (answers, bookmarks, notes)
+  useEffect(() => {
+    if (!quiz || hydratedQuizId !== quiz.id) return;
+    saveQuizProgress(quiz.id, { answers, bookmarks, notes });
+  }, [quiz, hydratedQuizId, answers, bookmarks, notes]);
+
+  const questionMap = useMemo(() => {
+    const map = new Map();
+    if (quiz) {
+      for (const q of quiz.questions) map.set(q.id, q);
+    }
+    return map;
+  }, [quiz]);
+
+  const orderedQuestions = useMemo(
+    () => practiceIds.map((id) => questionMap.get(id)).filter(Boolean),
+    [practiceIds, questionMap]
+  );
+
+  const visiblePracticeQuestions = useMemo(() => {
+    return orderedQuestions.filter((q) => {
+      if (filter === 'unanswered') return !answers[q.id];
+      if (filter === 'wrong') return answers[q.id] && answers[q.id] !== q.answer;
+      if (filter === 'bookmarked') return Boolean(bookmarks[q.id]);
+      return true;
+    });
+  }, [orderedQuestions, filter, answers, bookmarks]);
+
+  const currentPracticeIndex = useMemo(() => {
+    const idx = visiblePracticeQuestions.findIndex((q) => q.id === currentQId);
+    return idx >= 0 ? idx : 0;
+  }, [visiblePracticeQuestions, currentQId]);
+
+  const currentPracticeQuestion =
+    visiblePracticeQuestions[currentPracticeIndex] || null;
+
+  useEffect(() => {
+    if (
+      visiblePracticeQuestions.length > 0 &&
+      !visiblePracticeQuestions.some((q) => q.id === currentQId)
+    ) {
+      setCurrentQId(visiblePracticeQuestions[0].id);
+    }
+  }, [visiblePracticeQuestions, currentQId]);
+
+  // Practice statistics
+  const stats = useMemo(() => {
+    if (!quiz) return { total: 0, answered: 0, correct: 0, wrong: 0, bookmarked: 0, noted: 0 };
+    let answered = 0;
+    let correct = 0;
+    let wrong = 0;
+    let bookmarked = 0;
+    let noted = 0;
+    for (const q of quiz.questions) {
+      const a = answers[q.id];
+      if (a) {
+        answered += 1;
+        if (a === q.answer) correct += 1;
+        else wrong += 1;
+      }
+      if (bookmarks[q.id]) bookmarked += 1;
+      if (typeof notes[q.id] === 'string' && notes[q.id].trim().length > 0) noted += 1;
+    }
+    return { total: quiz.questions.length, answered, correct, wrong, bookmarked, noted };
+  }, [quiz, answers, bookmarks, notes]);
+
+  const handlePracticeSelectAnswer = useCallback((qid, letter) => {
+    setAnswers((prev) => {
+      if (prev[qid]) return prev;
+      return { ...prev, [qid]: letter };
+    });
+  }, []);
+
+  const handleToggleBookmark = useCallback((qid) => {
+    setBookmarks((prev) => {
+      const next = { ...prev };
+      if (next[qid]) delete next[qid];
+      else next[qid] = true;
+      return next;
+    });
+  }, []);
+
+  const handleChangeNote = useCallback((qid, value) => {
+    setNotes((prev) => {
+      const next = { ...prev };
+      if (!value) {
+        delete next[qid];
+      } else {
+        next[qid] = value;
+      }
+      return next;
+    });
+  }, []);
+
+  const handleResetSingleQuestion = useCallback((qid) => {
+    setAnswers((prev) => {
+      const next = { ...prev };
+      delete next[qid];
+      return next;
+    });
+    setRevealedIds((prev) => {
+      const next = { ...prev };
+      delete next[qid];
+      return next;
+    });
+  }, []);
+
+  const handleRetryWrong = () => {
+    if (!quiz) return;
+    const wrongIds = quiz.questions
+      .filter((q) => answers[q.id] && answers[q.id] !== q.answer)
+      .map((q) => q.id);
+    if (wrongIds.length === 0) return;
+
+    setAnswers((prev) => {
+      const next = { ...prev };
+      for (const id of wrongIds) delete next[id];
+      return next;
+    });
+    setRevealedIds((prev) => {
+      const next = { ...prev };
+      for (const id of wrongIds) delete next[id];
+      return next;
+    });
+    setPracticeIds(wrongIds);
+    setPracticeSessionMode('wrong');
+    setFilter('all');
+    setCurrentQId(wrongIds[0]);
+  };
+
+  // Dedicated "Luyện tập câu đã lưu (Bookmark)" mode
+  const handleStartBookmarkedPractice = () => {
+    if (!quiz) return;
+    const markedIds = quiz.questions
+      .filter((q) => Boolean(bookmarks[q.id]))
+      .map((q) => q.id);
+    if (markedIds.length === 0) return;
+
+    setPracticeIds(markedIds);
+    setPracticeSessionMode('bookmarked');
+    setFilter('all');
+    setCurrentQId(markedIds[0]);
+  };
+
+  // Reset answers ONLY for the currently active bookmarked session (keeps bookmarks intact!)
+  const handleResetBookmarkedSession = () => {
+    if (practiceIds.length === 0) return;
+    setAnswers((prev) => {
+      const next = { ...prev };
+      for (const id of practiceIds) delete next[id];
+      return next;
+    });
+    setRevealedIds((prev) => {
+      const next = { ...prev };
+      for (const id of practiceIds) delete next[id];
+      return next;
+    });
+    setFilter('all');
+    setCurrentQId(practiceIds[0]);
+  };
+
+  const handleRestoreAllQuestions = () => {
+    if (!quiz) return;
+    const allIds = quiz.questions.map((q) => q.id);
+    setPracticeIds(allIds);
+    setPracticeSessionMode('all');
+    setFilter('all');
+    setCurrentQId(allIds[0]);
+  };
+
+  const handleShufflePractice = () => {
+    setPracticeIds((prev) => {
+      const shuffled = shuffleArray(prev);
+      setCurrentQId(shuffled[0] ?? null);
+      return shuffled;
+    });
+  };
+
+  const handleResetAllProgress = () => {
+    if (!quiz) return;
+    setAnswers({});
+    setRevealedIds({});
+    const allIds = quiz.questions.map((q) => q.id);
+    setPracticeIds(allIds);
+    setPracticeSessionMode('all');
+    setFilter('all');
+    setCurrentQId(allIds[0]);
+  };
+
+  // Export & Import JSON backup
+  const handleExportBackup = () => {
+    try {
+      // Ensure latest active state is saved before building payload
+      if (quiz && hydratedQuizId === quiz.id) {
+        saveQuizProgress(quiz.id, { answers, bookmarks, notes });
+      }
+      const payload = buildBackupPayload(QUIZ_SETS);
+      const blob = new Blob([JSON.stringify(payload, null, 2)], {
+        type: 'application/json;charset=utf-8',
+      });
+      const url = URL.createObjectURL(blob);
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `medquiz-backup-${dateStr}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(
+        'success',
+        `Đã xuất backup (.json): ${stats.answered} câu đã làm, ${stats.bookmarked} đánh dấu, ${stats.noted} ghi chú.`
+      );
+    } catch {
+      showToast('error', 'Không thể xuất file backup. Vui lòng thử lại.');
+    }
+  };
+
+  const handleImportFileChange = (e) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(String(reader.result || ''));
+        const summary = restoreBackupPayload(parsed);
+        if (summary.restoredPrefs) {
+          setTheme(summary.restoredPrefs.theme);
+          setFontScale(summary.restoredPrefs.fontScale);
+        }
+        if (quiz) {
+          const reloaded = loadQuizProgress(quiz.id);
+          setAnswers(reloaded.answers);
+          setBookmarks(reloaded.bookmarks);
+          setNotes(reloaded.notes);
+        }
+        setBackupVersion((v) => v + 1);
+        showToast(
+          'success',
+          `Đã nhập backup thành công (${summary.answerCount} câu đã làm, ${summary.bookmarkCount} đánh dấu, ${summary.noteCount} ghi chú).`
+        );
+      } catch (err) {
+        showToast('error', err?.message || 'File JSON backup không hợp lệ.');
+      }
+    };
+    reader.onerror = () => {
+      showToast('error', 'Không thể đọc file backup đã chọn.');
+    };
+    reader.readAsText(file, 'utf-8');
+  };
+
+  // Exam timer countdown
+  useEffect(() => {
+    if (!examState || examState.status !== 'running') return undefined;
+    const timer = setInterval(() => {
+      setExamState((prev) => {
+        if (!prev || prev.status !== 'running') return prev;
+        if (prev.secondsLeft <= 1) {
+          return { ...prev, secondsLeft: 0, status: 'submitted' };
+        }
+        return { ...prev, secondsLeft: prev.secondsLeft - 1 };
+      });
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [examState?.status]);
+
+  const handleStartExam = () => {
+    if (!quiz) return;
+    const pool = examConfig.shuffleQuestions
+      ? shuffleArray(quiz.questions)
+      : [...quiz.questions];
+    const selected = pool.slice(0, Math.min(examConfig.count, pool.length));
+    const optionOrders = {};
+    for (const q of selected) {
+      const keys = Object.keys(q.options);
+      optionOrders[q.id] = examConfig.shuffleOptions ? shuffleArray(keys) : keys;
+    }
+    setExamState({
+      status: 'running',
+      questions: selected,
+      optionOrders,
+      answers: {},
+      currentIndex: 0,
+      secondsLeft: examConfig.minutes * 60,
+    });
+  };
+
+  const handleExamSelectAnswer = useCallback((qid, letter) => {
+    setExamState((prev) => {
+      if (!prev || prev.status !== 'running') return prev;
+      return {
+        ...prev,
+        answers: { ...prev.answers, [qid]: letter },
+      };
+    });
+  }, []);
+
+  const handleSubmitExam = () => {
+    setExamState((prev) => (prev ? { ...prev, status: 'submitted' } : prev));
+  };
+
+  // Keyboard shortcuts for Practice & Exam modes (disabled while typing in inputs/textareas)
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      const tag = e.target?.tagName?.toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) {
+        return;
+      }
+
+      if (mode === 'practice' && currentPracticeQuestion) {
+        const key = e.key.toUpperCase();
+        if (['A', 'B', 'C', 'D'].includes(key) && currentPracticeQuestion.options[key]) {
+          handlePracticeSelectAnswer(currentPracticeQuestion.id, key);
+        } else if (e.key === 'ArrowRight') {
+          const next = visiblePracticeQuestions[currentPracticeIndex + 1];
+          if (next) setCurrentQId(next.id);
+        } else if (e.key === 'ArrowLeft') {
+          const prev = visiblePracticeQuestions[currentPracticeIndex - 1];
+          if (prev) setCurrentQId(prev.id);
+        } else if (key === 'B') {
+          handleToggleBookmark(currentPracticeQuestion.id);
+        }
+      } else if (mode === 'exam' && examState) {
+        const curQ = examState.questions[examState.currentIndex];
+        if (!curQ) return;
+        const key = e.key.toUpperCase();
+        if (
+          examState.status === 'running' &&
+          ['A', 'B', 'C', 'D'].includes(key) &&
+          curQ.options[key]
+        ) {
+          handleExamSelectAnswer(curQ.id, key);
+        } else if (e.key === 'ArrowRight') {
+          setExamState((prev) =>
+            prev && prev.currentIndex < prev.questions.length - 1
+              ? { ...prev, currentIndex: prev.currentIndex + 1 }
+              : prev
+          );
+        } else if (e.key === 'ArrowLeft') {
+          setExamState((prev) =>
+            prev && prev.currentIndex > 0
+              ? { ...prev, currentIndex: prev.currentIndex - 1 }
+              : prev
+          );
+        } else if (key === 'B') {
+          handleToggleBookmark(curQ.id);
+        }
+      }
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [
+    mode,
+    currentPracticeQuestion,
+    currentPracticeIndex,
+    visiblePracticeQuestions,
+    examState,
+    handlePracticeSelectAnswer,
+    handleExamSelectAnswer,
+    handleToggleBookmark,
+  ]);
+
+  if (!quiz) {
+    return (
+      <div className="workspace">
+        <div className="empty-state">Chưa có bộ đề trắc nghiệm nào được đăng ký.</div>
+      </div>
+    );
+  }
+
+  const isSubsetPractice = practiceSessionMode !== 'all' || practiceIds.length < quiz.questions.length;
+  const examScore = examState
+    ? examState.questions.reduce(
+        (acc, q) => acc + (examState.answers[q.id] === q.answer ? 1 : 0),
+        0
+      )
+    : 0;
+  const examAnsweredCount = examState ? Object.keys(examState.answers).length : 0;
+
+  return (
+    <div className="app-shell">
+      <header className="topbar">
+        <div className="topbar-inner">
+          <div className="brand-group">
+            <div className="brand-mark" aria-hidden="true">
+              <Stethoscope size={20} />
+            </div>
+            <LessonMenu
+              activeQuiz={quiz}
+              activeLiveProgress={{ answers, bookmarks, notes }}
+              onSelectQuiz={(id) => setActiveQuizId(id)}
+              backupVersion={backupVersion}
+            />
+          </div>
+
+          <nav className="mode-tabs" aria-label="Chế độ học">
+            <button
+              type="button"
+              id="tab-practice"
+              className={`mode-tab ${mode === 'practice' ? 'active' : ''}`}
+              onClick={() => setMode('practice')}
+            >
+              <BookOpen size={16} />
+              <span>Luyện tập</span>
+            </button>
+            <button
+              type="button"
+              id="tab-exam"
+              className={`mode-tab ${mode === 'exam' ? 'active' : ''}`}
+              onClick={() => setMode('exam')}
+            >
+              <Timer size={16} />
+              <span>Thi thử</span>
+            </button>
+            <button
+              type="button"
+              id="tab-review"
+              className={`mode-tab ${mode === 'review' ? 'active' : ''}`}
+              onClick={() => setMode('review')}
+            >
+              <ListChecks size={16} />
+              <span>Tra cứu nhanh</span>
+            </button>
+          </nav>
+
+          <div className="topbar-tools">
+            <input
+              ref={importInputRef}
+              id="input-import-backup"
+              type="file"
+              accept=".json,application/json"
+              style={{ display: 'none' }}
+              onChange={handleImportFileChange}
+            />
+            <button
+              type="button"
+              id="btn-export-backup"
+              className="icon-btn"
+              onClick={handleExportBackup}
+              title="Xuất toàn bộ Ghi chú, Đánh dấu và Tiến độ ra file .json"
+            >
+              <Download size={15} />
+              <span className="tool-label">Xuất backup</span>
+            </button>
+            <button
+              type="button"
+              id="btn-import-backup"
+              className="icon-btn"
+              onClick={() => importInputRef.current?.click()}
+              title="Nhập file backup (.json) để đồng bộ từ thiết bị khác"
+            >
+              <Upload size={15} />
+              <span className="tool-label">Nhập backup</span>
+            </button>
+
+            <span className="toolbar-divider" aria-hidden="true" />
+
+            <button
+              type="button"
+              id="btn-font-decrease"
+              className="icon-btn"
+              onClick={() => setFontScale((s) => Math.max(0.85, Number((s - 0.1).toFixed(2))))}
+              title="Giảm cỡ chữ"
+            >
+              A−
+            </button>
+            <button
+              type="button"
+              id="btn-font-increase"
+              className="icon-btn"
+              onClick={() => setFontScale((s) => Math.min(1.3, Number((s + 0.1).toFixed(2))))}
+              title="Tăng cỡ chữ"
+            >
+              A+
+            </button>
+            <button
+              type="button"
+              id="btn-toggle-theme"
+              className="icon-btn"
+              onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
+              title={theme === 'light' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng'}
+            >
+              {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main className="workspace">
+        {/* ================= PRACTICE MODE ================= */}
+        {mode === 'practice' && (
+          <>
+            <section className="status-strip" aria-label="Tiến độ luyện tập">
+              <div style={{ flex: 1, minWidth: '240px' }}>
+                <div className="stat-pills">
+                  <div className="stat-item">
+                    <span>Đã làm</span>
+                    <span className="stat-value">
+                      {stats.answered}/{stats.total}
+                    </span>
+                  </div>
+                  <div className="stat-item">
+                    <span>Đúng</span>
+                    <span className="stat-value correct">{stats.correct}</span>
+                  </div>
+                  <div className="stat-item">
+                    <span>Sai</span>
+                    <span className="stat-value wrong">{stats.wrong}</span>
+                  </div>
+                  <div className="stat-item">
+                    <span>Đánh dấu</span>
+                    <span className="stat-value bookmark">{stats.bookmarked}</span>
+                  </div>
+                </div>
+                <div className="progress-track" aria-hidden="true">
+                  <div
+                    className="progress-fill-correct"
+                    style={{ width: `${(stats.correct / Math.max(1, stats.total)) * 100}%` }}
+                  />
+                  <div
+                    className="progress-fill-wrong"
+                    style={{ width: `${(stats.wrong / Math.max(1, stats.total)) * 100}%` }}
+                  />
+                </div>
+              </div>
+
+              <div className="strip-actions">
+                <button
+                  type="button"
+                  id="btn-shuffle-practice"
+                  className="btn btn-secondary"
+                  onClick={handleShufflePractice}
+                  title="Trộn ngẫu nhiên thứ tự câu hỏi"
+                >
+                  <Shuffle size={15} />
+                  <span>Trộn câu</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-practice-bookmarked"
+                  className="btn btn-amber-soft"
+                  onClick={handleStartBookmarkedPractice}
+                  disabled={stats.bookmarked === 0}
+                  title="Chỉ luyện tập các câu bạn đã đánh dấu"
+                >
+                  <Bookmark size={15} />
+                  <span>Luyện câu đã lưu ({stats.bookmarked})</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-retry-wrong"
+                  className="btn btn-danger-soft"
+                  onClick={handleRetryWrong}
+                  disabled={stats.wrong === 0}
+                >
+                  <RefreshCw size={15} />
+                  <span>Làm lại câu sai ({stats.wrong})</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-reset-progress"
+                  className="btn btn-secondary"
+                  onClick={handleResetAllProgress}
+                  disabled={stats.answered === 0 && !isSubsetPractice}
+                  title="Xóa tiến độ làm bài (giữ nguyên Đánh dấu và Ghi chú)"
+                >
+                  <RotateCcw size={15} />
+                  <span>Làm lại từ đầu</span>
+                </button>
+              </div>
+            </section>
+
+            {/* Active subset session banner (Bookmark or Retry Wrong) */}
+            {practiceSessionMode === 'bookmarked' && (
+              <div className="session-banner is-bookmark" id="bookmarked-session-banner">
+                <div className="session-banner-text">
+                  <Bookmark size={16} fill="currentColor" />
+                  <span>
+                    <strong>Chế độ câu đã lưu ({practiceIds.length} câu):</strong> Chuyển câu chỉ trong nhóm này. Làm lại sẽ giữ nguyên dấu đánh dấu.
+                  </span>
+                </div>
+                <div className="strip-actions">
+                  <button
+                    type="button"
+                    id="btn-reset-bookmarked-session"
+                    className="btn btn-secondary"
+                    onClick={handleResetBookmarkedSession}
+                  >
+                    <RotateCcw size={14} />
+                    <span>Làm lại nhóm đã lưu</span>
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-restore-all"
+                    className="btn btn-primary"
+                    onClick={handleRestoreAllQuestions}
+                  >
+                    Đủ {quiz.totalQuestions} câu
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {practiceSessionMode === 'wrong' && (
+              <div className="session-banner is-wrong" id="wrong-session-banner">
+                <div className="session-banner-text">
+                  <RefreshCw size={16} />
+                  <span>
+                    <strong>Đang làm lại nhóm câu sai ({practiceIds.length} câu)</strong>
+                  </span>
+                </div>
+                <div className="strip-actions">
+                  <button
+                    type="button"
+                    id="btn-restore-all"
+                    className="btn btn-primary"
+                    onClick={handleRestoreAllQuestions}
+                  >
+                    Quay lại đủ {quiz.totalQuestions} câu
+                  </button>
+                </div>
+              </div>
+            )}
+
+            <div className="study-grid">
+              <div>
+                <QuestionCard
+                  question={currentPracticeQuestion}
+                  displayIndex={currentPracticeIndex}
+                  totalCount={visiblePracticeQuestions.length}
+                  selectedAnswer={
+                    currentPracticeQuestion ? answers[currentPracticeQuestion.id] : ''
+                  }
+                  onSelectAnswer={(letter) =>
+                    currentPracticeQuestion &&
+                    handlePracticeSelectAnswer(currentPracticeQuestion.id, letter)
+                  }
+                  isBookmarked={
+                    currentPracticeQuestion
+                      ? Boolean(bookmarks[currentPracticeQuestion.id])
+                      : false
+                  }
+                  onToggleBookmark={() =>
+                    currentPracticeQuestion &&
+                    handleToggleBookmark(currentPracticeQuestion.id)
+                  }
+                  note={
+                    currentPracticeQuestion ? notes[currentPracticeQuestion.id] || '' : ''
+                  }
+                  onChangeNote={(val) =>
+                    currentPracticeQuestion &&
+                    handleChangeNote(currentPracticeQuestion.id, val)
+                  }
+                  revealMode={
+                    currentPracticeQuestion && revealedIds[currentPracticeQuestion.id]
+                      ? 'revealed'
+                      : 'immediate'
+                  }
+                  onRevealNow={() =>
+                    currentPracticeQuestion &&
+                    setRevealedIds((prev) => ({
+                      ...prev,
+                      [currentPracticeQuestion.id]: true,
+                    }))
+                  }
+                  onResetQuestion={() =>
+                    currentPracticeQuestion &&
+                    handleResetSingleQuestion(currentPracticeQuestion.id)
+                  }
+                  onPrev={() => {
+                    const prevQ = visiblePracticeQuestions[currentPracticeIndex - 1];
+                    if (prevQ) setCurrentQId(prevQ.id);
+                  }}
+                  onNext={() => {
+                    const nextQ = visiblePracticeQuestions[currentPracticeIndex + 1];
+                    if (nextQ) setCurrentQId(nextQ.id);
+                  }}
+                  hasPrev={currentPracticeIndex > 0}
+                  hasNext={currentPracticeIndex < visiblePracticeQuestions.length - 1}
+                />
+              </div>
+
+              <QuestionPalette
+                questions={visiblePracticeQuestions}
+                currentId={currentPracticeQuestion?.id ?? null}
+                answers={answers}
+                bookmarks={bookmarks}
+                filter={filter}
+                onFilterChange={setFilter}
+                onSelectQuestion={(qid) => setCurrentQId(qid)}
+                revealMode="immediate"
+              />
+            </div>
+          </>
+        )}
+
+        {/* ================= EXAM MODE ================= */}
+        {mode === 'exam' && !examState && (
+          <section className="exam-setup-card" aria-label="Thiết lập bài thi thử">
+            <h2 className="exam-setup-title">Thi thử — {quiz.title}</h2>
+            <p className="exam-setup-desc">
+              Mô phỏng kỳ thi y khoa tính giờ, chỉ hiện đáp án và ghi chú cá nhân sau khi nộp bài để kiểm tra trí nhớ thực tế.
+            </p>
+
+            <div className="form-group">
+              <span className="form-label">Số lượng câu hỏi</span>
+              <div className="segment-group">
+                {[20, 40, 60, quiz.totalQuestions].map((cnt) => (
+                  <button
+                    key={cnt}
+                    type="button"
+                    className={`segment-btn ${examConfig.count === cnt ? 'active' : ''}`}
+                    onClick={() =>
+                      setExamConfig((prev) => ({
+                        ...prev,
+                        count: cnt,
+                        minutes: cnt === 20 ? 15 : cnt === 40 ? 30 : cnt === 60 ? 45 : 90,
+                      }))
+                    }
+                  >
+                    {cnt === quiz.totalQuestions ? `Tất cả (${cnt})` : `${cnt} câu`}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="form-group">
+              <span className="form-label">Thời gian làm bài</span>
+              <div className="segment-group">
+                {[15, 30, 45, 90].map((mins) => (
+                  <button
+                    key={mins}
+                    type="button"
+                    className={`segment-btn ${examConfig.minutes === mins ? 'active' : ''}`}
+                    onClick={() => setExamConfig((prev) => ({ ...prev, minutes: mins }))}
+                  >
+                    {mins} phút
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="form-group">
+              <label className="toggle-row">
+                <span className="toggle-label">Trộn ngẫu nhiên thứ tự câu hỏi</span>
+                <input
+                  type="checkbox"
+                  checked={examConfig.shuffleQuestions}
+                  onChange={(e) =>
+                    setExamConfig((prev) => ({
+                      ...prev,
+                      shuffleQuestions: e.target.checked,
+                    }))
+                  }
+                />
+              </label>
+              <label className="toggle-row">
+                <span className="toggle-label">Trộn thứ tự đáp án A / B / C / D</span>
+                <input
+                  type="checkbox"
+                  checked={examConfig.shuffleOptions}
+                  onChange={(e) =>
+                    setExamConfig((prev) => ({
+                      ...prev,
+                      shuffleOptions: e.target.checked,
+                    }))
+                  }
+                />
+              </label>
+            </div>
+
+            <button
+              type="button"
+              id="btn-start-exam"
+              className="btn btn-primary"
+              style={{ width: '100%', padding: '0.75rem' }}
+              onClick={handleStartExam}
+            >
+              Bắt đầu thi thử ({examConfig.count} câu · {examConfig.minutes} phút)
+            </button>
+          </section>
+        )}
+
+        {mode === 'exam' && examState && (
+          <>
+            {examState.status === 'submitted' ? (
+              <section className="exam-result-banner" aria-label="Kết quả bài thi thử">
+                <div style={{ display: 'flex', alignItems: 'center', gap: '1.1rem' }}>
+                  <Award size={36} style={{ color: 'var(--accent)' }} />
+                  <div>
+                    <div className="score-circle">
+                      <span className="score-big">
+                        {((examScore / Math.max(1, examState.questions.length)) * 10).toFixed(1)}
+                      </span>
+                      <span className="score-total">/ 10 điểm</span>
+                    </div>
+                    <p style={{ margin: '0.25rem 0 0 0', fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                      Đúng <strong>{examScore}</strong> / {examState.questions.length} câu (
+                      {Math.round((examScore / Math.max(1, examState.questions.length)) * 100)}%) · Chọn từng câu bên phải để xem đáp án và ghi chú.
+                    </p>
+                  </div>
+                </div>
+                <div className="strip-actions">
+                  <button
+                    type="button"
+                    id="btn-new-exam"
+                    className="btn btn-primary"
+                    onClick={() => setExamState(null)}
+                  >
+                    Tạo đề thi mới
+                  </button>
+                </div>
+              </section>
+            ) : (
+              <section className="status-strip" aria-label="Thông tin bài thi đang diễn ra">
+                <div className="stat-pills">
+                  <span
+                    className={`exam-timer ${examState.secondsLeft <= 120 ? 'urgent' : ''}`}
+                  >
+                    <Timer size={16} />
+                    {formatClock(examState.secondsLeft)}
+                  </span>
+                  <div className="stat-item">
+                    <span>Đã chọn</span>
+                    <span className="stat-value">
+                      {examAnsweredCount}/{examState.questions.length}
+                    </span>
+                  </div>
+                </div>
+                <div className="strip-actions">
+                  <button
+                    type="button"
+                    className="btn btn-secondary"
+                    onClick={() => setExamState(null)}
+                  >
+                    Thoát bài thi
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-submit-exam"
+                    className="btn btn-primary"
+                    onClick={handleSubmitExam}
+                  >
+                    <CheckCheck size={16} />
+                    <span>Nộp bài</span>
+                  </button>
+                </div>
+              </section>
+            )}
+
+            <div className="study-grid">
+              <div>
+                <QuestionCard
+                  question={examState.questions[examState.currentIndex]}
+                  displayIndex={examState.currentIndex}
+                  totalCount={examState.questions.length}
+                  selectedAnswer={
+                    examState.answers[examState.questions[examState.currentIndex]?.id] || ''
+                  }
+                  onSelectAnswer={(letter) =>
+                    handleExamSelectAnswer(
+                      examState.questions[examState.currentIndex].id,
+                      letter
+                    )
+                  }
+                  isBookmarked={Boolean(
+                    bookmarks[examState.questions[examState.currentIndex]?.id]
+                  )}
+                  onToggleBookmark={() =>
+                    handleToggleBookmark(examState.questions[examState.currentIndex].id)
+                  }
+                  note={
+                    notes[examState.questions[examState.currentIndex]?.id] || ''
+                  }
+                  onChangeNote={(val) =>
+                    handleChangeNote(examState.questions[examState.currentIndex].id, val)
+                  }
+                  revealMode={examState.status === 'submitted' ? 'revealed' : 'hidden'}
+                  optionOrder={
+                    examState.optionOrders[examState.questions[examState.currentIndex]?.id]
+                  }
+                  onPrev={() =>
+                    setExamState((prev) =>
+                      prev && prev.currentIndex > 0
+                        ? { ...prev, currentIndex: prev.currentIndex - 1 }
+                        : prev
+                    )
+                  }
+                  onNext={() =>
+                    setExamState((prev) =>
+                      prev && prev.currentIndex < prev.questions.length - 1
+                        ? { ...prev, currentIndex: prev.currentIndex + 1 }
+                        : prev
+                    )
+                  }
+                  hasPrev={examState.currentIndex > 0}
+                  hasNext={examState.currentIndex < examState.questions.length - 1}
+                />
+              </div>
+
+              <QuestionPalette
+                questions={examState.questions}
+                currentId={examState.questions[examState.currentIndex]?.id ?? null}
+                answers={examState.answers}
+                bookmarks={bookmarks}
+                filter="all"
+                onFilterChange={() => {}}
+                onSelectQuestion={(_qid, idx) =>
+                  setExamState((prev) => (prev ? { ...prev, currentIndex: idx } : prev))
+                }
+                revealMode={examState.status === 'submitted' ? 'revealed' : 'hidden'}
+                showFilters={false}
+              />
+            </div>
+          </>
+        )}
+
+        {/* ================= REVIEW / SEARCH MODE ================= */}
+        {mode === 'review' && (
+          <ReviewView
+            questions={quiz.questions}
+            answers={answers}
+            bookmarks={bookmarks}
+            notes={notes}
+            onToggleBookmark={handleToggleBookmark}
+            onChangeNote={handleChangeNote}
+          />
+        )}
+      </main>
+
+      {toast && (
+        <div
+          role="status"
+          id="app-toast"
+          className={`toast-banner ${toast.type}`}
+        >
+          {toast.type === 'success' ? (
+            <CheckCircle2 size={17} />
+          ) : (
+            <AlertCircle size={17} />
+          )}
+          <span>{toast.message}</span>
+        </div>
+      )}
+    </div>
+  );
+}

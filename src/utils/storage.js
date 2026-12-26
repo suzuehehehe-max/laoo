@@ -1,0 +1,151 @@
+export const STORAGE_PREFIX = 'medquiz_progress_v1_';
+export const THEME_KEY = 'medquiz_theme';
+export const FONT_SCALE_KEY = 'medquiz_font_scale';
+
+/**
+ * Load saved progress (answers, bookmarks, notes) for a given quizId from localStorage.
+ */
+export function loadQuizProgress(quizId) {
+  if (!quizId) return { answers: {}, bookmarks: {}, notes: {} };
+  try {
+    const raw = localStorage.getItem(STORAGE_PREFIX + quizId);
+    if (!raw) return { answers: {}, bookmarks: {}, notes: {} };
+    const parsed = JSON.parse(raw);
+    return {
+      answers: parsed && typeof parsed.answers === 'object' && parsed.answers ? parsed.answers : {},
+      bookmarks:
+        parsed && typeof parsed.bookmarks === 'object' && parsed.bookmarks ? parsed.bookmarks : {},
+      notes: parsed && typeof parsed.notes === 'object' && parsed.notes ? parsed.notes : {},
+    };
+  } catch {
+    return { answers: {}, bookmarks: {}, notes: {} };
+  }
+}
+
+/**
+ * Save progress (answers, bookmarks, notes) for a given quizId to localStorage.
+ */
+export function saveQuizProgress(quizId, { answers, bookmarks, notes }) {
+  if (!quizId) return;
+  try {
+    localStorage.setItem(
+      STORAGE_PREFIX + quizId,
+      JSON.stringify({
+        answers: answers || {},
+        bookmarks: bookmarks || {},
+        notes: notes || {},
+      })
+    );
+  } catch {
+    // Ignore storage quota errors gracefully
+  }
+}
+
+/**
+ * Compute live summary stats for any quiz set directly from localStorage (or live override).
+ */
+export function getQuizSummaryStats(quiz, liveOverride = null) {
+  const data = liveOverride || loadQuizProgress(quiz.id);
+  const total = quiz.questions.length;
+  let answered = 0;
+  let correct = 0;
+  let wrong = 0;
+  let bookmarked = 0;
+  let noted = 0;
+
+  for (const q of quiz.questions) {
+    const ans = data.answers?.[q.id];
+    if (ans) {
+      answered += 1;
+      if (ans === q.answer) correct += 1;
+      else wrong += 1;
+    }
+    if (data.bookmarks?.[q.id]) bookmarked += 1;
+    if (typeof data.notes?.[q.id] === 'string' && data.notes[q.id].trim().length > 0) {
+      noted += 1;
+    }
+  }
+
+  return { total, answered, correct, wrong, bookmarked, noted };
+}
+
+/**
+ * Build a portable JSON backup object containing all saved quiz progress + UI preferences.
+ */
+export function buildBackupPayload(quizSets) {
+  const quizzes = {};
+
+  // Ensure every registered quiz is included
+  for (const quiz of quizSets) {
+    quizzes[quiz.id] = loadQuizProgress(quiz.id);
+  }
+
+  // Also preserve any extra quiz progress stored in localStorage
+  for (let i = 0; i < localStorage.length; i += 1) {
+    const key = localStorage.key(i);
+    if (key && key.startsWith(STORAGE_PREFIX)) {
+      const qid = key.slice(STORAGE_PREFIX.length);
+      if (!quizzes[qid]) {
+        quizzes[qid] = loadQuizProgress(qid);
+      }
+    }
+  }
+
+  return {
+    app: 'medquiz-pro',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    preferences: {
+      theme: localStorage.getItem(THEME_KEY) || 'light',
+      fontScale: parseFloat(localStorage.getItem(FONT_SCALE_KEY) || '1') || 1,
+    },
+    quizzes,
+  };
+}
+
+/**
+ * Validate and restore a backup JSON object into localStorage.
+ * Returns summary counts of restored items.
+ */
+export function restoreBackupPayload(payload) {
+  if (!payload || typeof payload !== 'object' || !payload.quizzes || typeof payload.quizzes !== 'object') {
+    throw new Error('File backup không đúng định dạng MedQuiz (.json).');
+  }
+
+  let quizCount = 0;
+  let answerCount = 0;
+  let bookmarkCount = 0;
+  let noteCount = 0;
+
+  for (const [quizId, entry] of Object.entries(payload.quizzes)) {
+    if (!entry || typeof entry !== 'object') continue;
+    const answers = entry.answers && typeof entry.answers === 'object' ? entry.answers : {};
+    const bookmarks = entry.bookmarks && typeof entry.bookmarks === 'object' ? entry.bookmarks : {};
+    const rawNotes = entry.notes && typeof entry.notes === 'object' ? entry.notes : {};
+    const notes = {};
+    for (const [k, v] of Object.entries(rawNotes)) {
+      if (typeof v === 'string' && v.length > 0) {
+        notes[k] = v;
+      }
+    }
+
+    saveQuizProgress(quizId, { answers, bookmarks, notes });
+    quizCount += 1;
+    answerCount += Object.keys(answers).length;
+    bookmarkCount += Object.values(bookmarks).filter(Boolean).length;
+    noteCount += Object.values(notes).filter((n) => n.trim().length > 0).length;
+  }
+
+  let restoredPrefs = null;
+  if (payload.preferences && typeof payload.preferences === 'object') {
+    const nextTheme = payload.preferences.theme === 'dark' ? 'dark' : 'light';
+    const scaleNum = Number(payload.preferences.fontScale);
+    const nextFontScale =
+      Number.isFinite(scaleNum) && scaleNum >= 0.85 && scaleNum <= 1.3 ? scaleNum : 1;
+    localStorage.setItem(THEME_KEY, nextTheme);
+    localStorage.setItem(FONT_SCALE_KEY, String(nextFontScale));
+    restoredPrefs = { theme: nextTheme, fontScale: nextFontScale };
+  }
+
+  return { quizCount, answerCount, bookmarkCount, noteCount, restoredPrefs };
+}
