@@ -16,11 +16,13 @@ import {
   Upload,
   CheckCircle2,
   AlertCircle,
+  FastForward,
 } from 'lucide-react';
 import { QUIZ_SETS, getQuizById } from './data';
 import {
   THEME_KEY,
   FONT_SCALE_KEY,
+  AUTO_NEXT_KEY,
   loadQuizProgress,
   saveQuizProgress,
   buildBackupPayload,
@@ -30,6 +32,8 @@ import QuestionCard from './components/QuestionCard';
 import QuestionPalette from './components/QuestionPalette';
 import ReviewView from './components/ReviewView';
 import LessonMenu from './components/LessonMenu';
+
+const NUMBER_TO_LETTER = ['A', 'B', 'C', 'D'];
 
 function shuffleArray(items) {
   const arr = [...items];
@@ -47,6 +51,20 @@ function formatClock(totalSeconds) {
   return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 }
 
+/**
+ * Resolve keyboard event for top-row 1-4 or Numpad 1-4 into option letter A-D.
+ */
+function getAnswerLetterFromNumberKey(e) {
+  if (e.key >= '1' && e.key <= '4') {
+    return NUMBER_TO_LETTER[Number(e.key) - 1];
+  }
+  if (e.code === 'Digit1' || e.code === 'Numpad1') return 'A';
+  if (e.code === 'Digit2' || e.code === 'Numpad2') return 'B';
+  if (e.code === 'Digit3' || e.code === 'Numpad3') return 'C';
+  if (e.code === 'Digit4' || e.code === 'Numpad4') return 'D';
+  return null;
+}
+
 export default function App() {
   const [activeQuizId, setActiveQuizId] = useState(QUIZ_SETS[0]?.id || '');
   const quiz = useMemo(() => getQuizById(activeQuizId), [activeQuizId]);
@@ -57,6 +75,9 @@ export default function App() {
     const saved = parseFloat(localStorage.getItem(FONT_SCALE_KEY));
     return Number.isFinite(saved) ? saved : 1;
   });
+  const [autoNext, setAutoNext] = useState(
+    () => localStorage.getItem(AUTO_NEXT_KEY) === 'true'
+  );
 
   // Persistent practice state per quiz
   const [answers, setAnswers] = useState({});
@@ -76,6 +97,20 @@ export default function App() {
   const importInputRef = useRef(null);
   const toastTimerRef = useRef(null);
 
+  // Auto-next timer & live position refs (to prevent double-jump or stale jumps)
+  const autoNextTimerRef = useRef(null);
+  const currentQIdRef = useRef(currentQId);
+  const examIndexRef = useRef(0);
+
+  const cancelAutoNext = useCallback(() => {
+    if (autoNextTimerRef.current !== null) {
+      clearTimeout(autoNextTimerRef.current);
+      autoNextTimerRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => () => cancelAutoNext(), [cancelAutoNext]);
+
   const showToast = useCallback((type, message) => {
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     setToast({ type, message });
@@ -91,7 +126,15 @@ export default function App() {
   });
   const [examState, setExamState] = useState(null);
 
-  // Apply theme and font scale to root
+  useEffect(() => {
+    currentQIdRef.current = currentQId;
+  }, [currentQId]);
+
+  useEffect(() => {
+    examIndexRef.current = examState?.currentIndex ?? 0;
+  }, [examState?.currentIndex]);
+
+  // Apply theme, font scale, and autoNext preference to storage
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem(THEME_KEY, theme);
@@ -102,9 +145,21 @@ export default function App() {
     localStorage.setItem(FONT_SCALE_KEY, String(fontScale));
   }, [fontScale]);
 
+  useEffect(() => {
+    localStorage.setItem(AUTO_NEXT_KEY, String(autoNext));
+    if (!autoNext) cancelAutoNext();
+  }, [autoNext, cancelAutoNext]);
+
+  // Cancel any pending auto-next when switching modes
+  useEffect(() => {
+    cancelAutoNext();
+  }, [mode, cancelAutoNext]);
+
   // Load saved progress when switching quiz
   useEffect(() => {
     if (!quiz) return;
+    document.title = `MedQuiz — ${quiz.title} (${quiz.category})`;
+    cancelAutoNext();
     const saved = loadQuizProgress(quiz.id);
     setAnswers(saved.answers);
     setBookmarks(saved.bookmarks);
@@ -118,7 +173,7 @@ export default function App() {
     setFilter('all');
     setRevealedIds({});
     setExamState(null);
-  }, [quiz]);
+  }, [quiz, cancelAutoNext]);
 
   // Persist practice progress (answers, bookmarks, notes)
   useEffect(() => {
@@ -186,12 +241,70 @@ export default function App() {
     return { total: quiz.questions.length, answered, correct, wrong, bookmarked, noted };
   }, [quiz, answers, bookmarks, notes]);
 
-  const handlePracticeSelectAnswer = useCallback((qid, letter) => {
-    setAnswers((prev) => {
-      if (prev[qid]) return prev;
-      return { ...prev, [qid]: letter };
-    });
-  }, []);
+  // Manual navigation helpers (always cancel pending auto-next)
+  const goToPracticeQuestion = useCallback(
+    (qid) => {
+      cancelAutoNext();
+      setCurrentQId(qid);
+    },
+    [cancelAutoNext]
+  );
+
+  const goPracticePrev = useCallback(() => {
+    cancelAutoNext();
+    const prevQ = visiblePracticeQuestions[currentPracticeIndex - 1];
+    if (prevQ) setCurrentQId(prevQ.id);
+  }, [cancelAutoNext, visiblePracticeQuestions, currentPracticeIndex]);
+
+  const goPracticeNext = useCallback(() => {
+    cancelAutoNext();
+    const nextQ = visiblePracticeQuestions[currentPracticeIndex + 1];
+    if (nextQ) setCurrentQId(nextQ.id);
+  }, [cancelAutoNext, visiblePracticeQuestions, currentPracticeIndex]);
+
+  const goExamIndex = useCallback(
+    (idx) => {
+      cancelAutoNext();
+      setExamState((prev) => {
+        if (!prev) return prev;
+        const clamped = Math.max(0, Math.min(prev.questions.length - 1, idx));
+        return { ...prev, currentIndex: clamped };
+      });
+    },
+    [cancelAutoNext]
+  );
+
+  const handlePracticeSelectAnswer = useCallback(
+    (qid, letter) => {
+      if (answers[qid]) return;
+      const qObj = questionMap.get(qid);
+      if (!qObj) return;
+
+      cancelAutoNext();
+      setAnswers((prev) => {
+        if (prev[qid]) return prev;
+        return { ...prev, [qid]: letter };
+      });
+
+      // Schedule auto-next when enabled (600ms if correct, 1500ms if wrong)
+      if (autoNext) {
+        const idx = visiblePracticeQuestions.findIndex((q) => q.id === qid);
+        const nextQ = idx >= 0 ? visiblePracticeQuestions[idx + 1] : null;
+        if (nextQ) {
+          const isCorrect = letter === qObj.answer;
+          const delayMs = isCorrect ? 600 : 1500;
+          const nextId = nextQ.id;
+          autoNextTimerRef.current = setTimeout(() => {
+            autoNextTimerRef.current = null;
+            if (currentQIdRef.current === qid) {
+              setCurrentQId(nextId);
+            }
+          }, delayMs);
+        }
+      }
+    },
+    [answers, questionMap, cancelAutoNext, autoNext, visiblePracticeQuestions]
+  );
 
   const handleToggleBookmark = useCallback((qid) => {
     setBookmarks((prev) => {
@@ -214,21 +327,26 @@ export default function App() {
     });
   }, []);
 
-  const handleResetSingleQuestion = useCallback((qid) => {
-    setAnswers((prev) => {
-      const next = { ...prev };
-      delete next[qid];
-      return next;
-    });
-    setRevealedIds((prev) => {
-      const next = { ...prev };
-      delete next[qid];
-      return next;
-    });
-  }, []);
+  const handleResetSingleQuestion = useCallback(
+    (qid) => {
+      cancelAutoNext();
+      setAnswers((prev) => {
+        const next = { ...prev };
+        delete next[qid];
+        return next;
+      });
+      setRevealedIds((prev) => {
+        const next = { ...prev };
+        delete next[qid];
+        return next;
+      });
+    },
+    [cancelAutoNext]
+  );
 
   const handleRetryWrong = () => {
     if (!quiz) return;
+    cancelAutoNext();
     const wrongIds = quiz.questions
       .filter((q) => answers[q.id] && answers[q.id] !== q.answer)
       .map((q) => q.id);
@@ -250,9 +368,9 @@ export default function App() {
     setCurrentQId(wrongIds[0]);
   };
 
-  // Dedicated "Luyện tập câu đã lưu (Bookmark)" mode
   const handleStartBookmarkedPractice = () => {
     if (!quiz) return;
+    cancelAutoNext();
     const markedIds = quiz.questions
       .filter((q) => Boolean(bookmarks[q.id]))
       .map((q) => q.id);
@@ -264,9 +382,9 @@ export default function App() {
     setCurrentQId(markedIds[0]);
   };
 
-  // Reset answers ONLY for the currently active bookmarked session (keeps bookmarks intact!)
   const handleResetBookmarkedSession = () => {
     if (practiceIds.length === 0) return;
+    cancelAutoNext();
     setAnswers((prev) => {
       const next = { ...prev };
       for (const id of practiceIds) delete next[id];
@@ -283,6 +401,7 @@ export default function App() {
 
   const handleRestoreAllQuestions = () => {
     if (!quiz) return;
+    cancelAutoNext();
     const allIds = quiz.questions.map((q) => q.id);
     setPracticeIds(allIds);
     setPracticeSessionMode('all');
@@ -291,6 +410,7 @@ export default function App() {
   };
 
   const handleShufflePractice = () => {
+    cancelAutoNext();
     setPracticeIds((prev) => {
       const shuffled = shuffleArray(prev);
       setCurrentQId(shuffled[0] ?? null);
@@ -300,6 +420,7 @@ export default function App() {
 
   const handleResetAllProgress = () => {
     if (!quiz) return;
+    cancelAutoNext();
     setAnswers({});
     setRevealedIds({});
     const allIds = quiz.questions.map((q) => q.id);
@@ -312,7 +433,6 @@ export default function App() {
   // Export & Import JSON backup
   const handleExportBackup = () => {
     try {
-      // Ensure latest active state is saved before building payload
       if (quiz && hydratedQuizId === quiz.id) {
         saveQuizProgress(quiz.id, { answers, bookmarks, notes });
       }
@@ -351,6 +471,9 @@ export default function App() {
         if (summary.restoredPrefs) {
           setTheme(summary.restoredPrefs.theme);
           setFontScale(summary.restoredPrefs.fontScale);
+          if (typeof summary.restoredPrefs.autoNext === 'boolean') {
+            setAutoNext(summary.restoredPrefs.autoNext);
+          }
         }
         if (quiz) {
           const reloaded = loadQuizProgress(quiz.id);
@@ -390,6 +513,7 @@ export default function App() {
 
   const handleStartExam = () => {
     if (!quiz) return;
+    cancelAutoNext();
     const pool = examConfig.shuffleQuestions
       ? shuffleArray(quiz.questions)
       : [...quiz.questions];
@@ -409,64 +533,105 @@ export default function App() {
     });
   };
 
-  const handleExamSelectAnswer = useCallback((qid, letter) => {
-    setExamState((prev) => {
-      if (!prev || prev.status !== 'running') return prev;
-      return {
-        ...prev,
-        answers: { ...prev.answers, [qid]: letter },
-      };
-    });
-  }, []);
+  const handleExamSelectAnswer = useCallback(
+    (qid, letter) => {
+      if (!examState || examState.status !== 'running') return;
+      cancelAutoNext();
+      const idxAtAnswer = examState.currentIndex;
+      const totalLen = examState.questions.length;
+
+      setExamState((prev) => {
+        if (!prev || prev.status !== 'running') return prev;
+        return {
+          ...prev,
+          answers: { ...prev.answers, [qid]: letter },
+        };
+      });
+
+      // Auto-next in Exam Mode after 350ms
+      if (autoNext && idxAtAnswer < totalLen - 1) {
+        autoNextTimerRef.current = setTimeout(() => {
+          autoNextTimerRef.current = null;
+          setExamState((prev) => {
+            if (
+              !prev ||
+              prev.status !== 'running' ||
+              prev.currentIndex !== idxAtAnswer ||
+              examIndexRef.current !== idxAtAnswer
+            ) {
+              return prev;
+            }
+            return { ...prev, currentIndex: idxAtAnswer + 1 };
+          });
+        }, 350);
+      }
+    },
+    [examState, cancelAutoNext, autoNext]
+  );
 
   const handleSubmitExam = () => {
+    cancelAutoNext();
     setExamState((prev) => (prev ? { ...prev, status: 'submitted' } : prev));
   };
 
-  // Keyboard shortcuts for Practice & Exam modes (disabled while typing in inputs/textareas)
+  // Conflict-free keyboard shortcuts:
+  // 1-4 (top-row or Numpad) -> select A-D
+  // A / ArrowLeft -> previous question
+  // D / ArrowRight -> next question
+  // B -> toggle bookmark
+  // Disabled whenever focused inside input/textarea/select/contentEditable or with modifier keys.
   useEffect(() => {
     const onKeyDown = (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
       const tag = e.target?.tagName?.toLowerCase();
-      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) {
+      if (
+        tag === 'input' ||
+        tag === 'textarea' ||
+        tag === 'select' ||
+        e.target?.isContentEditable
+      ) {
         return;
       }
 
+      const keyUpper = e.key.toUpperCase();
+      const numberLetter = getAnswerLetterFromNumberKey(e);
+
       if (mode === 'practice' && currentPracticeQuestion) {
-        const key = e.key.toUpperCase();
-        if (['A', 'B', 'C', 'D'].includes(key) && currentPracticeQuestion.options[key]) {
-          handlePracticeSelectAnswer(currentPracticeQuestion.id, key);
-        } else if (e.key === 'ArrowRight') {
-          const next = visiblePracticeQuestions[currentPracticeIndex + 1];
-          if (next) setCurrentQId(next.id);
-        } else if (e.key === 'ArrowLeft') {
-          const prev = visiblePracticeQuestions[currentPracticeIndex - 1];
-          if (prev) setCurrentQId(prev.id);
-        } else if (key === 'B') {
+        if (numberLetter && currentPracticeQuestion.options[numberLetter]) {
+          e.preventDefault();
+          handlePracticeSelectAnswer(currentPracticeQuestion.id, numberLetter);
+        } else if (keyUpper === 'A' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          goPracticePrev();
+        } else if (keyUpper === 'D' || e.key === 'ArrowRight') {
+          e.preventDefault();
+          goPracticeNext();
+        } else if (keyUpper === 'B') {
+          e.preventDefault();
           handleToggleBookmark(currentPracticeQuestion.id);
         }
       } else if (mode === 'exam' && examState) {
         const curQ = examState.questions[examState.currentIndex];
         if (!curQ) return;
-        const key = e.key.toUpperCase();
         if (
           examState.status === 'running' &&
-          ['A', 'B', 'C', 'D'].includes(key) &&
-          curQ.options[key]
+          numberLetter &&
+          curQ.options[numberLetter]
         ) {
-          handleExamSelectAnswer(curQ.id, key);
-        } else if (e.key === 'ArrowRight') {
-          setExamState((prev) =>
-            prev && prev.currentIndex < prev.questions.length - 1
-              ? { ...prev, currentIndex: prev.currentIndex + 1 }
-              : prev
-          );
-        } else if (e.key === 'ArrowLeft') {
-          setExamState((prev) =>
-            prev && prev.currentIndex > 0
-              ? { ...prev, currentIndex: prev.currentIndex - 1 }
-              : prev
-          );
-        } else if (key === 'B') {
+          e.preventDefault();
+          handleExamSelectAnswer(curQ.id, numberLetter);
+        } else if (keyUpper === 'A' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          if (examState.currentIndex > 0) {
+            goExamIndex(examState.currentIndex - 1);
+          }
+        } else if (keyUpper === 'D' || e.key === 'ArrowRight') {
+          e.preventDefault();
+          if (examState.currentIndex < examState.questions.length - 1) {
+            goExamIndex(examState.currentIndex + 1);
+          }
+        } else if (keyUpper === 'B') {
+          e.preventDefault();
           handleToggleBookmark(curQ.id);
         }
       }
@@ -477,12 +642,13 @@ export default function App() {
   }, [
     mode,
     currentPracticeQuestion,
-    currentPracticeIndex,
-    visiblePracticeQuestions,
     examState,
     handlePracticeSelectAnswer,
     handleExamSelectAnswer,
     handleToggleBookmark,
+    goPracticePrev,
+    goPracticeNext,
+    goExamIndex,
   ]);
 
   if (!quiz) {
@@ -493,7 +659,8 @@ export default function App() {
     );
   }
 
-  const isSubsetPractice = practiceSessionMode !== 'all' || practiceIds.length < quiz.questions.length;
+  const isSubsetPractice =
+    practiceSessionMode !== 'all' || practiceIds.length < quiz.questions.length;
   const examScore = examState
     ? examState.questions.reduce(
         (acc, q) => acc + (examState.answers[q.id] === q.answer ? 1 : 0),
@@ -549,6 +716,24 @@ export default function App() {
           </nav>
 
           <div className="topbar-tools">
+            <button
+              type="button"
+              id="btn-toggle-auto-next"
+              className={`icon-btn auto-next-btn ${autoNext ? 'active' : ''}`}
+              onClick={() => setAutoNext((prev) => !prev)}
+              aria-pressed={autoNext}
+              title={
+                autoNext
+                  ? 'Đang BẬT Tự chuyển câu (Đúng: 0.6s · Sai: 1.5s · Thi thử: 0.35s)'
+                  : 'Bật Tự chuyển câu sau khi chọn đáp án'
+              }
+            >
+              <FastForward size={15} />
+              <span className="tool-label">Tự chuyển câu</span>
+            </button>
+
+            <span className="toolbar-divider" aria-hidden="true" />
+
             <input
               ref={importInputRef}
               id="input-import-backup"
@@ -695,7 +880,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Active subset session banner (Bookmark or Retry Wrong) */}
             {practiceSessionMode === 'bookmarked' && (
               <div className="session-banner is-bookmark" id="bookmarked-session-banner">
                 <div className="session-banner-text">
@@ -776,30 +960,27 @@ export default function App() {
                     currentPracticeQuestion &&
                     handleChangeNote(currentPracticeQuestion.id, val)
                   }
+                  onNoteInteract={cancelAutoNext}
                   revealMode={
                     currentPracticeQuestion && revealedIds[currentPracticeQuestion.id]
                       ? 'revealed'
                       : 'immediate'
                   }
-                  onRevealNow={() =>
-                    currentPracticeQuestion &&
-                    setRevealedIds((prev) => ({
-                      ...prev,
-                      [currentPracticeQuestion.id]: true,
-                    }))
-                  }
+                  onRevealNow={() => {
+                    cancelAutoNext();
+                    if (currentPracticeQuestion) {
+                      setRevealedIds((prev) => ({
+                        ...prev,
+                        [currentPracticeQuestion.id]: true,
+                      }));
+                    }
+                  }}
                   onResetQuestion={() =>
                     currentPracticeQuestion &&
                     handleResetSingleQuestion(currentPracticeQuestion.id)
                   }
-                  onPrev={() => {
-                    const prevQ = visiblePracticeQuestions[currentPracticeIndex - 1];
-                    if (prevQ) setCurrentQId(prevQ.id);
-                  }}
-                  onNext={() => {
-                    const nextQ = visiblePracticeQuestions[currentPracticeIndex + 1];
-                    if (nextQ) setCurrentQId(nextQ.id);
-                  }}
+                  onPrev={goPracticePrev}
+                  onNext={goPracticeNext}
                   hasPrev={currentPracticeIndex > 0}
                   hasNext={currentPracticeIndex < visiblePracticeQuestions.length - 1}
                 />
@@ -811,8 +992,11 @@ export default function App() {
                 answers={answers}
                 bookmarks={bookmarks}
                 filter={filter}
-                onFilterChange={setFilter}
-                onSelectQuestion={(qid) => setCurrentQId(qid)}
+                onFilterChange={(f) => {
+                  cancelAutoNext();
+                  setFilter(f);
+                }}
+                onSelectQuestion={(qid) => goToPracticeQuestion(qid)}
                 revealMode="immediate"
               />
             </div>
@@ -930,7 +1114,10 @@ export default function App() {
                     type="button"
                     id="btn-new-exam"
                     className="btn btn-primary"
-                    onClick={() => setExamState(null)}
+                    onClick={() => {
+                      cancelAutoNext();
+                      setExamState(null);
+                    }}
                   >
                     Tạo đề thi mới
                   </button>
@@ -956,7 +1143,10 @@ export default function App() {
                   <button
                     type="button"
                     className="btn btn-secondary"
-                    onClick={() => setExamState(null)}
+                    onClick={() => {
+                      cancelAutoNext();
+                      setExamState(null);
+                    }}
                   >
                     Thoát bài thi
                   </button>
@@ -994,30 +1184,17 @@ export default function App() {
                   onToggleBookmark={() =>
                     handleToggleBookmark(examState.questions[examState.currentIndex].id)
                   }
-                  note={
-                    notes[examState.questions[examState.currentIndex]?.id] || ''
-                  }
+                  note={notes[examState.questions[examState.currentIndex]?.id] || ''}
                   onChangeNote={(val) =>
                     handleChangeNote(examState.questions[examState.currentIndex].id, val)
                   }
+                  onNoteInteract={cancelAutoNext}
                   revealMode={examState.status === 'submitted' ? 'revealed' : 'hidden'}
                   optionOrder={
                     examState.optionOrders[examState.questions[examState.currentIndex]?.id]
                   }
-                  onPrev={() =>
-                    setExamState((prev) =>
-                      prev && prev.currentIndex > 0
-                        ? { ...prev, currentIndex: prev.currentIndex - 1 }
-                        : prev
-                    )
-                  }
-                  onNext={() =>
-                    setExamState((prev) =>
-                      prev && prev.currentIndex < prev.questions.length - 1
-                        ? { ...prev, currentIndex: prev.currentIndex + 1 }
-                        : prev
-                    )
-                  }
+                  onPrev={() => goExamIndex(examState.currentIndex - 1)}
+                  onNext={() => goExamIndex(examState.currentIndex + 1)}
                   hasPrev={examState.currentIndex > 0}
                   hasNext={examState.currentIndex < examState.questions.length - 1}
                 />
@@ -1030,9 +1207,7 @@ export default function App() {
                 bookmarks={bookmarks}
                 filter="all"
                 onFilterChange={() => {}}
-                onSelectQuestion={(_qid, idx) =>
-                  setExamState((prev) => (prev ? { ...prev, currentIndex: idx } : prev))
-                }
+                onSelectQuestion={(_qid, idx) => goExamIndex(idx)}
                 revealMode={examState.status === 'submitted' ? 'revealed' : 'hidden'}
                 showFilters={false}
               />
@@ -1054,16 +1229,8 @@ export default function App() {
       </main>
 
       {toast && (
-        <div
-          role="status"
-          id="app-toast"
-          className={`toast-banner ${toast.type}`}
-        >
-          {toast.type === 'success' ? (
-            <CheckCircle2 size={17} />
-          ) : (
-            <AlertCircle size={17} />
-          )}
+        <div role="status" id="app-toast" className={`toast-banner ${toast.type}`}>
+          {toast.type === 'success' ? <CheckCircle2 size={17} /> : <AlertCircle size={17} />}
           <span>{toast.message}</span>
         </div>
       )}

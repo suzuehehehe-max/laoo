@@ -3,19 +3,14 @@ import { StickyNote, Plus, Pencil, Check, Trash2, AlertTriangle } from 'lucide-r
 
 /**
  * Smart per-question personal Note component.
- *
- * Behavior:
- * - When `autoExpand` is true (e.g., after answering in Practice, reviewing a submitted Exam,
- *   or browsing in Quick Review) AND the question has a saved note, the note automatically
- *   expands into a highlighted callout right below the options (with stronger warning emphasis
- *   when `isWrong` is true so the learner immediately reviews their note after a mistake).
- * - When there is no note yet (or before answering), displays a compact `+ Thêm ghi chú`
- *   (or `Xem ghi chú`) trigger button so it stays clean and never spoils answers prematurely.
+ * Calls `onInteract` whenever the learner clicks to open/edit or focuses the textarea
+ * so any pending auto-next timer is immediately cancelled.
  */
 export default function QuestionNote({
   questionId,
   note = '',
   onChangeNote,
+  onInteract,
   autoExpand = false,
   isWrong = false,
   compact = false,
@@ -25,13 +20,11 @@ export default function QuestionNote({
   const [manualOpen, setManualOpen] = useState(false);
   const textareaRef = useRef(null);
 
-  // Reset local editor open state when switching to a different question
   useEffect(() => {
     setIsEditing(false);
     setManualOpen(false);
   }, [questionId]);
 
-  // Focus textarea when entering edit mode
   useEffect(() => {
     if (isEditing && textareaRef.current) {
       const el = textareaRef.current;
@@ -40,6 +33,10 @@ export default function QuestionNote({
       el.selectionEnd = el.value.length;
     }
   }, [isEditing]);
+
+  const notifyInteract = () => {
+    if (onInteract) onInteract();
+  };
 
   const shouldShowBox = isEditing || manualOpen || (autoExpand && hasNote);
 
@@ -51,6 +48,7 @@ export default function QuestionNote({
           id={`btn-add-note-${questionId}`}
           className={`note-trigger-btn ${hasNote ? 'has-note' : ''}`}
           onClick={() => {
+            notifyInteract();
             if (hasNote) {
               setManualOpen(true);
             } else {
@@ -74,7 +72,11 @@ export default function QuestionNote({
     .join(' ');
 
   return (
-    <div className={boxClass} id={`note-box-${questionId}`}>
+    <div
+      className={boxClass}
+      id={`note-box-${questionId}`}
+      onMouseDown={notifyInteract}
+    >
       <div className="note-box-header">
         <div className="note-box-title">
           {isWrong ? <AlertTriangle size={15} /> : <StickyNote size={15} />}
@@ -94,6 +96,7 @@ export default function QuestionNote({
                   type="button"
                   className="note-mini-btn danger"
                   onClick={() => {
+                    notifyInteract();
                     onChangeNote('');
                     setIsEditing(false);
                     setManualOpen(false);
@@ -122,7 +125,10 @@ export default function QuestionNote({
               type="button"
               id={`btn-edit-note-${questionId}`}
               className="note-mini-btn"
-              onClick={() => setIsEditing(true)}
+              onClick={() => {
+                notifyInteract();
+                setIsEditing(true);
+              }}
             >
               <Pencil size={13} />
               <span>Chỉnh sửa</span>
@@ -139,7 +145,11 @@ export default function QuestionNote({
           rows={4}
           placeholder="Nhập ghi chú lâm sàng, mẹo nhớ phác đồ, cơ chế thuốc hoặc lý do dễ nhầm... (hỗ trợ nhiều dòng)"
           value={note}
-          onChange={(e) => onChangeNote(e.target.value)}
+          onFocus={notifyInteract}
+          onChange={(e) => {
+            notifyInteract();
+            onChangeNote(e.target.value);
+          }}
         />
       ) : (
         <div className="note-content">{note}</div>

@@ -20,6 +20,7 @@ export default function QuestionCard({
   onToggleBookmark,
   note = '',
   onChangeNote,
+  onNoteInteract,
   revealMode, // 'immediate' | 'hidden' | 'revealed'
   onRevealNow,
   onResetQuestion,
@@ -163,19 +164,23 @@ export default function QuestionCard({
           questionId={question.id}
           note={note}
           onChangeNote={onChangeNote}
+          onInteract={onNoteInteract}
           autoExpand={showResult}
           isWrong={showResult && isWrongSelected}
         />
       )}
 
       <footer className="question-footer">
-        <div className="keyboard-hint">
+        <div className="keyboard-hint" id="keyboard-shortcut-hint">
           <span>
-            <span className="kbd">A</span>–<span className="kbd">D</span> chọn đáp án
+            <span className="kbd">1</span>–<span className="kbd">4</span> chọn đáp án
           </span>
+          <span aria-hidden="true">·</span>
           <span>
-            <span className="kbd">←</span> <span className="kbd">→</span> chuyển câu
+            <span className="kbd">A</span> / <span className="kbd">D</span> hoặc{' '}
+            <span className="kbd">←</span> / <span className="kbd">→</span> chuyển câu
           </span>
+          <span aria-hidden="true">·</span>
           <span>
             <span className="kbd">B</span> đánh dấu
           </span>

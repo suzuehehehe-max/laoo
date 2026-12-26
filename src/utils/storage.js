@@ -1,6 +1,7 @@
 export const STORAGE_PREFIX = 'medquiz_progress_v1_';
 export const THEME_KEY = 'medquiz_theme';
 export const FONT_SCALE_KEY = 'medquiz_font_scale';
+export const AUTO_NEXT_KEY = 'medquiz_auto_next';
 
 /**
  * Load saved progress (answers, bookmarks, notes) for a given quizId from localStorage.
@@ -75,12 +76,10 @@ export function getQuizSummaryStats(quiz, liveOverride = null) {
 export function buildBackupPayload(quizSets) {
   const quizzes = {};
 
-  // Ensure every registered quiz is included
   for (const quiz of quizSets) {
     quizzes[quiz.id] = loadQuizProgress(quiz.id);
   }
 
-  // Also preserve any extra quiz progress stored in localStorage
   for (let i = 0; i < localStorage.length; i += 1) {
     const key = localStorage.key(i);
     if (key && key.startsWith(STORAGE_PREFIX)) {
@@ -98,6 +97,7 @@ export function buildBackupPayload(quizSets) {
     preferences: {
       theme: localStorage.getItem(THEME_KEY) || 'light',
       fontScale: parseFloat(localStorage.getItem(FONT_SCALE_KEY) || '1') || 1,
+      autoNext: localStorage.getItem(AUTO_NEXT_KEY) === 'true',
     },
     quizzes,
   };
@@ -142,9 +142,11 @@ export function restoreBackupPayload(payload) {
     const scaleNum = Number(payload.preferences.fontScale);
     const nextFontScale =
       Number.isFinite(scaleNum) && scaleNum >= 0.85 && scaleNum <= 1.3 ? scaleNum : 1;
+    const nextAutoNext = Boolean(payload.preferences.autoNext);
     localStorage.setItem(THEME_KEY, nextTheme);
     localStorage.setItem(FONT_SCALE_KEY, String(nextFontScale));
-    restoredPrefs = { theme: nextTheme, fontScale: nextFontScale };
+    localStorage.setItem(AUTO_NEXT_KEY, String(nextAutoNext));
+    restoredPrefs = { theme: nextTheme, fontScale: nextFontScale, autoNext: nextAutoNext };
   }
 
   return { quizCount, answerCount, bookmarkCount, noteCount, restoredPrefs };
