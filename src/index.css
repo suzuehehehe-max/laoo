@@ -1673,3 +1673,195 @@ button {
   border-color: var(--accent);
   color: var(--accent-text);
 }
+
+
+/* ==========================================================================
+   Firebase Google Auth & Real-Time Cloud Sync UI
+   ========================================================================== */
+
+.auth-menu-wrap {
+  position: relative;
+}
+
+.auth-btn {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.auth-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background-color: var(--accent-soft);
+}
+
+.auth-avatar-btn {
+  padding: 0 0.42rem 0 0.28rem;
+  gap: 0.32rem;
+}
+
+.auth-avatar-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-avatar-img,
+.auth-avatar-fallback {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-avatar-fallback {
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.sync-dot {
+  position: absolute;
+  bottom: -1px;
+  right: -2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--bg-surface);
+  background-color: var(--correct);
+}
+
+.sync-dot.syncing {
+  background-color: var(--bookmark);
+}
+
+.sync-dot.error {
+  background-color: var(--wrong);
+}
+
+.auth-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 270px;
+  max-width: calc(100vw - 2rem);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-elevated);
+  z-index: 70;
+  overflow: hidden;
+}
+
+.auth-user-info {
+  padding: 0.8rem 0.95rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--bg-page);
+}
+
+.auth-user-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.auth-user-email {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.auth-sync-status {
+  padding: 0.6rem 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--correct);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.auth-sync-status.syncing {
+  color: var(--bookmark);
+}
+
+.auth-sync-status.error {
+  color: var(--wrong);
+}
+
+.auth-sync-error-detail {
+  margin: 0;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--wrong);
+  background-color: var(--wrong-bg);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.auth-dropdown-actions {
+  padding: 0.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.auth-action-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 0.52rem 0.65rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: left;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.auth-action-item:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+}
+
+.auth-action-item:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auth-action-item.danger {
+  color: var(--wrong);
+}
+
+.auth-action-item.danger:hover {
+  background-color: var(--wrong-bg);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  animation: spin 0.9s linear infinite;
+}
+
+@media (max-width: 1180px) {
+  .tool-label-lg {
+    display: none;
+  }
+}

@@ -28,10 +28,23 @@ import {
   buildBackupPayload,
   restoreBackupPayload,
 } from './utils/storage';
+import {
+  signInWithGoogle,
+  completeRedirectSignIn,
+  signOutUser,
+  subscribeAuthState,
+  syncInitialCloudState,
+  subscribeToCloudData,
+  saveQuizToCloud,
+  savePreferencesToCloud,
+  normalizeQuizEntry,
+  formatFirebaseError,
+} from './utils/firebase';
 import QuestionCard from './components/QuestionCard';
 import QuestionPalette from './components/QuestionPalette';
 import ReviewView from './components/ReviewView';
 import LessonMenu from './components/LessonMenu';
+import AuthButton from './components/AuthButton';
 
 const NUMBER_TO_LETTER = ['A', 'B', 'C', 'D'];
 
@@ -51,9 +64,6 @@ function formatClock(totalSeconds) {
   return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 }
 
-/**
- * Resolve keyboard event for top-row 1-4 or Numpad 1-4 into option letter A-D.
- */
 function getAnswerLetterFromNumberKey(e) {
   if (e.key >= '1' && e.key <= '4') {
     return NUMBER_TO_LETTER[Number(e.key) - 1];
@@ -63,6 +73,19 @@ function getAnswerLetterFromNumberKey(e) {
   if (e.code === 'Digit3' || e.code === 'Numpad3') return 'C';
   if (e.code === 'Digit4' || e.code === 'Numpad4') return 'D';
   return null;
+}
+
+function serializeQuizEntry(entry) {
+  const norm = normalizeQuizEntry(entry);
+  return JSON.stringify(norm);
+}
+
+function serializePrefs(prefs) {
+  return JSON.stringify({
+    theme: prefs.theme === 'dark' ? 'dark' : 'light',
+    fontScale: Number(prefs.fontScale) || 1,
+    autoNext: Boolean(prefs.autoNext),
+  });
 }
 
 export default function App() {
@@ -78,6 +101,12 @@ export default function App() {
   const [autoNext, setAutoNext] = useState(
     () => localStorage.getItem(AUTO_NEXT_KEY) === 'true'
   );
+
+  // Firebase Auth & real-time Firestore sync state
+  const [user, setUser] = useState(null);
+  const [authLoading, setAuthLoading] = useState(true);
+  const [syncStatus, setSyncStatus] = useState('idle'); // 'idle' | 'syncing' | 'synced' | 'error'
+  const [syncError, setSyncError] = useState('');
 
   // Persistent practice state per quiz
   const [answers, setAnswers] = useState({});
@@ -97,7 +126,16 @@ export default function App() {
   const importInputRef = useRef(null);
   const toastTimerRef = useRef(null);
 
-  // Auto-next timer & live position refs (to prevent double-jump or stale jumps)
+  // Live refs for safe async callbacks & anti-echo Firestore sync
+  const activeQuizIdRef = useRef(activeQuizId);
+  const cloudReadyRef = useRef(false);
+  const lastSyncedQuizJsonRef = useRef({});
+  const lastSyncedPrefsJsonRef = useRef('');
+  const quizPushTimerRef = useRef(null);
+  const prefsPushTimerRef = useRef(null);
+  const latestPrefsRef = useRef({ theme, fontScale, autoNext });
+
+  // Auto-next timer & live position refs
   const autoNextTimerRef = useRef(null);
   const currentQIdRef = useRef(currentQId);
   const examIndexRef = useRef(0);
@@ -114,7 +152,7 @@ export default function App() {
   const showToast = useCallback((type, message) => {
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     setToast({ type, message });
-    toastTimerRef.current = setTimeout(() => setToast(null), 4200);
+    toastTimerRef.current = setTimeout(() => setToast(null), 4500);
   }, []);
 
   // Exam mode state
@@ -127,6 +165,14 @@ export default function App() {
   const [examState, setExamState] = useState(null);
 
   useEffect(() => {
+    activeQuizIdRef.current = activeQuizId;
+  }, [activeQuizId]);
+
+  useEffect(() => {
+    latestPrefsRef.current = { theme, fontScale, autoNext };
+  }, [theme, fontScale, autoNext]);
+
+  useEffect(() => {
     currentQIdRef.current = currentQId;
   }, [currentQId]);
 
@@ -134,7 +180,7 @@ export default function App() {
     examIndexRef.current = examState?.currentIndex ?? 0;
   }, [examState?.currentIndex]);
 
-  // Apply theme, font scale, and autoNext preference to storage
+  // Apply theme, font scale, and autoNext preference to localStorage
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem(THEME_KEY, theme);
@@ -150,10 +196,137 @@ export default function App() {
     if (!autoNext) cancelAutoNext();
   }, [autoNext, cancelAutoNext]);
 
-  // Cancel any pending auto-next when switching modes
   useEffect(() => {
     cancelAutoNext();
   }, [mode, cancelAutoNext]);
+
+  // Subscribe to Firebase Auth state & handle redirect fallback result
+  useEffect(() => {
+    completeRedirectSignIn().catch((err) => {
+      const msg = formatFirebaseError(err);
+      if (msg) showToast('error', msg);
+    });
+
+    const unsub = subscribeAuthState((firebaseUser) => {
+      setUser(firebaseUser);
+      setAuthLoading(false);
+    });
+    return unsub;
+  }, [showToast]);
+
+  // Real-time Firestore initial merge + onSnapshot subscription when signed in
+  useEffect(() => {
+    if (!user) {
+      cloudReadyRef.current = false;
+      lastSyncedQuizJsonRef.current = {};
+      lastSyncedPrefsJsonRef.current = '';
+      setSyncStatus('idle');
+      setSyncError('');
+      return undefined;
+    }
+
+    let cancelled = false;
+    let unsubCloud = null;
+
+    const runSyncSetup = async () => {
+      setSyncStatus('syncing');
+      setSyncError('');
+
+      try {
+        const localBackup = buildBackupPayload(QUIZ_SETS);
+        const { mergedQuizzes, resolvedPrefs } = await syncInitialCloudState(
+          user.uid,
+          localBackup.quizzes,
+          latestPrefsRef.current
+        );
+        if (cancelled) return;
+
+        // Save merged state to localStorage & record last-synced snapshots
+        for (const [qid, entry] of Object.entries(mergedQuizzes)) {
+          saveQuizProgress(qid, entry);
+          lastSyncedQuizJsonRef.current[qid] = serializeQuizEntry(entry);
+        }
+
+        const currentActiveId = activeQuizIdRef.current;
+        if (currentActiveId && mergedQuizzes[currentActiveId]) {
+          const activeEntry = mergedQuizzes[currentActiveId];
+          setAnswers(activeEntry.answers);
+          setBookmarks(activeEntry.bookmarks);
+          setNotes(activeEntry.notes);
+          setHydratedQuizId(currentActiveId);
+        }
+
+        lastSyncedPrefsJsonRef.current = serializePrefs(resolvedPrefs);
+        setTheme(resolvedPrefs.theme);
+        setFontScale(resolvedPrefs.fontScale);
+        setAutoNext(resolvedPrefs.autoNext);
+        setBackupVersion((v) => v + 1);
+
+        cloudReadyRef.current = true;
+        setSyncStatus('synced');
+
+        // Start real-time Firestore listener for updates from other devices
+        unsubCloud = subscribeToCloudData(user.uid, {
+          onQuizzesChange: (remoteQuizzes) => {
+            if (cancelled) return;
+            let anyChanged = false;
+            const curId = activeQuizIdRef.current;
+
+            for (const [qid, remoteEntry] of Object.entries(remoteQuizzes)) {
+              const serialized = serializeQuizEntry(remoteEntry);
+              if (lastSyncedQuizJsonRef.current[qid] !== serialized) {
+                lastSyncedQuizJsonRef.current[qid] = serialized;
+                saveQuizProgress(qid, remoteEntry);
+                anyChanged = true;
+
+                if (qid === curId) {
+                  setAnswers(remoteEntry.answers);
+                  setBookmarks(remoteEntry.bookmarks);
+                  setNotes(remoteEntry.notes);
+                }
+              }
+            }
+            if (anyChanged) {
+              setBackupVersion((v) => v + 1);
+            }
+            setSyncStatus('synced');
+          },
+          onPrefsChange: (remotePrefs) => {
+            if (cancelled) return;
+            const serialized = serializePrefs(remotePrefs);
+            if (lastSyncedPrefsJsonRef.current !== serialized) {
+              lastSyncedPrefsJsonRef.current = serialized;
+              setTheme(remotePrefs.theme);
+              setFontScale(remotePrefs.fontScale);
+              setAutoNext(remotePrefs.autoNext);
+            }
+          },
+          onError: (err) => {
+            if (cancelled) return;
+            const msg = formatFirebaseError(err) || 'Lỗi đồng bộ Firestore.';
+            setSyncStatus('error');
+            setSyncError(msg);
+          },
+        });
+      } catch (err) {
+        if (cancelled) return;
+        const msg = formatFirebaseError(err) || 'Không thể kết nối Firestore.';
+        setSyncStatus('error');
+        setSyncError(msg);
+        showToast('error', msg);
+      }
+    };
+
+    runSyncSetup();
+
+    return () => {
+      cancelled = true;
+      cloudReadyRef.current = false;
+      if (quizPushTimerRef.current) clearTimeout(quizPushTimerRef.current);
+      if (prefsPushTimerRef.current) clearTimeout(prefsPushTimerRef.current);
+      if (unsubCloud) unsubCloud();
+    };
+  }, [user, showToast]);
 
   // Load saved progress when switching quiz
   useEffect(() => {
@@ -175,11 +348,106 @@ export default function App() {
     setExamState(null);
   }, [quiz, cancelAutoNext]);
 
-  // Persist practice progress (answers, bookmarks, notes)
+  // Persist practice progress to localStorage immediately + debounced push to Firestore when signed in
   useEffect(() => {
     if (!quiz || hydratedQuizId !== quiz.id) return;
-    saveQuizProgress(quiz.id, { answers, bookmarks, notes });
-  }, [quiz, hydratedQuizId, answers, bookmarks, notes]);
+    const entry = { answers, bookmarks, notes };
+    saveQuizProgress(quiz.id, entry);
+
+    if (!user || !cloudReadyRef.current) return;
+    const serialized = serializeQuizEntry(entry);
+    if (lastSyncedQuizJsonRef.current[quiz.id] === serialized) return;
+
+    if (quizPushTimerRef.current) clearTimeout(quizPushTimerRef.current);
+    setSyncStatus('syncing');
+    const targetQuizId = quiz.id;
+    const uid = user.uid;
+
+    quizPushTimerRef.current = setTimeout(async () => {
+      quizPushTimerRef.current = null;
+      try {
+        lastSyncedQuizJsonRef.current[targetQuizId] = serialized;
+        await saveQuizToCloud(uid, targetQuizId, entry);
+        setSyncStatus('synced');
+        setSyncError('');
+      } catch (err) {
+        delete lastSyncedQuizJsonRef.current[targetQuizId];
+        const msg = formatFirebaseError(err) || 'Không thể lưu tiến độ lên Firestore.';
+        setSyncStatus('error');
+        setSyncError(msg);
+      }
+    }, 450);
+  }, [quiz, hydratedQuizId, answers, bookmarks, notes, user]);
+
+  // Debounced push of UI preferences to Firestore when signed in
+  useEffect(() => {
+    if (!user || !cloudReadyRef.current) return;
+    const prefs = { theme, fontScale, autoNext };
+    const serialized = serializePrefs(prefs);
+    if (lastSyncedPrefsJsonRef.current === serialized) return;
+
+    if (prefsPushTimerRef.current) clearTimeout(prefsPushTimerRef.current);
+    const uid = user.uid;
+    prefsPushTimerRef.current = setTimeout(async () => {
+      prefsPushTimerRef.current = null;
+      try {
+        lastSyncedPrefsJsonRef.current = serialized;
+        await savePreferencesToCloud(uid, prefs);
+      } catch (err) {
+        lastSyncedPrefsJsonRef.current = '';
+        const msg = formatFirebaseError(err);
+        if (msg) setSyncError(msg);
+      }
+    }, 500);
+  }, [theme, fontScale, autoNext, user]);
+
+  const handleGoogleSignIn = async () => {
+    try {
+      const signedInUser = await signInWithGoogle();
+      if (signedInUser) {
+        showToast(
+          'success',
+          `Đã đăng nhập: ${signedInUser.displayName || signedInUser.email}. Đang đồng bộ dữ liệu đám mây...`
+        );
+      }
+    } catch (err) {
+      const msg = formatFirebaseError(err);
+      if (msg) showToast('error', msg);
+    }
+  };
+
+  const handleGoogleSignOut = async () => {
+    try {
+      await signOutUser();
+      showToast('success', 'Đã đăng xuất. Dữ liệu vẫn được giữ trên máy này.');
+    } catch (err) {
+      const msg = formatFirebaseError(err);
+      if (msg) showToast('error', msg);
+    }
+  };
+
+  const handleManualSync = async () => {
+    if (!user || !quiz) return;
+    setSyncStatus('syncing');
+    setSyncError('');
+    try {
+      const entry = { answers, bookmarks, notes };
+      const prefs = { theme, fontScale, autoNext };
+      lastSyncedQuizJsonRef.current[quiz.id] = serializeQuizEntry(entry);
+      lastSyncedPrefsJsonRef.current = serializePrefs(prefs);
+      await Promise.all([
+        saveQuizToCloud(user.uid, quiz.id, entry),
+        savePreferencesToCloud(user.uid, prefs),
+      ]);
+      setSyncStatus('synced');
+      showToast('success', 'Đã đồng bộ dữ liệu lên Firebase thành công.');
+    } catch (err) {
+      const msg = formatFirebaseError(err) || 'Đồng bộ thất bại.';
+      setSyncStatus('error');
+      setSyncError(msg);
+      showToast('error', msg);
+    }
+  };
 
   const questionMap = useMemo(() => {
     const map = new Map();
@@ -241,7 +509,6 @@ export default function App() {
     return { total: quiz.questions.length, answered, correct, wrong, bookmarked, noted };
   }, [quiz, answers, bookmarks, notes]);
 
-  // Manual navigation helpers (always cancel pending auto-next)
   const goToPracticeQuestion = useCallback(
     (qid) => {
       cancelAutoNext();
@@ -286,7 +553,6 @@ export default function App() {
         return { ...prev, [qid]: letter };
       });
 
-      // Schedule auto-next when enabled (600ms if correct, 1500ms if wrong)
       if (autoNext) {
         const idx = visiblePracticeQuestions.findIndex((q) => q.id === qid);
         const nextQ = idx >= 0 ? visiblePracticeQuestions[idx + 1] : null;
@@ -430,7 +696,7 @@ export default function App() {
     setCurrentQId(allIds[0]);
   };
 
-  // Export & Import JSON backup
+  // Export & Import JSON backup (also syncs imported data to Firestore if signed in)
   const handleExportBackup = () => {
     try {
       if (quiz && hydratedQuizId === quiz.id) {
@@ -464,7 +730,7 @@ export default function App() {
     if (!file) return;
 
     const reader = new FileReader();
-    reader.onload = () => {
+    reader.onload = async () => {
       try {
         const parsed = JSON.parse(String(reader.result || ''));
         const summary = restoreBackupPayload(parsed);
@@ -482,6 +748,23 @@ export default function App() {
           setNotes(reloaded.notes);
         }
         setBackupVersion((v) => v + 1);
+
+        // If signed in, push all imported quizzes to Firestore so all devices update
+        if (user && cloudReadyRef.current) {
+          setSyncStatus('syncing');
+          const allLocal = buildBackupPayload(QUIZ_SETS);
+          const pushes = Object.entries(allLocal.quizzes).map(([qid, entry]) => {
+            lastSyncedQuizJsonRef.current[qid] = serializeQuizEntry(entry);
+            return saveQuizToCloud(user.uid, qid, entry);
+          });
+          if (summary.restoredPrefs) {
+            lastSyncedPrefsJsonRef.current = serializePrefs(summary.restoredPrefs);
+            pushes.push(savePreferencesToCloud(user.uid, summary.restoredPrefs));
+          }
+          await Promise.all(pushes);
+          setSyncStatus('synced');
+        }
+
         showToast(
           'success',
           `Đã nhập backup thành công (${summary.answerCount} câu đã làm, ${summary.bookmarkCount} đánh dấu, ${summary.noteCount} ghi chú).`
@@ -548,7 +831,6 @@ export default function App() {
         };
       });
 
-      // Auto-next in Exam Mode after 350ms
       if (autoNext && idxAtAnswer < totalLen - 1) {
         autoNextTimerRef.current = setTimeout(() => {
           autoNextTimerRef.current = null;
@@ -574,12 +856,7 @@ export default function App() {
     setExamState((prev) => (prev ? { ...prev, status: 'submitted' } : prev));
   };
 
-  // Conflict-free keyboard shortcuts:
-  // 1-4 (top-row or Numpad) -> select A-D
-  // A / ArrowLeft -> previous question
-  // D / ArrowRight -> next question
-  // B -> toggle bookmark
-  // Disabled whenever focused inside input/textarea/select/contentEditable or with modifier keys.
+  // Conflict-free keyboard shortcuts: 1-4 answer, A/D or Arrows nav, B bookmark
   useEffect(() => {
     const onKeyDown = (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
@@ -732,8 +1009,6 @@ export default function App() {
               <span className="tool-label">Tự chuyển câu</span>
             </button>
 
-            <span className="toolbar-divider" aria-hidden="true" />
-
             <input
               ref={importInputRef}
               id="input-import-backup"
@@ -750,7 +1025,7 @@ export default function App() {
               title="Xuất toàn bộ Ghi chú, Đánh dấu và Tiến độ ra file .json"
             >
               <Download size={15} />
-              <span className="tool-label">Xuất backup</span>
+              <span className="tool-label-lg">Xuất</span>
             </button>
             <button
               type="button"
@@ -760,7 +1035,7 @@ export default function App() {
               title="Nhập file backup (.json) để đồng bộ từ thiết bị khác"
             >
               <Upload size={15} />
-              <span className="tool-label">Nhập backup</span>
+              <span className="tool-label-lg">Nhập</span>
             </button>
 
             <span className="toolbar-divider" aria-hidden="true" />
@@ -792,6 +1067,18 @@ export default function App() {
             >
               {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
             </button>
+
+            <span className="toolbar-divider" aria-hidden="true" />
+
+            <AuthButton
+              user={user}
+              authLoading={authLoading}
+              syncStatus={syncStatus}
+              syncError={syncError}
+              onSignIn={handleGoogleSignIn}
+              onSignOut={handleGoogleSignOut}
+              onManualSync={handleManualSync}
+            />
           </div>
         </div>
       </header>
