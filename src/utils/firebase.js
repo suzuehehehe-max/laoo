@@ -5,6 +5,9 @@ import {
   setPersistence,
   browserLocalPersistence,
   signInWithPopup,
+  signInWithEmailAndPassword,
+  createUserWithEmailAndPassword,
+  updateProfile,
   signOut,
   onAuthStateChanged,
 } from 'firebase/auth';
@@ -28,6 +31,8 @@ const firebaseConfig = {
   appId: '1:495047510139:web:efc3751289bb333268fade',
 };
 
+export const MEDQUIZ_EMAIL_DOMAIN = 'medquiz.app';
+
 export const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const db = getFirestore(app);
@@ -39,6 +44,105 @@ setPersistence(auth, browserLocalPersistence).catch(() => {
 
 export const googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({ prompt: 'select_account' });
+
+/**
+ * Convert short username (e.g. "linh2026") to "linh2026@medquiz.app",
+ * or keep a full email address as-is.
+ */
+export function normalizeAccountToEmail(rawInput) {
+  const cleaned = String(rawInput || '').trim().toLowerCase();
+  if (!cleaned) {
+    throw Object.assign(new Error('Vui lòng nhập tên tài khoản hoặc email.'), {
+      code: 'local/empty-account',
+    });
+  }
+
+  if (cleaned.includes('@')) {
+    const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRe.test(cleaned)) {
+      throw Object.assign(new Error('Địa chỉ email không đúng định dạng.'), {
+        code: 'auth/invalid-email',
+      });
+    }
+    return { email: cleaned, shortName: cleaned.split('@')[0] };
+  }
+
+  // Short username without '@'
+  const userRe = /^[a-z0-9._-]{3,32}$/;
+  if (!userRe.test(cleaned)) {
+    throw Object.assign(
+      new Error(
+        'Tên tài khoản dài 3–32 ký tự, chỉ dùng chữ không dấu, số, dấu chấm (.), gạch dưới (_) hoặc gạch ngang (-).'
+      ),
+      { code: 'local/invalid-username' }
+    );
+  }
+  return { email: `${cleaned}@${MEDQUIZ_EMAIL_DOMAIN}`, shortName: cleaned };
+}
+
+/**
+ * Return clean display label for a signed-in user (strips "@medquiz.app" for short usernames).
+ */
+export function formatDisplayAccount(user) {
+  if (!user) return '';
+  if (user.displayName && user.displayName.trim()) {
+    return user.displayName.trim();
+  }
+  const email = user.email || '';
+  const suffix = `@${MEDQUIZ_EMAIL_DOMAIN}`;
+  if (email.toLowerCase().endsWith(suffix)) {
+    return email.slice(0, -suffix.length);
+  }
+  return email || 'Tài khoản';
+}
+
+/**
+ * Secondary subtitle in account menu (hides synthetic "@medquiz.app" domain).
+ */
+export function formatAccountSubtitle(user) {
+  if (!user) return '';
+  const email = user.email || '';
+  const suffix = `@${MEDQUIZ_EMAIL_DOMAIN}`;
+  if (email.toLowerCase().endsWith(suffix)) {
+    return `Tài khoản: ${email.slice(0, -suffix.length)}`;
+  }
+  return email;
+}
+
+/**
+ * Sign in using short username (auto-suffixed @medquiz.app) or Email + Password.
+ */
+export async function signInWithAccount(identifier, password) {
+  const { email } = normalizeAccountToEmail(identifier);
+  if (!password || password.length < 6) {
+    throw Object.assign(new Error('Mật khẩu cần tối thiểu 6 ký tự.'), {
+      code: 'auth/weak-password',
+    });
+  }
+  const cred = await signInWithEmailAndPassword(auth, email, password);
+  return cred.user;
+}
+
+/**
+ * Register a new account using short username (auto-suffixed @medquiz.app) or Email + Password.
+ */
+export async function registerWithAccount(identifier, password) {
+  const { email, shortName } = normalizeAccountToEmail(identifier);
+  if (!password || password.length < 6) {
+    throw Object.assign(new Error('Mật khẩu cần tối thiểu 6 ký tự.'), {
+      code: 'auth/weak-password',
+    });
+  }
+  const cred = await createUserWithEmailAndPassword(auth, email, password);
+  if (cred.user && !cred.user.displayName) {
+    try {
+      await updateProfile(cred.user, { displayName: shortName });
+    } catch {
+      // Non-fatal if profile displayName update fails
+    }
+  }
+  return cred.user;
+}
 
 /**
  * Normalize a quiz progress payload from Firestore or localStorage.
@@ -85,7 +189,6 @@ export function mergeLocalAndCloudEntry(localEntry, cloudEntry) {
 
 /**
  * Direct popup sign-in with zero prior awaits and no redirect fallback.
- * Must be invoked synchronously inside the button's onClick event.
  */
 export function signInWithGoogle() {
   return signInWithPopup(auth, googleProvider);
@@ -197,7 +300,6 @@ export async function syncInitialCloudState(uid, localQuizMap, localPrefs) {
 
 /**
  * Subscribe in real time to all quizzes and preferences for `uid`.
- * Ignores local pending-write echoes so typing/clicking never flickers.
  */
 export function subscribeToCloudData(uid, { onQuizzesChange, onPrefsChange, onError }) {
   const quizzesCol = collection(db, 'users', uid, 'quizzes');
@@ -250,8 +352,30 @@ export function subscribeToCloudData(uid, { onQuizzesChange, onPrefsChange, onEr
  */
 export function formatFirebaseError(err) {
   const code = err?.code || 'unknown';
+  if (code === 'local/empty-account' || code === 'local/invalid-username') {
+    return err.message;
+  }
+  if (
+    code === 'auth/invalid-credential' ||
+    code === 'auth/wrong-password' ||
+    code === 'auth/user-not-found'
+  ) {
+    return `Sai tên tài khoản/email hoặc mật khẩu. Vui lòng kiểm tra lại (${code}).`;
+  }
+  if (code === 'auth/email-already-in-use') {
+    return `Tên tài khoản hoặc email này đã tồn tại. Hãy chuyển sang tab Đăng nhập hoặc chọn tên khác (${code}).`;
+  }
+  if (code === 'auth/weak-password') {
+    return `Mật khẩu quá ngắn, cần tối thiểu 6 ký tự (${code}).`;
+  }
+  if (code === 'auth/invalid-email') {
+    return `Tên tài khoản hoặc email không hợp lệ (${code}).`;
+  }
+  if (code === 'auth/too-many-requests') {
+    return `Thử sai quá nhiều lần. Vui lòng chờ vài phút rồi đăng nhập lại (${code}).`;
+  }
   if (code === 'auth/popup-blocked') {
-    return `Trình duyệt đang chặn cửa sổ bật lên (popup). Hãy cho phép popup cho trang này trên thanh địa chỉ rồi bấm Đăng nhập lại (${code}).`;
+    return `Trình duyệt đang chặn cửa sổ bật lên (popup). Hãy cho phép popup trên thanh địa chỉ hoặc dùng Đăng nhập bằng Tài khoản & Mật khẩu ở trên (${code}).`;
   }
   if (code === 'auth/popup-closed-by-user') {
     return `Bạn đã đóng cửa sổ đăng nhập Google trước khi hoàn tất (${code}).`;
@@ -263,7 +387,7 @@ export function formatFirebaseError(err) {
     return `Tên miền hiện tại chưa được cấp phép trong Firebase Console → Authentication → Authorized domains (${code}).`;
   }
   if (code === 'auth/operation-not-allowed') {
-    return `Google Sign-In chưa được bật trong Firebase Console → Authentication → Sign-in method (${code}).`;
+    return `Phương thức đăng nhập này chưa được bật trong Firebase Console → Authentication → Sign-in method (${code}).`;
   }
   if (code === 'permission-denied' || code === 'firestore/permission-denied') {
     return `Firestore từ chối quyền đọc/ghi. Kiểm tra lại Firestore Rules cho users/{uid} (${code}).`;

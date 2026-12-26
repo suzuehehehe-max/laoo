@@ -36,6 +36,7 @@ import {
   saveQuizToCloud,
   savePreferencesToCloud,
   normalizeQuizEntry,
+  formatDisplayAccount,
   formatFirebaseError,
 } from './utils/firebase';
 import QuestionCard from './components/QuestionCard';
@@ -399,7 +400,7 @@ export default function App() {
       if (signedInUser) {
         showToast(
           'success',
-          `Đã đăng nhập: ${signedInUser.displayName || signedInUser.email}. Đang đồng bộ dữ liệu đám mây...`
+          `Đã đăng nhập: ${formatDisplayAccount(signedInUser)}. Đang đồng bộ dữ liệu đám mây...`
         );
       }
     },
