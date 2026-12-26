@@ -1,0 +1,969 @@
+{
+  "id": "lao-phoi-chung",
+  "title": "Lao phổi chung",
+  "category": "Lao",
+  "source": "raw_pdfs/LAO_PHỔI_CHUNG_Lao_80_câu_hỏi.pdf",
+  "totalQuestions": 80,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Nấm Aspergillus fumigatus trên X quang phổi được thể hiện bởi hình ảnh",
+      "options": {
+        "A": "Cái chuông",
+        "B": "Lục lạc",
+        "C": "Mắt kính",
+        "D": "Chiếc giày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Phác đồ 2RHZE/4RHE dùng điều trị:",
+      "options": {
+        "A": "Lao phổi tái phát",
+        "B": "Lao phổi bỏ trị",
+        "C": "Lao phổi kháng thuốc",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "D",
+      "explanation": "Phác đồ A1 (Dành cho Người lớn - Phác đồ 6 tháng) ● Ký hiệu: 2HRZE / 4RHE ● Đối tượng: Người lớn mắc lao phổi (kể cả phụ nữ có thai và người nhiễm HIV), không nghi ngờ kháng thuốc. ● Cách dùng: ○ Tấn công (2 tháng đầu): Dùng 4 loại thuốc (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol) uống hàng ngày. ○ Duy trì (4 tháng sau): Dùng 3 loại thuốc (Rifampicin, Isoniazid, Ethambutol) uống hàng ngày."
+    },
+    {
+      "id": 3,
+      "question": "Nấm Aspergillus fumigatus trong di chứng của lao phổi được gợi ý bằng hình ảnh gì:",
+      "options": {
+        "A": "Cành cây",
+        "B": "Bản đồ",
+        "C": "Lục lạc",
+        "D": "Vệ tinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Triệu chứng lâm sàng của bệnh lao thể không điển hình:",
+      "options": {
+        "A": "Sốt cao, đau họng, ho khan",
+        "B": "Sốt cao, đau ngực, ho khạc đàm đục",
+        "C": "Sốt cao, đau ngực, ho khạc đàm mủ",
+        "D": "Số cao, sổ mũi, đau họng, đau ngực"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Bệnh nhân đã điều trị lao phổi 5 năm trước. X-quang hiện tại xuất hiện tổn thương hang mới ở thủy trên. Hình ảnh gợi ý lao tái phát phù hợp nhất là:",
+      "options": {
+        "A": "Hang thành dày kèm thâm nhiễm",
+        "B": "Xơ co kéo kèm giảm thể tích",
+        "C": "Nốt vôi hóa kèm xơ đỉnh",
+        "D": "Dày màng phổi kèm vôi hóa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Bệnh nhân lao phổi tái phát, nếu sau 3 tháng điều trị tấn công xét nghiệm đàm vẫn dương tính thì",
+      "options": {
+        "A": "Xem như điều trị thất bại",
+        "B": "Làm thêm xét nghiệm Hain test, Gene Xpert hoặc nuôi cấy và kháng sinh đồ",
+        "C": "Bệnh nhân bị kháng thuốc",
+        "D": "Thêm một tháng tấn công bằng 3 loại thuốc RHZ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Một bệnh nhân từng điều trị lao phổi, xuất hiện ho ra máu tái phát nhiều lần x quang thấy hình ảnh “lục lạc”. Nghĩ đến:",
+      "options": {
+        "A": "Khí phế thũng.",
+        "B": "Nhiễm nấm Aspergillus fumigatus.",
+        "C": "Nhiễm nấm Candida spp.",
+        "D": "Nhiễm nấm Cryptococcus neoformans."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Di chứng của lao phổi là do đâu:",
+      "options": {
+        "A": "Phát hiện bệnh trễ, khi tổn thương đã lan rộng",
+        "B": "Điều trị dai dẳng",
+        "C": "Có các bệnh nội khoa phối hợp",
+        "D": "A, B, C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Các phân thùy sau thường dễ mắc lao. NGOẠI TRỪ:",
+      "options": {
+        "A": "S1",
+        "B": "S2",
+        "C": "S3",
+        "D": "S6"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phân biệt đặc điểm hình ảnh tổn thương của lao phổi cũ và lao phổi mới trên X-quang ngực dựa vào:",
+      "options": {
+        "A": "Kích thước hang lao",
+        "B": "Số lượng hang lao",
+        "C": "Thành hang lao",
+        "D": "Không phân biệt được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Yếu tố thuận lợi gây bệnh lao phổi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Trẻ được tiêm phòng BCG",
+        "B": "Những người đã mắc bệnh lao chưa điều trị",
+        "C": "Những người suy giảm miễn dịch như nhiễm virus, suy dinh dưỡng",
+        "D": "Cả 3 câu đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Một bệnh nhân nghi ngờ lao phổi có X-quang ngực bất thường nhưng soi đàm tìm AFB trực tiếp 2 mẫu âm tính. Bước tiếp theo phù hợp nhất:",
+      "options": {
+        "A": "Chỉ định chụp cắt lớp vi tính lồng ngực để xác định chính xác vị trí tổn thương",
+        "B": "Thực hiện nuôi cấy đàm tìm vi khuẩn lao hoặc thực hiện kỹ thuật sinh học phân tử Xpert",
+        "C": "Bắt đầu ngay phác đồ điều trị lao theo kinh nghiệm để tránh nguy cơ lan rộng tổn thương",
+        "D": "Cho bệnh nhân dùng kháng sinh phổ rộng trong 2 tuần và theo dõi lại sự thay đổi trên X-quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Vị trí thường gặp trên X quang của Lao:",
+      "options": {
+        "A": "Thùy đỉnh.",
+        "B": "Đa phần tổn thương lao nằm trên ở thùy đỉnh và phân thùy Fowler",
+        "C": "Thùy giữa",
+        "D": "Thùy dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Khi soi trực tiếp đàm, thấy 15 AFB/100 quang trường thì ghi kết quả là:",
+      "options": {
+        "A": "(+)",
+        "B": "(++)",
+        "C": "(+++)",
+        "D": "(1+)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Lao kháng Rifampicin là gì",
+      "options": {
+        "A": "Kháng với Rifampicin, có hoặc không kháng thêm với các thuốc lao khác kèm theo",
+        "B": "Chỉ kháng với Rifampicin",
+        "C": "Kháng với Rifampicin và phải kèm thêm ít nhất một loại thuốc kháng lao khác",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Tỉ lệ tử vong trong nhóm điều trị lao là:",
+      "options": {
+        "A": "3%",
+        "B": "16%",
+        "C": "29%",
+        "D": "32%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Một kỹ thuật viên phòng xét nghiệm đọc kết quả soi đàm nhuộm Ziehl-Neelsen và đếm được 5 trực khuẩn kháng cồn axit (AFB) trên 100 vi trường. Kết quả này sẽ được ghi nhận như thế nào?",
+      "options": {
+        "A": "Âm tính",
+        "B": "1+",
+        "C": "Nghi ngờ",
+        "D": "Dương tính, ghi rõ số lượng 5 AFB/100 vi trường"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Lao phổi thường gây tổn thương ở:",
+      "options": {
+        "A": "Thùy đỉnh",
+        "B": "Phân thùy Fowler",
+        "C": "Phân thùy S1,S2,S6",
+        "D": "Phân thùy S1,S2,S3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Phân biệt tổn thương nằm trong hay ngoài nhu mô phổi dựa vào:",
+      "options": {
+        "A": "Silhouette",
+        "B": "Góc Bernou",
+        "C": "Hội tụ",
+        "D": "Jose Remy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Lao phổi thể không điển hình có biểu hiện cấp tính thông qua bệnh cảnh gì: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tràn dịch màng phổi.",
+        "B": "Viêm phổi tái lập nhiều lần.",
+        "C": "Bệnh cảnh giả cúm.",
+        "D": "Bệnh phổi tắc nghẽn mạn tính ."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Cách lấy đàm tìm AFB sau đây cách nào đúng đang được áp dụng:",
+      "options": {
+        "A": "Lấy 2 mẫu, một mẫu sau khi khám xong, mẫu thứ hai cách mẫu thứ nhất ít nhất 2 giờ.",
+        "B": "Lấy một mẫu lúc đến khám, mẫu thứ hai vào buổi sáng sớm, mẫu thứ ba lúc bệnh nhân đem mẫu đàm tới phòng xét nghiệm.",
+        "C": "Lấy 2 mẫu trong một ngày.",
+        "D": "Lấy 2 mẫu vào 2 buổi sáng liên tục."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Cơ thể bắt đầu sản xuất ra kháng thể và các tế bào miễn dịch (Lympho T & DTH) trở thành miễn dịch và dị ứng lao vào khoảng thời gian:",
+      "options": {
+        "A": "1 - 3 tuần.",
+        "B": "1 - 3 tháng.",
+        "C": "2 - 8 tuần",
+        "D": "2 - 8 tháng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Yếu tố thuận lợi góp phần gây mắc bệnh Lao phổi. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh nhân suy giảm miễn dịch: bệnh tiểu đường, dạ dày, nhiễm virus.",
+        "B": "Dùng Corticoid kéo dài, thuốc chống ung thư.",
+        "C": "Tiền sử mắc bệnh bẩm sinh chưa được điều trị: Tim Bẩm sinh,…",
+        "D": "Tiếp xúc thường xuyên và kéo dài với nguồn bị Lao phổi."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Phản ứng với tuberculin (Phản ứng Mantoux) đọc kết quả sau thời gian:",
+      "options": {
+        "A": "24h",
+        "B": "36h",
+        "C": "48h",
+        "D": "72h"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Bệnh lao phổi điều trị thất bại:",
+      "options": {
+        "A": "Sau 2 tháng điều trị, soi đàm trực tiếp trở nên dương tính",
+        "B": "Sau 3 tháng điều trị, soi đàm trực tiếp vẫn dương tính",
+        "C": "Sau 4 tháng điều trị, soi đàm trực tiếp vẫn dương tính",
+        "D": "Câu A và C đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Phổi trái có bao nhiêu phân thùy",
+      "options": {
+        "A": "11",
+        "B": "10",
+        "C": "9",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Bệnh lao phổi thể không điển hình cấp tính gặp ở bệnh nào:",
+      "options": {
+        "A": "Tràn dịch màng phổi",
+        "B": "Viêm phổi mạn tính",
+        "C": "Viêm phế quản",
+        "D": "Tràn dịch màng phổi, ho ra máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Biến chứng thường gặp của bệnh lao phổi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tràn khí màng phổi",
+        "B": "Giãn phế quản",
+        "C": "Phế quản phế viêm lao",
+        "D": "Ho ra máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Soi đàm trực tiếp tìm AFB, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Lấy đàm lúc bệnh nhân ngủ dậy, ho khạc sâu.",
+        "B": "Lấy đúng chỗ đàm đặc phết lên để soi.",
+        "C": "Dùng kính hiển vi huỳnh quang.",
+        "D": "Làm phong phú đàm bằng cách dùng KOH làm lỏng đàm và quay li tâm lấy cặn để nhuộm soi."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Bệnh nhân nam 63 tuổi, có tiền sử điều trị lao 8 năm trước, có xuất hiện 1 đợt cấp của bệnh phổi tắc nghẽn mạn tính (COPD) cách đây 2 tháng. Bệnh nhân than ho đàm kéo dài 5 tuần kèm sụt cân 3kg. X-quang ngực thẳng ghi nhận hình ảnh đám mờ không đồng nhất 1/2 trên phổi trái kèm xơ hóa cũ, AFB đàm (+), GeneXpert: dương tính, không kháng Rifampicin. Chẩn đoán phù hợp nhất bệnh nhân này:",
+      "options": {
+        "A": "Lao phổi kháng thuốc",
+        "B": "Lao phổi mới",
+        "C": "Đợt cấp COPD",
+        "D": "Lao phổi tái phát"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Thứ tự các giai đoạn tổn thương trong lao phổi:",
+      "options": {
+        "A": "Vôi hóa, xơ hóa, viêm nhuyễn hóa, phá hủy nhu mô phổi",
+        "B": "Vôi hóa, xơ hóa, phá hủy nhu mô phổi, viêm nhuyễn hóa",
+        "C": "Viêm nhuyễn hóa, phá hủy nhu mô phổi, xơ hóa, vôi hóa",
+        "D": "Viêm nhuyễn hóa, phá hủy nhu mô phổi, vôi hóa, xơ hóa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Phác đồ điều trị lao phổi mới: CHỌN CÂU SAI",
+      "options": {
+        "A": "2RHZE(S) / 4RHE",
+        "B": "2RHZ / 4RH",
+        "C": "2SHZRE / REHZ / 5R3H3E3",
+        "D": "2RHZE / 4RH"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Triệu chứng ho trong lao phổi. CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Đầu tiên là ho khan.",
+        "B": "Ho nhiều vào buổi chiều.",
+        "C": "Cố định giờ giấc.",
+        "D": "Đầu tiên là ho đàm."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trẻ nhỏ không khạc được đàm thì ta có thể tìm trực khuẩn lao ở:",
+      "options": {
+        "A": "Dịch dạ dày hoặc dịch phế quản",
+        "B": "Dịch màng bụng",
+        "C": "Nước tiểu",
+        "D": "Mồ hôi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Bệnh nhân nam 62 tuổi, vào viện vì ho khạc đàm hơn 1 tháng, AFB đàm dương tính. Tiền căn: cách đây 1 năm bệnh nhân bị phát hiện lao phổi nhưng điều trị được 2 tuần thì bệnh nhân tự ý ngưng thuốc lao đến nay. Chọn phác đồ điều trị nào sau đây cho bệnh nhân trên:",
+      "options": {
+        "A": "Phác đồ A1",
+        "B": "Phác đồ A2",
+        "C": "Phác đồ B1",
+        "D": "Phác đồ B2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Độ nhạy của xét nghiệm soi đàm trực tiếp tìm AFB:",
+      "options": {
+        "A": "40 – 60%",
+        "B": "70 – 80%",
+        "C": "90 – 95%",
+        "D": "100%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Phản ứng Mantoux âm tính. Điều này có thể được giải thích là:",
+      "options": {
+        "A": "Loại trừ hoàn toàn lao hoạt động",
+        "B": "Bệnh nhân đã được tiêm vắc xin BCG đầy đủ",
+        "C": "Bệnh nhân đã khỏi lao hoàn toàn",
+        "D": "Bệnh nhân chưa nhiễm lao hoặc bị suy giảm miễn dịch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Dấu hiệu chứng tỏ lành bệnh của lao phổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đạt gần 100% nếu là lao phổi mới và tuân thủ điều trị",
+        "B": "Xét nghiệm AFB ( - )",
+        "C": "Triệu chứng lâm sàng biến mất",
+        "D": "Xquang phổi không còn di chứng bệnh lao."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Triệu chứng lâm sàng của lao phổi:",
+      "options": {
+        "A": "Rầm rộ",
+        "B": "Đặc trưng",
+        "C": "Đa dạng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Đặc điểm nhiễm trùng ở di chứng của lao phổi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nằm trên vùng tổn thương mới",
+        "B": "Có những đợt nhiễm trùng tái lặp",
+        "C": "Nằm trên vùng tổn thương cũ",
+        "D": "Khó thở thường xuyên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Lao kháng thuốc tiên phát là:",
+      "options": {
+        "A": "Sự hình thành kháng thuốc xảy ra trong quá trình điều trị",
+        "B": "Là lao kháng ít nhất 2 loại thuốc kháng lao",
+        "C": "Là nhiễm lao do trực khuẩn đã kháng thuốc, và người bệnh chưa sử dụng kháng lao lần nào",
+        "D": "Là bệnh lao mới mắc, do cơ địa nên kháng thuốc kháng lao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Một bệnh nhân nghi lao phổi nhưng không khạc được đàm. Phương pháp nào sau đây là lựa chọn ưu tiên tiếp theo để lấy bệnh phẩm làm xét nghiệm vi khuẩn học tại cơ sở y tế có đầy đủ trang thiết bị:",
+      "options": {
+        "A": "Chọc hút xuyên thành ngực dưới hướng dẫn của siêu âm",
+        "B": "Gây ho bằng khí dung nước muối ưu trương để lấy đàm kích thích",
+        "C": "Xét nghiệm máu tìm kháng thể kháng lao",
+        "D": "Chỉ dựa vào hình ảnh X-quang để điều trị thử"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Thuốc nào không thuộc thuốc kháng lao nhóm 2:",
+      "options": {
+        "A": "KAN",
+        "B": "Thiacetazone",
+        "C": "Ethambutol",
+        "D": "Ethionamide"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Phản ứng với tuberculin sử dụng phương pháp tiêm:",
+      "options": {
+        "A": "Tiêm trong da",
+        "B": "Tiêm dưới da",
+        "C": "Tiêm bắp",
+        "D": "Tiêm tĩnh mạch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Một phụ nữ trẻ bị rối loạn kinh nguyệt kèm theo mệt mỏi, gầy sút. Trong chẩn đoán phân biệt, cần lưu ý đến bệnh lao phổi vì:",
+      "options": {
+        "A": "Vi khuẩn lao có khả năng tấn công trực tiếp vào buồng trứng gây rối loạn nội tiết tố",
+        "B": "Các thuốc điều trị phụ khoa thường làm cho bệnh lao phổi diễn tiến nặng hơn và nhanh hơn",
+        "C": "Tình trạng nhiễm độc lao mạn tính có thể gây ra các rối loạn chức năng toàn thân",
+        "D": "Rối loạn kinh nguyệt là triệu chứng đặc hiệu chỉ xuất hiện ở phụ nữ mắc lao phổi sơ nhiễm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Triệu chứng cơ năng của bệnh lao phổi thể điển hình là:",
+      "options": {
+        "A": "Sốt, gầy, mệt mỏi",
+        "B": "Ho, sốt, khạc đàm",
+        "C": "Ho, mệt mỏi, gầy",
+        "D": "Ho, khạc đàm, đau ngực"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Lý do thất bại trong điều trị lao, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Điều trị đơn thuốc",
+        "B": "Liều lượng thuốc không đủ",
+        "C": "Điều trị không đủ thời gian",
+        "D": "Do có sự phối hợp từ người bệnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Theo quan niệm hiện nay, Lao phổi chỉ qua 2 giai đoạn. CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "1. Sơ nhiễm lao 2. Lao bệnh.",
+        "B": "1. Lao phổi sơ nhiễm 2. Lao khu trú ở phổi.",
+        "C": "1. Lao phổi sơ nhiễm 2. Lao khu trú ở một cơ quan khác sau giai đoạn lan truyền.",
+        "D": "1. Lao khu trú ở phổi 2. Lao bệnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Phản ứng Mantoux thường thực hiện cho những người tiếp xúc mắc bệnh Lao. Phản ứng dương tính khi nào:",
+      "options": {
+        "A": "Đường kính cục phản ứng >10 mm",
+        "B": "Đường kính cục phản ứng >5 mm.",
+        "C": "Đường kính cục phản ứng >15 mm.",
+        "D": "Đường kính phản ứng >1 mm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Bệnh nhân nữ 82 tuổi, vào viện vì ho đàm mủ xanh nhiều kéo dài 2 tuần nay. Bệnh nhân cho biết có nhiều đợt bùng phát tương tự trong 5 năm qua. Tiền sử: viêm phổi tái diễn thời thơ ấu. Bệnh nhân không hút thuốc, không có tiền sử hen suyễn hay tiếp xúc với người ốm trong thời gian gần đây. Khám lâm sàng: không sốt, phổi không nghe thấy tiếng ran, nhưng phát hiện ngón tay dùi trống. X-quang ngực thấy xơ hóa dạng dải ở đáy phổi hai bên. Chẩn đoán phù hợp nhất trên bệnh nhân này:",
+      "options": {
+        "A": "Hen phế quản",
+        "B": "Giãn phế quản",
+        "C": "Lao phổi",
+        "D": "Trào ngược dạ dày thực quản"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Triệu chứng mệt mỏi trong Lao phổi chung. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Mệt mỏi về tinh thần đầu tiên.",
+        "B": "Giảm khi nghỉ ngơi.",
+        "C": "Tăng vào buổi chiều.",
+        "D": "Kéo dài."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Phế quản Nelson dẫn khí cho phân thùy số:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Di chứng chủ yếu của lao phổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dãn phế quản khu trú trên vùng bị tổn thương",
+        "B": "Khí phế thũng cạnh tổn thương",
+        "C": "Nấm Candida",
+        "D": "Nhiễm trùng trên vùng tổn thương cũ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Các di chứng chủ yếu có trong lao phổi là gì:",
+      "options": {
+        "A": "Dãn phế quản",
+        "B": "Khí phế thủng cạnh tổn thương",
+        "C": "Nấm Aspergillus fumigatus",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Triệu chứng toàn thân của lao phổi. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Mệt mỏi",
+        "B": "Chóng mặt.",
+        "C": "Rối loạn kinh nguyệt.",
+        "D": "Gầy sút."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Để góp phần chẩn đoán lao tái phát, cận lâm sàng nào sau đây không cần thực hiện:",
+      "options": {
+        "A": "Soi đàm",
+        "B": "PCR",
+        "C": "Xpert",
+        "D": "X quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Lao tiềm ẩn",
+      "options": {
+        "A": "Xét nghiệm vi khuẩn lao âm tính",
+        "B": "Không lây truyền vi khuẩn lao cho người khác",
+        "C": "Cần điều trị lao tiềm ẩn để giảm nguy cơ phát triển thành bệnh lao",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Triệu chứng thực thể tại phổi ở giai đoạn muộn",
+      "options": {
+        "A": "Hội chứng hang, hội chứng không co rút",
+        "B": "Rale nổ, rale ẩm",
+        "C": "Hội chứng đông đặc co rút",
+        "D": "Hội chứng hang, rale nổ, hội chứng đông đặc, co rút"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Kích thước tổn thương dạng nốt nhỏ:",
+      "options": {
+        "A": "0,1 - 1 mm",
+        "B": "10 - 20 mm",
+        "C": "1 - 10 mm",
+        "D": "1 - 10 mcm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Để chẩn đoán xác định lao phổi có bằng chứng vi khuẩn bằng phương pháp nhuộm soi trực tiếp, quy trình lấy đàm đối với người bệnh nội trú thế nào?",
+      "options": {
+        "A": "02 mẫu lấy cách nhau ít nhất 02 giờ",
+        "B": "02 mẫu đàm sáng sớm vào 02 ngày liên tiếp",
+        "C": "03 mẫu lấy vào ba buổi sáng, trưa, tối",
+        "D": "02 mẫu liên tiếp cách nhau ít nhất 07 ngày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Triệu chứng X quang phổi trong lao phổi chung. NGOẠI TRỪ:",
+      "options": {
+        "A": "Nốt nhỏ, hạt kê lan tỏa.",
+        "B": "Bóng mờ từng đám .",
+        "C": "Hang: bóng sáng, dạng tròn.",
+        "D": "Mờ góc sườn hoành."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Triệu chứng thực thể tại phổi trong Lao phổi. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Giai đoạn sớm rầm rộ.",
+        "B": "Rales nổ",
+        "C": "Thổi ống",
+        "D": "Hội chứng hang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Vị trí thường gặp của tổn thương lao ở người không có suy giảm miễn dịch:",
+      "options": {
+        "A": "Thùy đáy bên trái",
+        "B": "Thùy đáy bên phải",
+        "C": "Thùy trên",
+        "D": "Thùy giữa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Lao phổi ở người suy giảm miễn dịch thường gây tổn thương ở:",
+      "options": {
+        "A": "Thùy đỉnh",
+        "B": "Thùy giữa",
+        "C": "Thùy dưới",
+        "D": "A và C đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Số lần lấy mẫu tìm BK đối với trường hợp không có hang trên X quang là:",
+      "options": {
+        "A": "Ít nhất 3 lần.",
+        "B": "Ít nhất 4 lần.",
+        "C": "Ít nhất 5 lần.",
+        "D": "Ít nhất 6 lần."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Khi soi trực tiếp lame đàm, nếu thấy 200 AFB/100 quang trường thì kí hiệu là:",
+      "options": {
+        "A": "(+)",
+        "B": "(++)",
+        "C": "(+++)",
+        "D": "( - )"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Tổn thương trên phim X quang phổi chuẩn của Lao phổi",
+      "options": {
+        "A": "Luôn luôn có dạng hang.",
+        "B": "Luôn luôn ở dạng nốt thâm nhiễm",
+        "C": "Thường kèm theo tràn dịch màng phổi",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Dạng khí phế thủng thường gặp trong Lao phổi:",
+      "options": {
+        "A": "KPT cạnh tổn thương",
+        "B": "KPT trung tâm tiểu thùy",
+        "C": "KPT toàn tiểu thùy",
+        "D": "KPT vách liên tiểu thùy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Chẩn đoán chắc chắn giãn phế quản dựa vào:",
+      "options": {
+        "A": "Chụp CT lồng ngực",
+        "B": "Nội soi phế quản",
+        "C": "Chụp cây phế quản cản quang với chất Baryt",
+        "D": "A, C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Khi phản ứng nội bì Mantoux âm tính, cần thực hiện lại lần 2 sau:",
+      "options": {
+        "A": "2 tuần.",
+        "B": "4 tuần.",
+        "C": "6 tuần.",
+        "D": "8 tuần."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Bệnh nhân ho kéo dài, sụt cân. CT ngực ghi nhận các nốt trung tâm tiểu thùy kèm hình ảnh \"tree-in-bud\". Cơ chế phù hợp nhất là:",
+      "options": {
+        "A": "Lao lan theo đường phế quản",
+        "B": "Lao lan theo đường màng phổi",
+        "C": "Lao lan theo đường bạch huyết",
+        "D": "Lao lan theo đường thành ngực"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "IGRA có ưu điểm nổi bật so với Mantoux là:",
+      "options": {
+        "A": "Thực hiện đơn giản hơn và chi phí thấp hơn",
+        "B": "Đánh giá được mức độ hoạt động của bệnh",
+        "C": "Có thể thay thế hoàn toàn X-quang ngực",
+        "D": "Không bị ảnh hưởng bởi tiêm BCG trước đó"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Phản ứng quá mẫn muộn sau khi cơ thể tiếp nhiễm với vi khuẩn lao:",
+      "options": {
+        "A": "1 - 2 giờ.",
+        "B": "3 - 4 giờ.",
+        "C": "5 - 6 giờ.",
+        "D": "Sau 6 giờ."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Trong các phát biểu sau đây, phát biểu nào không đúng đối với việc điều trị lao phổi:",
+      "options": {
+        "A": "Đối với những người đái tháo đường, suy giảm miễn dịch mắc phải, đáp ứng điều trị sẽ kém hơn",
+        "B": "Đối với người già và những người kém hiểu biết, việc hợp tác điều trị là rất khó khăn",
+        "C": "Đối với những người nghiện rượu, rất dễ nhiễm trùng, có nguy cơ suy dinh dưỡng, thiếu protein, thiếu vitamin, dễ bị tổn thương chức năng gan thận thêm",
+        "D": "Điều trị dai dẳng là một trong những lí do để lại di chứng trong bệnh lý lao phổi."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Điều nào sau đây là đúng khi nói về thuốc Ethionamide:",
+      "options": {
+        "A": "Là thuốc kháng lao nhóm 2",
+        "B": "Có hàm lượng 250mg/viên",
+        "C": "A đúng, B sai",
+        "D": "A, B đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Yêu cầu trong lấy bệnh phẩm đàm khi kỹ thuật nhuộm Ziehl-Neelsen tìm AFB:",
+      "options": {
+        "A": "Có thể lấy đàm bất cứ lúc nào",
+        "B": "Lấy đàm lúc sáng sớm khi bệnh nhân mới ngủ dậy",
+        "C": "Lấy đàm khi bệnh nhân ho khạc đàm sâu",
+        "D": "Lấy đàm lúc bệnh nhân mới ngủ dậy, ho khạc đàm sâu, đàm đặc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Chẩn đoán chắc chắn dãn phế quản dựa vào",
+      "options": {
+        "A": "Chụp CT lồng ngực",
+        "B": "Nội soi phế quản",
+        "C": "Chụp cây phế quản cản quang với chất Baryt",
+        "D": "A, C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Các phân thùy dễ xuất hiện tổn thương lao",
+      "options": {
+        "A": "S4, S5",
+        "B": "S8, S9, S10",
+        "C": "S1, S2, S6",
+        "D": "S7, S8"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Xét nghiệm nào sau đây trực tiếp phát hiện vi khuẩn lao: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Soi đàm trực tiếp tìm AFB",
+        "B": "Nuôi cấy",
+        "C": "PCR",
+        "D": "Elisa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Hội chứng phục hồi miễn dịch ở người lao phổi HIV+",
+      "options": {
+        "A": "Bệnh nhân đang dùng ARV",
+        "B": "Triệu chứng lâm sàng, cận lâm sàng bệnh lao nặng thêm",
+        "C": "Chỉ định corticoide trong 1 - 2 tuần",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+import daiCuongBenhLao from './dai-cuong-benh-lao.json';
+import laoSoNhiem from './lao-so-nhiem.json';
+import laoPhoiChung from './lao-phoi-chung.json';
 import dieuTriLao from './dieu-tri-lao.json';
 
 /**
@@ -7,6 +10,9 @@ import dieuTriLao from './dieu-tri-lao.json';
  * Subject -> Lesson menu grouped by `category`.
  */
 export const QUIZ_SETS = [
+  daiCuongBenhLao,
+  laoSoNhiem,
+  laoPhoiChung,
   dieuTriLao,
 ];
 

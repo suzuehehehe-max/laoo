@@ -1,0 +1,317 @@
+{
+  "id": "lao-so-nhiem",
+  "title": "Lao sơ nhiễm",
+  "category": "Lao",
+  "source": "raw_pdfs/LAO_SƠ_NHIỄM_lao_48c.pdf",
+  "totalQuestions": 26,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Phản ứng lao tố chuyển dương bắt đầu khi cơ thể hình thành tổn thương nào:",
+      "options": {
+        "A": "Nốt",
+        "B": "Hoại tử bã đậu",
+        "C": "Hang lao",
+        "D": "Viêm quanh ổ lao không đặc hiệu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Tên của xét nghiệm máu cho phép phát hiện sự tiết Interferon-gamma từ tế bào lympho T được kích thích bởi các dị nguyên của vi khuẩn lao là:",
+      "options": {
+        "A": "TST",
+        "B": "ELISA",
+        "C": "PCR",
+        "D": "IGRA"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Tổn thương chủ yếu trong lao sơ nhiễm là:",
+      "options": {
+        "A": "Săng sơ nhiễm",
+        "B": "Hạch trung thất",
+        "C": "Phức hợp sơ nhiễm",
+        "D": "Xẹp phân thùy phổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Một bệnh nhân có kết quả phản ứng nội bì Mantoux (IDR) là 0 mm. Điều này có thể được giải thích là:",
+      "options": {
+        "A": "Chắc chắn bệnh nhân chưa bao giờ nhiễm vi khuẩn lao",
+        "B": "Bệnh nhân đã được tiêm vắc xin BCG đầy đủ",
+        "C": "Bệnh nhân đang trong giai đoạn đầu của lao sơ nhiễm",
+        "D": "Bệnh nhân chưa nhiễm lao hoặc đang bị suy giảm miễn dịch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Phản ứng nội bì Mantoux dương tính khi nhiễm lao",
+      "options": {
+        "A": "Vừa bắt đầu nhiễm vi khuẩn lao",
+        "B": "< 3 tuần",
+        "C": "3 - 6 tuần",
+        "D": "> 6 tuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Bệnh cảnh đặc trưng của Lao sơ nhiễm: Hồng ban nút, các nút hồng ban nằm ở sâu trong da, lớp dưới da khu trú mặt trong cẳng chân.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Thể lao sơ nhiễm nào thường gặp nhiều nhất:",
+      "options": {
+        "A": "Lao sơ nhiễm vùng niêm mạc",
+        "B": "Lao sơ nhiễm đường ruột",
+        "C": "Lao sơ nhiễm da",
+        "D": "Lao sơ nhiễm phổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Tỉ lệ bệnh lao tái hoạt động sau lao sơ nhiễm",
+      "options": {
+        "A": "1 - 5%",
+        "B": "5 - 10%",
+        "C": "10 - 15%",
+        "D": "15 - 20%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Trực khuẩn Lao theo đường máu gây biến chứng:",
+      "options": {
+        "A": "Lao màng não",
+        "B": "Lao kê",
+        "C": "Tất cả đều đúng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Đối tượng của lao tiềm ẩn:",
+      "options": {
+        "A": "BN bắt đầu trị ung thư, chạy thận nhân tạo, chuẩn bị ghép tạng, mắc bụi phổi",
+        "B": "Tù nhân, nhân viên y tế, di dân từ vùng dịch tễ lao, vô gia cư, lệ thuộc ma túy",
+        "C": "Người mắc tiểu đường, nghiện rượu, nghiện thuốc lá, nhẹ cân",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Trong lao sơ nhiễm, tiến triển tốt khi",
+      "options": {
+        "A": "Triệu chứng lâm sàng hiện diện sau 4 tuần",
+        "B": "X – quang phổi mất 2, 3 tháng kể cả nốt vôi hóa",
+        "C": "Hạch mất sau 6 tháng đến 1 năm",
+        "D": "X – quang phổi mất 3, 4 tháng trừ nốt vôi hóa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Lao đa kháng thuốc ở Việt Nam hiện nay đứng thứ mấy trong 30 nước có tỉ lệ lao đa kháng thuốc cao nhất thế giới",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "15"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Ngưỡng dương tính trong phản ứng Lao tố ở Châu Âu:",
+      "options": {
+        "A": "Đường kính trên 5mm.",
+        "B": "Đường kính trên 10mm.",
+        "C": "Đường kính trên 15mm",
+        "D": "Đường kính trên 20mm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Phác đồ điều trị lao tiềm ẩn trẻ em:",
+      "options": {
+        "A": "3RH",
+        "B": "6RH",
+        "C": "6H",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "X quang phổi trong lao phổi nguyên phát:",
+      "options": {
+        "A": "Cho hình ảnh tương tự lao phổi thứ phát",
+        "B": "Thường gặp nhất là hình ảnh X quang bình thường.",
+        "C": "Tràn dịch màng phổi cũng rất thường gặp.",
+        "D": "Xẹp phổi do tắc nghẽn trong lòng phế quản."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "IGRA:",
+      "options": {
+        "A": "Interferon - Gamma Release Assay.",
+        "B": "Interferon - Gamma Release.",
+        "C": "Bệnh phẩm đàm được lấy trước khi ăn.",
+        "D": "Câu A và C đúng."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "“Hình ống khói” trên X-quang phổi lao sơ nhiễm là do phì đại nhóm hạch:",
+      "options": {
+        "A": "Cạnh rốn phổi phải",
+        "B": "Cạnh rốn phổi trái",
+        "C": "Cạnh khí quản phải và trái",
+        "D": "Vùng Carina"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Lao sơ nhiễm dạng tiềm ẩn thường thấy hình ảnh bất thường trên XQ:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "LTBI hay LTI là:",
+      "options": {
+        "A": "Latent tuberculosous infection.",
+        "B": "Latent tuberculosis infectious.",
+        "C": "Latent tuberculosis infection.",
+        "D": "Tất cả đều sai."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Chẩn đoán lao sơ nhiễm chủ yếu dựa vào",
+      "options": {
+        "A": "Đặc điểm lâm sàng của bệnh",
+        "B": "Theo yếu tố dịch tễ, nguồn lây",
+        "C": "Hình ảnh X quang phổi",
+        "D": "Phản ứng lao tố IDR"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Hình ảnh phì đại hạch trung thất trên X-quang trong lao sơ nhiễm, có tính chất nào sau đây:",
+      "options": {
+        "A": "Phì đại hạch vùng trung thất gồm 4 nhóm chính",
+        "B": "Thường xuất hiện hạch to đối xứng cả 2 bên",
+        "C": "Nhóm hạch trung thất trước khó thấy trên X-quang",
+        "D": "Hạch to ở rốn phổi phải thường gặp nhất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Hình ảnh X-quang kinh điển nhất trong lao sơ nhiễm, bao gồm sự phì đại hạch vùng trung thất và tổn thương ở nhu mô nối với nhau bằng đường bạch huyết, được gọi là:",
+      "options": {
+        "A": "Hình ống khói",
+        "B": "Nốt Ghon",
+        "C": "Dấu hiệu quả tạ",
+        "D": "Phức hợp nguyên thủy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Lao nguyên phát thường gặp ở những đối tượng:",
+      "options": {
+        "A": "Trẻ em, thiếu niên",
+        "B": "Người lớn tuổi",
+        "C": "Người trong độ tuổi lao động",
+        "D": "Phụ nữ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Để một mẫu đàm soi trực tiếp dương tính 2+ (++), cần phải có:",
+      "options": {
+        "A": "10⁶ AFB/1 cc đàm",
+        "B": "5.10⁶ AFB/1 cc đàm",
+        "C": "10⁷ AFB/1 cc đàm",
+        "D": "Câu A, B và C đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Trong các phương pháp thử test Lao sơ nhiễm phương pháp nào còn sử dụng phổ biến:",
+      "options": {
+        "A": "Phản ứng rạch da",
+        "B": "Tem lao tố",
+        "C": "Phản ứng nhiễm lao tố",
+        "D": "Phản ứng nội bì Mantoux"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Hiện tượng quá mẫn trong phản ứng lao tố:",
+      "options": {
+        "A": "Quá mẫn type 1",
+        "B": "Quả mẫn type 2",
+        "C": "Quá mẫn type 3",
+        "D": "Quá mẫn type 4"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "id": "dai-cuong-benh-lao",
+  "title": "Đại cương bệnh Lao",
+  "category": "Lao",
+  "source": "raw_pdfs/ĐẠI_CƯƠNG_BỆNH_LAO_Lao_63_câu_hỏi.pdf",
+  "totalQuestions": 63,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Đặc điểm của vắc-xin BCG:",
+      "options": {
+        "A": "Tạo được miễn dịch với bệnh lao suốt đời",
+        "B": "Được tạo ra từ chủng lao bò qua hơn 500 lần nuôi cấy",
+        "C": "Đây là một dạng trực khuẩn lao đã chết",
+        "D": "Do Calmette và Guerin tìm ra"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Theo thuyết Ranke (1916), bệnh lao diễn biến qua 3 giai đoạn. Giai đoạn thứ hai được mô tả là:",
+      "options": {
+        "A": "Giai đoạn khu trú ở phổi",
+        "B": "Giai đoạn lao sơ nhiễm",
+        "C": "Giai đoạn không triệu chứng",
+        "D": "Giai đoạn lan tràn ở các cơ quan khác như màng phổi, màng não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Nơi cư trú thường gặp nhất của bệnh lao là:",
+      "options": {
+        "A": "Phổi.",
+        "B": "Xương.",
+        "C": "Da.",
+        "D": "Màng não."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Vắc - xin BCG do ai tìm ra:",
+      "options": {
+        "A": "Robert koch.",
+        "B": "Calmette + Villeman.",
+        "C": "Laennec",
+        "D": "Calmette + Guerin."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Yếu tố nào quyết định sự hình thành miễn dịch bảo vệ trong lao phổi:",
+      "options": {
+        "A": "Sản xuất kháng thể đặc hiệu",
+        "B": "Hoạt hóa đại thực bào qua lympho T",
+        "C": "Hoạt hóa hệ thống bổ thể",
+        "D": "Tăng sinh bạch cầu đa nhân trung tính"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trực khuẩn lao thường gây bệnh ở đỉnh phổi vì:",
+      "options": {
+        "A": "Đây là nơi có nồng độ oxy cao nhất",
+        "B": "Trực khuẩn lao không di động",
+        "C": "Trực khuẩn lao sinh sản nhanh",
+        "D": "Cấu trúc vách tế bào đặc biệt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Để có một trực khuẩn lao để khẳng định AFB với số lượng tối thiểu là:",
+      "options": {
+        "A": "20.10¹⁰",
+        "B": "30.10¹⁰",
+        "C": "5.10¹⁰",
+        "D": "35.10¹⁰"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Xét nghiệm PCR lao có đặc điểm:",
+      "options": {
+        "A": "Là tiêu chuẩn vàng để chẩn đoán bệnh lao",
+        "B": "Có độ đặc hiệu rất cao",
+        "C": "Không khuyến cáo sử dụng đối với trường hợp lao tái phát",
+        "D": "Có độ nhạy không cao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Vi khuẩn nào lao gây bệnh ở người chủ yếu",
+      "options": {
+        "A": "Mycobacterium tuberculosis hominis",
+        "B": "Mycobacterium avium",
+        "C": "Mycobacterium bovis",
+        "D": "Mycobacterium microti"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Lao thứ phát lan theo đường máu thường gây ra bệnh:",
+      "options": {
+        "A": "Lao xương khớp",
+        "B": "Lao màng phổi",
+        "C": "Lao màng não",
+        "D": "Phế quản phế viêm lao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Bệnh nhân lao phổi có tổn thương hang ở thùy trên. Theo cơ chế bệnh sinh kinh điển, quá trình trực tiếp dẫn đến hình thành hang lao là:",
+      "options": {
+        "A": "Bã đậu hóa lỏng, được hấp thu theo đường bạch huyết",
+        "B": "Bã đậu hóa lỏng và được dẫn lưu qua lòng phế quản",
+        "C": "Bã đậu xơ hóa và gây co kéo các nhánh phế quản",
+        "D": "Bã đậu vôi hóa và gây tắc nghẽn các nhánh phế quản"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đáp ứng miễn dịch tự nhiên khi lần đầu tiên trực khuẩn lao xâm nhập vào cơ thể người:",
+      "options": {
+        "A": "Bạch cầu đa nhân trung tính",
+        "B": "Tế bào Natural Killer",
+        "C": "Kháng thể IgE",
+        "D": "Tế bào lympho đã mẫn cảm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Một bệnh nhân nghi mắc lao có kết quả Mantoux âm tính. Nhận định phù hợp nhất khi diễn giải kết quả xét nghiệm:",
+      "options": {
+        "A": "Loại trừ nhiễm lao vì Mantoux có độ nhạy cao",
+        "B": "Không có ý nghĩa vì Mantoux chỉ dương tính ở người đã tiêm BCG",
+        "C": "Kết quả không thể loại trừ nhiễm lao hoặc bệnh lao đang hoạt động",
+        "D": "Gợi ý nhiều khả năng bệnh nhân nhiễm vi khuẩn lao không điển hình"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Để chẩn đoán lao trẻ em có thể lấy bệnh phẩm:",
+      "options": {
+        "A": "Đàm.",
+        "B": "Nước tiểu.",
+        "C": "Phân.",
+        "D": "Câu A, C đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Phối hợp thuốc kháng lao trong điều trị lao",
+      "options": {
+        "A": "Do cơ chế tác động của thuốc",
+        "B": "Do thay đổi MIC của các thuốc kháng lao",
+        "C": "Do muốn rút ngắn thời gian điều trị",
+        "D": "Do vấn đề kháng thuốc của vi khuẩn lao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Phản ứng Mantoux dương tính sau khi tiêm tuberculin vào da chủ yếu phản ánh cơ chế miễn dịch:",
+      "options": {
+        "A": "IgE hoạt hóa dưỡng bào, giải phóng histamine tại chỗ",
+        "B": "Lympho T gây độc tiết perforin, ly giải tế bào tại chỗ tiêm tuberculin",
+        "C": "Phức hợp miễn dịch lắng đọng, hoạt hóa bổ thể tại chỗ",
+        "D": "Lympho T đã cảm nhiễm tiết cytokine, huy động đại thực bào"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "NTM:",
+      "options": {
+        "A": "Còn được gọi là mycobacteria môi trường, không điển hình, ngoài lao.",
+        "B": "Là Nontuberculous mycobacteria.",
+        "C": "Là tác nhân gây bệnh giống như lao phổi.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Để cho một mẫu đàm (+) thì số lượng vi khuẩn lao, chọn một câu đúng:",
+      "options": {
+        "A": "≥ 1 AFB/100 quang trường",
+        "B": "≥ 5 AFB/100 quang trường",
+        "C": "≥ 6 AFB/100 quang trường",
+        "D": "≥ 7 AFB/100 quang trường"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Đặc điểm nào sau đây không phải của trực khuẩn lao:",
+      "options": {
+        "A": "Hiếu khí tuyệt đối",
+        "B": "Sinh sản chậm",
+        "C": "Không di động",
+        "D": "Sinh bào tử"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Phác đồ điều trị lao mới cho trẻ em, chọn một câu đúng:",
+      "options": {
+        "A": "2RHZE/4RHE",
+        "B": "2RHZE/4RH",
+        "C": "2RHZE/6HE",
+        "D": "2SRHZE/4RH"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Tế bào có thể tiêu diệt vi khuẩn lao khi chưa hoạt hoá",
+      "options": {
+        "A": "Lympho B",
+        "B": "Lympho T",
+        "C": "NK",
+        "D": "Bạch cầu đa nhân trung tính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Quy trình xét nghiệm soi trực tiếp đàm tìm AFB để là M+ thì số lượng AFB/100 quang trường là:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "B.C.G",
+      "options": {
+        "A": "Tạo được miễn dịch với bệnh lao suốt đời.",
+        "B": "Được tạo ra từ chủng lao bò qua hơn 500 lần nuôi cấy.",
+        "C": "Đây là một dạng trực khuẩn lao đã chết.",
+        "D": "Do Calmette và Guerin tìm ra."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Khu vực có tỉ lệ lưu hành bệnh lao cao",
+      "options": {
+        "A": "Châu Á Thái Bình Dương",
+        "B": "Châu Phi",
+        "C": "Châu Mỹ",
+        "D": "Châu Âu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Nuôi cấy tìm vi khuẩn lao trong môi trường cổ điển cho kết quả sau:",
+      "options": {
+        "A": "< 1 tuần.",
+        "B": "2 - 3 tuần.",
+        "C": "1 - 2 tuần.",
+        "D": "3 - 4 tuần."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Yếu tố gây sốt và suy mòn trong bệnh lao.",
+      "options": {
+        "A": "INF gamma",
+        "B": "TNF alpha",
+        "C": "Adenosin Deaminase",
+        "D": "Interleukin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Trực khuẩn lao có đặc điểm:",
+      "options": {
+        "A": "Là loại hiếu khí tương đối",
+        "B": "Là loại yếm khí tuyệt đối",
+        "C": "Sinh sản nhanh, 2–4 giờ sinh sản một lần",
+        "D": "Sinh sản chậm, 20–24 giờ sinh sản một lần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Tế bào có thể tiêu diệt tế bào nhiễm lao mà không cần được cảm nhiễm kháng nguyên trước đó:",
+      "options": {
+        "A": "Tế bào CD8+",
+        "B": "Tế bào Lympho B",
+        "C": "Neutrophil",
+        "D": "Tế bào diệt tự nhiên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "IGRA có ưu điểm nổi bật so với Mantoux là:",
+      "options": {
+        "A": "Xác định trực khuẩn lao còn sống trong cơ thể",
+        "B": "Phân biệt nhiễm lao tiềm ẩn với lao hoạt động",
+        "C": "Dự báo nguy cơ nhiễm lao tiến triển thành bệnh",
+        "D": "Ít phản ứng chéo với lao không điển hình"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Soi đàm trực tiếp tìm AFB, Chọn một câu sai:",
+      "options": {
+        "A": "Lấy đàm bệnh nhân ngủ dậy, ho khạc sâu",
+        "B": "Lấy đúng chỗ đàm đặc phết lên kính để soi",
+        "C": "Dùng kính hiển vi huỳnh quang",
+        "D": "Làm phong phú đàm bằng cách dùng KOH làm lỏng đàm và quay li tâm lấy cặn để nhuộm soi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Đáp ứng miễn dịch qua trung gian tế bào bình thường sau thời gian nhiễm lao:",
+      "options": {
+        "A": "Trước 3 tuần",
+        "B": "3 đến 6 tuần",
+        "C": "Sau 12 tuần",
+        "D": "Từ 6 đến 12 tuần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Mycobacterium africanum:",
+      "options": {
+        "A": "Thuộc phức hợp lao người.",
+        "B": "Là trực khuẩn không điển hình.",
+        "C": "Hay gây bệnh ở người bị bệnh nhiễm HIV.",
+        "D": "Gây ra tình trạng siêu kháng thuốc."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Vi khuẩn nào sau đây là trực khuẩn lao da:",
+      "options": {
+        "A": "Mycobacterium tuberculosis hominis",
+        "B": "Mycobacterium avium",
+        "C": "Mycobacterium ulcerans",
+        "D": "Mycobacterium microti"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Số tháng tồn tại của trực khuẩn lao ở nơi tối ẩm:",
+      "options": {
+        "A": "4–8 tháng",
+        "B": "3–6 tháng",
+        "C": "3–4 tháng",
+        "D": "1–2 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Xét nghiệm IGRA dựa trên đo lường sự giải phóng cytokin nào sau đây khi máu toàn phần được kích thích bởi kháng nguyên đặc hiệu vi khuẩn lao?",
+      "options": {
+        "A": "Interferon-gamma tiết ra từ tế bào lympho T",
+        "B": "Interferon-alpha tiết ra từ tế bào lympho T",
+        "C": "Yếu tố hoại tử khối u alpha tiết ra từ đại thực bào",
+        "D": "Interferon-gamma tiết ra từ tế bào NK"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong điều kiện tối và ẩm, vi khuẩn lao có thể tồn tại được trong thời gian:",
+      "options": {
+        "A": "3 đến 4 tuần",
+        "B": "3 đến 4 ngày",
+        "C": "3 đến 4 giờ",
+        "D": "3 đến 4 tháng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Robert Koch tìm thấy trực khuẩn Lao vào năm:",
+      "options": {
+        "A": "1882",
+        "B": "1883",
+        "C": "1884",
+        "D": "1885"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Giai đoạn 1 trong diễn tiến của bệnh lao theo thuyết Ranke là:",
+      "options": {
+        "A": "Lao sơ nhiễm",
+        "B": "Lao màng não",
+        "C": "Lao sinh dục",
+        "D": "Lao khu trú ở phổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Ba đặc điểm quan trọng của vi khuẩn lao cần nhớ khi điều trị là:",
+      "options": {
+        "A": "Hiếu khí tuyệt đối - sinh sản nhanh - đột biến kháng thuốc.",
+        "B": "Hiếu khí tuyệt đối - sinh sản chậm - đột biến kháng thuốc.",
+        "C": "Yếm khí tuyệt đối - sinh sản chậm - đột biến kháng thuốc.",
+        "D": "Hiếu khí vừa - sinh sản chậm - đột biến kháng thuốc."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Carboxymethyl cellulose:",
+      "options": {
+        "A": "Là chất cản quang dùng chụp cây phế quản cản quang.",
+        "B": "Bản chất là loại tan trong nước, có thể dùng đường mạch máu.",
+        "C": "Là chất làm đặc hay nhũ hóa.",
+        "D": "Tất cả đều sai."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Giai đoạn 3 trong diễn tiến của bệnh lao theo thuyết Ranke là:",
+      "options": {
+        "A": "Lao sơ nhiễm",
+        "B": "Lao màng não",
+        "C": "Lao sinh dục",
+        "D": "Lao khu trú ở phổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Yêu cầu lấy bệnh phẩm đàm khi soi đàm trực tiếp tìm AFB:",
+      "options": {
+        "A": "Có thể lấy đàm bất cứ lúc nào",
+        "B": "Lấy đàm lúc sáng sớm khi bệnh nhân mới ngủ dậy",
+        "C": "Lấy đàm khi bệnh nhân ho khạc đàm sâu",
+        "D": "Lấy đàm lúc bệnh nhân mới ngủ dậy, ho khạc đàm sâu, đàm đặc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "ADA là từ viết tắt của:",
+      "options": {
+        "A": "Adeno deaminase.",
+        "B": "Adenosine deaminose.",
+        "C": "Adenosine deaminase.",
+        "D": "Adenosine deamine."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Vaccin BCG:",
+      "options": {
+        "A": "Tiêm ngừa cho trẻ em dưới 1 tuổi.",
+        "B": "Phòng ngừa bệnh lao suốt đời.",
+        "C": "Phòng ngừa các thể lao cấp như lao kê, lao màng não.",
+        "D": "A, C đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Độ nhạy và độ đặc hiệu của xét nghiệm AFB trong dịch não tủy phụ thuộc vào",
+      "options": {
+        "A": "Kỹ thuật chọc dò dịch não tủy",
+        "B": "Giai đoạn của bệnh lao màng não",
+        "C": "Thể tích dịch não tủy",
+        "D": "Số lần chọc dò dịch não tủy"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Trong quần thể 10⁶ trực khuẩn lao, số con kháng Isoniazid là:",
+      "options": {
+        "A": "40",
+        "B": "400",
+        "C": "5",
+        "D": "0,1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Cơ chế giữ vai trò chủ yếu trong hình thành miễn dịch bảo vệ chống lại vi khuẩn lao là:",
+      "options": {
+        "A": "Kháng thể đặc hiệu trung hòa trực khuẩn lao",
+        "B": "Tế bào Th1 tiết IFN-γ hoạt hóa đại thực bào",
+        "C": "Tế bào CD8* diệt trực tiếp trực khuẩn lao ngoại bào",
+        "D": "Bổ thể hoạt hóa gây ly giải trực tiếp trực khuẩn lao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Vi khuẩn nào sau đây là trực khuẩn lao bò",
+      "options": {
+        "A": "Mycobacterium tuberculosis hominis",
+        "B": "Mycobacterium avium",
+        "C": "Mycobacterium bovis",
+        "D": "Mycobacterium microti"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Một phết đàm chuẩn cần các điều kiện, chọn một câu đúng:",
+      "options": {
+        "A": "Thể tích một lần lấy đàm = 1/100 ml.",
+        "B": "Phết lam phải dày.",
+        "C": "Phết lam 100.000 quang trường.",
+        "D": "Phát hiện vi khuẩn lao trong vòng 2 tuần."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Vi khuẩn gây bệnh lao, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mycobacterium bovis",
+        "B": "Mycobacterium africanum",
+        "C": "Mycobacterium ulcerans",
+        "D": "Mycobacterium microti"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trực khuẩn lao có đặc điểm:",
+      "options": {
+        "A": "Có khả năng kháng thuốc tự nhiên",
+        "B": "Là loại hiếu khí tương đối",
+        "C": "Có hình que, có khả năng sinh nha bào",
+        "D": "Sinh sản chậm, 24 - 48 giờ sinh sản một lần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Xét nghiệm nuôi cấy trực khuẩn lao trên môi trường lỏng cho kết quả sau:",
+      "options": {
+        "A": "1 - 2 tuần",
+        "B": "4 - 5 tuần",
+        "C": "2 - 3 tuần",
+        "D": "4 - 5 ngày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Điền vào dấu ba chấm. Vi khuẩn lao tồn tại ... tháng ở nơi tối ẩm:",
+      "options": {
+        "A": "4-8",
+        "B": "3-6",
+        "C": "3-4",
+        "D": "1-2"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Đặc điểm nào của vi khuẩn lao khiến chúng khó bị bắt màu bởi các thuốc nhuộm thông thường:",
+      "options": {
+        "A": "Vi khuẩn có kích thước rất nhỏ và không có vách tế bào",
+        "B": "Vi khuẩn sinh sản rất chậm và có khả năng tạo bào tử",
+        "C": "Vi khuẩn có lớp vỏ polysaccharide dày bao bọc bên ngoài",
+        "D": "Vi khuẩn có lớp sáp ở thành tế bào nên không bị mất màu khi tẩy bằng cồn, axít"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trực khuẩn lao bị tiêu diệt dưới ánh sáng mặt trời trực tiếp sau:",
+      "options": {
+        "A": "10 phút",
+        "B": "20 phút",
+        "C": "30 phút",
+        "D": "60 phút"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Theo thuyết Ranke bệnh lao diễn tiến qua:",
+      "options": {
+        "A": "1 giai đoạn.",
+        "B": "2 giai đoạn.",
+        "C": "3 giai đoạn.",
+        "D": "4 giai đoạn."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Thời gian tiêm vắc xin BCG cho trẻ sơ sinh",
+      "options": {
+        "A": "Ngay khi mẹ cho con bú",
+        "B": "Càng sớm càng tốt sau khi sinh",
+        "C": "Sau 24 giờ đầu sau sinh tiêm mũi thứ nhất",
+        "D": "Ngay sau khi trẻ vừa tiêu phân su"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trực khuẩn Lao theo đường phế quản gây biến chứng:",
+      "options": {
+        "A": "Lao kê",
+        "B": "Phế quản phế viêm lao",
+        "C": "Lao màng phổi",
+        "D": "Lao màng não"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Điền vào dấu ba chấm. Về phương diện chẩn đoán, bệnh lao chỉ được xác định khi chứng minh có sự hiện diện của... trong bệnh phẩm và/hoặc nang lao điển hình:",
+      "options": {
+        "A": "Cầu khuẩn lao",
+        "B": "Trực khuẩn lao",
+        "C": "Phẩy khuẩn lao",
+        "D": "Xoắn khuẩn lao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Phương pháp nuôi cấy bằng ống MGIT, chọn một câu sai:",
+      "options": {
+        "A": "Phát hiện có mặt vi khuẩn lao trong vòng 1 tuần",
+        "B": "Dùng ống nghiệm chỉ điểm có vi khuẩn lao",
+        "C": "Vi khuẩn lao trong ống nghiệm phát sáng khi so màu huỳnh quang",
+        "D": "Vi khuẩn lao phát triển thành những khuẩn lạc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Chọn tên vi khuẩn gây bệnh lao:",
+      "options": {
+        "A": "Mycobacterium africanum",
+        "B": "Mycobacterium avium",
+        "C": "Mycobacterium leprae",
+        "D": "Mycobacterium kansasii"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Danh pháp của trực khuẩn lao chim:",
+      "options": {
+        "A": "Mycobacterium microti",
+        "B": "Mycobacterium tuberculosis hominis",
+        "C": "Mycobacterium avium",
+        "D": "Mycobacterium bovis"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Trong quần thể 10⁷ trực khuẩn lao, số con kháng rifampicin là:",
+      "options": {
+        "A": "400",
+        "B": "01",
+        "C": "500",
+        "D": "50"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}
