@@ -1,0 +1,2288 @@
+{
+  "id": "ung-thu-dai-truc-trang",
+  "title": "Ung thư đại trực tràng",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/UNG_THƯ_ĐẠI_TRỰC_TRÀNG_Ngoại_bệnh_lý_I_190_câu_hỏi.pdf",
+  "totalQuestions": 190,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Theo GLOBOCAN 2020 của WHO, ung thư đại trực tràng đứng hàng thứ mấy trong bệnh lý ung thư",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Tại Việt Nam, ung thư đại trực tràng đứng hàng thứ mấy trong bệnh lý ung thư",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Yếu tố nào sau đây làm tăng nguy cơ mắc ung thư đại trực tràng",
+      "options": {
+        "A": "Bệnh viêm ruột",
+        "B": "Hút thuốc lá",
+        "C": "Thịt đỏ và thịt chế biến",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Yếu tố nào sau đây làm tăng nguy cơ mắc ung thư đại trực tràng",
+      "options": {
+        "A": "Bệnh sỏi mật",
+        "B": "Polyp tuyến",
+        "C": "Uống rượu bia",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Yếu tố nào sau đây làm giảm nguy cơ mắc ung thư đại trực tràng",
+      "options": {
+        "A": "Chất xơ",
+        "B": "Canxi và vitamin D",
+        "C": "Người chơi thể thao",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong ung thư đại trực tràng:",
+      "options": {
+        "A": "Thay đổi thói quen đi cầu thường gặp trong ung thư đại tràng phải",
+        "B": "Ít nhất 50% ung thư đại trực tràng xảy ra ở đại tràng sigma và trực tràng",
+        "C": "Cắt trước thấp dễ thực hiện ở nam giới hơn ở nữ giới",
+        "D": "Tất cả polyp lớn hơn 1 cm đều chứa tế bào ung thư"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Ung thư đại trực tràng thường gặp ở người trên:",
+      "options": {
+        "A": "20 tuổi",
+        "B": "30 tuổi",
+        "C": "40 tuổi",
+        "D": "50 tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Khi nói đến tắc ruột do u đại tràng, CÂU NÀO SAI:",
+      "options": {
+        "A": "Có thể xảy ra ở mọi lứa tuổi",
+        "B": "Bệnh diễn tiến chậm, bụng chướng căng",
+        "C": "Mức nước-hơi có chân hẹp, vòm cao trên phim bụng đứng",
+        "D": "Là biến chứng của giai đoạn muộn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Đặc điểm giải phẫu bệnh lý của ung thư đại tràng về vi thể thường gặp nhiều nhất là:",
+      "options": {
+        "A": "Ung thư biểu mô lát",
+        "B": "Ung thư tế bào lymphô",
+        "C": "Ung thư biểu mô tuyến",
+        "D": "Sarcôm tế bào cơ trơn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Khả năng ung thư hóa cao trong trường hợp nào, NGOẠI TRỪ:",
+      "options": {
+        "A": "Polyp có cuống",
+        "B": "Polyp không cuống",
+        "C": "Polyp kích thước lớn",
+        "D": "Polyp vi nhung mao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Tại Việt Nam, theo GLOBOCAN 2012 ung thư đại – trực tràng xếp thứ bao nhiêu trong các loại ung thư đường tiêu hóa:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Tại Việt Nam, theo GLOBOCAN 2012 ung thư đại – trực tràng xếp thứ bao nhiêu trong các loại ung thư nói chung:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Thương tổn nào sau đây được xem là tiền ung thư:",
+      "options": {
+        "A": "Polyp tuyến",
+        "B": "Bệnh đa polyp gia đình",
+        "C": "Bệnh viêm ruột",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Về hình thể polyp được chia làm mấy loại:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Về mặt vi thể polyp tuyến được chia làm mấy loại:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Về mặt vi thể, loại polyp tuyến nào sau đây thường gặp nhất:",
+      "options": {
+        "A": "Polyp tuyến nhánh",
+        "B": "Polyp tuyến nhung mao",
+        "C": "Polyp tuyến ống",
+        "D": "Polyp tuyến ống nhung mao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Polyp tuyến có kích thước bao nhiêu thường gặp nhất:",
+      "options": {
+        "A": "<1cm",
+        "B": ">1cm",
+        "C": ">2cm",
+        "D": ">1,5cm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Tại Hoa Kỳ, polyp đại tràng thường gặp ở lứa tuổi nào:",
+      "options": {
+        "A": "Trên 45 tuổi",
+        "B": "Trên 55 tuổi",
+        "C": "Trên 65 tuổi",
+        "D": "Trên 75 tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Bệnh đa polyp gia đình di truyền theo loại nhiễm sắc thể nào sau đây:",
+      "options": {
+        "A": "NST giới tính",
+        "B": "NST thường",
+        "C": "NST kép",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Bệnh đa polyp gia đình là do khiếm khuyết nhiễm sắc thể ở vị trí nào sau đây:",
+      "options": {
+        "A": "Nhánh ngắn, nhiễm sắc thể thứ 5",
+        "B": "Nhánh ngắn, nhiễm sắc thể thứ 15",
+        "C": "Nhánh dài, nhiễm sắc thể thứ 5",
+        "D": "Nhánh dài, nhiễm sắc thể thứ 15"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Bệnh đa polyp gia đình là do bất thường gene nào sau đây:",
+      "options": {
+        "A": "PLAG1 (Pleomorphic adenoma gene 1)",
+        "B": "PITA3 (Pituitary adenomas 3)",
+        "C": "PAP (Pituitary adenoma predisposition)",
+        "D": "APC (Adenomatous Polypolsis Coli gene)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Khả năng phát triển thành ung thư của bệnh đa polyp gia đình nếu không được điều trị là bao nhiêu:",
+      "options": {
+        "A": "0.9",
+        "B": "0.95",
+        "C": "0.99",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Bệnh lý nào sau đây được xem là tiền ung thư: CHỌN CÂU SAI",
+      "options": {
+        "A": "Viêm đại trực tràng xuất huyết",
+        "B": "Bệnh Crohn",
+        "C": "Polyp tuyến",
+        "D": "Viêm túi thừa đại tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Về mặt vi thể polyp tuyến được chia làm các loại nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "Polyp tuyến ống",
+        "B": "Polyp tuyến nhung mao",
+        "C": "Polyp tuyến ống nhung mao",
+        "D": "Polyp tuyến nhung mao tăng sản"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Khả năng ung thư hóa của viêm đại trực tràng xuất huyết sau 10 năm tiến triển:",
+      "options": {
+        "A": "Từ 1-5 lần",
+        "B": "Từ 5-10 lần",
+        "C": "Từ 2-4 lần",
+        "D": "Từ 10-15 lần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Yếu tố thuận lợi phát sinh ung thư đại – trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Chế độ ăn",
+        "B": "Yếu tố gia đình",
+        "C": "Thương tổn viêm mạn tính",
+        "D": "Béo phì"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Chế độ ăn nào sau đây được xem là yếu tố thuận lợi phát sinh ung thư đại – trực tràng:",
+      "options": {
+        "A": "Nhiều chất xơ, ít dầu thực vật",
+        "B": "Nhiều chất xơ, ít chất béo động vật",
+        "C": "Ít chất xơ, nhiều chất béo động vật",
+        "D": "Ít chất xơ, nhiều dầu thực vật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Thói quen ăn thịt đỏ đóng vai trò gì trong việc tăng tần suất mắc ung thư đại – trực tràng:",
+      "options": {
+        "A": "Tạo ra nhiều amin vòng đồng nhất (là chất sinh ung)",
+        "B": "Tạo ra nhiều amin dị vòng (là chất sinh ung)",
+        "C": "Tạo ra nhiều amin đơn chức (là chất sinh ung)",
+        "D": "Tạo ra nhiều amin có chứa vòng benzen (là chất sinh ung)"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Dịch tễ học của ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Thường gặp thứ nhất và là ung thư gây chết người hàng đầu ở cả hai giới chỉ sau ung thư phổi",
+        "B": "Nam giới mắc bệnh và tử vong cao hơn nữ giới từ 30 - 40%.",
+        "C": "UTĐTT chiếm 9% trong tổng số các TH ung thư được chẩn đoán, đứng hàng thứ năm với 16.426 TH mắc mới và 8.203 TH tử vong",
+        "D": "Tại Việt Nam, đa số các trường hợp được chẩn đoán ở giai đoạn muộn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Dịch tễ học của ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Thường gặp thứ ba và là ung thư gây chết người hàng đầu ở cả hai giới chỉ sau ung thư phổi.",
+        "B": "Nam giới mắc bệnh và tử vong thấp hơn nữ giới từ 30 - 40%",
+        "C": "UTĐTT chiếm 9% trong tổng số các TH ung thư được chẩn đoán, đứng hàng thứ năm với 16.426 TH mắc mới và 8.203 TH tử vong",
+        "D": "Tại Việt Nam, đa số các trường hợp được chẩn đoán ở giai đoạn muộn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Dịch tễ học của ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Thường gặp thứ ba và là ung thư gây chết người hàng đầu ở cả hai giới chỉ sau ung thư phổi.",
+        "B": "Nam giới mắc bệnh và tử vong cao hơn nữ giới từ 30 - 40%.",
+        "C": "Ở Việt Nam, ung thư đại trực tràng chiếm 19% trong tổng số các TH ung thư được chẩn đoán",
+        "D": "Tại Việt Nam, đa số các trường hợp được chẩn đoán ở giai đoạn muộn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Dịch tễ học của ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Thường gặp thứ ba và là ung thư gây chết người hàng đầu ở cả hai giới chỉ sau ung thư phổi.",
+        "B": "Nam giới mắc bệnh và tử vong cao hơn nữ giới từ 30 - 40%.",
+        "C": "Ở Việt Nam, ung thư đại trực tràng chiếm 9% trong tổng số các trường hợp ung thư được chẩn đoán",
+        "D": "Tại Việt Nam, đa số các TH được chẩn đoán ở giai đoạn sớm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Người có người thân trực hệ đời thứ nhất (như cha mẹ, anh em hoặc con cái) bị UTĐTT thì nguy cơ mắc bệnh sẽ cao hơn bình thường bao nhiêu lần",
+      "options": {
+        "A": "2 – 3 lần",
+        "B": "2 – 4 lần",
+        "C": "3 – 5 lần",
+        "D": "3 – 6 lần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Hội chứng di truyền phổ biến nhất trong ung thư đại trực tràng là:",
+      "options": {
+        "A": "Hội chứng ung thư đại trực tràng di truyền không polyp",
+        "B": "Hội chứng đa polyp tuyến gia đình",
+        "C": "Hội chứng Peutz – Jeghers",
+        "D": "Hội chứng polyp tuổi trẻ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Độ tuổi có tỷ lệ mắc ung thư đại trực tràng cao nhất",
+      "options": {
+        "A": "30 – 45 tuổi",
+        "B": "40 – 55 tuổi",
+        "C": "50 – 65 tuổi",
+        "D": "60 – 75 tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Polyp đại trực tràng có tỷ lệ hóa ác cao nhất",
+      "options": {
+        "A": "Polyp tuyến ống",
+        "B": "Polyp tuyến ống – nhánh",
+        "C": "Polyp tuyến nhánh",
+        "D": "Polyp tăng sản"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Yếu tố nào sau đây làm giảm nguy cơ mắc ung thư đại trực tràng",
+      "options": {
+        "A": "Tiêu thụ nhiều sữa cũng như các sản phẩm từ sữa",
+        "B": "Thừa cân",
+        "C": "Đái tháo đường type 2",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Yếu tố nào sau đây làm giảm nguy cơ mắc ung thư đại trực tràng",
+      "options": {
+        "A": "Sử dụng aspirin thường xuyên",
+        "B": "Dùng rượu bia",
+        "C": "Hút thuốc lá",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Phát biểu nào sau đây là ĐÚNG:",
+      "options": {
+        "A": "Về mặt hình thể polyp được chia làm 2 loại cuống ngắn và cuống dài",
+        "B": "Về mặt hình thể polyp được chia làm 2 loại có cuống và không cuống",
+        "C": "Về mặt hình thể polyp được chia làm 2 loại polyp tuyến ống và polyp tuyến nhung mao",
+        "D": "Về mặt hình thể polyp được chia làm 2 loại polyp tuyến và không phải polyp tuyến"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Phát biểu về chế độ ăn trong ung thư đại – trực tràng nào sau đây là ĐÚNG:",
+      "options": {
+        "A": "Rau cải và Vitamin C có tác dụng bảo vệ niêm mạc đường ruột, ngăn ngừa ung thư",
+        "B": "Chế độ ăn ít bã, nhiều mỡ động vật là yếu tố thuận lợi sinh ung thư đại – trực tràng",
+        "C": "A và B đều sai",
+        "D": "Câu a và b đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Vi khuẩn đường ruột là yếu tố thuận lợi sinh bệnh ung thư đại – trực tràng. Phát biểu nào sau đây là ĐÚNG",
+      "options": {
+        "A": "Vi khuẩn phá hủy niêm mạc đường ruột gây viêm loét mạn tính dẫn đến ung thư",
+        "B": "Vi khuẩn sản sinh ra chất sinh ung (carcinogens)",
+        "C": "Vi khuẩn biến đổi acid mật và steroles trung tính thành carginogens",
+        "D": "Vi khuẩn biến đổi muối mật và steroles trung tính thành carcinogens"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Những đối tượng nào được xem là có nguy cơ cao mắc ung thư đại – trực tràng: CHỌN CÂU SAI",
+      "options": {
+        "A": "Mắc bệnh viêm loét đại tràng >10 năm",
+        "B": "Mẹ bệnh nhân mắc ung thư đại – trực tràng",
+        "C": "Tiền sử viêm túi thừa đại tràng sigma hoại tử",
+        "D": "Bệnh Crohn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Yếu tố làm tăng nguy cơ mắc ung thư đại tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Người có người thân trực hệ đời thứ nhất bị UTĐTT thì nguy cơ mắc bệnh sẽ cao hơn bình thường từ 3 - 6 lần",
+        "B": "Khoảng 5% UTĐTT có liên quan đến các hội chứng di truyền. Phổ biến nhất là hội chứng Lynch",
+        "C": "Hội chứng đa polyp gia đình, nếu không điều trị, nguy cơ hóa ác là 100% ở tuổi 40",
+        "D": "Hội chứng Peutz – Jegher biểu hiện nhiều polyp hamartoma trong đường tiêu hóa và các nốt tăng sắc tố đen ở niêm mạc miệng, môi và ngón tay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Yếu tố làm tăng nguy cơ mắc ung thư đại tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Người có người thân trực hệ đời thứ nhất bị UTĐTT thì nguy cơ mắc bệnh sẽ cao hơn bình thường từ 2 - 3 lần",
+        "B": "Khoảng 5% UTĐTT có liên quan đến các hội chứng di truyền. Phổ biến nhất là hội chứng Peutz – Jegher",
+        "C": "Hội chứng đa polyp gia đình, nếu không điều trị, nguy cơ hóa ác là 100% ở tuổi 40",
+        "D": "Hội chứng Peutz – Jegher biểu hiện nhiều polyp hamartoma trong đường tiêu hóa và các nốt tăng sắc tố đen ở niêm mạc miệng, môi và ngón tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Yếu tố làm tăng nguy cơ mắc ung thư đại tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Người có người thân trực hệ đời thứ nhất bị UTĐTT thì nguy cơ mắc bệnh sẽ cao hơn bình thường từ 2 - 3 lần",
+        "B": "Khoảng 5% UTĐTT có liên quan đến các hội chứng di truyền. Phổ biến nhất là hội chứng Lynch",
+        "C": "Hội chứng đa polyp gia đình, nếu không điều trị, nguy cơ hóa ác là 50% ở tuổi 40",
+        "D": "Hội chứng Peutz – Jegher biểu hiện nhiều polyp hamartoma trong đường tiêu hóa và các nốt tăng sắc tố đen ở niêm mạc miệng, môi và ngón tay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Yếu tố làm tăng nguy cơ mắc ung thư đại tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Người có người thân trực hệ đời thứ nhất bị UTĐTT thì nguy cơ mắc bệnh sẽ cao hơn bình thường từ 2 - 3 lần",
+        "B": "Khoảng 5% UTĐTT có liên quan đến các hội chứng di truyền. Phổ biến nhất là hội chứng Lynch",
+        "C": "Hội chứng đa polyp gia đình, nếu không điều trị, nguy cơ hóa ác là 100% ở tuổi 40",
+        "D": "Hội chứng Peutz – Jegher là một bất thường di truyền gen lặn trên NST"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Yếu tố làm tăng nguy cơ mắc ung thư đại tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "UTĐTT tiến triển thường gặp ở nam hơn ở nữ. Trong khi đó ung thư đại tràng phải thường gặp ở nữ hơn ở nam",
+        "B": "Tỷ lệ mắc UTĐTT bắt đầu tăng ở những người hơn 40 tuổi và tăng rõ rệt sau tuổi 50",
+        "C": "Bệnh viêm ruột bao gồm viêm loét đại tràng hay bệnh Crohn là yếu tố nguy cơ cao đối với UTĐTT",
+        "D": "Chất xơ đóng vai trò quan trọng trong việc ngừa UTĐTT. Mỗi 10 gram chất xơ ăn vào một ngày sẽ làm giảm 10% nguy cơ mắc bệnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Yếu tố làm tăng nguy cơ mắc ung thư đại tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "UTĐTT tiến triển thường gặp ở nam hơn ở nữ. Trong khi đó ung thư đại tràng phải thường gặp ở nữ hơn ở nam",
+        "B": "Tỷ lệ mắc UTĐTT bắt đầu tăng ở những người hơn 40 tuổi và tăng rõ rệt sau tuổi 50",
+        "C": "Bệnh viêm ruột bao gồm viêm loét đại tràng hay bệnh Crohn là yếu tố nguy cơ cao đối với UTĐTT",
+        "D": "Sử dụng thường xuyên và lâu dài aspirin và các kháng viêm không steroid khác sẽ làm giảm nguy cơ UTĐTT"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Theo mô bệnh học, polyp đại trực tràng được phân loại",
+      "options": {
+        "A": "2 loại: có cuống và không có cuống",
+        "B": "2 loại: polyp không tuyến và polyp tuyến",
+        "C": "3 loại: polyp tăng sản, hamartoma, polyp viêm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "CHỌN CÂU SAI về polyp tuyến trong bệnh lý ung thư đại trực tràng",
+      "options": {
+        "A": "Polyp tuyến gồm polyp tăng sản, hamartoma, polyp viêm",
+        "B": "Polyp càng lớn khả năng hóa ác càng cao",
+        "C": "Tỷ lệ hóa ác nhiều nhất là polyp tuyến nhánh, thường là loại không có cuống",
+        "D": "Tất cả polyp tuyến đều có khả năng hóa ác"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "CHỌN CÂU SAI về polyp tuyến trong bệnh lý ung thư đại trực tràng",
+      "options": {
+        "A": "Polyp tuyến gồm tuyến ống, tuyến nhánh và tuyến ống – nhánh",
+        "B": "Polyp càng lớn khả năng hóa ác càng cao",
+        "C": "Tỷ lệ hóa ác nhiều nhất là polyp tuyến nhánh, thường là loại có cuống dài",
+        "D": "Tất cả polyp tuyến đều có khả năng hóa ác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Yếu tố làm giảm nguy cơ mắc ung thư đại trực tràng. CHỌN CÂU SAI",
+      "options": {
+        "A": "Mỗi 10 gram chất xơ ăn vào một ngày sẽ làm giảm 10% nguy cơ mắc bệnh",
+        "B": "Vận động tối thiểu 150 phút ở cường độ vừa hoặc 75 phút ở cường độ nặng mỗi ngày góp phần giảm mắc ung thư đại trực tràng",
+        "C": "Phụ nữ sử dụng các chế phẩm hormone bổ sung sau mãn kinh cũng làm giảm nguy cơ UTĐTT",
+        "D": "Thiếu folate có thể dẫn đến ung thư do làm gián đoạn quá trình tổng hợp và sửa chữa ADN"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Yếu tố làm giảm nguy cơ mắc ung thư đại trực tràng. CHỌN CÂU SAI",
+      "options": {
+        "A": "Mỗi 10 gram chất xơ ăn vào một ngày sẽ làm giảm 10% nguy cơ mắc bệnh",
+        "B": "Vận động tối thiểu 150 phút ở cường độ vừa hoặc 75 phút ở cường độ nặng mỗi tuần góp phần giảm mắc ung thư đại trực tràng",
+        "C": "Phụ nữ sử dụng các chế phẩm hormone bổ sung sau mãn kinh cũng làm giảm nguy cơ UTĐTT",
+        "D": "Ăn nhiều thịt đỏ và/hoặc thịt đã qua sơ chế sẽ làm giảm nguy cơ UTĐTT"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Polyp loại nào được cho là có khả năng ung thư hóa cao nhất:",
+      "options": {
+        "A": "Polyp có cuống, kích thước lớn, vi nhung mao",
+        "B": "Polyp không cuống, kích thước lớn, dạng tuyến ống",
+        "C": "Polyp có cuống dài, kích thước nhỏ, dạng tuyến ống nhung mao",
+        "D": "Polyp không cuống, kích thước lớn, vi nhung mao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Ung thư đại trực tràng thường gặp nhất ở vị trí nào",
+      "options": {
+        "A": "Manh tràng",
+        "B": "Đại tràng lên",
+        "C": "Đại tràng xuống",
+        "D": "Đại tràng sigma – trực tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong ung thư đại trực tràng, chẩn đoán u đồng phát (synchronous tumor) khi",
+      "options": {
+        "A": "Nếu u thứ hai được phát hiện cùng thời điểm hoặc trong vòng 3 tháng sau khi u nguyên phát đầu tiên được chẩn đoán",
+        "B": "Nếu u thứ hai được phát hiện cùng thời điểm hoặc trong vòng 6 tháng sau khi u nguyên phát đầu tiên được chẩn đoán",
+        "C": "U thứ hai được chẩn đoán sau 3 tháng",
+        "D": "U thứ hai được chẩn đoán sau 6 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trong ung thư đại trực tràng, chẩn đoán u dị phát (metachronous tumor) khi",
+      "options": {
+        "A": "Nếu u thứ hai được phát hiện cùng thời điểm hoặc trong vòng 3 tháng sau khi u nguyên phát đầu tiên được chẩn đoán",
+        "B": "Nếu u thứ hai được phát hiện cùng thời điểm hoặc trong vòng 6 tháng sau khi u nguyên phát đầu tiên được chẩn đoán",
+        "C": "U thứ hai được chẩn đoán sau 3 tháng",
+        "D": "U thứ hai được chẩn đoán sau 6 tháng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Về vi thể, ung thư đại trực tràng thường gặp nhất",
+      "options": {
+        "A": "Ung thư biểu mô tuyến",
+        "B": "Ung thư tế bào gai",
+        "C": "U lymphoma",
+        "D": "U thần kinh nội tiết"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Ung thư biểu mô tuyến chiếm bao nhiêu phần trăm trong ung thư đại trực tràng",
+      "options": {
+        "A": "60 – 75%",
+        "B": "70 – 85%",
+        "C": "80 – 95%",
+        "D": "Trên 95%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Trong ung thư đại trực tràng, mức độ biệt hóa thường gặp nhất",
+      "options": {
+        "A": "Biệt hóa tốt",
+        "B": "Biệt hóa vừa",
+        "C": "Biệt hóa kém",
+        "D": "Không biệt hóa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Cơ chế bệnh sinh của ung thư đại trực tràng",
+      "options": {
+        "A": "Cơ chế gen",
+        "B": "Mô hình u tuyến – ung thư",
+        "C": "Mô hình tế bào gốc ung thư",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Sự tiến triển của ung thư đại trực tràng",
+      "options": {
+        "A": "Xâm lấn tại chỗ trong thành ruột",
+        "B": "Gieo rắc tế bào ung thư trong xoang phúc mạc",
+        "C": "Di căn theo đường bạch huyết",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Có bao nhiêu dạng đại thể trong ung thư đại trực tràng",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Ung thư đại tràng phải di căn theo đường bạch huyết:",
+      "options": {
+        "A": "Bẹn đùi.",
+        "B": "Hạ vị.",
+        "C": "Mạc nối lớn.",
+        "D": "Mạc treo tràng trên."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Khối u đại - trực tràng phát triển tại chỗ theo hướng lên xuống có thể đến khoảng cách bao nhiêu:",
+      "options": {
+        "A": "1-1,3 dm",
+        "B": "1-1,3 cm",
+        "C": "10-13 dm",
+        "D": "0,1-0,3 cm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Khối u di căn đến các cơ quan như gan, phổi, não, xương,… theo đường nào sau đây:",
+      "options": {
+        "A": "Bạch huyết",
+        "B": "Thần kinh",
+        "C": "Máu",
+        "D": "Gieo rắc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "U đại – trực tràng thường di căn theo đường máu đến cơ quan nào thứ hai:",
+      "options": {
+        "A": "Gan",
+        "B": "Phổi",
+        "C": "Não",
+        "D": "Phúc mạc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "U đại – trực tràng thường di căn theo đường máu đến cơ quan nào thứ ba:",
+      "options": {
+        "A": "Gan",
+        "B": "Phổi",
+        "C": "Não",
+        "D": "Phúc mạc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Về mặt đại thể u đại – trực tràng được phân làm các loại sau. CHỌN CÂU SAI",
+      "options": {
+        "A": "Thể sùi",
+        "B": "Thể vòng nhẫn",
+        "C": "Thể nhung mao",
+        "D": "Thể thâm nhiễm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Về mặt đại thể u đại – trực tràng thể sùi như bông cải thường gặp ở đoạn đại tràng nào:",
+      "options": {
+        "A": "Đại tràng ngang",
+        "B": "Đaị tràng phải",
+        "C": "Đại tràng góc lách",
+        "D": "Đại tràng sigma"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Về mặt đại thể u đại – trực tràng thể vòng nhẫn thường gặp ở đoạn đại tràng nào:",
+      "options": {
+        "A": "Đại tràng ngang",
+        "B": "Đaị tràng phải",
+        "C": "Đại tràng góc lách",
+        "D": "Đại tràng sigma"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Dạng đại thể u đại – trực tràng nào thường gặp nhất:",
+      "options": {
+        "A": "Loét – sùi",
+        "B": "Vòng nhẫn",
+        "C": "Thâm nhiễm lan tỏa",
+        "D": "Ống"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Trong ung thư đại – trực tràng vị trí u thường gặp nhất là:",
+      "options": {
+        "A": "Đại tràng phải + đại tràng ngang",
+        "B": "Đại tràng ngang + đại tràng xuống",
+        "C": "Đại tràng xuống + đại tràng sigma",
+        "D": "Đại tràng sigma + trực tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Về mặt vi thể, loại nào thường gặp nhất trong ung thư đại – trực tràng:",
+      "options": {
+        "A": "Lymphoma",
+        "B": "Carcinoid",
+        "C": "Sarcoma",
+        "D": "Carcinôm tuyến"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Trong cơ chế bệnh sinh của ung thư đại trực tràng, cơ chế do quá trình biến đổi qua nhiều bước của lớp niêm mạc dưới ảnh hưởng của các đột biến gen APC, MMC, K-ras, DCC và p53 thuộc cơ chế nào",
+      "options": {
+        "A": "Cơ chế gen",
+        "B": "Mô hình u tuyến – ung thư",
+        "C": "Mô hình tế bào gốc ung thư",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Trong ung thư đại trực tràng, sự xâm lấn tại chỗ trong thành ruột, CHỌN CÂU SAI",
+      "options": {
+        "A": "Sự tiến triển của u trong thành ruột thường xảy ra nhanh theo chiều dọc hơn là chiều ngang (từ niêm mạc đến thanh mạc)",
+        "B": "Mất khoảng 1 năm để u phát triển chiếm 3/4 chu vi của lòng ruột",
+        "C": "Khi lan rộng hết thành ruột đến mô mềm quanh đại tràng, u có thể xâm lấn vào tạng lân cận",
+        "D": "So với quan sát bằng đại thể, quan sát trên vi thể tế bào ung thư có thể đi xa hơn 1cm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Trong ung thư đại trực tràng, sự xâm lấn tại chỗ trong thành ruột, CHỌN CÂU SAI",
+      "options": {
+        "A": "Sự tiến triển của u trong thành ruột thường xảy ra nhanh theo chiều ngang (từ niêm mạc đến thanh mạc) hơn là chiều dọc",
+        "B": "Mất khoảng 1 năm để u phát triển chiếm 1/4 chu vi của lòng ruột",
+        "C": "Khi lan rộng hết thành ruột đến mô mềm quanh đại tràng, u có thể xâm lấn vào tạng lân cận",
+        "D": "So với quan sát bằng đại thể, quan sát trên vi thể tế bào ung thư có thể đi xa hơn 1cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Trong ung thư đại trực tràng, sự xâm lấn tại chỗ trong thành ruột, CHỌN CÂU SAI",
+      "options": {
+        "A": "Sự tiến triển của u trong thành ruột thường xảy ra nhanh theo chiều ngang (từ niêm mạc đến thanh mạc) hơn là chiều dọc",
+        "B": "Mất khoảng 6 năm để u phát triển chiếm 1/4 chu vi của lòng ruột",
+        "C": "Khi lan rộng hết thành ruột đến mô mềm quanh đại tràng, u có thể xâm lấn vào tạng lân cận",
+        "D": "Tất cả đều SAI"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Trong ung thư đại trực tràng (UTĐTT), sự gieo rắc tế bào ung thư trong xoang phúc mạc",
+      "options": {
+        "A": "Sau khi xâm lấn đến thanh mạc, ung thư có thể gieo rắc tế bào ác tính ở mọi nơi trong xoang phúc mạc",
+        "B": "10 - 15% TH UTĐTT có di căn phúc mạc ở thời điểm phát hiện bệnh",
+        "C": "Di căn phúc mạc có tiên lượng rất xấu và hiện nay chưa có chiến lược điều trị hiệu quả",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Hình thức lan tràn tế bào ung thư phổ biến nhất và thường xuất hiện trước khi ung thư di căn xa trong ung thư đại trực tràng",
+      "options": {
+        "A": "Xâm lấn tại chỗ trong thành ruột",
+        "B": "Gieo rắc tế bào ung thư trong xoang phúc mạc",
+        "C": "Di căn theo đường bạch huyết",
+        "D": "Di căn theo đường máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Yếu tố góp phần tăng khả năng di căn theo đường bạch huyết của ung thư đại trực tràng",
+      "options": {
+        "A": "Kích thước u",
+        "B": "Mức độ biệt hóa u (biệt hóa càng ít khả năng di căn càng cao)",
+        "C": "Mức độ xâm lấn của u tại chỗ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Sự di căn theo đường bạch huyết trong ung thư đại trực tràng, yếu tố quan trọng nhất là gì",
+      "options": {
+        "A": "Kích thước u",
+        "B": "Mức độ biệt hóa u (biệt hóa càng ít khả năng di căn càng cao)",
+        "C": "Mức độ xâm lấn của u tại chỗ",
+        "D": "Loại mô bệnh học"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Sự di căn theo đường bạch huyết trong ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Là hình thức lan tràn tế bào ung thư phổ biến nhất và thường xuất hiện trước khi ung thư di căn xa",
+        "B": "U tại chỗ (Tis) và T1 không có nguy cơ di căn bạch huyết",
+        "C": "Tế bào ung thư thường di căn theo các chặng bạch huyết đi theo các mạch máu chính nuôi đoạn đại tràng có tổn thương",
+        "D": "U T1 và T2 có nguy cơ di căn bạch huyết từ 5 - 20%, u giai đoạn T3, T4 là hơn 50% các trường hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Sự di căn theo đường bạch huyết trong ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Là hình thức lan tràn tế bào ung thư phổ biến nhất và thường xuất hiện trước khi ung thư di căn xa",
+        "B": "U tại chỗ (Tis) không có nguy cơ di căn bạch huyết",
+        "C": "Tế bào ung thư thường di căn theo các chặng bạch huyết đi theo các mạch máu chính nuôi đoạn đại tràng có tổn thương",
+        "D": "U T1 và T2 có nguy cơ di căn bạch huyết từ 5 - 20%, tuy nhiên ghi nhận thấp hơn ở khối u giai đoạn T3, T4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Vị trí di căn xa thường gặp nhất trong ung thư đại trực tràng",
+      "options": {
+        "A": "Gan",
+        "B": "Phổi",
+        "C": "Não",
+        "D": "Phúc mạc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Khối u xâm lấn hạch bạch huyết theo các nhóm hạch nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "Nhóm trong lòng ruột",
+        "B": "Nhóm trên thành ruột",
+        "C": "Nhóm cạnh đại tràng",
+        "D": "Nhóm theo động mạch mạc treo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Khối u xâm lấn hạch bạch huyết theo các nhóm hạch nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "Nhóm hạch trên thành ruột",
+        "B": "Nhóm hạch theo động mạch mạc treo",
+        "C": "Nhóm hạch ở gốc các mạch máu lớn",
+        "D": "Nhóm hạch sau phúc mạc Mức 3"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Độ biệt hóa của carcinôm tuyến trong ung thư đại – trực tràng được chia làm mấy mức độ:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Độ biệt hóa của carcinôm tuyến trong ung thư đại – trực tràng được chia làm các mức độ sau: CHỌN CÂU SAI",
+      "options": {
+        "A": "Biệt hóa nhẹ",
+        "B": "Biệt hóa vừa",
+        "C": "Biệt hóa tốt",
+        "D": "Biệt hóa kém"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Trong phẫu thuật điều trị ung thư đại trực tràng, trường hợp vết mổ hình thức nào của sự tiến triển ung thư",
+      "options": {
+        "A": "Xâm lấn tại chỗ trong thành ruột",
+        "B": "Gieo rắc tế bào ung thư trong xoang phúc mạc",
+        "C": "Di căn theo đường bạch huyết",
+        "D": "Di căn theo đường máu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Thứ tự di căn xa theo thứ tự giảm dần trong ung thư đại trực tràng",
+      "options": {
+        "A": "Gan – Phúc mạc – Phổi",
+        "B": "Gan – Phổi – Phúc mạc",
+        "C": "Phổi – Gan – Phúc mạc",
+        "D": "Phổi – Phúc mạc – Gan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Đột biến gen nào sau đây không liên quan đến ung thư đại trực tràng",
+      "options": {
+        "A": "APC",
+        "B": "HER2",
+        "C": "K-ras",
+        "D": "DCC"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Trường hợp ung thư đại trực tràng di căn buồng trứng theo con đường lan tràn nào",
+      "options": {
+        "A": "Di căn theo đường máu",
+        "B": "Di căn theo đường bạch huyết",
+        "C": "Xâm lấn trực tiếp",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Triệu chứng thường gặp nhất của ung thư đại trực tràng",
+      "options": {
+        "A": "Đau bụng",
+        "B": "Thay đổi thói quan đi tiêu",
+        "C": "Mót rặn",
+        "D": "Tiêu ra máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Triệu chứng thường gặp của ung thư đại trực tràng",
+      "options": {
+        "A": "Đau",
+        "B": "Thay đổi thói quan đi tiêu",
+        "C": "Tiêu ra máu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Các biến chứng thường gặp của ung thư đại trực tràng",
+      "options": {
+        "A": "Tắc ruột",
+        "B": "Xuất huyết tiêu hóa dưới",
+        "C": "Thủng u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Xét nghiệm nào có vai trò trong chẩn đoán ung thư đại trực tràng",
+      "options": {
+        "A": "CEA",
+        "B": "CA 19-9",
+        "C": "AFP",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Cận lâm sàng nào được sử dụng trong tầm soát ung thư đại trực tràng",
+      "options": {
+        "A": "CEA",
+        "B": "Tìm máu ẩn trong phân",
+        "C": "Chụp Xquang đại tràng cản quang",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Tiêu chuẩn vàng trong chẩn đoán ung thư đại trực tràng",
+      "options": {
+        "A": "Chụp cắt lớp vi tính bụng chậu có thuốc cản quang",
+        "B": "Nội soi ảo (CT colonography)",
+        "C": "Siêu âm qua nội soi (EUS)",
+        "D": "Nội soi đại trực tràng kết hợp sinh thiết"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Triệu chứng thường gặp nhất của ung thư đại tràng trái là:",
+      "options": {
+        "A": "Thiếu máu",
+        "B": "Khối u bụng",
+        "C": "Táo bón",
+        "D": "Tiêu máu bầm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Trong u trực tràng, triệu chứng thường gặp nhất là:",
+      "options": {
+        "A": "Tiêu phẫn đàm nhớt",
+        "B": "Chảy máu trực tràng",
+        "C": "Mót rặn",
+        "D": "Thay đổi thói quen đi cầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Giá trị bình thường của CEA (Carcino-Embryonic Antigen) là bao nhiêu:",
+      "options": {
+        "A": "0-2,5 ng/ml",
+        "B": "2,5-5 ng/ml",
+        "C": "5-10 ng/ml",
+        "D": "10-15 ng/ml"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Phát biểu về CEA (Carcino-Embryonic Antigen) nào sau đây là ĐÚNG:",
+      "options": {
+        "A": "CEA chỉ đặc hiệu trong ung thư đại – trực tràng",
+        "B": "CEA chỉ tăng cao trong các bệnh lý ác tính",
+        "C": "CEA có thể tăng trong nhiều bệnh lý ung thư trong đó có ung thư đại trực tràng",
+        "D": "CEA có độ nhay và độ đặc hiệu cao trong chẩn đoán ung thư đại – trực tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh lý nào sau đây thường bị chẩn đoán nhầm với ung thư trực tràng nhất:",
+      "options": {
+        "A": "Trĩ",
+        "B": "Rò hậu môn",
+        "C": "Viêm trực tràng mạn tính",
+        "D": "U lành tính của trực tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Biểu hiện lâm sàng của ung thư đại trực tràng (UTĐTT)",
+      "options": {
+        "A": "Biểu hiện lâm sàng của UTĐTT tùy thuộc vào vị trí và giai đoạn của ung thư",
+        "B": "Trong giai đoạn sớm, UTĐTT thường có triệu chứng không điển hình hoặc không có triệu chứng",
+        "C": "20% BN đi khám vì biến chứng của UTĐTT như tắc ruột, xuất huyết, thủng hoặc rò",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Biểu hiện lâm sàng của ung thư đại trực tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Đau bụng là triệu chứng thường gặp nhất của UTĐTT",
+        "B": "Ở giai đoạn sớm, không có tắc ruột, cơn đau thường mơ hồ, âm ỉ, khó xác định vị trí",
+        "C": "Đau ít đáp ứng với các thuốc giảm đau thông thường",
+        "D": "Một số BN đau bụng là do khối ung thư gây tắc ruột, nhất là đại tràng phải"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Biểu hiện lâm sàng của ung thư đại trực tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Đau bụng là triệu chứng thường gặp nhất của UTĐTT",
+        "B": "Ở giai đoạn sớm, không có tắc ruột, cơn đau thường mơ hồ, âm ỉ, khó xác định vị trí",
+        "C": "Đau thường đáp ứng với các thuốc giảm đau thông thường",
+        "D": "Một số BN đau bụng là do khối ung thư gây tắc ruột, nhất là đại tràng trái."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Biểu hiện lâm sàng của ung thư đại trực tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư đại tràng phải thường biểu hiện tiêu lỏng hoặc sệt",
+        "B": "Ung thư đại tràng trái thường bị táo bón và có 10% bị tắc ruột",
+        "C": "Mót rặn là triệu chứng sớm và quan trọng của ung thư đại tràng phải",
+        "D": "Tiêu máu là triệu chứng thường gặp nhất trong UTTT và đoạn xa của đại"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Biểu hiện lâm sàng của ung thư đại trực tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư đại tràng phải thường biểu hiện tiêu lỏng hoặc sệt",
+        "B": "Ung thư đại tràng trái thường bị táo bón và có 10% bị tắc ruột",
+        "C": "Mót rặn là triệu chứng sớm và quan trọng của ung thư trực tràng, đặc biệt của ung thư 2/3 dưới trực tràng",
+        "D": "Tiêu máu là triệu chứng thường gặp nhất trong ung thư đại tràng phải"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Biểu hiện lâm sàng của ung thư đại trực tràng (UTĐTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư đại tràng phải thường biểu hiện tiêu lỏng hoặc sệt, thường tiêu ra máu đỏ tươi",
+        "B": "Ung thư đại tràng trái thường bị táo bón và có 10% bị tắc ruột",
+        "C": "Mót rặn là triệu chứng sớm và quan trọng của ung thư trực tràng, đặc biệt của ung thư 2/3 dưới trực tràng",
+        "D": "Tiêu máu là triệu chứng thường gặp nhất trong UTTT và đoạn xa của đại tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Triệu chứng thực thể của ung thư đại trực tràng",
+      "options": {
+        "A": "Một số trường hợp có thể sờ được khối u nguyên phát, nhất là khi u nằm ở đại tràng phải",
+        "B": "Khám bụng có thể phát hiện các dấu hiệu bụng thông thường: tăng cảm giác khu trú hay lan tỏa, tiếng ọc ọc…",
+        "C": "Thăm trực tràng (TTT) giúp phát hiện những tổn thương ở trực tràng hoặc để ước lượng khoảng cách, kích thước, mức độ xâm lấn.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Biến chứng tắc ruột gặp ở bệnh nhân ung thư đại trực tràng thường do nguyên nhân",
+      "options": {
+        "A": "Các u dạng vòng nhẫn, dạng ống, gây chít hẹp lòng ruột",
+        "B": "Do xoắn đại tràng trên khối u hoặc lồng ruột tại vị trí khối u",
+        "C": "Dính ruột do ung thư di căn ổ bụng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Xét nghiệm Carcinoembryonic antigen (CEA) trong ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Giá trị thông thường là dưới 2,5 ng/mL; từ 2,5 đến 5 ng/mL là vùng chuyển tiếp và trên 5 ng/mL là tăng",
+        "B": "Giá trị chuyển tiếp có thể gặp trong các bệnh lý như viêm ruột, viêm tụy, xơ gan hay COPD",
+        "C": "Nồng độ CEA chủ yếu có giá trị tiên lượng và theo dõi khả năng tái phát",
+        "D": "90% số BN UTĐT tái phát có nồng độ CEA tăng trước khi có triệu chứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Xét nghiệm Carcinoembryonic antigen (CEA) trong ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Giá trị thông thường là dưới 2,5 ng/mL; từ 2,5 đến 5 ng/mL là vùng chuyển tiếp và trên 5 ng/mL là tăng",
+        "B": "Giá trị chuyển tiếp có thể gặp trong các bệnh lý như viêm ruột, viêm tụy, xơ gan hay COPD",
+        "C": "Nồng độ CEA chủ yếu có giá trị tiên lượng, chẩn đoán và theo dõi khả năng tái phát",
+        "D": "75% số BN UTĐT tái phát có nồng độ CEA tăng trước khi có triệu chứng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Vai trò của nội soi đại - trực tràng trong ung thư đại trực tràng",
+      "options": {
+        "A": "Nội soi trực tràng bằng ống cứng hoặc đại tràng xích ma bằng ống mềm giúp phát hiện các tổn thương ở trực tràng và đoạn cuối đại tràng",
+        "B": "Nội soi đại tràng kết hợp sinh thiết là tiêu chuẩn vàng để chẩn đoán ung thư đại trực tràng",
+        "C": "Giúp điều trị các tổn thương tiền ung thư như polyp hay ung thư giai đoạn sớm hoặc can thiệp trong khi u chảy máu hoặc gây tắc ruột",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Nội soi đại tràng ảo (CT colonography)",
+      "options": {
+        "A": "Là một phương pháp mới được áp dụng, có độ nhạy 85% đối với những u đại tràng có kích thước từ 6 mm trở lên",
+        "B": "Chỉ định nội soi ảo giống như với nội soi đại tràng thực sự",
+        "C": "Được dùng thay thế với những trường hợp nguy cơ cao khi nội soi đại tràng.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Ung thư đoạn đại tràng nào sau đây thường thể hiện bằng triệu chứng khối u bụng:",
+      "options": {
+        "A": "Đại tràng lên",
+        "B": "Đại tràng ngang",
+        "C": "Đại tràng xuống",
+        "D": "Đại tràng xích-ma"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Siêu âm qua ngả trực tràng là phương tiện được chọn lựa để:",
+      "options": {
+        "A": "Chẩn đoán xác định ung thư trực tràng",
+        "B": "Đánh giá mức độ xâm lấn của khối u",
+        "C": "Đánh giá di căn hạch vùng và di căn gan",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Nói đến ung thư đại-trực tràng:",
+      "options": {
+        "A": "Đo CEA có giá trị đặc hiệu để chẩn đoán sớm.",
+        "B": "Tìm máu ẩn trong phân là 1 phương tiện tầm soát ung thư.",
+        "C": "Xạ trị có tác dụng tốt trong điều trị ung thư đại tràng hơn trong ung thư trực tràng.",
+        "D": "Phẫu trị không có giá trị hơn hóa trị."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Những biểu hiện lâm sàng giúp phân biệt khối u đại tràng phải và trái. CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư đại tràng phải thường biểu hiện tiêu lỏng, sệt, biểu hiện thiếu máu mạn",
+        "B": "Ung thư đại tràng trái thường có dạng vòng nhẫn hay dạng ống nên thường bị táo bón, đau quặn cơn",
+        "C": "Tiêu máu là triệu chứng thường gặp nhất trong ung thư đại tràng xa và trực tràng, trong khi đại tràng gần thường tiêu phân đen",
+        "D": "Có thể sờ được khối u nguyên phát, thường gặp hơn ở khối u nằm ở đại tràng trái do u dạng vòng nhẫn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Những biểu hiện lâm sàng giúp phân biệt khối u đại tràng phải và trái. CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư đại tràng phải thường biểu hiện tiêu lỏng, sệt, biểu hiện thiếu máu mạn",
+        "B": "Ung thư đại tràng trái thường có dạng vòng nhẫn hay dạng ống nên thường bị táo bón, đau quặn cơn",
+        "C": "Tiêu máu đỏ là triệu chứng thường gặp nhất trong ung thư đại tràng gần",
+        "D": "Có thể sờ được khối u nguyên phát, thường gặp ở khối u nằm ở đại tràng phải"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Những biểu hiện lâm sàng giúp phân biệt khối u đại tràng phải và trái. CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư đại tràng phải thường biểu hiện tiêu lỏng, sệt, biểu hiện thiếu máu mạn",
+        "B": "Ung thư đại tràng phải thường có dạng vòng nhẫn hay dạng loét nên thường bị táo bón",
+        "C": "Tiêu máu là triệu chứng thường gặp nhất trong ung thư đại tràng xa và trực tràng, trong khi đại tràng gần thường tiêu phân đen",
+        "D": "Có thể sờ được khối u nguyên phát, thường gặp ở khối u nằm ở đại tràng phải"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Bệnh nhân nam, 54 tuổi, đến phòng khám. Tiền sử ghi nhận mổ cắt đại tràng phải do ung thư manh tràng 1 năm đã có hóa trị hỗ trợ đồng thời tuân thủ điều trị sau mổ, CEA trước mổ: 58,2 ng/mL. Hiện tại thăm khám chưa ghi nhận gì bất thường, kết quả CEA: 22,8 ngmL, siêu âm ổ bụng và xquang ngực không ghi nhận bất thường. Bạn nhận định sau về trường hợp này",
+      "options": {
+        "A": "Tình trạng bệnh ổn do CEA giảm so với trước phẫu thuật, hẹn bệnh nhân tái khám sau 3 tháng",
+        "B": "Tình trạng bệnh ổn, tuy nhiên cần tầm soát nguyên nhân khác làm tăng CEA",
+        "C": "Nghi ngờ ung thư tiến triển hoặc tái phát, cần thực hiện thêm các cận lâm sàng khác như: Nội soi đại trực tràng, chụp xquang ngực thẳng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Bệnh nhân nam, 50 tuổi, đi khám với triệu chứng mót rặn, tiêu phân đàm nhầy, không rõ sụt cân, bệnh nhân biểu hiện da niêm hồng nhợt, không ghi nhận tiền sử bệnh lý trước đó. Bệnh nhân được chỉ định soi trực tràng, phát hiện u sùi trực tràng chiếm ½ chu vi, cách rìa hậu môn 5cm, giải phẫu bệnh sau đó là carcinom tuyến biệt hóa vừa. Những cận lâm sàng nào sau đây được chỉ định là không phù hợp",
+      "options": {
+        "A": "Xét nghiệm CEA, công thức máu, nồng độ albumin máu",
+        "B": "Chụp MRI vùng chậu",
+        "C": "Nội soi đại trực tràng toàn bộ",
+        "D": "Tất cả đều phù hợp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Bệnh nam nam, 58 tuổi vào viện vì đau bụng nhiều vùng hạ vị, tiểu đục. Tiền sử được chẩn đoán K trực tràng 8 tháng trước. Khám lâm sàng ghi nhận đề kháng vùng hạ vị, hố chậu trái, thăm trực tràng không chạm u, rút găng có ít máu bầm. Ban đang nghi ngờ u hoại tử đồng thời xâm lấn bàng quang. Những cận lâm sàng được chỉ định được xem là phù hợp, NGOẠI TRỪ",
+      "options": {
+        "A": "Chụp cắt lớp vi tính bụng chậu",
+        "B": "Chụp X quang đại tràng cản quang barium",
+        "C": "Siêu âm ổ bụng",
+        "D": "CRP"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Chụp cộng hưởng từ vùng bụng chậu trong ung thư trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Không phát hiện những u có kích thước từ 1 - 3 mm giai đoạn T1",
+        "B": "Được xem là tiêu chuẩn vàng trong việc đánh giá ung thư xâm lấn mạc treo trực tràng",
+        "C": "Đánh giá mức độ xâm lấn tại chỗ của ung thư trực tràng kém hơn so với siêu âm qua ngã nội soi",
+        "D": "Được khuyến cáo thực hiện cho tất cả bệnh nhân ung thư trực tràng từ T3 trở lên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Chụp cộng hưởng từ vùng bụng chậu trong ung thư trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Tương tự chụp CT, MRI chỉ phát hiện được những thương tổn kích thước từ 5 mm trở lên",
+        "B": "Được xem là tiêu chuẩn vàng trong việc đánh giá ung thư xâm lấn mạc treo trực tràng",
+        "C": "Đánh giá mức độ xâm lấn tại chỗ của ung thư trực tràng kém hơn so với siêu âm qua ngã nội soi",
+        "D": "Được khuyến cáo thực hiện cho tất cả bệnh nhân ung thư trực tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Chụp cộng hưởng từ vùng bụng chậu trong ung thư trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Không phát hiện những u có kích thước từ 1 - 3 mm giai đoạn T1",
+        "B": "Được xem là tiêu chuẩn vàng trong việc đánh giá ung thư xâm lấn mạc treo trực tràng",
+        "C": "Đánh giá mức độ xâm lấn tại chỗ của ung thư trực tràng tốt hơn so với siêu âm qua ngã nội soi (EUS)",
+        "D": "Được khuyến cáo thực hiện cho tất cả bệnh nhân ung thư trực tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Các phương pháp can thiệp qua nội soi trong ung thư đại trực tràng giai đoạn sớm",
+      "options": {
+        "A": "Cắt niêm mạc qua nội soi (EMR)",
+        "B": "Phẫu tích cắt lớp dưới niêm qua nội soi (ESD)",
+        "C": "Cắt polyp bằng thòng lọng",
+        "D": "Tất cả điều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Chỉ định cắt u trực tràng tại chỗ theo phác đồ NCCN",
+      "options": {
+        "A": "U Tis hoặc T1 với kích thước tối đa là 3cm, nằm không quá 8cm từ rìa hậu môn",
+        "B": "Mô bệnh học biệt hóa vừa hoặc tốt",
+        "C": "U chiếm không quá 1/3 chu vi lòng trực tràng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Biến chứng thường gặp nhất của ung thư đại tràng:",
+      "options": {
+        "A": "Xuất huyết tiêu hóa dưới ồ ạt.",
+        "B": "Tắc ruột.",
+        "C": "Viêm phúc mạc do thủng khối u.",
+        "D": "Rò vào các cơ quan niệu sinh dục."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Phẫu thuật Miles trong điều trị ung thư trực tràng:",
+      "options": {
+        "A": "Là phẫu thuật điều trị tạm bợ",
+        "B": "Là phẫu thuật không giữ lại cơ vòng hậu môn",
+        "C": "Bệnh nhân phải chịu hậu môn nhân tạo trong 3 tháng",
+        "D": "Không thể mổ qua nội soi ổ bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Cắt đại tràng phải mở rộng được thực hiện khi:",
+      "options": {
+        "A": "Ung thư manh tràng",
+        "B": "Ung thư đại tràng lên",
+        "C": "Ung thư đại tràng ngang",
+        "D": "Ung thư đại tràng góc gan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Có bao nhiêu mức độ để đánh giá tế bào ung thư còn sót lại: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Khối u được cắt không hoàn toàn, mặt cắt còn tế bào ung thư về mặt vi thể được phân loại (R) nào sau đây: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "R1",
+        "B": "R0",
+        "C": "R2",
+        "D": "R3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Khối u được cắt hoàn toàn, mặt cắt không còn tế bào ung thư về mặt vi thể được phân loại (R) nào sau đây: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "R1",
+        "B": "R0",
+        "C": "R2",
+        "D": "R3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "Khối u được cắt không hoàn toàn, mặt cắt còn tế bào ung thư về mặt đại thể được phân loại (R) nào sau đây: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "R1",
+        "B": "R0",
+        "C": "R2",
+        "D": "R3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Số lượng hạch cần nạo vét được trong phẫu thuật là bao nhiêu:",
+      "options": {
+        "A": "≥12",
+        "B": "≥13",
+        "C": "≥14",
+        "D": "≥15"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Cắt trước được chỉ định cho ung thư tại vị trí nào:",
+      "options": {
+        "A": "K trực tràng 1/3 dưới",
+        "B": "K trực tràng 1/3 giữa",
+        "C": "K chỗ nối đại tràng sigma – trực tràng",
+        "D": "K đại tràng góc lách"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Để có ý nghĩa trong chẩn đoán và điều trị, trực tràng được chia ra làm mấy đoạn:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "T3 trong phân loại theo TNM của ung thư đại – trực tràng là gì: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "Khối u xâm lấn đến lớp cơ",
+        "B": "Khối u xâm lấn đến bề mặt phúc mạc tạng",
+        "C": "Khối u xâm lấn qua lớp cơ đến mô quanh đại trực tràng",
+        "D": "Khối u xâm lấn gây dính các cơ quan lân cận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "question": "T4 a trong phân loại theo TNM của ung thư đại – trực tràng là gì: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "Khối u xâm lấn đến lớp cơ",
+        "B": "Khối u xâm lấn đến bề mặt phúc mạc tạng",
+        "C": "Khối u xâm lấn qua lớp cơ đến mô quanh đại trực tràng",
+        "D": "Khối u xâm lấn gây dính các cơ quan lân cận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "question": "Chỉ định cắt u trực tràng tại chỗ theo phác đồ NCCN, CHỌN CÂU SAI",
+      "options": {
+        "A": "Khối u từ T3 trở lại, với kích thước tối đa là 3cm",
+        "B": "Mô bệnh học biệt hóa vừa hoặc tốt",
+        "C": "U chiếm không quá 1/3 chu vi lòng trực tràng",
+        "D": "Khối u nằm không quá 8cm từ rìa hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "question": "Chỉ định cắt u trực tràng tại chỗ theo phác đồ NCCN, CHỌN CÂU SAI",
+      "options": {
+        "A": "U Tis hoặc T1 với kích thước tối đa là 3cm",
+        "B": "Mô bệnh học biệt hóa tốt, trường hợp u biệt hóa vừa hoặc kém không có chỉ định cắt u tại chỗ",
+        "C": "U chiếm không quá 1/3 chu vi lòng trực tràng",
+        "D": "Khối u nằm không quá 8cm từ rìa hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 145,
+      "question": "Chỉ định cắt u trực tràng tại chỗ theo phác đồ NCCN, CHỌN CÂU SAI",
+      "options": {
+        "A": "U Tis hoặc T1 với kích thước tối đa là 3cm",
+        "B": "Mô bệnh học biệt hóa vừa hoặc tốt",
+        "C": "U chiếm không quá 2/3 chu vi lòng trực tràng",
+        "D": "Khối u nằm không quá 8cm từ rìa hậu môn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 146,
+      "question": "Chỉ định cắt u trực tràng tại chỗ theo phác đồ NCCN, CHỌN CÂU SAI",
+      "options": {
+        "A": "U Tis hoặc T1 với kích thước tối đa là 3cm",
+        "B": "Mô bệnh học biệt hóa vừa hoặc tốt",
+        "C": "U chiếm không quá 1/3 chu vi lòng trực tràng",
+        "D": "Khối u nằm không quá 15 cm từ rìa hậu môn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "question": "Nguyên tắc điều trị của phẫu thuật triệt căn điều trị ung thư đại trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Cắt trọn đoạn ruột mang u cùng với mạc treo tương ứng, mạch máu nuôi dưỡng, mạch bạch huyết cùng các cơ quan bị xâm lấn nếu có",
+        "B": "Mạch máu nuôi dưỡng đoạn ruột mang u nên được thắt tận gốc",
+        "C": "Đảm bảo diện cắt không còn tế bào ung thư (R0), khoảng cách từ khối u về cả hai đầu phải tối thiểu là 5 cm",
+        "D": "Thực hiện miệng nối khi có thể"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 148,
+      "question": "Trong phẫu thuật điều trị ung thư trực tràng (UTTT), CHỌN CÂU SAI",
+      "options": {
+        "A": "Diện cắt vòng quanh (CRM) của bệnh phẩm UTTT được ghi nhận là một yếu tố tiên lượng tỷ lệ tái phát và khả năng sống còn",
+        "B": "Kỹ thuật cắt toàn bộ mạc treo trực tràng (TME) được công nhận là tiêu chuẩn vàng và được áp dụng thường quy trong phẫu thuật triệt căn điều trị UTTT",
+        "C": "Hiện nay, diện cắt dưới có thể chấp nhận được là cách khối u 2 cm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 149,
+      "question": "Phẫu thuật cắt đại tràng phải mở rộng được chỉ định cho khối u ở vị trí nào",
+      "options": {
+        "A": "Manh tràng",
+        "B": "Đại tràng lên",
+        "C": "Đại tràng góc gan",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 150,
+      "question": "Phẫu thuật cắt đại tràng trái mở rộng được chỉ định cho khối u ở vị trí nào",
+      "options": {
+        "A": "Đại tràng góc lách",
+        "B": "Đại tràng xuống",
+        "C": "Đại tràng sigma",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 151,
+      "question": "Phẫu thuật cắt trước trong điều trị ung thư trực tràng, CHỌN CÂU SAI",
+      "options": {
+        "A": "Thuật ngữ \"cắt trước\" dùng để chỉ chung các phẫu thuật cắt trực tràng tiếp cận hoàn toàn từ ngả bụng (ngả trước)",
+        "B": "Gồm 3 loại: trước, trước thấp và cực thấp",
+        "C": "Phẫu thuật cắt trước cao còn được gọi tắt là cắt trước",
+        "D": "Khác biệt giữa cắt trước và cắt trước thấp là vị trí khối u so với nếp phúc mạc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 152,
+      "question": "Tiên lượng sống 5 năm của bệnh nhân ung thư trực tràng giai đoạn IV",
+      "options": {
+        "A": "0.11",
+        "B": "0.12",
+        "C": "0.13",
+        "D": "0.14"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 153,
+      "question": "Bệnh nhân nữ, 80 tuổi, phát hiện khối u trực tràng kích thước 2cm, các rìa hậu môn 6cm. Giải phẫu bệnh: Carcinom tuyến biệt hóa vừa. Các thăm khám và cận lâm sàng khác chưa ghi nhận di căn hạch hoặc di căn xA. Lựa chọn điều trị trên bệnh nhân này",
+      "options": {
+        "A": "Cắt u tại chỗ",
+        "B": "Phẫu thuật nội soi cắt trước thấp + nạo vét hạch",
+        "C": "Phẫu thuật Miles",
+        "D": "Ưu tiên hóa xạ trị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 154,
+      "question": "Một trường hợp ung thư trực tràng (cT3, N1,Mx), u cách rìa hậu môn 8 cm, được chỉ định phẫu thuật triệt căn, lựa chọn phù hợp cho bệnh nhân này",
+      "options": {
+        "A": "Cắt u tại chỗ",
+        "B": "Cắt trước",
+        "C": "Cắt trước thấp",
+        "D": "Phẫu thuật Miles"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 155,
+      "question": "Một trường hợp ung thư trực tràng (cT3, N1,Mx), u cách rìa hậu môn 13 cm, được chỉ định phẫu thuật triệt căn, lựa chọn phù hợp cho bệnh nhân này",
+      "options": {
+        "A": "Cắt u tại chỗ",
+        "B": "Cắt trước",
+        "C": "Cắt trước thấp",
+        "D": "Phẫu thuật Miles"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 156,
+      "question": "Một trường hợp ung thư trực tràng (cT3, N1,Mx), u cách rìa hậu môn 3 cm, xâm lấn cơ thắt ngoài. Bệnh nhân được chỉ định phẫu thuật triệt căn, lựa chọn phù hợp cho bệnh nhân này",
+      "options": {
+        "A": "Cắt u tại chỗ",
+        "B": "Cắt trước",
+        "C": "Cắt trước thấp",
+        "D": "Phẫu thuật Miles"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 157,
+      "question": "Bệnh nhân nữ, 60 tuổi, phát hiện khối u trực tràng kích thước 3cm, các rìa hậu môn 6cm. Giải phẫu bệnh: Carcinom tuyến biệt hóa vừa, ghi nhận vài hạch to ở mạc treo trực tràng, không xác định được bản chất trên MRI, chưa ghi nhận di căn xa. Lựa chọn điều trị trên bệnh nhân này",
+      "options": {
+        "A": "Cắt u tại chỗ",
+        "B": "Phẫu thuật nội soi cắt trước thấp",
+        "C": "Phẫu thuật nội soi cắt trước thấp + nạo vét hạch",
+        "D": "Phẫu thuật Miles"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 158,
+      "question": "Bệnh nhân nam, 55 tuổi, được chẩn đoán ung thư đại tràng góc lách + nốt di căn gan trái ở hạ phân thùy II (cT4a, N₂,M1), được chỉ định phẫu thuật triệt căn, lựa chọn phù hợp",
+      "options": {
+        "A": "Cắt đại tràng trái + Nạo vét hạch",
+        "B": "Cắt đại tràng trái mổ rộng + Nạo vét hạch",
+        "C": "Cắt đoạn đại tràng ngang + nạo vét hạch",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 159,
+      "question": "Bệnh nhân nam, 55 tuổi, được chẩn đoán ung thư đại tràng góc lách + khối di căn ở gan hạ phân thùy IVa (cT4a, N₂,M1), được chỉ định phẫu thuật làm sạch (cytoreductive surgery), lựa chọn có thể phù hợp",
+      "options": {
+        "A": "Cắt đại tràng trái + nạo vét hạch",
+        "B": "Cắt đại tràng trái mở rộng + nạo vét hạch",
+        "C": "Cắt đoạn đại phải mở rộng + nạo vét hạch",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 160,
+      "question": "Bệnh nhân hậu phẫu ngày 4, cắt trước thấp nội soi do ung thư trực tràng. Bệnh nhân than đau bụng nhiều, kèm mệt, thở nhanh nông khám lâm sàng ghi nhận: bụng chướng, ấn đau khắp bụng, ống dẫn lưu bụng không ra dịch, mạch: 122 lần/ phút, thân nhiệt 39 độ",
+      "options": {
+        "A": "Liệt ruột sau mổ",
+        "B": "Xì miệng nối",
+        "C": "Viêm phổi sau mổ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 161,
+      "question": "Bệnh nhân hậu phẫu ngày 4, cắt trước thấp nội soi do ung thư trực tràng. Bệnh nhân than đau bụng nhiều, kèm mệt, thở nhanh nông khám lâm sàng ghi nhận: bụng chướng, ấn đau hố chậu trái, ống dẫn lưu bụng không ra dịch, mạch: 122 lần/ phút, thân nhiệt 38 độ C, đang nghi ngờ xì miệng nối đại trực tràng, hướng xử lý tiếp theo của bạn, CHỌN CÂU SAI",
+      "options": {
+        "A": "Chụp cắt lớp vi tính bụng tiểu khung",
+        "B": "Xét nghiệm đánh giá tình trạng nhiễm trùng để có hướng can thiệp",
+        "C": "Siêu âm ổ bụng",
+        "D": "Chụp đại tràng cản quang barium, với hình ảnh thoát thuốc nhầm xác định chẩn đoán"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 162,
+      "question": "Bệnh nhân hậu phẫu ngày 2, cắt trước thấp nội soi do ung thư trực tràng. Bệnh nhân than chướng bụng nhiều, trung tiện (-), mạch 100 lần/ phút, không sốt, bụng ấn đau. Một đồng nghiệp cho siêu âm bụng, ghi nhận hơi tự do ổ bụng, ít dịch vùng hạ vị, đồng nghiệp đó cho rằng trường hợp này là xì miệng nối. Nhận định của bạn về trường hợp này",
+      "options": {
+        "A": "Phù hợp với xì miệng nối do ghi nhận hơi tự do ổ bụng",
+        "B": "Không chính xác, nghĩ nhiều đến tắc ruột cơ học sau mổ",
+        "C": "Liệt ruột sau mổ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 163,
+      "question": "Một bệnh nhân nữ 30 tuổi, bị tắc ruột do khối u ung thư đại tràng góc gan. Thám sát đánh giá u xâm nhiễm vào thành sau phúc mạc và tá tràng, gan có nốt di căn. Thái độ điều trị nào được lực chọn:",
+      "options": {
+        "A": "Đưa hồi tràng ra da.",
+        "B": "Nối tắt hồi tràng với đại tràng ngang.",
+        "C": "Cắt đại tràng phải.",
+        "D": "Đưa manh tràng ra làm hậu môn nhân tạo."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 164,
+      "question": "Khối u đại – trực tràng xâm lấn xuyên lớp cơ đến mô quanh đại trực tràng, có di căn 6 hạch vùng và di căn gan được phân loại TNM là: (Edge S, Byrd C và cộng sự, Hiệp hội Ung thư Hoa Kỳ, 7th, 2010)",
+      "options": {
+        "A": "T3N1cM1b",
+        "B": "T4bN2aM1a",
+        "C": "T4aN2aM1a",
+        "D": "T3N2bM1b"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 165,
+      "question": "Dạng đại thể trong ung thư đại trực tràng được phân làm:",
+      "options": {
+        "A": "2 dạng",
+        "B": "3 dạng",
+        "C": "4 dạng",
+        "D": "5 dạng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 166,
+      "question": "Theo GLOBOCAN 2020, ung thư đại trực tràng xếp thứ bao nhiêu trong các loại ung thư nói chung tại Việt Nam",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 167,
+      "question": "U được chẩn đoán sau 6 tháng sau khi u nguyên phát đầu tiên được chẩn đoán được gọi là:",
+      "options": {
+        "A": "U đồng phát",
+        "B": "U dị phát",
+        "C": "U di căn",
+        "D": "U đồng mắc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 168,
+      "question": "Triệu chứng tiêu máu thường gặp của bệnh nhân ung thư trực tràng là",
+      "options": {
+        "A": "Tiêu máu đỏ tươi, không dính phân",
+        "B": "Tiêu máu đen",
+        "C": "Tiêu máu lẫn nhầy",
+        "D": "Tiêu máu đỏ sẫm lẫn máu cục"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 169,
+      "question": "Vị trí ung thư thường gặp nhất trong ung thư đại trực tràng là",
+      "options": {
+        "A": "Trực tràng",
+        "B": "Đại tràng xích ma",
+        "C": "Manh tràng",
+        "D": "Đại tràng góc lách"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 170,
+      "question": "Hội chứng do bất thường gen trên nhiễm sắc thể, có nhiều polyp trong đại tràng và nốt tăng sắc tố ở niêm mạc miệng, môi, ngón tay là",
+      "options": {
+        "A": "Hội chứng đa polyp tuyến",
+        "B": "Hội chứng Peutz - Jeghers",
+        "C": "Hội chứng Lynch",
+        "D": "Hội chứng Juvenile"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 171,
+      "question": "Bệnh nhân được chẩn đoán ung thư trực tràng 1/3 dưới, để xác định mức độ xâm lấn của khối u, phương tiện hình ảnh được lựa chọn là:",
+      "options": {
+        "A": "Nội soi sinh thiết",
+        "B": "CT scan ổ bụng có cản quang",
+        "C": "Siêu âm qua ngả trực tràng",
+        "D": "Siêu âm ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 172,
+      "question": "Một bệnh nhân đến khám vì đau âm ỉ bụng từng đợt, đi tiêu 6 lần/ngày với phân ít, có máu nhầy, Bệnh nhân ăn uống kém, đầy bụng, sụt 5kg trong 2 tháng. Để định hướng chẩn đoán, thăm khám tiếp theo là",
+      "options": {
+        "A": "Sờ hạch thượng đòn",
+        "B": "Khám hậu môn trực tràng",
+        "C": "Khám bụng",
+        "D": "Lấy dấu hiệu sinh tồn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 173,
+      "question": "Bệnh nhân sau khi được phẫu thuật Miles có hậu môn nhân tạo vùng hông trái. Hậu môn nhân tạo này sẽ được đóng lại vào thời điểm:",
+      "options": {
+        "A": "Không đóng lại",
+        "B": "Sau khi hoàn thành xạ trị",
+        "C": "6 tuần nếu không có xì miệng nối",
+        "D": "4 tuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 174,
+      "question": "Bệnh nhân được chẩn đoán ung thư trực tràng, thăm trực tràng đụng được toàn bộ khối u, cách rìa hậu môn 2 cm, chưa di căn hạch vùng, chưa di căn gan. Phẫu thuật triệt căn được lựa chọn là:",
+      "options": {
+        "A": "Phẫu thuật cắt trước thấp",
+        "B": "Phẫu thuật cắt trước cực thấp",
+        "C": "Phẫu thuật cắt trước",
+        "D": "Phẫu thuật Miles"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 175,
+      "question": "Một bệnh nhân đến khám vì đau âm ỉ bụng đã 1 năm, đi tiêu lỏng xen kẽ táo bón, phân vàng thỉnh thoảng có máu đen. Bệnh nhân ăn uống kém, đầy bụng, sụt 6kg trong 2 tháng, người xanh xao. Để định hướng chẩn đoán, thăm khám tiếp theo cần làm để chẩn đoán là",
+      "options": {
+        "A": "Sờ hạch thượng đòn",
+        "B": "Khám hậu môn trực tràng",
+        "C": "Lấy dấu hiệu sinh tồn",
+        "D": "Khám bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 176,
+      "question": "Ăn thịt đỏ hoặc thịt đã qua chế biến sẽ làm tăng nguy cơ ung thư",
+      "options": {
+        "A": "Dạ dày",
+        "B": "Đại trực tràng",
+        "C": "Thực quản",
+        "D": "Gan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 177,
+      "question": "Các yếu tố nguy cơ của ung thư đại trực tràng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bệnh Crohn.",
+        "B": "Thể trạng béo phì.",
+        "C": "Viêm loét đại tràng.",
+        "D": "Phì đại tiền liệt tuyến."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 178,
+      "question": "Bệnh nhân nam 50 tuổi, mót rặn, tiêu phân nhầy. Nội soi phát hiện u trực tràng cách rìa hậu môn 5 cm, chiếm 1/2 chu vi. Giải phẫu bệnh: carcinom tuyến biệt hóa vừa. Trong các cận lâm sàng sau, lựa chọn nào là không cần thiết hoặc không phù hợp trong đánh giá ban đầu?",
+      "options": {
+        "A": "Chụp X-quang đại tràng cản quang",
+        "B": "Chụp MRI vùng chậu",
+        "C": "Nội soi đại trực tràng toàn bộ",
+        "D": "Xét nghiệm CEA, công thức máu, albumin"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 179,
+      "question": "Bệnh nhân nam 58 tuổi được chẩn đoán ung thư đại tràng sigma. Khi đánh giá giai đoạn trước điều trị, bác sĩ chỉ định khảo sát cơ quan có nguy cơ di căn xa cao nhất dựa trên đặc điểm dẫn lưu tĩnh mạch của đại trực tràng. Cơ quan nào sau đây cần được ưu tiên đánh giá?",
+      "options": {
+        "A": "Não",
+        "B": "Phúc mạc",
+        "C": "Gan",
+        "D": "Phổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 180,
+      "question": "Bệnh nhân được chẩn đoán đa polyp đại trực tràng gia đình. Xét nghiệm di truyền phát hiện đột biến gen nằm trên nhánh dài của nhiễm sắc thể số 5. Gen nào sau đây nhiều khả năng bị đột biến nhất?",
+      "options": {
+        "A": "PITA3",
+        "B": "PAP",
+        "C": "PLAG1",
+        "D": "APC"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 181,
+      "question": "Bệnh nhân nam 64 tuổi được chẩn đoán ung thư đại tràng trái qua nội soi và sinh thiết. Trước mổ, bác sĩ chỉ định định lượng CEA và CA 19-9, kết quả đều trong giới hạn bình thường. Xử trí nào sau đây là phù hợp nhất?",
+      "options": {
+        "A": "Chỉ định thêm AFP để xác định chẩn đoán",
+        "B": "Loại trừ ung thư đại trực tràng do marker âm tính",
+        "C": "Tiếp tục đánh giá giai đoạn và điều trị theo chẩn đoán mô bệnh học",
+        "D": "Trì hoãn phẫu thuật, theo dõi lại marker ung thư sau 1 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 182,
+      "question": "Bệnh nhân nữ 62 tuổi đến khám vì mệt mỏi kéo dài. Khám lâm sàng phát hiện một khối chắc, ít đau ở vùng hạ sườn phải. Bệnh nhân không có triệu chứng tắc ruột rõ ràng, chỉ thiếu máu mạn tính. Nghi ngờ vị trí khối u đại tràng nào sau đây phù hợp nhất với biểu hiện lâm sàng trên?",
+      "options": {
+        "A": "Đại tràng xuống",
+        "B": "Đại tràng lên",
+        "C": "Đại tràng xích-ma",
+        "D": "Đại tràng ngang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 183,
+      "question": "Một bệnh nhân trẻ được chẩn đoán đa polyp đại trực tràng gia đình. Khai thác tiền sử cho thấy cha của bệnh nhân cũng mắc bệnh tương tự. Kiểu di truyền phù hợp nhất của bệnh này là:",
+      "options": {
+        "A": "Di truyền trội trên nhiễm sắc thể thường",
+        "B": "Di truyền lặn trên nhiễm sắc thể thường",
+        "C": "Đột biến ngẫu nhiên không di truyền",
+        "D": "Di truyền liên kết nhiễm sắc thể giới tính"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 184,
+      "question": "Bệnh nhân nam 57 tuổi vào viện vì đi cầu ra máu tươi từng đợt trong 3 tháng. Bệnh nhân tự điều trị bằng thuốc uống và đặt hậu môn, triệu chứng giảm từng thời điểm nhưng không hết hẳn. Gần đây xuất hiện cảm giác đi cầu không hết phân và sụt cân nhẹ. Nguyên nhân nào sau đây dễ dẫn đến sai sót chẩn đoán ban đầu và trì hoãn phát hiện ung thư trực tràng nhất?",
+      "options": {
+        "A": "Chẩn đoán nhầm với rò hậu môn do có khó chịu vùng hậu môn",
+        "B": "Theo dõi u lành tính trực tràng mà không sinh thiết",
+        "C": "Quy kết triệu chứng chảy máu cho bệnh trĩ mà không chỉ định thăm dò thêm",
+        "D": "Điều trị như viêm trực tràng mạn tính dựa vào triệu chứng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 185,
+      "question": "Một bệnh nhân được chẩn đoán ung thư đại trực tràng ở tuổi 45, không có nhiều polyp trên nội soi, nhưng có tiền sử gia đình nhiều người mắc ung thư đại trực tràng qua nhiều thế hệ. Hội chứng di truyền nào sau đây phù hợp nhất?",
+      "options": {
+        "A": "Hội chứng đa polyp tuyến gia đình",
+        "B": "Hội chứng Lynch",
+        "C": "Hội chứng polyp tuổi trẻ",
+        "D": "Hội chứng Peutz-Jeghers"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 186,
+      "question": "Bệnh nhân nam 54 tuổi, đã phẫu thuật cắt đại tràng phải do ung thư manh tràng 1 năm trước, có hóa trị hỗ trợ đầy đủ. Trước mổ, CEA là 58,2 ng/mL. Hiện tại bệnh nhân không triệu chứng, khám lâm sàng bình thường. CEA hiện tại: 22,8 ng/mL. Siêu âm bụng và X-quang ngực chưa phát hiện bất thường. Xử trí nào sau đây là phù hợp nhất?",
+      "options": {
+        "A": "Tìm nguyên nhân ngoài ung thư làm tăng CEA",
+        "B": "Nghi ngờ tái phát/tiến triển, cần khảo sát thêm (CT ngực - bụng - chậu ± nội soi)",
+        "C": "Tiếp tục theo dõi định kỳ vì CEA đã giảm so với trước mổ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 187,
+      "question": "Trong nội soi đại trực tràng, một polyp được mô tả là có chân rõ ràng, nhô vào lòng ruột, trong khi một polyp khác dẹt, bám sát niêm mạc. Cách phân loại hình thể nào sau đây phù hợp nhất để mô tả hai loại polyp này?",
+      "options": {
+        "A": "Phân loại theo có cuống và không cuống",
+        "B": "Phân loại theo chiều dài cuống",
+        "C": "Phân loại theo mô bệnh học",
+        "D": "Phân loại theo bản chất lành hay ác tính"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 188,
+      "question": "Một bệnh nhân nam 52 tuổi, không triệu chứng, đến khám sức khỏe định kỳ và mong muốn tầm soát ung thư đại trực tràng. Bệnh nhân không có yếu tố nguy cơ cao. Lựa chọn cận lâm sàng ban đầu nào sau đây là phù hợp nhất để tầm soát?",
+      "options": {
+        "A": "Định lượng CEA, CA 19-9",
+        "B": "Chụp X-quang đại tràng cản quang",
+        "C": "Nội soi đại tràng",
+        "D": "Chụp CT ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 189,
+      "question": "Bệnh nhân nam 58 tuổi, tiền sử ung thư trực tràng 8 tháng, vào viện vì đau hạ vị và tiểu đục. Khám có đề kháng hạ vị, nghi ngờ u xâm lấn bàng quang. Trong các cận lâm sàng sau, phương pháp nào là không phù hợp trong bối cảnh này?",
+      "options": {
+        "A": "Xét nghiệm CRP",
+        "B": "Chụp X-quang đại tràng cản quang",
+        "C": "Siêu âm ổ bụng",
+        "D": "Chụp CT bụng - chậu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 190,
+      "question": "Số lượng hạch cần nạo vét tối thiểu để đánh giá giai đoạn trong phẫu thuật ung thư đại trực tràng là:",
+      "options": {
+        "A": "≥ 12",
+        "B": "≥ 13",
+        "C": "= 14",
+        "D": "≥ 15"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

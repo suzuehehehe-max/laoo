@@ -9,6 +9,11 @@ import chanThuongVaVetThuongBung from './chan-thuong-va-vet-thuong-bung.json';
 import viemTuiMat from './viem-tui-mat.json';
 import viemRuotThuaCap from './viem-ruot-thua-cap.json';
 import tacRuotCoHoc from './tac-ruot-co-hoc.json';
+import ungThuQuanhBongVater from './ung-thu-quanh-bong-vater.json';
+import soiOngMatChu from './soi-ong-mat-chu.json';
+import ungThuThucQuan from './ung-thu-thuc-quan.json';
+import ungThuGanNguyenPhat from './ung-thu-gan-nguyen-phat.json';
+import ungThuDaiTrucTrang from './ung-thu-dai-truc-trang.json';
 
 import gayThanXuongCanhTay from './gay-than-xuong-canh-tay.json';
 import gayXuongVungKhuyu from './gay-xuong-vung-khuyu.json';
@@ -44,6 +49,11 @@ export const QUIZ_SETS = [
   viemTuiMat,
   viemRuotThuaCap,
   tacRuotCoHoc,
+  ungThuQuanhBongVater,
+  soiOngMatChu,
+  ungThuThucQuan,
+  ungThuGanNguyenPhat,
+  ungThuDaiTrucTrang,
 
   // Môn: Ngoại bệnh lý II
   gayThanXuongCanhTay,

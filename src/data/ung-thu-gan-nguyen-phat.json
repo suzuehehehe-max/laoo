@@ -1,0 +1,1363 @@
+{
+  "id": "ung-thu-gan-nguyen-phat",
+  "title": "Ung thư gan nguyên phát",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/UNG_THƯ_GAN_NGUYÊN_PHÁT_Ngoại_bệnh_lý_I_113_câu_hỏi.pdf",
+  "totalQuestions": 113,
+  "questions": [
+    {
+      "id": 1,
+      "question": "U mạch máu tại gan có liên quan đến yếu tố nào sao đây:",
+      "options": {
+        "A": "Estrogen",
+        "B": "Progesterone",
+        "C": "Angiotensin",
+        "D": "Aldosterone"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "U mạch máu ở gan có liên quan đến yếu tố nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "Tuổi dậy thì",
+        "B": "Tăng prostaglandin",
+        "C": "Sử dụng thuốc tránh thai dạng uống",
+        "D": "Có thai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Đường kính u mạch máu ở gan thường gặp là bao nhiêu:",
+      "options": {
+        "A": "<3cm",
+        "B": "<4cm",
+        "C": "<5cm",
+        "D": "<6cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Tình trạng rối loạn đông máu do tích tụ tiểu cầu và các yếu tố đông máu trong những u mạch máu khổng lồ tại gan được gọi là:",
+      "options": {
+        "A": "Hội chứng Cronkhite - Canada",
+        "B": "Hội chứng Plummer - Vinson",
+        "C": "Hội chứng Reiter - Fiessinger",
+        "D": "Hội chứng Kasabach – Merritt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Độ nhạy của siêu âm đối với u mạch máu tại gan là:",
+      "options": {
+        "A": "50-60%",
+        "B": "60-70%",
+        "C": "70-80%",
+        "D": "80-90%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "CT-scan khối u mạch máu gan ở thì động mạch thấy được hình ảnh gì:",
+      "options": {
+        "A": "Một vùng giảm đậm độ & tăng quang viền xung quanh",
+        "B": "Một vùng giảm đậm độ & giảm quang viền xung quanh",
+        "C": "Một vùng tăng đậm độ & tăng quang viền xung quanh",
+        "D": "Một vùng tăng đậm độ & giảm quang viền xung quanh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Độ nhạy và độ đặc hiệu của chụp cộng hưởng từ (MRI) đối với khối u mạch máu của gan lần lượt là bao nhiêu:",
+      "options": {
+        "A": "80% và 85%",
+        "B": "70% và 75%",
+        "C": "90% và 95%",
+        "D": "95% và 100%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Dạng u lành tính thường gặp nhất ở gan là:",
+      "options": {
+        "A": "Tăng sinh dạng nốt",
+        "B": "U mạch máu gan",
+        "C": "U tuyến của gan",
+        "D": "U hamartom ống mật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Dạng u lành tính thường gặp thứ hai ở gan là:",
+      "options": {
+        "A": "Tăng sinh dạng nốt",
+        "B": "U mạch máu gan",
+        "C": "U tuyến của gan",
+        "D": "U hamartom ống mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Hình ảnh CT-scan ở thì động mạch muộn tăng sinh dạng nốt (FNH) của gan là:",
+      "options": {
+        "A": "FNH sáng đồng nhất với sẹo giảm âm ở trung tâm",
+        "B": "FNH mờ đồng nhất với sẹo giảm âm ở trung tâm",
+        "C": "FNH sáng đồng nhất với sẹo tăng âm ở trung tâm",
+        "D": "FNH mờ đồng nhất với sẹo tăng âm ở trung tâm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Độ nhạy của chụp cộng hưởng từ (MRI) trong tăng sinh lành tính dạng nốt ở gan là:",
+      "options": {
+        "A": "40-60%",
+        "B": "50-70%",
+        "C": "60-80%",
+        "D": "70-90%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "U tuyến của gan (hepatic adenoma) có mối tương quan với yếu tố nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "Thuốc estrogen tổng hợp",
+        "B": "Thuốc progesterone tổng hợp",
+        "C": "Steroids đồng hóa",
+        "D": "Nồng độ Aldosterone máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Chỉ định can thiệp phẫu thuật của u tuyến gan (hepatic adenoma):",
+      "options": {
+        "A": "Đường kính khối u tuyến ≥3cm",
+        "B": "Đường kính khối u tuyến ≥4cm",
+        "C": "Đường kính khối u tuyến ≥5cm",
+        "D": "Đường kính khối u tuyến ≥6cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Thuật ngữ “Hemangioma” dùng để chỉ:",
+      "options": {
+        "A": "Tăng sinh dạng nốt",
+        "B": "U mạch máu gan",
+        "C": "Ung thư biểu mô tế bào gan",
+        "D": "U tuyến của gan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Loại u gan lành tính thường gặp nhất:",
+      "options": {
+        "A": "U tuyến của gan",
+        "B": "U Hamartom ống mật",
+        "C": "U mạch máu",
+        "D": "Tăng sinh dạng nốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Tỷ lệ của U gan lành tính trong bệnh lý U gan là:",
+      "options": {
+        "A": "Khoảng 95%",
+        "B": "Khoảng 5%",
+        "C": "Khoảng 70%",
+        "D": "Khoảng 30%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Phát biểu đúng về u mạch máu ở gan:",
+      "options": {
+        "A": "Có thể gây ra hội chứng Kasabach-Merritt",
+        "B": "Đường kính thường lớn hơn 5cm",
+        "C": "Là u lành tính thường gặp thứ 2 ở gan",
+        "D": "Tỉ lệ gặp ở nam cao hơn nữ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "U tuyến ở gan cần được theo dõi và điều trị vì:",
+      "options": {
+        "A": "Là u lành tính thường gặp nhất ở gan",
+        "B": "Thường gây đau âm ỉ hạ sườn phải và sốt cao",
+        "C": "Không có nguy cơ tự vỡ và xuất huyết",
+        "D": "Nguy cơ chuyển thành ác tính cao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Chỉ định can thiệp phẫu thuật đối với u tuyến của gan:",
+      "options": {
+        "A": "Đường kính khối u tuyến ≥ 5 cm",
+        "B": "Khối u không nhỏ đi khi ngừng thuốc tránh thai dạng uống",
+        "C": "Bệnh nhân không thể ngừng sử dụng thuốc tránh thai và đường kính khối u > 5cm",
+        "D": "Cả a,b,c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Khi nói về u tuyến của gan, CHỌN CÂU SAI:",
+      "options": {
+        "A": "U tuyến của gan thường đơn độc (70-80%), hình tròn, và giới hạn rõ",
+        "B": "Là một tổn thương cần được theo dõi sát vì nguy cơ tự vỡ và xuất huyết",
+        "C": "Là khối u gan lành tính thường gặp thứ hai sau u mạch máu, chiếm khoảng 8% các trường hợp",
+        "D": "Triệu chứng của u tuyến rất mơ hồ, như đầy bụng, khó chịu ở vùng bụng trên bên phải hoặc được phát hiện tình cờ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Phát biểu nào sau đây chưa đúng:",
+      "options": {
+        "A": "Hầu hết các khối u mạch máu không có triệu chứng",
+        "B": "U tuyến của gan nên được phẫu thuật vì nguy cơ tự vỡ và chuyển thành ác tính",
+        "C": "Tăng sinh dạng nốt là khối u gan lành tính",
+        "D": "U hamartom ống mật là những tổn thương ác tính"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Chỉ định can thiệp phẫu thuật của u tuyến gan (hepatic adenoma): CHỌN CÂU SAI",
+      "options": {
+        "A": "Đường kính u ≥5cm",
+        "B": "Khối đè không xẹp trên siêu âm",
+        "C": "Khối u không nhỏ đi khi ngừng thuốc tránh thai dạng uống",
+        "D": "BN không thể ngừng thuốc tránh thai dạng uống và u >5cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Phát biểu nào sau đây về u hamartom ống mật là SAI",
+      "options": {
+        "A": "Là tổn thương gan thường gặp nhất qua siêu âm ổ bụng",
+        "B": "U thường chắc, trơn láng và có màu trắng",
+        "C": "U điển hình có kích thước 0,1cm-0,5cm",
+        "D": "Khó phân biệt với các tổn thương di căn từ ung thư đại – trực tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Phát biểu nào sau đây về khối u mạch máu tại gan là SAI:",
+      "options": {
+        "A": "U mạch máu có dạng hình cầu, giới hạn rõ, mềm, dễ ấn xẹp",
+        "B": "U mạch máu không hóa ác, thành căng mỏng nên rất dễ vỡ",
+        "C": "Hầu hết các u mạch máu không có triệu chứng",
+        "D": "Mạch máu nuôi u thường xuất phát từ động mạch gan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Khối u mạch máu tại gan được chỉ định can thiệp trong trường hợp nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "Khối u có kích thước >5cm",
+        "B": "Khối u có triệu chứng",
+        "C": "Khối u có biến chứng",
+        "D": "Chưa loại trừ được u ác tính"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Đặc điểm quan trọng để phân biệt giữa u tuyến gan (hepatic adenoma) và tăng sinh lành tính dạng nốt (FNH) là gì:",
+      "options": {
+        "A": "Có chứa biểu mô tuyến",
+        "B": "Không chứa các tiểu quản mật",
+        "C": "U tuyến thường tập trung thành đám, giới hạn không rõ",
+        "D": "U tuyến không có vỏ bao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Phát biểu nào sau đây về u tuyến của gan (hepatic adenoma) là đúng:",
+      "options": {
+        "A": "Khả năng tự vỡ của u tuyến là rất thấp vì vỏ bao khá dày",
+        "B": "U tuyến gần như không có nguy cơ hóa ác tính",
+        "C": "Triệu chứng của u tuyến khá mơ hồ hoặc được phát hiện tình cờ",
+        "D": "Siêu âm có thể phát hiện được u tuyến và phân biệt với một số thương tổn ác tính khác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Theo GLOBOCAN 2012, ung thư gan là loại ung thư thường gặp đứng thứ mấy trong các loại ung thư nói chung",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Theo thống kê có bao nhiêu bệnh nhân xơ gan sẽ bị ung thư gan:",
+      "options": {
+        "A": "0.45",
+        "B": "0.45",
+        "C": "0.6",
+        "D": "0.06"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Theo thống kê có bao nhiêu bệnh nhân ung thư gan bị xơ gan",
+      "options": {
+        "A": "0.45",
+        "B": "0.45",
+        "C": "0.6",
+        "D": "0.06"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Chất nào sau đây được xem là yếu tố nguy cơ gây ung thư tế bào gan (HCC):",
+      "options": {
+        "A": "Dioxin",
+        "B": "Mucin",
+        "C": "Decin",
+        "D": "Agitoxin"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Loại nấm nào sau đây được xem là yếu tố nguy cơ gây ung thư tế bào gan (HCC):",
+      "options": {
+        "A": "Ophiostoma ulmi",
+        "B": "Cryphonectria parasitica",
+        "C": "Torulaspora delbrueckii",
+        "D": "Aspergillus flavus"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Theo ghi nhận ung thư GLOBOCAN 2012 ở Việt Nam, ở cả 2 giới, 4 loại ung thư thường gặp nhất theo thứ tự là:",
+      "options": {
+        "A": "Gan, phổi, dạ dày và đại trực tràng",
+        "B": "Gan, phổi, đại trực tràng và dạ dày",
+        "C": "Gan, phổi, vú và dạ dày",
+        "D": "Gan, phổi, dạ dày và vú"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Yếu tố nguyên nhân nào sau đây KHÔNG PHẢI là yếu tố nguyên nhân của ung thư tế bào gan (HCC):",
+      "options": {
+        "A": "Sán lá nhỏ gan (Clonorchis sinensis)",
+        "B": "Xơ gan",
+        "C": "Viêm gan siêu vi B",
+        "D": "Viêm gan siêu vi C"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Triệu chứng chán ăn, mệt mỏi và sụt cân gặp trong ung thư tế bào gan với tần suất:",
+      "options": {
+        "A": "60% các trường hợp",
+        "B": "70% các trường hợp",
+        "C": "80% các trường hợp",
+        "D": "90% các trường hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Ung thư gan thứ phát thường gặp nhất là do:",
+      "options": {
+        "A": "Ung thư đại trực tràng di căn",
+        "B": "Ung thư phổi di căn",
+        "C": "Ung thư xương di căn",
+        "D": "Ung thư tụy di căn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Ung thư gan nguyên phát thường di căn đến cơ quan nào nhất:",
+      "options": {
+        "A": "Dạ dày",
+        "B": "Đại trực tràng",
+        "C": "Phổi",
+        "D": "Não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Theo ước tính của Tổ chức Ghi nhận Ung thư toàn cầu (GLOBOCAN) năm 2020 ung thư biểu mô tế bào gan (HCC) thường gặp đứng hàng thứ mấy tại Việt Nam:",
+      "options": {
+        "A": "Thứ nhất",
+        "B": "Thứ ba",
+        "C": "Thứ tư",
+        "D": "Thứ 5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Theo ước tính của Tổ chức Ghi nhận Ung thư toàn cầu (GLOBOCAN) năm 2020 tại Việt Nam, ung thư đứng đầu về tỉ lệ mắc và tỉ lệ tử vong là:",
+      "options": {
+        "A": "Ung thư dạ dày",
+        "B": "Ung thư gan",
+        "C": "Ung thư phổi",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Về vi thể, chọn câu đúng:",
+      "options": {
+        "A": "Ung thư biểu mô tế bào gan là loại thường gặp nhất, chiếm 80-90%",
+        "B": "Các tế bào ung thư rất giống tế bào chủ mô gan",
+        "C": "Tế bào ung thư có thể tạo ra các protein như AFP, α1-Antitrypsin",
+        "D": "Cả a,b,c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Các yếu tố nguy cơ chính dẫn đến ung thư biểu mô tế bào gan, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm gan siêu vi B",
+        "B": "Xơ gan",
+        "C": "Viêm gan siêu vi C",
+        "D": "Sán lá lớn gan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Đối tượng tầm soát ung thư gan, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sỏi đường mật",
+        "B": "Bệnh nhân xơ gan",
+        "C": "Nhiễm virus viêm gan B, C",
+        "D": "Gia đình có người ung thư gan"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Yếu tố nào sau đây KHÔNG PHẢI là yếu tố nguy cơ gây nên ung thư gan nguyên phát:",
+      "options": {
+        "A": "Viêm gan siêu B",
+        "B": "Xơ gan",
+        "C": "Dioxin",
+        "D": "Sỏi đường mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Ung thư biểu mô tế bào gan (HCC) thường được chẩn đoán ở độ tuổi nào nhất:",
+      "options": {
+        "A": "30-50 tuổi",
+        "B": "20-30 tuổi",
+        "C": "50-70 tuổi",
+        "D": "Trên 70 tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Có khoảng bao nhiêu phần trăm ung thư đại trực tràng tiến triển đến gan khi phát hiện:",
+      "options": {
+        "A": "Khoảng 25%",
+        "B": "Khoảng 50%",
+        "C": "Khoảng 75%",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Phát biểu nào sau đây đúng:",
+      "options": {
+        "A": "Ung thư biểu mô tế bào gan là loại thường gặp nhất, chiếm 80-90%",
+        "B": "Ung thư biểu mô tế bào ống mật chỉ chiếm 5-10%. Ung thư tiến triển nhanh, tiên lượng xấu",
+        "C": "Ung thư tế bào gan-tế bào ống mật. Chiếm khoảng 5-10%. Đây là loại ung thư xuất phát từ biểu mô ống mật",
+        "D": "Cả a,b,c đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "CHỌN CÂU SAI: về mặt đại thể, ung thư biểu mô tế bào gan:",
+      "options": {
+        "A": "Thường có hình cầu, giới hạn rõ, mềm, và dễ ấn xẹp",
+        "B": "Là khối màu trắng đục nổi gồ lên mặt gan, ranh giới thường khá rõ, mô gan còn lại là gan xơ hoặc gan bình thường",
+        "C": "Có thể thấy những u gan nhỏ ở các vị trí khác",
+        "D": "Ung thư gan thường xâm lấn vào các nhánh của tĩnh mạch cửa và thỉnh thoảng xâm lấn vào các tĩnh mạch gan"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Vai trò của α fetoprotein/ huyết thanh (AFP) trong ung thư gan:",
+      "options": {
+        "A": "Là chất dùng để tầm soát ung thư biểu mô tế bào gan",
+        "B": "AFP cũng tăng trong bệnh viêm gan mạn và xơ gan",
+        "C": "Đo nồng độ AFP trước và sau mổ giúp tiên lượng cuộc phẫu thuật",
+        "D": "Câu b,c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Nồng độ α fetoprotein/ huyết thanh (AFP) trên bao nhiêu gợi ý ung thư tế bào gan:",
+      "options": {
+        "A": ">200ng/ml",
+        "B": ">300ng/ml",
+        "C": ">400ng/ml",
+        "D": ">500ng/ml"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Nồng độ α fetoprotein/ huyết thanh (AFP) bình thường là bao nhiêu:",
+      "options": {
+        "A": "Dưới 10ng/ml",
+        "B": "Dưới 20ng/ml",
+        "C": "Dưới 30ng/ml",
+        "D": "Dưới 50ng/ml"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Phương tiện chẩn đoán ung thư gan được sử dụng trước tiên có độ chính xác khá cao là:",
+      "options": {
+        "A": "Chụp X quang bụng không chuẩn bị",
+        "B": "Sinh thiết u gan",
+        "C": "Siêu âm",
+        "D": "CT scan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Đặc điểm điển hình của ung thư gan trên CT scan có cản quang:",
+      "options": {
+        "A": "Khối u bắt thuốc mạnh, chậm, đào thải nhanh",
+        "B": "Khối u bắt thuốc mạnh, sớm, đào thải chậm",
+        "C": "Khối u bắt thuốc mạnh, sớm, đào thải nhanh",
+        "D": "Khối u bắt thuốc mạnh, chậm, đào thải chậm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Phương tiện chẩn đoán ung thư gan rẻ tiền dễ thực hiện, có độ chính xác khá cao là:",
+      "options": {
+        "A": "Chụp X Quang bụng không chuẩn bị",
+        "B": "CT scan",
+        "C": "MRI",
+        "D": "S iêu âm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Phương tiện chẩn đoán dùng để phân biệt ung thư biểu mô tế bào gan với các nốt nhỏ khác của gan chính xác nhất là:",
+      "options": {
+        "A": "CT scan",
+        "B": "MRI",
+        "C": "Siêu âm",
+        "D": "X Quang bụng không chuẩn bị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Nồng độ bình thường của AFP là bao nhiêu:",
+      "options": {
+        "A": "<2ng/mL",
+        "B": "<20ng/mL",
+        "C": "<200ng/mL",
+        "D": "<2000ng/mL"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Siêu âm là phương tiện chẩn đoán hình ảnh thường được sử dụng đầu tiên và có thể xác định được u gan trong:",
+      "options": {
+        "A": "80% các trường hợp",
+        "B": "85% các trường hợp",
+        "C": "90% các trường hợp",
+        "D": "95% các trường hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Nói đến các phương pháp cận lâm sàng khác trong chẩn đoán ung thư gan, câu nào sau đây là SAI:",
+      "options": {
+        "A": "Chụp động mạch gan chọn lọc: thấy hình ảnh mạch máu trong khối u bị thay đổi tạo thành hồ máu và tăng sinh mạch máu",
+        "B": "Chụp cộng hưởng từ (MRI) có độ nhạy cao tương đương với CT xoắn ốc nhưng không cần dùng đến thuốc cản quang nên có thể chỉ định cho những trường hợp suy thận và dị ứng với thuốc cản quang. Có thể phát hiện được những khối u rất nhỏ",
+        "C": "Xạ hình gan cũng có thể xác định được u gan dưới dạng khối choáng chỗ, và có độ nhạy bằng CT scan và MRI",
+        "D": "Sinh thiết gan giúp chẩn đoán xác định với tỷ lệ thành công là 90%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Nói đến vai trò của chụp cắt lớp vi tính (CT scan) trong chẩn đoán ung thư tế bào gan, câu nào sau đây SAI:",
+      "options": {
+        "A": "Có độ nhạy cao, và đặc biệt giúp xác định vị trí của khối u",
+        "B": "Khối u bắt thuốc mạnh, sớm và đào thải nhanh",
+        "C": "Sau khi tiêm thuốc cản quang, khối ung thư có hình ảnh tăng quang do mạch máu tăng sinh",
+        "D": "Hình ảnh xâm lấn hệ tĩnh mạch cửa, tĩnh mạch gan là không đặc hiệu của ung thư tế bào gan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Nói về hình ảnh học trong ung thư biểu mô tế bào gan (HCC) chọn phát biểu SAI:",
+      "options": {
+        "A": "Siêu âm phát hiện HCC với độ chính xác cao, đặc biệt khi kết hợp với tình trạng tăng AFP",
+        "B": "Cộng hưởng từ dùng để phân biệt ung thư gan UTBMTBG với các nốt nhỏ khác của gan",
+        "C": "CT scan nhiều thì có cản quang thì động mạch và thì tĩnh mạch cửa có thể phân biệt được hầu hết các khối u khác nhau của gan",
+        "D": "Sinh thiết qua nội soi ổ bụng hoặc sinh thiết qua da là bắt buộc để chẩn đoán xác định"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Phát biểu đúng về nồng độ α fetoprotein/ huyết thanh (AFP):",
+      "options": {
+        "A": "Không tăng đối với bệnh nhân xơ gan",
+        "B": "Chẩn đoán xác định ung thư gan khi AFP >400ng/ml",
+        "C": "AFP tăng trong bệnh viêm gan mạn và xơ gan",
+        "D": "Cả A, B, C đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Biểu hiện lâm sàng của ung thư biểu mô tế bào gan:",
+      "options": {
+        "A": "Rất mơ hồ trong giai đoạn sớm, khi ung thư ở giai đoạn tiến triển, các triệu chứng điển hình xuất hiện và cơ hội điều trị khỏi không còn nhiều",
+        "B": "Hiếm khi chán ăn, sụt cân và mệt mỏi",
+        "C": "Thường gặp đau bụng dữ dội do khối u phát triển",
+        "D": "Cả a,b,c đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Nhận định chưa đúng về mối liên quan giữa xơ gan và ung thư gan:",
+      "options": {
+        "A": "Có tới 4,5% những người xơ gan sẽ bị ung thư gan, con số này sẽ tăng cao hơn ở những người thiếu chất sắt",
+        "B": "Có tới 60% bệnh nhân ung thư gan bị xơ gan",
+        "C": "Viêm gan siêu vi B và C thường là nguyên nhân gây xơ gan và ung thư gan",
+        "D": "Có khoảng 70 đến 85% ung thư gan HCC trên nền xơ gan"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Thứ tự các cơ quan thường gặp di căn của ung thư gan nguyên phát:",
+      "options": {
+        "A": "Tĩnh mạch cửa> phổi> xương> não",
+        "B": "Não> phổi> xương> tĩnh mạch cửa",
+        "C": "Phổi> tĩnh mạch cửa> xương> não",
+        "D": "Xương> phổi> tĩnh mạch cửa> não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Triệu chứng thực thể thường gặp của ung thư gan:",
+      "options": {
+        "A": "Sụt cân, chán ăn, mệt mỏi",
+        "B": "Có cảm giác nặng tức hay đau âm ỉ vùng bụng bên phải",
+        "C": "Gan to, có thể sờ được u ở vùng dưới bờ sườn phải hoặc trên rốn",
+        "D": "Sốt cao, vàng da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Vàng da ở bệnh nhân ung thư gan gây ra bởi:",
+      "options": {
+        "A": "Vàng da rõ trong giai đoạn tiến triển do suy gan",
+        "B": "Có thể có vàng da rõ khi khối u gây tắc nghẽn đường mật hay ung thư tế bào ống mật",
+        "C": "Vàng da ít gặp ở giai đoạn di căn",
+        "D": "Vàng da xuất hiện ở tất cả bệnh nhân ung thư gan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Khám thực thể một khối u gan, âm thổi tâm thu được ghi nhận khoảng bao nhiêu phần trăm các trường hợp:",
+      "options": {
+        "A": "20- 50%",
+        "B": "11,5- 29%",
+        "C": "Khoảng 40%",
+        "D": "55-64%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "CHỌN CÂU SAI: Khám bụng ở bệnh nhân ung thư gan có thể ghi nhận các dấu hiệu sau:",
+      "options": {
+        "A": "Gan to, có thể sờ được vùng dưới sườn phải hay vùng trên rốn",
+        "B": "U có mật độ rắn, có khi lổn nhổn",
+        "C": "Có thể nghe được âm thổi tâm thu trên u",
+        "D": "Trong giai đoạn đầu, có thể có báng bụng do ung thư xâm lấn hệ tĩnh mạch cửa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Những người nên tầm soát ung thư gan định kì:",
+      "options": {
+        "A": "Bệnh nhân xơ gan",
+        "B": "Người nhiễm virus viêm gan B,C",
+        "C": "Tiền sử gia đình có người ung thư gan",
+        "D": "Cả a,b,c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Triệu chứng cơ năng thường gặp nhất ở bệnh nhân ung thư gan:",
+      "options": {
+        "A": "Bệnh nhân chán ăn, sụt cân và mệt mỏi",
+        "B": "Gan to, có thể sờ được vùng dưới sườn phải hay vùng trên rốn",
+        "C": "Đau âm ỉ, liên tục ở vùng thượng vị hoặc bụng trên bên phải",
+        "D": "Vàng da nhẹ trong giai đoạn tiến triển do suy gan. Có thể có vàng da rõ khi khối u gây tắc nghẽn đường mật hay ung thư tế bào ống mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Tiêu chuẩn chẩn đoán xác định ung thư biểu mô tế bào gan (HCC):",
+      "options": {
+        "A": "Hình ảnh điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP ≥ 400 ng/ml",
+        "B": "Hình ảnh điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP tăng cao hơn bình thường (nhưng chưa đến 400 ng/ml) + có nhiễm HBV và/hoặc HCV",
+        "C": "Có bằng chứng giải phẫu bệnh là HCC",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Tiêu chuẩn chẩn đoán xác định ung thư biểu mô tế bào gan (HCC) CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hình ảnh điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP ≥ 400 ng/ml",
+        "B": "Hình ảnh điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP tăng cao hơn bình thường (nhưng chưa đến 400 ng/ml) + có nhiễm HBV và/hoặc HCV",
+        "C": "Có bằng chứng giải phẫu bệnh là HCC",
+        "D": "Hình ảnh không điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP ≥ 400 ng/ml"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Ung thư biểu mô tế bào gan được chẩn đoán xác định khi:",
+      "options": {
+        "A": "Hình ảnh điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ",
+        "B": "AFP ≥ 400 ng/ml + có nhiễm HBV và/hoặc HCV",
+        "C": "Hình ảnh điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP ≥ 400 ng/ml",
+        "D": "Hình ảnh không điển hình của HCC trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP ≥ 400 ng/ml"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Về mặt đại thể ung thư tế bào gan (HCC) được chia làm mấy dạng:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Về mặt đại thể ung thư tế bào gan (HCC) được chia làm mấy dạng: CHỌN CÂU SAI",
+      "options": {
+        "A": "Nốt",
+        "B": "Khối đơn độc",
+        "C": "Lan tỏa",
+        "D": "Sùi – loét"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Biểu hiện lâm sàng thường gặp nhất của ung thư tế bào gan là gì:",
+      "options": {
+        "A": "Đau âm ỉ, liên tục vùng thượng vị và bụng trên phải",
+        "B": "Vàng da, vàng mắt",
+        "C": "Dấu sao mạch",
+        "D": "Sụt cân và mệt mỏi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "CHỌN CÂU SAI khi nói về ung thư gan:",
+      "options": {
+        "A": "Gan to, có thể sờ được vùng dưới sườn phải hay vùng trên rốn. U có mật độ rắn, có khi lổn nhổn, không đều và thường không đau trừ khi có xuất huyết hay hoại tử",
+        "B": "11,5% đến 29% trường hợp nghe được âm thổi tâm thu trên u",
+        "C": "20-50% trường hợp có báng bụng do giảm áp lực keo, hoặc do ung thư xâm lấn hệ tĩnh mạch cửa, hay ung thư di căn phúc mạc",
+        "D": "Vàng da nhẹ trong giai đoạn tiến triển do suy gan. Có thể có vàng da rõ khi khối u gây tắc nghẽn đường mật hay ung thư tế bào ống mật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Trường hợp nào sau đây có thể chẩn đoán xác định ung thư tế bào gan, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Kết quả mô bệnh học là ung thư gan",
+        "B": "CT-scan có hình ảnh điển hình của ung thư tế bào gan và AFP 40ng/mL",
+        "C": "Xét nghiệm HBsAg (+), MRI có hình ảnh điển hình của ung thư tế bào gan và AFP 500ng/mL",
+        "D": "MRI có hình ảnh điển hình của ung thư tế bào gan và tồn lưu lipiodol"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Phát biểu nào sau đây sai:",
+      "options": {
+        "A": "Chẩn đoán xác định ung thư gan (HCC): Hình ảnh điển hình của UTBMTBG trên CT scan bụng có cản quang hoặc MRI bụng có tương phản từ + AFP ≥ 400 ng/ml",
+        "B": "Chỉ chẩn đoán xác định khi có bằng chứng giải phẫu bệnh là HCC",
+        "C": "Các trường hợp không đủ các tiêu chuẩn chẩn đoán đều phải làm sinh thiết khối u gan (có thể phải làm nhiều lần) để chẩn đoán xác định",
+        "D": "Nếu sinh thiết lại vẫn âm tính thì có thể theo dõi và làm lại các chẩn đoán hình ảnh và xét nghiệm các chỉ dấu sinh học mỗi 2 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Đối với các trường hợp nghi ngờ ung thư gan nhưng không đủ tiêu chuẩn chẩn đoán xác định ung thư gan, nên:",
+      "options": {
+        "A": "Làm sinh thiết khối u gan (có thể phải làm nhiều lần) để chẩn đoán xác định",
+        "B": "Nếu sinh thiết âm tính thì loại trừ ung thư gan",
+        "C": "Tiếp tực theo dõi, siêu âm và xét nghiệm các chất chỉ dấu sinh học mỗi 2 tháng/ lần",
+        "D": "Phẫu thuật với tất cả các khối nghi ngờ ung thư gan"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Bệnh nhân nam 50 tuổi vào viện vì đau bụng âm ỉ hạ sườn phải, tiền sử uống nhiều rượu, nhiễm virus viêm gan B, ăn uống kém, sụt 6Kg trong 3 tháng gần đây, khám sờ thấy một khối cứng ở vị trí hạ sườn phải. Khả năng nghĩ đến nhiều nhất là:",
+      "options": {
+        "A": "Viêm túi mật cấp",
+        "B": "U gan",
+        "C": "Viêm dạ dày cấp",
+        "D": "Thủng dạ dày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Bệnh nhân nam, 40 tuổi có biểu hiện đau bụng trên âm ỉ, dai dẳng, gầy yếu, sút cân và thỉnh thoảng sốt, khám bụng thấy gan to, sờ chạm một khối ở thùy phải. xét nghiệm ghi nhận AFP và transaminase tăng cao, chẩn đoán phù hợp:",
+      "options": {
+        "A": "Áp xe gan",
+        "B": "Ung thư gan",
+        "C": "Viêm gan cấp",
+        "D": "Xơ gan do rượu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Một phụ nữ đang uống thuốc tránh thai có biểu hiện đau nhứt hạ sườn phải. Tiền sử khỏe mạnh và không có vấn đề gì về thể chất, các xét nghiệm máu đều bình thường, siêu âm gan ghi nhận một khối giảm âm và chụp CT scan cho thấy một khối tăng đậm độ giới hạn rõ ở thì bơm thuốc cản quang. Chẩn đoán phù hợp:",
+      "options": {
+        "A": "U tuyến ở gan",
+        "B": "Ung thư gan",
+        "C": "Áp xe gan",
+        "D": "U mạch máu ở gan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Diện cắt gan cách khối u gan khoảng bao nhiêu được xem là đủ về mặt ung thư học:",
+      "options": {
+        "A": "1cm",
+        "B": "2cm",
+        "C": "3cm",
+        "D": "4cm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Phương pháp điều trị tối ưu nhất cho bệnh nhân ung thư tế bào gan là",
+      "options": {
+        "A": "Ghép gan",
+        "B": "Cắt gan theo giải phẫu",
+        "C": "RFA",
+        "D": "TACE"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Phương pháp hủy khối u tại chỗ nào sử dụng sóng cao tần:",
+      "options": {
+        "A": "RFA",
+        "B": "TACE",
+        "C": "PEI",
+        "D": "HIFU"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Phương pháp hủy khối u tại chỗ nào sử dụng sóng siêu âm tập trung cường độ cao:",
+      "options": {
+        "A": "RFA",
+        "B": "TACE",
+        "C": "PEI",
+        "D": "HIFU"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Chỉ định điều trị HIFU trong ung thư tế bào gan: CHỌN CÂU SAI",
+      "options": {
+        "A": "U <10cm",
+        "B": "Không quá 2 u",
+        "C": "Không xâm lấn tĩnh mạch",
+        "D": "Khối u không còn khu trú tại gan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Tiên lượng của bệnh nhân ung thư gan không được điều trị là gì:",
+      "options": {
+        "A": "Tử vong trong vòng 1-3 tháng",
+        "B": "Tử vong trong vòng 2-4 tháng",
+        "C": "Tử vong trong vòng 3-6 tháng",
+        "D": "Tử vong trong vòng 6-12 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Xét nghiệm AFP trong tầm soát ung thư gan cần thực hiện mỗi lần cách nhau bao lâu:",
+      "options": {
+        "A": "3 tháng",
+        "B": "6 tháng",
+        "C": "12 tháng",
+        "D": "18 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Các yếu tố tiên lượng xấu sau cắt ung thư gan di căn từ ung thư đại – trực tràng là: CHỌN CÂU SAI",
+      "options": {
+        "A": "Hạch của khối u nguyên phát dương tính",
+        "B": "Kích thước u đại – trực tràng >10cm",
+        "C": "Di căn gan đa ổ",
+        "D": "Kích thước u di căn >5cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Những đối tượng cần được tầm soát ung thư gan: CHỌN CÂU SAI",
+      "options": {
+        "A": "Những bệnh nhân bị xơ gan",
+        "B": "Bệnh nhân viêm gan siêu vi B",
+        "C": "Sỏi ống mật chủ tái phát",
+        "D": "Cha bệnh nhân mắc ung thư tế bào gan (HCC)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Xét nghiệm HCC risk gồm những thành phần nào sau đây: CHỌN CÂU SAI",
+      "options": {
+        "A": "AFP",
+        "B": "AFP-L2",
+        "C": "AFP-L3",
+        "D": "PIVKA-II"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "CHỌN CÂU SAI, chích ethanol qua da điều trị ung thư gan:",
+      "options": {
+        "A": "Dùng để điều trị những khối u nhỏ",
+        "B": "Cơ chế diệt tế bào ung thư là làm mất nước tế bào, hoại tử đông và tắc mạch",
+        "C": "Hầu hết các khối u nhỏ hơn 2cm có thể điều trị bằng chích ethanol 1 lần, nhưng những khối u lớn hơn cần phải chích nhiều lần",
+        "D": "Chích cồn gây hoại tử u mạnh hơn chích axít acetic, nó có ích trong những trường hợp u có vách ngăn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Tắc mạch rồi bơm hóa chất tiêu diệt khối u qua ngả động mạch (TransArterial ChemoEmbolization, TACE) trong điều trị ung thư gan:",
+      "options": {
+        "A": "Là phương pháp hủy khối u tại chỗ",
+        "B": "TACE làm tăng tỉ lệ sống còn đối với bệnh nhân có khối u không cắt được, xơ gan Child A và khối u có đường kính <5 cm",
+        "C": "Phương pháp này hiếm khi gây suy gan do nhồi máu phần mô gan bình thường lân cận",
+        "D": "Cả a,b,c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Hóa trị và xạ trị ngoài đối với ung thư gan, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường đem lại kết quả tốt",
+        "B": "Hóa trị bằng các chất gây độc tế bào kinh điển dường như không có tác dụng và không làm giảm quá trình diễn tiến của bệnh",
+        "C": "Phối hợp giữa hóa trị trước và sau phẫu thuật không làm tăng tỉ lệ sống còn cho bệnh nhân",
+        "D": "Độc tính có thể làm cho bệnh gan mất bù"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Gan là vị trí di căn nhiều nhất của ung thư đường tiêu hóa. Vì sao:",
+      "options": {
+        "A": "Gan nằm cạnh đại tràng ngang và đại tràng góc gan",
+        "B": "Gan chuyển hóa các chất độc của cơ thể trong đó có carcinogene",
+        "C": "Gan là cơ quan nội tạng lớn nhất trong cơ thể",
+        "D": "Gan là cơ quan đầu tiên nhận máu tĩnh mạch từ hệ tiêu hóa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Phương pháp điều trị nào được xem là hiệu quả nhất đối với ung thư gan di căn từ ung thư đại – trực tràng:",
+      "options": {
+        "A": "TACE",
+        "B": "RFA",
+        "C": "HIFU",
+        "D": "Phẫu thuật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Phân loại giai đoạn ung thư biểu mô tế bào gan theo TNM của hiệp hội ung thư Hoa kỳ, T có ý nghĩa là:",
+      "options": {
+        "A": "Sự xâm lấn tại chỗ của u",
+        "B": "Sự di căn hạch của u",
+        "C": "Sự di căn xa của u",
+        "D": "Kích thước của u"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Phân loại giai đoạn ung thư biểu mô tế bào gan theo TNM của hiệp hội ung thư Hoa kỳ, N có ý nghĩa là:",
+      "options": {
+        "A": "Sự xâm lấn tại chỗ của u",
+        "B": "Sự di căn hạch của u",
+        "C": "Sự di căn xa của u",
+        "D": "Kích thước của u"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Phân loại giai đoạn ung thư biểu mô tế bào gan theo TNM của hiệp hội ung thư Hoa kỳ, M có ý nghĩa là:",
+      "options": {
+        "A": "Sự xâm lấn tại chỗ của u",
+        "B": "Sự di căn hạch của u",
+        "C": "Sự di căn xa của u",
+        "D": "Kích thước của u"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Về lý thuyết, phương pháp điều trị tối ưu nhất đối với ung thư biểu mô tế bào gan là:",
+      "options": {
+        "A": "Phẫu thuật",
+        "B": "Đốt u bằng sóng cao tầng",
+        "C": "Ghép gan",
+        "D": "Chích ethanol qua da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Hủy khối u bằng sóng cao tần (RFA: Radiofrequency ablation):",
+      "options": {
+        "A": "Một kim điện cực được đưa vào trong khối u, phá hủy mô khối u bằng cách đốt nhiệt",
+        "B": "RFA có thể thực hiện trong lúc mổ hoặc xuyên qua da dưới hướng dẫn của các phương tiện chẩn đoán hình ảnh",
+        "C": "Câu a, b sai",
+        "D": "Câu a, b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Điều kiện để sử dụng HIFU (High Intensity Focused Ultrasound) để điều trị ung thư tế bào gan không cắt được hoặc ung thư tái phát là:",
+      "options": {
+        "A": "Kích thước u dưới 10 cm, không quá 2 u",
+        "B": "Không có xâm lấn tĩnh mạch",
+        "C": "Không có di căn ngoài gan",
+        "D": "Cả a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân có khối u gan tăng quang viền ở thì động mạch và tăng quang đồng nhất ở thì muộn, AFP 100 ng/ mL. Chẩn đoán phù hợp là",
+      "options": {
+        "A": "U mạch máu gan",
+        "B": "Ung thư biểu mô tế bào gan",
+        "C": "Ung thư di căn gan",
+        "D": "U tuyến của gan"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Cơ quan bị ung thư biểu mô tế bào gan thường di căn nhiều nhất là",
+      "options": {
+        "A": "Phổi",
+        "B": "Tĩnh mạch cửa",
+        "C": "Xương",
+        "D": "Dạ dày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Phương pháp điều trị tối ưu nhất cho bệnh nhân ung thư tế bào gan không bị xơ gan là",
+      "options": {
+        "A": "Hủy khối u tại chỗ bằng cồn (PEI)",
+        "B": "Cắt gan theo giải phẫu",
+        "C": "Hủy khối u bằng sóng cao tần (RFA)",
+        "D": "Nút mạch hóa chất ngả động mạch (TACE)"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Bệnh nhân có tiền sử viêm gan B, gần đây cảm thấy mệt mỏi, thỉnh thoảng đau âm ỉ thượng vị và hạ sườn phải. Khám cũng mạc mắt vàng. Để chắc chắn chẩn đoán ung thư gan, cận lâm sàng cần làm là:",
+      "options": {
+        "A": "Chụp CT scan",
+        "B": "Xét nghiệm AFP",
+        "C": "Giải phẫu bệnh",
+        "D": "Sờ u cứng dưới bờ sườn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Về vi thể, ung thư biểu mô tế bào gan là loại thường gặp nhất, chiếm 80-90%.",
+      "options": {
+        "A": "Đúng.",
+        "B": "Sai."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Nồng độ α-fetoprotein/huyết thanh (AFP) trên bao nhiêu gợi ý ung thư tế bào gan:",
+      "options": {
+        "A": ">500 ng/ml.",
+        "B": ">200 ng/ml.",
+        "C": ">400 ng/ml.",
+        "D": ">300 ng/ml."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Theo ước tính của Tổ chức Ghi nhận Ung thư toàn cầu (GLOBOCAN) năm 2020 tại Việt Nam, ung thư đứng đầu về tỷ lệ mắc và tử vong là:",
+      "options": {
+        "A": "Ung thư dạ dày",
+        "B": "Ung thư gan",
+        "C": "Ung thư phổi",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Bệnh nhân nữ 45 tuổi, tình cờ phát hiện khối u gan kích thước 4 cm khi khám sức khỏe. CT-scan ghi nhận khối tăng quang ngoại vi dạng nốt ở thì động mạch, lan dần vào trung tâm ở thì muộn. Bệnh nhân không triệu chứng, xét nghiệm đông máu bình thường. Nhận định nào sau đây là phù hợp nhất?",
+      "options": {
+        "A": "Can thiệp nút mạch",
+        "B": "Phẫu thuật cắt gan",
+        "C": "Theo dõi định kỳ",
+        "D": "Sinh thiết gan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Một bệnh nhân nữ 32 tuổi, phát hiện khối u gan nghi ngờ u tuyến trên hình ảnh học. Bệnh nhân không triệu chứng. Lý do quan trọng nhất cần theo dõi sát và cân nhắc điều trị là:",
+      "options": {
+        "A": "Thường gây hội chứng nhiễm trùng toàn thân",
+        "B": "Đây là u lành tính thường gặp nhất của gan",
+        "C": "Ít nguy cơ biến chứng xuất huyết",
+        "D": "Có nguy cơ chuyển dạng ác tính và xuất huyết tự phát"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Về mặt lý thuyết, phương pháp điều trị được xem là tối ưu nhất cho bệnh nhân ung thư tế bào gan là:",
+      "options": {
+        "A": "Ghép gan",
+        "B": "Cắt gan theo giải phẫu",
+        "C": "Đốt u bằng sóng cao tần (RFA)",
+        "D": "Tắc mạch hóa dầu (TACE)"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

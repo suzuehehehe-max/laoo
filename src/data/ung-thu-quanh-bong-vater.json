@@ -1,0 +1,693 @@
+{
+  "id": "ung-thu-quanh-bong-vater",
+  "title": "Ung thư quanh bóng Vater",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/UNG_THU_QUANH_BONG_VATER_Ngoại_bệnh_lý_I_57_câu_hỏi.pdf",
+  "totalQuestions": 57,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Yếu tố nguy cơ có thể thay đổi hàng đầu của ung thư tụy ngoại tiết:",
+      "options": {
+        "A": "Chế độ ăn",
+        "B": "Hút thuốc lá",
+        "C": "Uống rượu",
+        "D": "Tiếp xúc với hóa chất"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Bệnh lý được xem là u quanh bóng Vater là:",
+      "options": {
+        "A": "U cơ vòng Oddi",
+        "B": "U môn vị",
+        "C": "U đầu tụy",
+        "D": "U đại tràng ngang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Bệnh lý được xem là u quanh bóng Vater là:",
+      "options": {
+        "A": "U cơ vòng Oddi",
+        "B": "U môn vị",
+        "C": "U tá tràng",
+        "D": "U đại tràng ngang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Bệnh lý được xem là u quanh bóng Vater là:",
+      "options": {
+        "A": "U cơ vòng Oddi",
+        "B": "U túi mật",
+        "C": "U đoạn cuối ống mật chủ",
+        "D": "U ống gan chung"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Tổn thương nào sau đây không được xem là ung thư quanh bóng Vater:",
+      "options": {
+        "A": "Ung thư đầu tụy",
+        "B": "Ung thư bóng Vater",
+        "C": "Ung thư rốn gan",
+        "D": "Ung thư tá tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Bệnh lý hiếm gặp nhất trong các ung thư quanh bóng Vater:",
+      "options": {
+        "A": "Ung thư đầu tụy",
+        "B": "Ung thư đoạn cuối ống mật chủ",
+        "C": "Ung thư tá tràng",
+        "D": "Ung thư bóng Vater"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Bệnh lý thường gặp nhất trong u quanh bóng Vater là:",
+      "options": {
+        "A": "Ung thư đầu tụy",
+        "B": "Ung thư đoạn cuối ống mật chủ",
+        "C": "Ung thư tá tràng",
+        "D": "Ung thư bóng Vater"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Tổn thương nào sau đây không được xem là ung thư quanh bóng Vater:",
+      "options": {
+        "A": "Ung thư đầu tụy",
+        "B": "Ung thư bóng Vater",
+        "C": "Ung thư rốn gan",
+        "D": "Ung thư tá tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Các dấu hiệu gợi ý ung thư quanh bóng Vater ở giai đoạn muộn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sờ được hạch thượng đòn trái",
+        "B": "Sờ được hạch quanh rốn",
+        "C": "Thăm trực tràng sờ được mảng chắc",
+        "D": "Sụt 10% khối lượng trong vòng 6 tháng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Hạch Virchow trong ung thư giai đoạn muộn nằm ở vị trí nào:",
+      "options": {
+        "A": "Nách",
+        "B": "Thượng đòn trái",
+        "C": "Quanh rốn",
+        "D": "Bẹn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Hạch Sister Mary – Joseph trong ung thư giai đoạn muộn nằm ở vị trí nào:",
+      "options": {
+        "A": "Nách",
+        "B": "Thượng đòn trái",
+        "C": "Quanh rốn",
+        "D": "Bẹn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Dấu hiệu Courvoisier ở bệnh nhân u quanh bóng Vater là:",
+      "options": {
+        "A": "Bệnh nhân vàng da, sờ được túi mật căng to, không đau",
+        "B": "Bệnh nhân vàng da, sờ được túi mật căng to, đau",
+        "C": "Bệnh nhân không vàng da, sờ được túi mật căng to, không đau",
+        "D": "Bệnh nhân không vàng da, sờ được túi mật căng to, đau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Tình trạng tắc mật kéo dài sẽ ảnh hưởng đến sự hấp thụ vitamin nào sau đây:",
+      "options": {
+        "A": "Vitamin B1",
+        "B": "Vitamin C",
+        "C": "Vitamin K",
+        "D": "Vitamin B12"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Tỷ lệ u quanh bóng Vater gây tắc lối ra của dạ dày là:",
+      "options": {
+        "A": "0.05",
+        "B": "0.15",
+        "C": "0.35",
+        "D": "0.5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trong ung thư quanh bóng Vater, tỷ lệ u làm tắc lối ra của dạ dày là:",
+      "options": {
+        "A": "Khoảng 5%",
+        "B": "Khoảng 15%",
+        "C": "Khoảng 30%",
+        "D": "Khoảng 50%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Chọn phát biểu SAI về ung thư tụy:",
+      "options": {
+        "A": "Bệnh thường gặp ở các nước đang phát triển",
+        "B": "Bệnh có tiên lượng rất xấu do chẩn đoán trễ",
+        "C": "Phương pháp điều trị triệt để duy nhất là phẫu thuật",
+        "D": "Có một số lượng bệnh nhân ung thư tụy có liên quan đến yếu tố di truyền"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Khi nói về ung thư quanh bóng Vater, Chọn câu ĐÚNG:",
+      "options": {
+        "A": "Đa số các trường hợp ung thư tụy có liên quan đến yếu tố di truyền",
+        "B": "Ung thư tá tràng có tiên lượng tốt hơn ung thư bóng Vater và ung thư đầu tụy cùng giai đoạn",
+        "C": "Ung thư đoạn cuối ống mật chủ gặp trong khoảng 30% các ung thư đường mật",
+        "D": "Ung thư bóng Vater có xu hướng xâm lấn các tạng khác nhiều hơn ung thư đầu tụy"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Khi nói về ung thư quanh bóng Vater, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Yếu tố nguy cơ hàng đầu của ung thư tụy là hút thuốc lá",
+        "B": "Đa số các ung thư tụy xuất phát từ đầu tụy",
+        "C": "Tiếp xúc với nickel và selene làm tăng nguy cơ mắc ung thư tụy",
+        "D": "Có khoảng 5 - 10% ung thư tụy có tiền sử gia đình có người mắc bệnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Các yếu tố nguy cơ của ung thư đường mật, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nang đường mật",
+        "B": "Sỏi nhánh gan",
+        "C": "Xơ gan",
+        "D": "Nhiễm sán gan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Yếu tố nguy cơ hàng đầu của ung thư tá tràng là:",
+      "options": {
+        "A": "Hút thuốc lá",
+        "B": "Nhiễm Helicobacter pylori",
+        "C": "Chế độ ăn nhiều nitrosamin",
+        "D": "Hội chứng đa polyp tuyến gia đình"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Dấu hiệu quan trọng để chẩn đoán phân biệt ung thư quanh bóng Vater với các dạng thư khác của đường mật là:",
+      "options": {
+        "A": "Vàng da tiến triển",
+        "B": "Sụt cân 10% khối lượng trong vòng 6 tháng",
+        "C": "Dấu hiệu Courvoisier",
+        "D": "Dấu hiệu Troisier"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Các triệu chứng thường gặp ở bệnh nhân tắc mật do u quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiểu màu vàng sậm",
+        "B": "Tiêu phân bạc màu",
+        "C": "Ngứa",
+        "D": "Đau quặn mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Các triệu chứng thường gặp ở bệnh nhân tắc mật do u quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiểu màu vàng sậm",
+        "B": "Tiêu phân bạc màu",
+        "C": "Ngứa",
+        "D": "Sốt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Trong bệnh cảnh tắc mật do u quanh bóng Vater, thời gian prothrombin kéo dài có thể do:",
+      "options": {
+        "A": "Kém hấp thu vitamin K",
+        "B": "Xơ gan",
+        "C": "Cả a và b sai",
+        "D": "Cả a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Trong bệnh cảnh tắc mật do u quanh bóng Vater, chỉ số nào sau đây sẽ tăng:",
+      "options": {
+        "A": "PTs",
+        "B": "aPTTs",
+        "C": "PT%",
+        "D": "aPTT%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Vai trò của xét nghiệm nồng độ CA 19 – 9 ở bệnh nhân u quanh bóng Vater, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tiên lượng giai đoạn bệnh",
+        "B": "Theo dõi đáp ứng sau điều trị",
+        "C": "Theo dõi khả năng tái phát",
+        "D": "Chẩn đoán xác định"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Các đặc điểm của MRCP, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cho độ chính xác tương đương ERCP",
+        "B": "Áp dụng nguyên lý cộng hưởng từ",
+        "C": "Cho khả năng lấy mô làm giải phẫu bệnh",
+        "D": "Ít khi được lựa chọn làm cận lâm sàng đầu tay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Trên phim CT scan bụng, để đánh giá di căn xa (nếu có) trong ung thư quanh bóng Vater thường ở thì nào:",
+      "options": {
+        "A": "Thì không thuốc",
+        "B": "Thì động mạch",
+        "C": "Thì tĩnh mạch",
+        "D": "Thì muộn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Chất chỉ thị sinh học được sử dụng nhiều nhất để tiên lượng và theo dõi các ung thư quanh bóng Vater là:",
+      "options": {
+        "A": "CA 12 – 5",
+        "B": "CA 25 – 5",
+        "C": "CA 19 – 9",
+        "D": "AFP"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Phương tiện chẩn đoán hình ảnh tốt nhất giúp đánh giá khả năng cắt được của u là:",
+      "options": {
+        "A": "Chụp cộng hưởng từ đường mật",
+        "B": "Siêu âm ổ bụng",
+        "C": "Chụp cắt lớp vi tính bụng",
+        "D": "Siêu âm qua ngả nội soi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Để đánh giá khả năng phẫu thuật triệt để của các u quanh bóng Vater, cần phải khảo sát sự xâm lấn của u vào các mạch máu sau đây, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tĩnh mạch mạc treo tràng trên",
+        "B": "Động mạch mạc treo tràng trên",
+        "C": "Tĩnh mạch cửa",
+        "D": "Động mạch mạc treo tràng dưới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Để đánh giá khả năng phẫu thuật triệt để của các u quanh bóng Vater, cần phải khảo sát sự xâm lấn của u vào các mạch máu sau đây, NGOẠI TRỪ:",
+      "options": {
+        "A": "Động mạch lách",
+        "B": "Động mạch gan chung",
+        "C": "Động mạch vị trái",
+        "D": "Động mạch chủ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Các nhược điểm của 18FDG - PET trong chẩn đoán ung thư quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đắt tiền",
+        "B": "Không phân biệt được tổn thương lành tính và ác tính",
+        "C": "Không đánh giá được giai đoạn của u",
+        "D": "Có tính xâm lấn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Các chỉ định sinh thiết u đối với u quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổn thương xâm lấn tại chỗ không thể phẫu thuật được",
+        "B": "Tổn thương đã di căn xa",
+        "C": "Dự kiến hóa trị tân bổ trợ",
+        "D": "Để chẩn đoán phân biệt với các bệnh lý khác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Phương tiện chẩn đoán hình ảnh có khả năng đánh giá di căn xa tốt nhất trong ung thư quanh bóng Vater:",
+      "options": {
+        "A": "Chụp cắt lớp vi tính bụng",
+        "B": "Chụp cộng hưởng từ đường mật",
+        "C": "18FDG – PET",
+        "D": "Siêu âm qua ngả nội soi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Biến chứng đờ dạ dày sau phẫu thuật cắt khối tá tụy thường được chẩn đoán vào thời điểm nào:",
+      "options": {
+        "A": "24 giờ đầu sau mổ",
+        "B": "Ngày hậu phẫu thứ 3",
+        "C": "Ngày hậu phẫu thứ 7",
+        "D": "1 tháng sau mổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Xét nghiệm giúp chẩn đoán rò tụy sau phẫu thuật:",
+      "options": {
+        "A": "Xét nghiệm amylase huyết thanh",
+        "B": "Xét nghiệm amylase nước tiểu",
+        "C": "Xét nghiệm amylase dịch ổ bụng",
+        "D": "Xét nghiệm lipase huyết thanh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Tiêu chuẩn chẩn đoán rò tụy sau phẫu thuật:",
+      "options": {
+        "A": "Nồng độ amylase dịch ổ bụng cao gấp 3 lần bình thường từ ngày hậu phẫu thứ 3",
+        "B": "Nồng độ amylase dịch ổ bụng cao gấp 3 lần trong huyết thanh từ ngày hậu phẫu thứ 3",
+        "C": "Nồng độ amylase dịch ổ bụng cao gấp 3 lần bình thường từ ngày hậu phẫu thứ 7",
+        "D": "Nồng độ amylase dịch ổ bụng cao gấp 3 lần trong huyết thanh từ ngày hậu phẫu thứ 7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Phương pháp điều trị được xem là triệt để nhất đối với các trường hợp ung thư quanh bóng Vater:",
+      "options": {
+        "A": "Hóa trị",
+        "B": "Phẫu trị",
+        "C": "Xạ trị",
+        "D": "Phối hợp cả 3 phương pháp trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Để phong bế đám rối thần kinh thân tạng điều trị giảm đau trong ung thư quanh bóng Vater giai đoạn muộn, có thể dùng hỗn hợp:",
+      "options": {
+        "A": "3 mL bupivacaine 0,25% và 10 mL cồn tuyệt đối",
+        "B": "5 mL bupivacaine 0,2% và 5 mL cồn tuyệt đối",
+        "C": "3 mL novocaine 3% và 10 mL cồn tuyệt đối",
+        "D": "5 mL novocaine 3% và 5 mL cồn tuyệt đối"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Chuẩn bị bệnh nhân trước phẫu thuật cắt khối tá - tụy, vấn đề nào được xem là ít quan trọng nhất:",
+      "options": {
+        "A": "Điều chỉnh các bệnh lý nội khoa",
+        "B": "Dinh dưỡng",
+        "C": "Chuẩn bị ruột trước mổ",
+        "D": "Dự phòng huyết khối tĩnh mạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Biến chứng của đặt stent đường mật qua nội soi bao gồm:",
+      "options": {
+        "A": "Thủng tá tràng",
+        "B": "Viêm đường mật",
+        "C": "Viêm tụy cấp",
+        "D": "Cả a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Trong phẫu thuật cắt khối tá – tụy, miệng nối thường bị xì/rò nhất là:",
+      "options": {
+        "A": "Miệng nối dạ dày - hỗng tràng",
+        "B": "Miệng nối ống mật chủ - hỗng tràng",
+        "C": "Miệng nối tụy - hỗng tràng",
+        "D": "Cả a, b, c đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Vai trò của hóa trị trong điều trị ung thư quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Điều trị tân bổ trợ trước phẫu thuật",
+        "B": "Điều trị bổ trợ sau phẫu thuật",
+        "C": "Điều trị triệt để ung thư tụy",
+        "D": "Thay thế phẫu trị trong những trường hợp không phẫu thuật được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Trong phẫu thuật cắt khối tá - tụy, phải thực hiện tối thiểu bao nhiêu miệng nối:",
+      "options": {
+        "A": "2 miệng nối",
+        "B": "3 miệng nối",
+        "C": "4 miệng nối",
+        "D": "5 miệng nối"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Các phương pháp can thiệp điều trị tắc mật thường được áp dụng đối với bệnh nhân ung thư quanh bóng Vater, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dẫn lưu đường mật qua da xuyên gan",
+        "B": "Đặt stent đường mật qua ERCP",
+        "C": "Nối mật - ruột",
+        "D": "Mở túi mật ra da"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Để phân độ nặng của biến chứng rò tụy sau mổ, cần phải dựa vào các yếu tố sau đây, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổng trạng bệnh nhân",
+        "B": "Nhu cầu dinh dưỡng qua đường tĩnh mạch",
+        "C": "Khả năng can thiệp thủ thuật/phẫu thuật",
+        "D": "Thời gian rò tụy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Biến chứng chảy máu muộn sau phẫu thuật cắt khối tá tụy thường xuất hiện vào thời điểm nào:",
+      "options": {
+        "A": "24 giờ sau mổ",
+        "B": "5 ngày sau mổ",
+        "C": "2 tuần sau mổ",
+        "D": "1 tháng sau mổ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Các phương pháp điều trị giảm nhẹ đối với bệnh nhân tắc mật do u quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nối mật – ruột",
+        "B": "Đặt stent đường mật",
+        "C": "Dẫn lưu túi mật qua da xuyên gan",
+        "D": "Dẫn lưu đường mật qua da xuyên gan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Vai trò của hóa trị trong điều trị ung thư quanh bóng Vater, NGOẠI TRỪ:",
+      "options": {
+        "A": "Điều trị tân bổ trợ trước phẫu thuật",
+        "B": "Điều trị bổ trợ sau phẫu thuật",
+        "C": "Điều trị triệt để ung thư tụy",
+        "D": "Thay thế phẫu trị trong những trường hợp không phẫu thuật được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Phương pháp điều trị phẫu thuật triệt căn đối với các loại u quanh bóng Vater là:",
+      "options": {
+        "A": "Phẫu thuật cắt toàn bộ dạ dày",
+        "B": "Phẫu thuật cắt khối tá tụy",
+        "C": "Phẫu thuật cắt toàn bộ tụy",
+        "D": "Phẫu thuật cắt ống mật chủ + nối gan - hỗng tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Nội dung của phẫu thuật Whipple, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cắt phần dưới dạ dày và toàn bộ khung tá tràng",
+        "B": "Cắt túi mật và đoạn cuối ống mật chủ",
+        "C": "Cắt đầu tụy",
+        "D": "Cắt đại tràng ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Các biến chứng thường gặp nhất sau phẫu thuật cắt khối tá – tụy, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đờ dạ dày",
+        "B": "Rò tụy",
+        "C": "Nhiễm trùng vết mổ",
+        "D": "Chảy máu sau mổ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Nói về việc chuẩn bị trước phẫu thuật cắt khối tá tụy, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh nhân không bắt buộc phải đặt stent giải áp đường mật",
+        "B": "Bệnh nhân không bắt buộc chuẩn bị ruột trước mổ",
+        "C": "Bệnh nhân vẫn có thể duy trì thói quen hút thuốc lá",
+        "D": "Bệnh nhân không cần phải dinh dưỡng qua tĩnh mạch nếu vẫn có thể ăn uống được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong phẫu thuật cắt khối tá - tụy, biến chứng thường gây tử vong là",
+      "options": {
+        "A": "Đờ dạ dày",
+        "B": "Chảy máu",
+        "C": "Rò tụy",
+        "D": "Áp xe khoang bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Bệnh lý hiếm gặp nhất trong u quanh bóng Vater là",
+      "options": {
+        "A": "Ung thư đầu tụy",
+        "B": "Ung thư đoạn cuối ống mật chủ",
+        "C": "Ung thư tá tràng",
+        "D": "Ung thư bóng Vater"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Bệnh nhân được chẩn đoán ung thư đầu tụy, trên phim CT scan ghi nhận khối u xâm lấn động mạch gan chung và động mạch thân tạng > 180° chu vi. Xử trí nên thực hiện là",
+      "options": {
+        "A": "Phẫu thuật cắt khối tá tụy",
+        "B": "PET/ CT",
+        "C": "Sinh thiết",
+        "D": "ERCP (chụp mật tụy ngược dòng)"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

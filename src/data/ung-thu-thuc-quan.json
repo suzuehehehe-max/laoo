@@ -1,0 +1,1401 @@
+{
+  "id": "ung-thu-thuc-quan",
+  "title": "Ung thư thực quản",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/UNG_THƯ_THỰC_QUẢN_Ngoại_bệnh_lý_I_116_câu_hỏi.pdf",
+  "totalQuestions": 116,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Theo GLOBOCAN 2020, vị trí của ung thư thực quản đứng trong các loại ung thư thường gặp là:",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Tại Việt Nam, vị trí của ung thư thực quản đứng trong các loại ung thư thường gặp:",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Tại Hoa Kỳ, tỷ lệ của ung thư thực quản trong số các loại ung thư là:",
+      "options": {
+        "A": "0.05",
+        "B": "0.01",
+        "C": "0.18",
+        "D": "0.28"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Tại Hoa Kỳ, tỷ lệ tử vong của ung thư thực quản trong số các loại ung thư là:",
+      "options": {
+        "A": "0.05",
+        "B": "0.01",
+        "C": "0.18",
+        "D": "0.28"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Trong ung thư thực quản, 2 loại mô bệnh học chính là:",
+      "options": {
+        "A": "Ung thư biểu mô tuyến và ung thư tế bào gai",
+        "B": "Ung thư biểu mô tuyến và ung thư di căn đến thực quản",
+        "C": "Ung thư biểu mô tuyến và ung thư tế bào nhỏ",
+        "D": "Ung thư biểu mô tuyến và u lymphôm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong ung thư thực quản tế bào gai, tần suất mắc bệnh cao được ghi nhận ở một số vùng: CHỌN CÂU SAI",
+      "options": {
+        "A": "Trung Quốc",
+        "B": "Nam Phi",
+        "C": "Hoa Kỳ",
+        "D": "Pháp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư thế bào gai:",
+      "options": {
+        "A": "Rượu bia và thuốc lá",
+        "B": "Bệnh không tiêu sừng lòng bàn tay (tylosis)",
+        "C": "Co thắt tâm vị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư thế bào gai:",
+      "options": {
+        "A": "Rượu bia và thuốc lá",
+        "B": "Tổn thương thực quản do chất ăn mòn",
+        "C": "Hội chứng Plummer - Vinson",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư thế bào gai:",
+      "options": {
+        "A": "Rượu bia và thuốc lá",
+        "B": "Thức ăn có nitrosamines",
+        "C": "Suy dinh dưỡng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư tế bào gai:",
+      "options": {
+        "A": "Rượu bia",
+        "B": "Béo phì",
+        "C": "Bệnh trào ngược dạ dày thực quản",
+        "D": "Bệnh Barrett thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư thế bào gai:",
+      "options": {
+        "A": "Hội chứng Plummer - Vinson",
+        "B": "Béo phì",
+        "C": "Bệnh trào ngược dạ dày thực quản",
+        "D": "Bệnh Barrett thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư thế bào gai:",
+      "options": {
+        "A": "Độc tố của nấm hay virus",
+        "B": "Béo phì",
+        "C": "Bệnh trào ngược dạ dày thực quản",
+        "D": "Bệnh Barrett thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư biểu mô tuyến:",
+      "options": {
+        "A": "Bệnh trào ngược dạ dày-thực quản",
+        "B": "Hội chứng Plummer - Vinson",
+        "C": "Độc tố của nấm hay virus",
+        "D": "Co thắt tâm vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư biểu mô tuyến:",
+      "options": {
+        "A": "Bệnh trào ngược dạ dày-thực quản",
+        "B": "Hút thuốc lá",
+        "C": "Béo phì",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư biểu mô tuyến:",
+      "options": {
+        "A": "Béo phì",
+        "B": "Hội chứng Plummer - Vinson",
+        "C": "Độc tố của nấm hay virus",
+        "D": "Hẹp thực quản do chất kiềm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Trong ung thư thực quản, yếu tố nguy cơ của ung thư biểu mô tuyến:",
+      "options": {
+        "A": "Bệnh Barrett thực quản",
+        "B": "Hội chứng Plummer - Vinson",
+        "C": "Độc tố của nấm hay virus",
+        "D": "Co thắt tâm vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Yếu tố vừa là yếu tố nguy cơ của cả ung thư thực quản tế bào gai và biểu mô tuyến:",
+      "options": {
+        "A": "Rượu bia",
+        "B": "Co thắt tâm vị",
+        "C": "Hút thuốc lá",
+        "D": "Hội chứng Plummer – Vinson"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Yếu tố vừa là yếu tố nguy cơ của cả ung thư thực quản tế bào gai và biểu mô tuyến:",
+      "options": {
+        "A": "Rượu bia",
+        "B": "Bệnh trào ngược dạ dày - thực quản",
+        "C": "Tiền sử xạ trị vùng trung thất",
+        "D": "Thức ăn có chưa N-nitroso"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Yếu tố nguy cơ của ung thư thực quản biểu mô tuyến theo thứ tự giảm dần",
+      "options": {
+        "A": "Hút thuốc lá – Rượu bia – Tiền sử ung thư hô hấp, tiêu hóa",
+        "B": "Bệnh Barret thực quản – Trào ngược dạ dày thực quản – Rượu bia",
+        "C": "Bệnh Barret thực quản - Hút thuốc lá – Rượu bia",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Yếu tố nguy cơ của ung thư thực quản biểu mô tuyến theo thứ tự giảm dần",
+      "options": {
+        "A": "Hút thuốc lá – Rượu bia – Tiền sử ung thư hô hấp, tiêu hóa – Bệnh Barrett thực quản",
+        "B": "Bệnh Barret thực quản – Trào ngược dạ dày thực quản – Rượu bia – Béo phì",
+        "C": "Bệnh Barret thực quản - Hút thuốc lá – Rượu bia – Hút thuốc lá",
+        "D": "Bệnh Barret thực quản – Trào ngược dạ dày thực quản – Béo phì – Hút thuốc lá"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Yếu tố nguy cơ của ung thư thực quản biểu mô tuyến theo thứ tự tăng dần",
+      "options": {
+        "A": "Hút thuốc lá – Béo phì – Tiền sử ung thư hô hấp, tiêu hóa – Trào ngược dạ dày thực quản - Bệnh Barrett thực quản",
+        "B": "Bệnh Barret thực quản – Trào ngược dạ dày thực quản – Rượu bia – Béo phì",
+        "C": "Bệnh Barret thực quản - Hút thuốc lá – Rượu bia – Hút thuốc lá",
+        "D": "Bệnh Barret thực quản – Trào ngược dạ dày thực quản – Béo phì – Hút thuốc lá"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Dịch tễ học của ung thư thực quản, CHỌN CÂU SAI.",
+      "options": {
+        "A": "Ung thư thực quản là ung thư thường gặp thứ 9 trên phạm vi toàn cầu",
+        "B": "Tỉ lệ mắc rất cao ở Trung Quốc, Ấn Độ, Thổ Nhĩ Kỳ, Turkmenistan, Uzbekistan",
+        "C": "Tại Việt Nam, ung thư thực quản đứng vị trí thứ 9 trong các loại ung thư thường gặp",
+        "D": "Tại Việt Nam, ung thư thực quản ghi nhận 3.281 ca mắc mới và 3.080 ca tử vong mỗi năm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Dịch tễ học của ung thư thực quản, CHỌN CÂU SAI.",
+      "options": {
+        "A": "Ung thư thực quản là ung thư thường gặp thứ 12 trên phạm vi toàn cầu",
+        "B": "Tỉ lệ mắc rất cao ở Trung Quốc, Ấn Độ, Thổ Nhĩ Kỳ, Turkmenistan, Uzbekistan",
+        "C": "Tại Việt Nam, ung thư thực quản đứng vị trí thứ 12 trong các loại ung thư thường gặp",
+        "D": "Tại Việt Nam, ung thư thực quản ghi nhận 3.281 ca mắc mới và 3.080 ca tử vong mỗi năm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Dịch tễ học của ung thư thực quản, CHỌN CÂU SAI.",
+      "options": {
+        "A": "Ung thư thực quản là ung thư thường gặp thứ 9 trên phạm vi toàn cầu",
+        "B": "Tỉ lệ mắc rất cao ở Hoa Kỳ, Trung Quốc, Việt Nam",
+        "C": "Tại Việt Nam, ung thư thực quản đứng vị trí thứ 12 trong các loại ung thư thường gặp",
+        "D": "Tại Việt Nam, ung thư thực quản ghi nhận 3.281 ca mắc mới và 3.080 ca tử vong mỗi năm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Dịch tễ học của ung thư thực quản, CHỌN CÂU SAI.",
+      "options": {
+        "A": "Ung thư thực quản là ung thư thường gặp thứ 9 trên phạm vi toàn cầu",
+        "B": "Tỉ lệ mắc rất cao ở Trung Quốc, Ấn Độ, Thổ Nhĩ Kỳ, Turkmenistan, Uzbekistan",
+        "C": "Tại Việt Nam, ung thư thực quản đứng vị trí thứ 12 trong các loại ung thư thường gặp",
+        "D": "Tại Việt Nam, ung thư thực quản chiếm 1% các loại ung thư"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Yếu tố nguy cơ quan trọng nhất trong ung thư tế bào gai của thực quản",
+      "options": {
+        "A": "Uống trà yerba mate",
+        "B": "Hút thuốc lá",
+        "C": "Hội chứng Plummer – Vinson",
+        "D": "Thức ăn có nitrosamin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Yếu tố nguy cơ quan trọng nhất trong ung thư tế bào gai của thực quản",
+      "options": {
+        "A": "Uống trà yerba mate",
+        "B": "Rượu bia",
+        "C": "Hội chứng Plummer – Vinson",
+        "D": "Độc tố của nấm hoặc virus"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "CHỌN CÂU SAI về yếu tố nguy cơ của ung thư thực quản tế bào gai",
+      "options": {
+        "A": "Chỉ số hút thuốc lá gói – năm tỷ lệ thuận với nguy cơ mắc bệnh",
+        "B": "Hút thuốc lá là yếu tố nguy cơ cao nhất",
+        "C": "Hay gặp ở bệnh nhân béo phì",
+        "D": "Các yếu tố nguy cơ khác như nhiễm human papilloma (HPV), uống phải dung dịch kiềm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "CHỌN CÂU SAI về yếu tố nguy cơ của ung thư thực quản tế bào gai",
+      "options": {
+        "A": "Chỉ số hút thuốc lá gói – năm tỷ lệ nghịch với nguy cơ mắc bệnh",
+        "B": "Hút thuốc lá là yếu tố nguy cơ cao nhất",
+        "C": "Tần suất mắc bệnh cao được ghi nhận ở một số vùng của Trung Quốc, miền Tây Kenya, Nam Phi, Iran, Pháp",
+        "D": "Các yếu tố nguy cơ khác như nhiễm human papilloma (HPV), uống phải dung dịch kiềm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "CHỌN CÂU SAI về yếu tố nguy cơ của ung thư thực quản tế bào gai",
+      "options": {
+        "A": "Chỉ số hút thuốc lá gói – năm tỷ lệ thuận với nguy cơ mắc bệnh",
+        "B": "Hút thuốc lá là yếu tố nguy cơ cao nhất",
+        "C": "Tần suất mắc bệnh cao được ghi nhận ở một số vùng của Trung Quốc, miền Tây Kenya, Nam Phi, Iran, Pháp",
+        "D": "Các yếu tố nguy cơ khác như nhiễm human papilloma (HPV), uống phải dung dịch acid"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "CHỌN CÂU SAI về yếu tố nguy cơ của ung thư thực quản tế bào gai",
+      "options": {
+        "A": "Chỉ số hút thuốc lá gói – năm tỷ lệ thuận với nguy cơ mắc bệnh",
+        "B": "Hút thuốc lá là yếu tố nguy cơ cao nhất",
+        "C": "Các yếu tố nguy cơ khác như nhiễm human papilloma (HPV), uống phải dung dịch kiềm, thiếu máu ác tính",
+        "D": "Hút thuốc là làm tăng nguy cơ ung thư thực quản và chỗ nối thực quản dạ dày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Loại ung thư thực quản thường gặp nhất ở Việt Nam",
+      "options": {
+        "A": "Ung thư tế bào gai",
+        "B": "Ung thư biểu mô tuyến",
+        "C": "Ung thư di căn",
+        "D": "Ung thư tế bào nhỏ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Ung tế bào gai chiếm bao nhiêu phần trăm trong ung thư thực quản tại Việt Nam",
+      "options": {
+        "A": "0.6",
+        "B": "0.7",
+        "C": "0.8",
+        "D": "0.9"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Ung thư thực quản tế bào gai thường gặp ở vị trí nào",
+      "options": {
+        "A": "Thực quản trên và thực quản giữa",
+        "B": "Thực quản giữa và thực quản dưới",
+        "C": "Thực quản trên và thực quản dưới",
+        "D": "Thực quản cổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Trong ung thư thực quản tế bào gai, CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư tế bào gai là loại phổ biến nhất của ung thư thực quản ở các nước phát triển",
+        "B": "Ung thư tế bào gai chiếm 90% trong ung thư thực quản",
+        "C": "Bệnh ung thư thực quản tế bào gai có thể xuất hiện ở nhiều vị trí và thường gặp nhất ở đoạn thực quản trên và thực quản giữa.",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong ung thư thực quản tế bào gai, CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư tế bào gai là loại phổ biến nhất của ung thư thực quản ở các nước có thu nhập thấp",
+        "B": "Ung thư tế bào gai chiếm 90% trong ung thư thực quản",
+        "C": "Bệnh ung thư thực quản tế bào gai có thể xuất hiện ở nhiều vị trí và thường gặp nhất ở đoạn thực quản trên và thực quản giữa.",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong ung thư thực quản tế bào gai, CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư tế bào gai là loại phổ biến nhất của ung thư thực quản ở các nước có thu nhập thấp",
+        "B": "Ung thư tế bào gai chiếm hơn 90% trong ung thư thực quản",
+        "C": "Bệnh ung thư thực quản tế bào gai có thể xuất hiện ở nhiều vị trí và thường gặp nhất ở đoạn thực quản giữa và thực quản dưới",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong ung thư thực quản tế bào gai, CHỌN CÂU SAI",
+      "options": {
+        "A": "Ung thư tế bào gai là loại phổ biến nhất của ung thư thực quản ở Việt Nam",
+        "B": "Ung thư tế bào gai chiếm 95% trong ung thư thực quản",
+        "C": "Bệnh ung thư thực quản tế bào gai có thể xuất hiện ở nhiều vị trí và thường gặp nhất ở đoạn thực quản trên và thực quản giữa.",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Ung thư biểu mô tuyến thực quản thường gặp vị trí nào",
+      "options": {
+        "A": "Thực quản cổ",
+        "B": "Thực quản ngực trên",
+        "C": "Thực quản ngực giữa",
+        "D": "Thực quản ngực dưới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trong ung thư thực quản biểu mô tuyến, CHỌN CÂU SAI",
+      "options": {
+        "A": "Là loại ung thư thực quản thường gặp nhất và có xuất độ tăng nhanh nhất của Việt Nam",
+        "B": "Thường không xuất hiện cùng lúc ở nhiều vị trí",
+        "C": "Ung thư biểu mô tuyến thường ở đoạn thực quản dưới",
+        "D": "Có biểu hiện xâm lấn rộng lớp dưới niêm ở phía trên và phía dưới"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong ung thư thực quản biểu mô tuyến, CHỌN CÂU SAI",
+      "options": {
+        "A": "Là loại ung thư thực quản thường gặp nhất và có xuất độ tăng nhanh nhất của Hoa Kỳ",
+        "B": "Thường xuất hiện cùng lúc ở nhiều vị trí",
+        "C": "Ung thư biểu mô tuyến thường ở đoạn thực quản dưới",
+        "D": "Có biểu hiện xâm lấn rộng lớp dưới niêm ở phía trên và phía dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Trong ung thư thực quản biểu mô tuyến, CHỌN CÂU SAI",
+      "options": {
+        "A": "Là loại ung thư thực quản thường gặp nhất và có xuất độ tăng nhanh nhất của Hoa Kỳ",
+        "B": "Thường không xuất hiện cùng lúc ở nhiều vị trí",
+        "C": "Ung thư biểu mô tuyến thường ở đoạn thực quản trên và giữa",
+        "D": "Có biểu hiện xâm lấn rộng lớp dưới niêm ở phía trên và phía dưới"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Trong ung thư thực quản biểu mô tuyến, CHỌN CÂU SAI",
+      "options": {
+        "A": "Là loại ung thư thực quản thường gặp nhất và có xuất độ tăng nhanh nhất của Hoa Kỳ",
+        "B": "Thường không xuất hiện cùng lúc ở nhiều vị trí",
+        "C": "Ung thư biểu mô tuyến thường ở đoạn thực quản dưới",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Trong ung thư thực quản, biểu hiện lâm sàng thường gặp nhất",
+      "options": {
+        "A": "Nuốt nghẹn",
+        "B": "Nuốt đau",
+        "C": "Khàn giọng",
+        "D": "Nôn trớ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Ung thư thực quản thường di căn vị trí nào",
+      "options": {
+        "A": "Di căn phổi, di căn gan và di căn phúc mạc",
+        "B": "Di căn phổi, di căn gan và di căn não",
+        "C": "Di căn phổi, di căn gan và di căn xương",
+        "D": "Di căn xương, di căn gan và di căn phúc não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Ung thư thực quản thường di căn vị trí nào",
+      "options": {
+        "A": "Phổi",
+        "B": "Gan",
+        "C": "Phúc mạc",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Triệu chứng nào sau đây gợi ý ung thư thực quản không thể cắt được",
+      "options": {
+        "A": "Khàn giọng",
+        "B": "Đau bụng hoặc đau lưng liên tục",
+        "C": "Nất cục",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Triệu chứng nào sau đây gợi ý ung thư thực quản không thể cắt được",
+      "options": {
+        "A": "Khàn giọng",
+        "B": "Nuốt nghẹn",
+        "C": "Đau rát trước xương ức",
+        "D": "Nôn máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Triệu chứng nào sau đây gợi ý ung thư thực quản không thể cắt được",
+      "options": {
+        "A": "Đau xương dai dẳng",
+        "B": "Sụt cân",
+        "C": "Đau rát trước xương ức",
+        "D": "Nôn máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Triệu chứng nào sau đây gợi ý ung thư thực quản không thể cắt được",
+      "options": {
+        "A": "Nấc cụt",
+        "B": "Nuốt nghẹn",
+        "C": "Đau rát trước xương ức",
+        "D": "Nôn máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Triệu chứng nào sau đây gợi ý ung thư thực quản không thể cắt được",
+      "options": {
+        "A": "Đau lưng liên tục",
+        "B": "Nuốt nghẹn",
+        "C": "Đau rát trước xương ức",
+        "D": "Nôn máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong ung thư thực quản, biểu hiện nuốt nghẹn nặng tương đương u xâm chiếm bao nhiêu chu vi thực quản",
+      "options": {
+        "A": "0.4",
+        "B": "0.5",
+        "C": "0.6",
+        "D": "0.7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Cận lâm sàng giúp chẩn đoán xác định ung thư thực quản",
+      "options": {
+        "A": "X quang thực quản cản quang",
+        "B": "Chụp cắt lớp vi tính",
+        "C": "Siêu âm qua ngã nội soi",
+        "D": "Nội soi thực quản dạ dày kết hợp sinh thiết"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong ung thư thực quản, cận lâm sàng giúp xác định chính xác nhất T và N trong bảng xếp giai đoạn TNM",
+      "options": {
+        "A": "Xquang thực quản cản quang",
+        "B": "Chụp cắt lớp vi tính",
+        "C": "Siêu âm qua ngã nội soi",
+        "D": "Nội soi thực quản dạ dày kết hợp sinh thiết"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong ung thư thực quản, soi phế quản đánh giá sự xâm lấn vào đường hô hấp cần thiết khi khối u ở vị trí nào",
+      "options": {
+        "A": "Thực quản cổ",
+        "B": "Thực quản trên và giữa",
+        "C": "Cả a và b đều sai",
+        "D": "Cả a và b đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Xếp giai đoạn theo TMN của ung thư thực quản, giá trị T1 có nghĩa",
+      "options": {
+        "A": "U xâm lấn lớp cận niêm (lamina propria), lớp cơ niêm hoặc lớp dưới niêm",
+        "B": "U xâm lấn lớp cận niêm hoặc lớp cơ niêm",
+        "C": "U xâm lấn lớp dưới niêm",
+        "D": "U xâm lấn lớp cơ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Xếp giai đoạn theo TMN của ung thư thực quản, giá trị T1a có nghĩa",
+      "options": {
+        "A": "U xâm lấn lớp cận niêm (lamina propria), lớp cơ niêm hoặc lớp dưới niêm",
+        "B": "U xâm lấn lớp cận niêm hoặc lớp cơ niêm",
+        "C": "U xâm lấn lớp dưới niêm",
+        "D": "U xâm lấn lớp cơ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Xếp giai đoạn theo TMN của ung thư thực quản, giá trị T1b có nghĩa",
+      "options": {
+        "A": "U xâm lấn lớp cận niêm (lamina propria), lớp cơ niêm hoặc lớp dưới niêm",
+        "B": "U xâm lấn lớp cận niêm hoặc lớp cơ niêm",
+        "C": "U xâm lấn lớp dưới niêm",
+        "D": "U xâm lấn lớp cơ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Xếp giai đoạn theo TMN của ung thư thực quản, giá trị T2 có nghĩa",
+      "options": {
+        "A": "U xâm lấn lớp cận niêm (lamina propria), lớp cơ niêm hoặc lớp dưới niêm",
+        "B": "U xâm lấn lớp cận niêm hoặc lớp cơ niêm",
+        "C": "U xâm lấn lớp dưới niêm",
+        "D": "U xâm lấn lớp cơ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Xếp giai đoạn theo TMN của ung thư thực quản theo AJCC lần thứ 8, giá trị N1 có nghĩa",
+      "options": {
+        "A": "Di căn 1 - 2 hạch vùng",
+        "B": "Di căn 3 - 6 hạch vùng",
+        "C": "Di căn 1 - 3 hạch vùng",
+        "D": "Di căn trên 4 hạch vùng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Xếp giai đoạn theo TMN của ung thư thực quản theo AJCC lần thứ 8, giá trị N₂ có nghĩa",
+      "options": {
+        "A": "Di căn 1 - 2 hạch vùng",
+        "B": "Di căn 3 - 6 hạch vùng",
+        "C": "Di căn 1 - 3 hạch vùng",
+        "D": "Di căn trên 4 hạch vùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Độ biệt hóa trong ung thư thực quản biểu mô tuyến, biệt hóa tốt có nghĩa có nghĩa",
+      "options": {
+        "A": "Biệt hóa tốt, với > 95% các TB u xếp cấu trúc tuyến",
+        "B": "Biệt hóa trung bình, với 50 - 95% các TB u xếp cấu trúc tuyến",
+        "C": "Biệt hóa kém, với các đám, cụm tế bào u, < 50% các TB u xếp cấu trúc tuyến",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Độ biệt hóa trong ung thư thực quản biểu mô tuyến, biệt hóa trung bình có nghĩa có nghĩa",
+      "options": {
+        "A": "Biệt hóa tốt, với > 95% các TB u xếp cấu trúc tuyến",
+        "B": "Biệt hóa trung bình, với 50 - 95% các TB u xếp cấu trúc tuyến",
+        "C": "Biệt hóa kém, với các đám, cụm tế bào u, < 50% các TB u xếp cấu trúc tuyến",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Độ biệt hóa trong ung thư thực quản biểu mô tuyến, biệt hóa kém có nghĩa có nghĩa",
+      "options": {
+        "A": "Biệt hóa tốt, với > 95% các TB u xếp cấu trúc tuyến",
+        "B": "Biệt hóa trung bình, với 50 - 95% các TB u xếp cấu trúc tuyến",
+        "C": "Biệt hóa kém, với các đám, cụm tế bào u, < 50% các TB u xếp cấu trúc tuyến",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Vai trò của chụp X quang thực quản cản quang trong ung thư thực quản",
+      "options": {
+        "A": "Chẩn đoán xác định",
+        "B": "Đánh giá sự xâm lấn tại chỗ của u",
+        "C": "Đánh giá vị trí và chiều dài khối u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Siêu âm nội soi giúp xác định hạch di căn của ung thư thực quản trong bán kính",
+      "options": {
+        "A": "3cm",
+        "B": "4cm",
+        "C": "5cm",
+        "D": "6cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Chụp cắt lớp vi tính trong ung thư thực quản, CHỌN CÂU SAI",
+      "options": {
+        "A": "Được khuyến cáo thực hiện trước phẫu thuật để đánh giá giai đoạn, quyết định khả năng phẫu thuật",
+        "B": "Bất kỳ vị trí nào trên thành thực quản dày hơn 5mm là có bất thường",
+        "C": "Hẹp không đều lòng thực quản gợi ý tổn thương u",
+        "D": "Dày thành thực quản là dấu hiệu đặc hiệu cho ung thư thực quản"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Chụp cắt lớp vi tính trong ung thư thực quản, CHỌN CÂU SAI",
+      "options": {
+        "A": "Được khuyến cáo thực hiện trước phẫu thuật để đánh giá giai đoạn, quyết định khả năng phẫu thuật",
+        "B": "Bất kỳ vị trí nào trên thành thực quản dày hơn 3mm là có bất thường",
+        "C": "Hẹp không đều lòng thực quản gợi ý tổn thương u",
+        "D": "Dày thành thực quản là dấu hiệu không đặc hiệu cho ung thư thực quản"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Chụp cắt lớp vi tính trong ung thư thực quản, CHỌN CÂU SAI",
+      "options": {
+        "A": "Không được khuyến cáo thực hiện trước phẫu thuật để đánh giá giai đoạn, quyết định khả năng phẫu thuật",
+        "B": "Bất kỳ vị trí nào trên thành thực quản dày hơn 5mm là có bất thường",
+        "C": "Hẹp không đều lòng thực quản gợi ý tổn thương u",
+        "D": "Dày thành thực quản là dấu hiệu không đặc hiệu cho ung thư thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Chụp cắt lớp vi tính trong ung thư thực quản, hình ảnh gợi ý ung thư thực quản xâm lấn. CHỌN CÂU SAI",
+      "options": {
+        "A": "Mất lớp mỡ giữa thực quản và các cấu trúc xung quanh",
+        "B": "Đẩy lệch cách cấu trúc ở trung thất",
+        "C": "Tràn dịch màng tim, mất lớp mỡ quanh tim",
+        "D": "Thành thực quản dày > 5mm kết hợp giãn đoạn trên thực quản"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Trong ung thư thực quản, vai trò của đo chức năng hô hấp trước mổ",
+      "options": {
+        "A": "Đánh giá giai đoạn khối u",
+        "B": "Đánh giá khả năng bệnh nhân có thể chịu được cuộc phẫu thuật lớn, kéo dài",
+        "C": "Thực hiện thường quy trước mổ, tầm soát bệnh nền của đường hô hấp",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Cận lâm sàng trong ung thư thực quản, CHỌN CÂU SAI",
+      "options": {
+        "A": "Nội soi thực quản kết hợp sinh thiết là tiêu chuẩn vàng để chẩn đoán",
+        "B": "Xquang ngực thẳng có vai trò xác định vị trí của khối u",
+        "C": "Siêu âm qua ngã nội soi là phương tiện chính xác nhất xác định mức độ xâm lấn của khối u",
+        "D": "Chụp cắt lớp vi tính được khuyến cáo thực hiện để đánh giá giai đoạn, quyết định khả năng phẫu thuật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Cận lâm sàng trong ung thư thực quản, CHỌN CÂU SAI",
+      "options": {
+        "A": "Nội soi thực quản kết hợp sinh thiết là tiêu chuẩn vàng để chẩn đoán",
+        "B": "Xquang thực quản cản quang có vai trò xác định vị trí của khối u",
+        "C": "Siêu âm qua ngã nội soi là phương tiện chính xác nhất đánh gia di căn của khối u",
+        "D": "Chụp cắt lớp vi tính được khuyến cáo thực hiện để đánh giá giai đoạn, quyết định khả năng phẫu thuật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Cận lâm sàng trong ung thư thực quản, CHỌN CÂU SAI",
+      "options": {
+        "A": "Chụp cộng hưởng từ vùng ngực giúp chẩn đoán xác định ung thư thực quản",
+        "B": "Xquang thực quản cản quang có vai trò xác định vị trí của khối u",
+        "C": "Siêu âm qua ngã nội soi là phương tiện chính xác nhất xác định mức độ xâm lấn của khối u",
+        "D": "Chụp cắt lớp vi tính được khuyến cáo thực hiện để đánh giá giai đoạn, quyết định khả năng phẫu thuật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Bệnh nhân được chẩn đoán xác định ung thư thực quản, chụp cắt lớp vi tính ghi nhận khối u xâm lấn khí quản, theo AJCC 8, giá trị T của bệnh nhân này",
+      "options": {
+        "A": "T3",
+        "B": "T4a",
+        "C": "T4b",
+        "D": "T4c"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Bệnh nhân được chẩn đoán xác định ung thư thực quản, chụp cắt lớp vi tính ghi nhận khối u xâm lấn màng phổi, cơ hoành và phúc mạc, theo AJCC 8, giá trị T của bệnh nhân này",
+      "options": {
+        "A": "T3",
+        "B": "T4a",
+        "C": "T4b",
+        "D": "T4c"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Biểu hiện lâm sàng nuốt khó phù hợp ở bệnh nhân ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Nuốt nghẹn tiến triển",
+        "B": "Nuôt nghẹn xảy ra ngay giây đầu tiên khi nuốt",
+        "C": "Nuốt nghẹn với thức ăn đặc, về sau cả với chất lỏng.",
+        "D": "Cảm giác thức ăn vướng ở ngực, kết hợp nôn trớ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Biểu hiện lâm sàng nuốt khó phù hợp ở bệnh nhân ung thư thực quản",
+      "options": {
+        "A": "Nuốt nghẹn tiến triển",
+        "B": "Nuôt nghẹn xảy ra ngay giây đầu tiên khi nuốt",
+        "C": "Nuốt nghẹn kèm nghẹt thở, ho ngay khi nuốt",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Biểu hiện lâm sàng nuốt khó phù hợp ở bệnh nhân ung thư thực quản",
+      "options": {
+        "A": "Biểu hiện khó phát âm, nói giọng mũi",
+        "B": "Nuôt nghẹn xảy ra ngay giây đầu tiên khi nuốt",
+        "C": "Nuốt nghẹn kèm nghẹt thở, ho ngay khi nuốt",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Bệnh nhân nam, 55 tuổi, vào phòng khám vì nuốt nghẹn kèm nóng sau xương ức khoảng 3 tháng nay. Tiền sử nghiện rượu bia, được chẩn đoán trào ngược dạ dày cách 5 năm, bỏ điều trị khoảng 1 năm nay. Ngoài ra bệnh nhân có biểu hiện sụt cân, hiện tại cân nặng 50kg (3 tháng trước cân nặng 58kg). Khám lâm sàng ghi nhận sinh hiệu ổn, da niêm hồng, khoang miệng dơ, thể trạng suy kiệt, bụng mềm, sờ không chạm u. Hướng xử trí phù hợp cho bệnh nhân này",
+      "options": {
+        "A": "Điều trị ngoại trú, hẹn tái khám sau 2 tuần đánh giá kết quả điều trị",
+        "B": "Cho bệnh nhân chụp cắt lớp vi tính ngực – bụng để chẩn đoán",
+        "C": "Chỉ định nội soi thực quản - dạ dày - tá tràng",
+        "D": "Đo áp lực cơ vòng thực quản"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Bệnh nhân nam, 55 tuổi, vào phòng khám vì nuốt nghẹn kèm nóng sau xương ức khoảng 3 tháng nay. Tiền sử nghiện rượu bia, được chẩn đoán trào ngược dạ dày cách 5 năm, bỏ điều trị khoảng 1 năm nay. Ngoài ra bệnh nhân có biểu hiện sụt cân, hiện tại cân nặng 50kg (3 tháng trước cân nặng 58kg). Khám lâm sàng ghi nhận sinh hiệu ổn, da niêm hồng, khoang miệng dơ, thể trạng suy kiệt, bụng mềm, sờ không chạm u. Chẩn đoán đầu tiên nghĩ đến ở bệnh nhân này",
+      "options": {
+        "A": "Ung thư tâm vị",
+        "B": "Ung thư chỗ nối thực quản – dạ dày",
+        "C": "Ung thư thực quản",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Điều trị trong ung thư thực quản",
+      "options": {
+        "A": "Nguyên tắc điều trị ung thư thực quản là điều trị đa mô thức (multimodality therapy) và cá thể hóa (individualization)",
+        "B": "Điều trị cụ thể phải căn cứ vào giai đoạn ung thư và thể trạng của từng bệnh nhân",
+        "C": "Khi u đã tiến triển, phương pháp điều trị phải là đa mô thức kết hợp giữa phẫu, hóa và xạ trị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Điều trị trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Nguyên tắc điều trị ung thư thực quản là điều trị cá thể hóa (individualization) với phẫu thuật là phương pháp chính",
+        "B": "Điều trị cụ thể phải căn cứ vào giai đoạn ung thư và thể trạng của từng bệnh nhân",
+        "C": "Khi u đã tiến triển, phương pháp điều trị phải là đa mô thức kết hợp giữa phẫu, hóa và xạ trị",
+        "D": "Mục tiêu là giúp bệnh nhân đạt được thời gian sống lâu nhất và chất lượng cuộc sống tốt nhất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Điều trị trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Nguyên tắc điều trị ung thư thực quản là điều trị đa mô thức và cá thể hóa",
+        "B": "Điều trị cụ thể phải căn cứ vào giai đoạn ung thư và thể trạng của từng bệnh nhân",
+        "C": "Ung thư thực quản sớm, phương pháp điều trị phải là đa mô thức kết hợp giữa phẫu, hóa và xạ trị",
+        "D": "Mục tiêu của điều trị nâng đỡ là giảm sự tắc nghẽn và giảm nuốt nghẹn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Điều trị xạ trị trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Xạ trị vẫn là phương pháp điều trị triệt căn cho những bệnh nhân có giai đoạn sớm",
+        "B": "Tỉ lệ sống còn 5 năm là 5 - 10%, giảm triệu chứng nuốt nghẹn 80%",
+        "C": "Ung thư biểu mô tuyến ít đáp ứng với xạ trị.",
+        "D": "Xạ trị và hóa trị có hiệu quả nhất trên những BN ung thư tế bào gai đặc biệt khi ung thư ở phía trên carina"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Điều trị phẫu thuật trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Phẫu thuật vẫn là phương pháp điều trị triệt căn cho những bệnh nhân có u còn cắt được",
+        "B": "Tỉ lệ sống còn 5 năm là 40 – 60%, với tỉ lệ cao hơn đối với bệnh nhân ở giai đoạn sớm",
+        "C": "Các biến chứng thường gặp của cắt thực quản là viêm phổi hít (aspiration pneumonia), rò miệng nối và rung nhĩ",
+        "D": "Phương pháp thay thế thực quản bằng dạ dày, đại tràng, hỗng tràng cũng có thể được sử dụng để thay thế thực quản đã cắt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Điều trị trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Phẫu thuật vẫn là phương pháp điều trị triệt căn cho những bệnh nhân có u còn cắt được",
+        "B": "Tỉ lệ sống còn 5 năm là 19 - 32%, với tỉ lệ cao hơn đối với bệnh nhân ở giai đoạn sớm.",
+        "C": "Biến chứng viêm phổi ít gặp trong phẫu thuật cắt thực quản",
+        "D": "Phương pháp thay thế thực quản bằng dạ dày, đại tràng, hỗng tràng cũng có thể được sử dụng để thay thế thực quản đã cắt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Trong phẫu thuật điều trị ung thư thực quản, cơ quan được dùng để lặp lại lưu thông:",
+      "options": {
+        "A": "Dạ dày",
+        "B": "Ruột non",
+        "C": "Đại tràng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Điều trị trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Phẫu thuật vẫn là phương pháp điều trị triệt căn cho những bệnh nhân có u còn cắt được",
+        "B": "Hóa trị hoặc hóa xạ trị trước mổ có thể tăng khả năng kiểm soát khối u tại chỗ và tăng khả năng cắt được",
+        "C": "Đối với ung thư tế bào gai đoạn thực quản ngực: ưu tiên phẫu thuật trước, kết hợp hóa xạ trị hỗ trợ sau mổ",
+        "D": "Xạ trị thường được chỉ định với cố gắng điều trị khỏi và điều trị giảm nhẹ cho bệnh nhân ung thư tế bào gai không thể mổ được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Điều trị trong ung thư thực quản. CHỌN CÂU SAI",
+      "options": {
+        "A": "Phẫu thuật vẫn là phương pháp điều trị triệt căn cho những bệnh nhân có u còn cắt được",
+        "B": "Hóa trị hoặc hóa xạ trị trước mổ không được khuyến cáo trong điều trị ung thư thực quản",
+        "C": "Đối với ung thư tế bào gai đoạn thực quản ngực: ưu tiên hóa xạ trước, sau đó phẫu thuật",
+        "D": "Ung thư biểu mô tuyến ít đáp ứng với xạ trị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Đặt stent thực quản trong ung thư thực quản",
+      "options": {
+        "A": "Có thể giúp bệnh nhân ăn uống lại bình thường",
+        "B": "Chỉ định cho những trường hợp bệnh nhân không thể phẫu thuật",
+        "C": "Cả a và b đều sai",
+        "D": "Cả a và b đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Trong xếp giai đoạn ung thư, Ung thư thực quản giai đoạn sớm là:",
+      "options": {
+        "A": "T1a, N0,M0",
+        "B": "T1, N0, M0",
+        "C": "T2,N0, M0",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Trong ung thư thực quản, cắt niêm mạc qua nội soi hoặc bóc tách cắt u đến lớp dưới niêm qua nội soi có thể chỉ định cho trường hợp:",
+      "options": {
+        "A": "T in situ,",
+        "B": "T1a",
+        "C": "Ung thư trong lớp niêm mạc",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Trong ung thư thực quản, cắt niêm mạc qua nội soi hoặc bóc tách cắt u đến lớp dưới niêm qua nội soi có thể chỉ định cho trường hợp:",
+      "options": {
+        "A": "Khối u T1b hoặc T in situ, ung thư trong lớp niêm mạc",
+        "B": "Khối u T1a có độ biệt hóa kém",
+        "C": "Khối u dạng loét",
+        "D": "Khối u T1-T3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Bệnh nhân nam, 56 tuổi, đã được nội soi dạ dày sinh thiết chẩn đoán ung thư tế bào gai thực quản cách cung răng 28 cm. Chụp cắt lớp vi tính ghi nhận đoạn thực quản có thành dày 5nn, chưa ghi nhận xâm lấn. Thăm khám ghi nhận hạch thượng đòn trái kính thích 1 cm, mật độ chắc, còn di động. Khối u nằm đoạn nào của thực quản",
+      "options": {
+        "A": "Thực quản cổ",
+        "B": "Thực quản ngực cao",
+        "C": "Thực quản ngực giữa",
+        "D": "Thực quản ngực thấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Bệnh nhân nam, 56 tuổi, đã được nội soi dạ dày sinh thiết chẩn đoán ung thư tế bào gai thực quản cách cung răng 28 cm. Chụp cắt lớp vi tính ghi nhận đoạn thực quản có thành dày 5nn, chưa ghi nhận xâm lấn. Thăm khám ghi nhận hạch thượng đòn trái kính thích 1 cm, mật độ chắc, còn di động. Bước tiếp theo được thực hiện ở bệnh nhân này là hợp lý",
+      "options": {
+        "A": "Sinh thiết hạch thượng đòn làm giải phẫu bệnh để chẩn đoán",
+        "B": "Thực hiện phẫu thuật cắt thực quản triệt căn kết hợp sinh thiết hạch lúc mổ",
+        "C": "Chụp PET – CT để đánh giá hạch",
+        "D": "Đặt stent thực quản kết hợp chăm sóc giảm nhẹ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Bệnh nhân nam, 66 tuổi, đã được nội soi dạ dày sinh thiết chẩn đoán ung thư tế bào gai thực quản cách cung răng 22 cm. Tiền sử hút thuốc lá 40 gói – năm, hiện tại biểu hiện khàn tiếng khoảng 1 tháng nay. Chụp cắt lớp vi tính ghi nhận đoạn thực quản có thành dày 6mm, mất lớp mỡ giữa u thực quản và khí quản. Thăm khám và không ghi nhận thêm bất thường khác. Khối u nằm đoạn nào của thực quản",
+      "options": {
+        "A": "Thực quản cổ",
+        "B": "Thực quản ngực cao",
+        "C": "Thực quản ngực giữa*",
+        "D": "Thực quản ngực thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Bệnh nhân nam, 66 tuổi, đã được nội soi dạ dày sinh thiết chẩn đoán ung thư tế bào gai thực quản cách cung răng 22 cm. Tiền sử hút thuốc lá 40 gói – năm, hiện tại biểu hiện khàn tiếng khoảng 1 tháng nay. Chụp cắt lớp vi tính ghi nhận đoạn thực quản có thành dày 6mm, mất lớp mỡ giữa u thực quản và khí quản. Thăm khám và không ghi nhận thêm bất thường khác. Cận lâm sàng nào thực hiện thêm ở bệnh nhân này là hợp lý",
+      "options": {
+        "A": "Nội soi phế quản",
+        "B": "Đo chức năng hô hấp",
+        "C": "Cả a và b đều sai",
+        "D": "Cả a và b đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Bệnh nhân nam, 66 tuổi, đã được nội soi dạ dày sinh thiết chẩn đoán ung thư tế bào gai thực quản cách cung răng 22 cm. Tiền sử hút thuốc lá 40 gói – năm, hiện tại biểu hiện khàn tiếng khoảng 1 tháng nay. Chụp cắt lớp vi tính ghi nhận đoạn thực quản có thành dày 6mm, mất lớp mỡ giữa u thực quản và khí quản. Thăm khám và không ghi nhận thêm bất thường khác. Hướng điều trị hợp lý ở bệnh nhân này",
+      "options": {
+        "A": "Phẫu thuật cắt u triệt căn",
+        "B": "Hóa xạ trị tân hỗ trợ sau đó đánh giá lại giai đoạn",
+        "C": "Đặt stent thực quản",
+        "D": "Điều trị giảm nhẹ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Bệnh nhân nam 75 tuổi, hiện còn ăn cháo được. Được chẩn đoán ung thư tế bào gai thực quản (cT2N1M1), qua nội soi thực quản ghi nhận u các cung răng 32cm. Tiền sử hút thuốc lá 40 gói – năm, tăng huyết áp không điều trị thường xuyên. Đo chức năng hô hấp, ghi nhận bệnh nhân có hội chứng tắc nghẽn nặng, đáp ứng kém với thuốc dãn phế quản. Siêu âm tim ghi nhận dãn thất trái, EF 45%, tăng áp phổi. Khối u nằm đoạn nào của thực quản",
+      "options": {
+        "A": "Thực quản cổ",
+        "B": "Thực quản ngực cao",
+        "C": "Thực quản ngực giữa",
+        "D": "Thực quản ngực thấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân nam 75 tuổi, hiện còn ăn cháo được. Được chẩn đoán ung thư tế bào gai thực quản (cT2N1M1), qua nội soi thực quản ghi nhận u các cung răng 32cm. Tiền sử hút thuốc lá 40 gói – năm, tăng huyết áp không điều trị thường xuyên. Đo chức năng hô hấp, ghi nhận bệnh nhân có hội chứng tắc nghẽn nặng, đáp ứng kém với thuốc dãn phế quản. Siêu âm tim ghi nhận dãn thất trái, EF 45%, tăng áp phổi. Phương pháp điều trị nên lựa chọn ở bệnh nhân này",
+      "options": {
+        "A": "Cắt u qua nội soi thực quản",
+        "B": "Phẫu thuật nội soi cắt thực quản",
+        "C": "Điều trị nâng đỡ",
+        "D": "Điều trị tân hỗ trợ sau đó cắt u"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Bệnh nhân hậu phẫu ngày thứ 2 phẫu thuật nội soi cắt thực quản do ung thư thực quản tế bào gai. Khám ghi nhận hội chứng suy hô hấp cấp + hội chứng nhiễm trùng, khám tim ghi nhận nhịp tim đều, tần số 120 lần/ phút, ống dẫn lưu màng phổi còn hoạt động, ra dịch vàng trong. Chẩn đoán nào phù hợp ở bệnh nhân này",
+      "options": {
+        "A": "Viêm phổi hít",
+        "B": "Áp xe trung thất do xì miệng nối",
+        "C": "Rung nhĩ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Bệnh nhân nuốt nghẹn 10 năm, sụt 10kg, giọng nói rõ to. X quang dạ dày thực quản thấy hình ảnh lõi táo, CT scan thấy U xâm lấn tới lớp niêm mạc. Phương pháp điều trị nên chỉ định trên bệnh nhân này là",
+      "options": {
+        "A": "Phẫu thuật triệt căn",
+        "B": "Phẫu thuật Heller",
+        "C": "Phẫu thuật cắt u qua nội soi (ESD)",
+        "D": "Điều trị tân bổ trợ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân đến khám vì nuốt nghẹn đã lâu, hiện chỉ ăn được thức ăn lỏng, sụt cân 6kg, giọng khàn. Bệnh nhân được chẩn đoán ung thư thực quản. Dấu hiệu lâm sàng gợi ý khối u đã muộn và không cắt được",
+      "options": {
+        "A": "Không thể đánh giá qua lâm sàng",
+        "B": "Sụt cân",
+        "C": "Khàn giọng",
+        "D": "Nuốt nghẹt tăng dần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Trong phẫu thuật điều trị ung thư thực quản, tạng được sử dụng thường xuyên nhất để tạo hình thực quản là",
+      "options": {
+        "A": "Hỗng tràng",
+        "B": "Hồi tràng",
+        "C": "Đại tràng ngang",
+        "D": "Dạ dày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Bệnh nhân đến khám vì nuốt nghẹn, hiện chỉ ăn được thức ăn lỏng, sụt cân 7kg. Phương tiện hình ảnh được lựa chọn để khẳng định chẩn đoán là",
+      "options": {
+        "A": "CT scan có cản quang",
+        "B": "Nội soi thực quản sinh thiết",
+        "C": "Đo áp lực thực quản",
+        "D": "X quang thực quản có cản quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Bệnh nhân được phẫu thuật tạo hình thực quản do ung thư, hậu phẫu theo dõi biến chứng nguy hiểm",
+      "options": {
+        "A": "Hẹp miệng nối",
+        "B": "Viêm phổi hít",
+        "C": "Rung nhĩ",
+        "D": "Rò miệng nối"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Triệu chứng lâm sàng nào sau đây thường gặp nhất trong ung thư thực quản?",
+      "options": {
+        "A": "Khàn tiếng.",
+        "B": "Đau ngực.",
+        "C": "Hạch cổ.",
+        "D": "Nuốt nghẹn tăng dần."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Một bệnh nhân có tiền sử điều trị trào ngược dạ dày thực quản khoảng 10 năm, hiện khàn giọng, nuốt nghẹn và nấc cụt. Khả năng cao bệnh nhân đã mắc bệnh",
+      "options": {
+        "A": "Ung thư thực quản",
+        "B": "Ung thư hang vị",
+        "C": "Thực quản Barrett",
+        "D": "Co thắt tâm vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Bệnh nhân ngày thứ 2 sau phẫu thuật nội soi cắt thực quản, xuất hiện suy hô hấp cấp và hội chứng nhiễm trùng. Mạch 120 lần/phút, nhịp đều. Ống dẫn lưu màng phổi còn hoạt động, dịch vàng trong. Chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Tràn dịch màng phổi do rò dưỡng chấp",
+        "B": "Áp xe phổi",
+        "C": "Viêm phổi hít",
+        "D": "Xì miệng nối gây viêm trung thất"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Bệnh nhân được nghi ngờ ung thư thực quản. Bác sĩ chỉ định chụp X-quang thực quản có cản quang. Vai trò chính của phương pháp này trong trường hợp trên là:",
+      "options": {
+        "A": "Đánh giá vị trí và chiều dài tổn thương",
+        "B": "Xác định mô bệnh học của tổn thương",
+        "C": "Đánh giá di căn xa",
+        "D": "Đánh giá mức độ xâm lấn thành thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Bệnh nhân ung thư thực quản giai đoạn sớm, kết quả mô bệnh học cho thấy khối u đã xâm lấn qua lớp cơ niêm và đến lớp dưới niêm, chưa xâm lấn lớp cơ. Theo phân loại TNM, giai đoạn T tương ứng là:",
+      "options": {
+        "A": "T1b",
+        "B": "T2",
+        "C": "T3",
+        "D": "T1a"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Bệnh nhân ung thư thực quản, kết quả mô bệnh học cho thấy khối u đã xâm lấn đến lớp cơ của thành thực quản nhưng chưa vượt ra ngoài. Theo phân loại TNM, giai đoạn T tương ứng là:",
+      "options": {
+        "A": "T1a",
+        "B": "T1b",
+        "C": "T2",
+        "D": "T3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Bệnh nhân ung thư thực quản được chỉ định cắt thực quản và tái lập lưu thông tiêu hóa. Bác sĩ lựa chọn tạng thay thế dựa trên tiêu chí kỹ thuật đơn giản, chiều dài phù hợp và tưới máu tốt. Cơ quan nào sau đây được ưu tiên lựa chọn?",
+      "options": {
+        "A": "Dạ dày",
+        "B": "Hỗng tràng",
+        "C": "Ruột non",
+        "D": "Đại tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Cận lâm sàng nào được xem là tiêu chuẩn vàng để chẩn đoán xác định ung thư thực quản?",
+      "options": {
+        "A": "X-quang thực quản cản quang",
+        "B": "Chụp cắt lớp vi tính (CT scan)",
+        "C": "Siêu âm qua nội soi (EUS)",
+        "D": "Nội soi thực quản dạ dày kết hợp sinh thiết"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Phát biểu nào sau đây là ĐÚNG về nguyên tắc điều trị ung thư thực quản:",
+      "options": {
+        "A": "Điều trị đa mô thức và cá thể hòa",
+        "B": "Căn cứ vào giai đoạn ung thư và thể trạng của từng bệnh nhân.",
+        "C": "Kết hợp phẫu, hóa và xạ trị khi u đã tiến triển.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

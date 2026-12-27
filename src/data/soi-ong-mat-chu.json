@@ -1,0 +1,1085 @@
+{
+  "id": "soi-ong-mat-chu",
+  "title": "Sỏi ống mật chủ",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/SỎI_ỐNG_MẬT_CHỦ_Ngoại_bệnh_lý_I_90_câu_hỏi.pdf",
+  "totalQuestions": 90,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Các yếu tố nguy cơ của sỏi sắc tố nâu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chế độ ăn thiếu đạm",
+        "B": "Hẹp đường mật",
+        "C": "Bệnh lý tán huyết",
+        "D": "Nhiễm trùng đường mật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Các yếu tố nguy cơ của sỏi sắc tố nâu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chế độ ăn thiếu đạm",
+        "B": "Hẹp đường mật",
+        "C": "Tạo hồng cầu không hiệu quả",
+        "D": "Nhiễm trùng đường mật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Các yếu tố nguy cơ của sỏi cholesterol, NGOẠI TRỪ:",
+      "options": {
+        "A": "Giới nữ",
+        "B": "Tuổi từ 40 trở lên",
+        "C": "Nhiễm trùng đường mật",
+        "D": "Thể trạng mập"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Các ký sinh trùng có liên quan đến sự hình thành sỏi sắc tố nâu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ascaris lumbricoides",
+        "B": "Fasciola hepatica",
+        "C": "Clonorchis sinensis",
+        "D": "Ancylostoma duodenale"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Loại ký sinh trùng có liên quan đến sự hình thành sỏi sắc tố nâu:",
+      "options": {
+        "A": "Ancylostoma duodenale",
+        "B": "Enterobius vermicularis",
+        "C": "Strongyloides stercoralis",
+        "D": "Ascaris lumbricoides"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Loại ký sinh trùng có liên quan đến sự hình thành sỏi sắc tố nâu:",
+      "options": {
+        "A": "Taenia saginata",
+        "B": "Clonorchis sinensis",
+        "C": "Echinococcus granulosis",
+        "D": "Taenia asiatica"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Các yếu tố nguy cơ của sỏi sắc tố đen, NGOẠI TRỪ:",
+      "options": {
+        "A": "Các bệnh lý tán huyết",
+        "B": "Thiếu vitamin B12 và folate",
+        "C": "Tăng hoạt động chu trình gan - ruột của bilirubin",
+        "D": "Chế độ ăn thiếu đạm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Các bệnh lý có liên quan đến sự hình thành sỏi sắc tố đen, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sốt rét",
+        "B": "Bệnh hồng cầu hình liềm",
+        "C": "Bệnh thalassemia",
+        "D": "Bệnh haemophilia A"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Bệnh lý có liên quan đến sự hình thành sỏi sắc tố đen:",
+      "options": {
+        "A": "Bệnh haemophilia A",
+        "B": "Bệnh haemophilia B",
+        "C": "Xuất huyết giảm tiểu cầu",
+        "D": "Bệnh thalassemia"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG về dịch tễ học bệnh lý sỏi mật:",
+      "options": {
+        "A": "Đa số sỏi đường mật chính ở các nước phương Tây là sỏi nguyên phát",
+        "B": "Chỉ có sỏi sắc tố đen được hình thành nguyên phát tại đường mật chính.",
+        "C": "Sỏi sắc tố nâu thường gặp ở các nước đang phát triển",
+        "D": "Sỏi cholesterol hiếm khi gặp ở các nước phát triển."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG về các loại sỏi mật:",
+      "options": {
+        "A": "Sỏi cholesterol thường được hình thành tại đường mật chính",
+        "B": "Sỏi sắc tố nâu chỉ hiện diện ở túi mật",
+        "C": "Sỏi sắc tố đen chỉ được hình thành ở túi mật",
+        "D": "Tất cả các câu trên đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi sắc tố nâu được hình thành nguyên phát tại đường mật chính",
+        "B": "Sỏi sắc đen chỉ được hình thành tại túi mật",
+        "C": "Sỏi cholesterol ở ống mật chủ là từ túi mật rơi xuống",
+        "D": "Cả 3 phát biểu trên đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG về sỏi cholesterol:",
+      "options": {
+        "A": "Sỏi cholesterol đơn thuần rất hiếm gặp",
+        "B": "Hàm lượng cholesterol trong sỏi càng cao thì màu sỏi càng vàng",
+        "C": "Đa số sỏi cholesterol có thể thấy được trên phim X - quang",
+        "D": "Sỏi cholesterol hiếm khi được hình thành tại túi mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Khi nói về sỏi ống mật chủ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi sắc tố nâu có thành phần chủ yếu là calcium bilirubinate polymer",
+        "B": "Sỏi sắc tố đen hình thành trong môi trường vô trùng",
+        "C": "Sỏi sắc tố nâu có liên quan đến hiện tượng nhiễm khuẩn đường mật",
+        "D": "Sỏi sắc tố đen thường có số lượng nhiều, kích thước nhỏ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Nguyên nhân nào sau đây gây ra sỏi mật chủ yếu ở vùng nhiệt đới trong đó có Việt Nam:",
+      "options": {
+        "A": "Thuyết nhiễm ký sinh trùng (giun đũa)",
+        "B": "Thuyết nhiễm trùng đường mật",
+        "C": "Thuyết chuyển hóa và tăng cao cholesterol máu",
+        "D": "Phối hợp vừa nhiễm vi trùng và ký sinh trùng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Nguyên nhân tạo sỏi đường mật phỗ biến nhất ở nước ta là:",
+      "options": {
+        "A": "Sỏi lắng đọng Cholesterol",
+        "B": "Sỏi túi mật rớt xuống đường mật chính",
+        "C": "Nhân của sỏi chủ yếu là xác giun đũa hay trứng giun",
+        "D": "U đầu tụy"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Nguyên nhân tạo sỏi đường mật phỗ biến nhất ở nước ta là:",
+      "options": {
+        "A": "Sỏi lắng đọng Cholesterol",
+        "B": "Sỏi lắng đọng sắc tố mật",
+        "C": "Sỏi túi mật rớt xuống đường mật chính",
+        "D": "U đầu tụy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Các thuyết tạo sỏi đường mật ở nước ta có thể do:",
+      "options": {
+        "A": "Di trú bất thường của giun dũa vào đường mật gây NT đường mật",
+        "B": "Do chế độ ăn uống hàng ngày không hợp lý",
+        "C": "Viêm túi mật do thương hàn",
+        "D": "Rối loạn chuyển hóa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Tam chứng Charcot điển hình bao gồm các triệu chứng sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau quặn mật",
+        "B": "Sốt lạnh run",
+        "C": "Gan to",
+        "D": "Vàng da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Triệu chứng nào KHÔNG xuất hiện trong tam chứng Sandblom:",
+      "options": {
+        "A": "Đau quặn mật",
+        "B": "Vàng da",
+        "C": "Tiêu phân đen",
+        "D": "Gan to"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Màu sắc phân của bệnh nhân sỏi ống mật chủ có thể là:",
+      "options": {
+        "A": "Màu vàng nâu",
+        "B": "Màu trắng",
+        "C": "Màu đen",
+        "D": "Tất cả các màu trên đều có thể gặp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Các biến chứng của sỏi đường mật chính, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm đường mật",
+        "B": "Xơ gan ứ mật",
+        "C": "Viêm tụy cấp",
+        "D": "Viêm dạ dày do dịch mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Các biến chứng của sỏi đường mật chính, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thấm mật phúc mạc",
+        "B": "Áp - xe gan đường mật",
+        "C": "Xơ đường mật nguyên phát",
+        "D": "Viêm tụy cấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Trong sốc nhiễm trùng đường mật, không có biểu hiện hoặc triệu chứng nào sau đây:",
+      "options": {
+        "A": "Vàng da",
+        "B": "Tiêu phân đen",
+        "C": "Rối loạn tri giác",
+        "D": "Sốt lạnh run"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Trong sốc nhiễm trùng đường mật, không có biểu hiện hoặc triệu chứng nào sau đây:",
+      "options": {
+        "A": "Đau quặn mật",
+        "B": "Huyết áp tụt",
+        "C": "Rối loạn tri giác",
+        "D": "Nôn ra dịch mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Áp lực bình thường trong đường mật là:",
+      "options": {
+        "A": "1 - 3 cmH20",
+        "B": "7 - 14 cmH20",
+        "C": "20 - 25 cmH20",
+        "D": "15 - 30 cmH20"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Áp lực đường mật tăng đến bao nhiêu có thể giải phóng vi khuẩn từ đường mật vào trong máu:",
+      "options": {
+        "A": "> 10 cmH20",
+        "B": "> 20 cmH20",
+        "C": "> 30 cmH20",
+        "D": "> 40 cmH20"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Đau bụng hạ sườn phải trong sỏi ống mật chủ là do:",
+      "options": {
+        "A": "Viên sỏi di chuyển",
+        "B": "Viêm loét niêm mạc đường mật",
+        "C": "Tăng áp lực đường mật cấp tính",
+        "D": "Tăng co bóp túi mật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Chẩn đoán chắc chắn có sỏi ống mật chủ dựa vào:",
+      "options": {
+        "A": "Tam chứng Charcot.",
+        "B": "X quang có hình ảnh cản quang của sỏi",
+        "C": "Xét nghiệm bilirubin máu tăng cao",
+        "D": "Khám siêu âm đường mật kết luận có sỏi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Trong bệnh sỏi đường mật chính, khi khám túi mật lớn thì có nghĩa là:",
+      "options": {
+        "A": "Bệnh nhân có viêm túi mật cấp do sỏi",
+        "B": "Bệnh nhân bị viêm phúc mạc mật",
+        "C": "Bệnh nhân bị thấm mật phúc mạc",
+        "D": "Vị trí tắc là ở chỗ ống mật chủ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Trong bệnh sỏi đường mật chính, khi khám túi mật lớn thì có nghĩa là:",
+      "options": {
+        "A": "Vị trí tắc ở ống túi mật",
+        "B": "Bệnh nhân bị viêm phúc mạc mật",
+        "C": "Bệnh nhân bị thấm mật phúc mạc",
+        "D": "Vị trí tắc là ở chỗ ống mật chủ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Trong 5 biến chứng do sỏi mật gây ra sau đây, biến chứng nào thường gặp nhất.",
+      "options": {
+        "A": "Chảy máu đường mật",
+        "B": "Áp xe gan đường mật",
+        "C": "Viêm phúc mạc mật",
+        "D": "Thấm mật phúc mạc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Trong 5 biến chứng do sỏi mật gây ra sau đây, biến chứng nào thường gặp nhất.",
+      "options": {
+        "A": "Viêm tụy cấp",
+        "B": "Áp xe gan đường mật",
+        "C": "Viêm phúc mạc mật",
+        "D": "Thấm mật phúc mạc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Tam chứng Charcot bao gồm các triệu chứng theo thứ tự:",
+      "options": {
+        "A": "Đau bụng, sốt, vàng da",
+        "B": "Sốt, đau bụng, vàng da",
+        "C": "Sốt, vàng da, đau bụng",
+        "D": "Vàng da, sốt, đau bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Đau bụng trong tắc mật do sỏi ống mật chủ có đặc điểm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau thường ở vùng hạ sườn phải dạng quặn gan",
+        "B": "Đau lan lên vai trái và lan sau lưng, tư thế giảm đau là gối ngực",
+        "C": "Đau lan lên vai phải và lan sau lưng, tư thế giảm đau là gối ngực",
+        "D": "A và C đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Chẩn đoán sỏi ống mật chủ dựa vào:",
+      "options": {
+        "A": "Lâm sàng có đau hạ sườn phải",
+        "B": "Sinh hoá có tăng Bilirubine trực tiếp",
+        "C": "Siêu âm có hình ảnh sỏi",
+        "D": "A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Tìm triệu chứng quan trọng nhất để chẩn đoán thấm mật phúc mạc do sỏi ống mật chủ",
+      "options": {
+        "A": "Đau bụng hạ sườn phải có phản ứng",
+        "B": "Hạ sườn phải đề kháng",
+        "C": "Vàng da, vàng mắt",
+        "D": "Túi mật căng to đau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Triệu chứng quan trọng nhất để chẩn đoán viêm phúc mạc mật là::",
+      "options": {
+        "A": "Đau bụng hạ sườn phải",
+        "B": "Khám bụng có đề kháng toàn bộ",
+        "C": "Vàng da vàng mắt",
+        "D": "Túi mật không căng không đau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Câu nào sau đây đúng nhất:",
+      "options": {
+        "A": "Định luật Courvoisier cho rằng vàng da tắc mật kèm túi mật lớn là do sỏi mật",
+        "B": "Định luật Courvoisier cho rằng vàng da tắc mật kèm túi mật lớn là do u chèn ép đường mật",
+        "C": "Định luật Courvoisier chỉ đúng ở châu Á",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Định luật Courvoisier cho rằng vàng da tắc mật kèm túi mật lớn là do sỏi mật",
+        "B": "Định luật Courvoisier cho rằng vàng da tắc mật kèm túi mật lớn là do u chèn ép đường mật",
+        "C": "Định luật Courvoisier chỉ đúng ở châu Âu",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Một bệnh nhân vào viện do đau bụng kèm vàng da vàng mắt. Nồng độ Bilirubine trực tiếp trong máu tăng cao, Phosphatase kiềm trong máu tăng. Chẩn đoán không phù hợp trong trường hợp này là:",
+      "options": {
+        "A": "U đầu tuỵ gây tắc mật",
+        "B": "Sỏi ống mật chủ gây tắc mật",
+        "C": "U bóng Vater gây tắc mật",
+        "D": "Viêm tụy cấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Các biến chứng sau đây đều là của bệnh sỏi ống mật chủ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chảy máu đường mật.",
+        "B": "Suy thận cấp",
+        "C": "Tắc ruột do sỏi mật.",
+        "D": "Choáng nhiễm trùng Gram âm."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Các xét nghiệm sinh hóa thường được thực hiện ở bệnh nhân sỏi mật chủ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Alkaline phosphatase và GGT",
+        "B": "AST và ALT",
+        "C": "Bilirubin toàn phần và bilirubin liên hợp",
+        "D": "Nồng độ CA 19 – 9"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Ở bệnh nhân tắc mật khi có rối loạn đông máu, chỉ số nào sẽ tăng:",
+      "options": {
+        "A": "PT%",
+        "B": "PTs",
+        "C": "aPTT%",
+        "D": "aPTTs"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Hình ảnh siêu âm của sỏi mật bao gồm:",
+      "options": {
+        "A": "Hình ảnh tăng hồi âm của sỏi",
+        "B": "Hiệu ứng “bóng lưng”",
+        "C": "Hình ảnh dãn đường mật bên trên chỗ tắc",
+        "D": "Hình ảnh thấm mật phúc mạc và viêm phúc mạc mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Hình ảnh siêu âm của sỏi mật bao gồm:",
+      "options": {
+        "A": "Hình ảnh tăng hồi âm của sỏi",
+        "B": "Hiệu ứng “bóng lưng”",
+        "C": "Hình ảnh dãn đường mật bên trên chỗ tắc",
+        "D": "Hình ảnh viêm nhiễm đường mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Siêu âm là xét nghiệm hình ảnh ưu tiên trong bệnh lý gan mật là do:",
+      "options": {
+        "A": "Rẻ tiên và không thâm nhập",
+        "B": "Có thể lặp lại nhiều lần",
+        "C": "Có thể làm tại giường",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Hiện nay, phương pháp chẩn đoán hình ảnh được sử dụng đầu tiên để chẩn đoán sỏi mật là:",
+      "options": {
+        "A": "Chụp cắt lớp vi tính",
+        "B": "Chụp mật ngược dòng qua nội soi",
+        "C": "Siêu âm bụng thông thường",
+        "D": "Chụp đường mật qua da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Chụp phim đường mật ngược dòng qua đường nội soi trong tắc mật do sỏi ống mật chủ cho phép:",
+      "options": {
+        "A": "Đánh giá được đường mật bên dưới chỗ tắc",
+        "B": "Đánh giá được đường mật bên trên chỗ tắc",
+        "C": "Can thiệp lấy sỏi nếu có chỉ định",
+        "D": "A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Chụp đường mật qua da (qua gan) trong sỏi ÔMC gây tắc mật cho phép:",
+      "options": {
+        "A": "Đánh giá được đường mật bên dưới chỗ tắc",
+        "B": "Đánh giá được đường mật bên trên chỗ tắc",
+        "C": "Can thiệp dẫn lưu mật tạm thời nếu có chỉ định",
+        "D": "B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Các tính chất của sỏi ống mật chủ trên siêu âm bụng là:",
+      "options": {
+        "A": "Hình ảnh tăng hồi âm của sỏi nhưng không có hình ảnh bóng lưng",
+        "B": "Hình ảnh tăng hồi âm của sỏi có hình ảnh bóng lưng",
+        "C": "Đường mật bên trên vị trí sỏi dãn",
+        "D": "B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Phương tiện chẩn đoán hình ảnh ít được tin cậy nhất trong chẩn đoán sỏi ống mật chủ là:",
+      "options": {
+        "A": "Chụp cắt lớp vi tính bụng",
+        "B": "Siêu âm ổ bụng",
+        "C": "Chụp cộng hưởng từ đường mật",
+        "D": "Siêu âm qua ngả nội soi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Phát biểu nào sau đây về siêu âm qua ngả nội soi là KHÔNG ĐÚNG:",
+      "options": {
+        "A": "Phụ thuộc vào người thực hiện",
+        "B": "Không cần vô cảm",
+        "C": "Ít phát sinh các biến chứng liên quan đến kỹ thuật",
+        "D": "Không áp dụng khi bệnh nhân có biến đổi giải phẫu dạ dày - tá tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Phát biểu nào sau đây về MRCP là KHÔNG ĐÚNG:",
+      "options": {
+        "A": "Có thể phát hiện được sỏi nhỏ",
+        "B": "Cho độ chính xác tương đương ERCP",
+        "C": "Không chống chỉ định với người mang máy tạo nhịp tim",
+        "D": "Không xâm lấn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Các xét nghiệm sau, xét nghiệm nào đặc biệt để nói tắc mật:",
+      "options": {
+        "A": "Công thức bạch cầu tăng",
+        "B": "Bilirubin máu tăng",
+        "C": "Men photphataza kiềm tăng cao trong máu",
+        "D": "Có sắc tố mật, muối mất, nước tiểu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Các xét nghiệm sau, xét nghiệm nào đặc biệt để nói tắc mật:",
+      "options": {
+        "A": "Có sắc tố mật, muối mất, nước tiểu",
+        "B": "Bilirubin máu tăng",
+        "C": "Men photphataza kiềm tăng cao trong máu",
+        "D": "Tỷ lệ Prothrombin máu giảm nhiều"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Vai trò của ERCP trong chẩn đoán và điều trị sỏi ống mật chủ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Giúp chẩn đoán phân biệt các nguyên nhân khác gây mật",
+        "B": "Đặt stent đường mật giải áp",
+        "C": "Làm giảm chi phí điều trị so với phẫu thuật",
+        "D": "Lấy sỏi mật khi cần thiết"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Thời gian lấy hoặc thay stent sau khi đặt giải áp đường mật qua ERCP là:",
+      "options": {
+        "A": "3 - 6 tháng",
+        "B": "6 - 12 tháng",
+        "C": "Sau 1 năm",
+        "D": "Chỉ lấy stent khi cần thiết"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Các biến chứng thường gặp của ERCP, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm tụy cấp",
+        "B": "Chảy máu đường mật",
+        "C": "Thủng tá tràng",
+        "D": "Viêm túi mật cấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Các biến chứng thường gặp của ERCP, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm tụy cấp",
+        "B": "Viêm túi mật cấp",
+        "C": "Thủng tá tràng",
+        "D": "Viêm đường mật cấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Biến chứng thường gặp nhất của ERCP là:",
+      "options": {
+        "A": "Viêm tụy cấp",
+        "B": "Viêm đường mật cấp*",
+        "C": "Thủng tá tràng",
+        "D": "Chảy máu đường mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Chọn câu ĐÚNG:",
+      "options": {
+        "A": "ERCP là phương pháp vừa chẩn đoán vừa điều trị",
+        "B": "ERCP ít xâm lấn hơn MRCP",
+        "C": "ERCP không phụ thuộc vào phương pháp vô cảm",
+        "D": "Biến chứng thường gặp nhất của ERCP là chảy máu đường mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Phương pháp đầu tay hiện nay trong điều trị sỏi ống mật chủ:",
+      "options": {
+        "A": "Phẫu thuật nội soi mở ống mật chủ lấy sỏi",
+        "B": "Mổ mở mở ống mật chủ lấy sỏi",
+        "C": "Can thiệp qua nội soi ngược dòng",
+        "D": "Dẫn lưu đường mật qua da xuyên gan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Các phương pháp thám sát đường mật trong lúc mổ có mức độ tin cậy cao, NGOẠI TRỪ:",
+      "options": {
+        "A": "Siêu âm đường mật trong lúc mổ",
+        "B": "Chụp cản quang đường mật trong lúc mổ",
+        "C": "Nội soi đường mật trong lúc mổ",
+        "D": "Thám sát bằng tay và bơm nước kiểm tra"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Các trường hợp phải đặt dẫn lưu Kehr sau khi mở ống mật chủ lấy sỏi:",
+      "options": {
+        "A": "Không biết chắc còn sót sỏi hay không",
+        "B": "Còn sót sỏi nhưng ở vị trí không lấy được",
+        "C": "a và b sai",
+        "D": "a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Biến chứng sớm nguy hiểm nhất sau phẫu thuật mở ống mật chủ lấy sỏi có đặt dẫn lưu Kehr:",
+      "options": {
+        "A": "Chảy máu đường mật",
+        "B": "Viêm đường mật",
+        "C": "Viêm phúc mạc mật",
+        "D": "Không rút được dẫn lưu Kehr"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Biến chứng muộn thường gặp nhất sau phẫu thuật mở ống mật chủ lấy sỏi là:",
+      "options": {
+        "A": "Thoát vị vết mổ",
+        "B": "Tắc ruột do dính",
+        "C": "Hẹp đường mật",
+        "D": "Sỏi tái phát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Nếu còn sót sỏi trên đường mật thì phải lưu ống dẫn lưu Kehr bao lâu để can thiệp lại:",
+      "options": {
+        "A": "1 - 2 tuần",
+        "B": "3 - 6 tuần",
+        "C": "6 - 12 tuần",
+        "D": "6 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Các phương pháp nối mật - ruột thường được sử dụng trong điều trị tắc mật do sỏi ống mật chủ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nối ống mật chủ - tá tràng",
+        "B": "Nối ống mật chủ - hỗng tràng",
+        "C": "Nối ống gan - hỗng tràng",
+        "D": "Nối túi mật - hỗng tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Điều trị sỏi ống mật chủ có nhiều phương pháp, chọn phương pháp thông thường nhất và hiệu quả nhất:",
+      "options": {
+        "A": "Điều trị nội khoa làm tan sỏi",
+        "B": "Mổ ống mật chủ lấy sỏi dẫn lưu Kehr",
+        "C": "Lấy sỏi qua đường nội soi có cắt cơ vòng oddi",
+        "D": "Mổ nối đường mật với đường tiêu hóa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Các phương pháp điều trị không phẫu thuật sỏi ống mật chủ là:",
+      "options": {
+        "A": "Uống thuốc tan sỏi",
+        "B": "Tán sỏi ngoài cơ thể",
+        "C": "Lấy sỏi qua đường nội soi đường mật ngược dòng",
+        "D": "Uống thuốc sổ giun định kỳ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Phương pháp điều trị sỏi ống mật chủ phổ biến nhất ở nước ta là:",
+      "options": {
+        "A": "Nội khoa",
+        "B": "Mở ống mật chủ lấy sỏi",
+        "C": "Lấy sỏi qua nội soi mật ngược dòng",
+        "D": "Mở ống mật chủ lấy sỏi bằng nội soi ổ bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Phương pháp điều trị nhằm đề phòng sỏi mật cũng như hạn chế sỏi tái phát ở nước ta:",
+      "options": {
+        "A": "Đảm bảo ăn chín uống sôi hợp vệ sinh",
+        "B": "Sổ giun định kỳ",
+        "C": "Uống thuốc tan sỏi định kỳ",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Sỏi ống mật chủ được chỉ định mổ cấp cứu là tốt nhất",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Sỏi ống mật chủ đơn thuần nằm ở vị trí trên cơ vòng Oddi chỉ định làm ERCP là hợp lý nhất",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Thời gian chụp cản quang đường mật qua dẫn lưu Kehr thường là:",
+      "options": {
+        "A": "3 - 5 ngày sau mổ",
+        "B": "7 - 10 ngày sau mổ",
+        "C": "10 - 14 ngày sau mổ",
+        "D": "Từ 3 tuần sau mổ trở đi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Thời gian bơm rửa dẫn lưu Kehr trên lâm sàng thường là:",
+      "options": {
+        "A": "24 giờ sau mổ",
+        "B": "10 - 14 ngày sau mổ",
+        "C": "72 giờ sau mổ",
+        "D": "7 - 10 ngày sau mổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Chụp đường mật qua dẫn lưu Kehr phải chụp ít nhất là bao nhiêu phim:",
+      "options": {
+        "A": "2 phim",
+        "B": "3 phim",
+        "C": "4 phim",
+        "D": "5 phim"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Trên phim cản quang qua Kehr, nếu có các điều kiện sau có thể rút dẫn lưu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thấy rõ các nhánh đường mật trong gan",
+        "B": "Đường kính ống mật chủ dãn",
+        "C": "Không có hình khuyết thuốc hay cắt cụt trên đường mật",
+        "D": "Thấy rõ đoạn cuối ống mật chủ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Các vấn đề cần lưu ý khi rút dẫn lưu Kehr, NGOẠI TRỪ:",
+      "options": {
+        "A": "Trước khi rút phải cho giảm đau và kháng sinh",
+        "B": "Phải xoay ống dẫn lưu Kehr để rút cho dễ",
+        "C": "Sau khi rút dẫn lưu Kehr chỉ cần đắp gạc vào chân dẫn lưu",
+        "D": "Chỉ được rút khi không có hình ảnh sót sỏi trên phim X - quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Các vấn đề cần lưu ý khi rút dẫn lưu Kehr, NGOẠI TRỪ:",
+      "options": {
+        "A": "Trước khi rút phải cho giảm đau và kháng sinh",
+        "B": "Không được xoay ống dẫn lưu Kehr khi rút",
+        "C": "Sau khi rút dẫn lưu Kehr phải may lại chân dẫn lưu",
+        "D": "Chỉ được rút khi không có hình ảnh sót sỏi trên phim X - quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Điều kiện có thể rút dẫn lưu Kehr khi chụp phim cản quang qua Kehr, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thấy rõ các nhánh đường mật trong gan",
+        "B": "Đường kính ống mật chủ dãn",
+        "C": "Không có hình khuyết thuốc hay cắt cụt trên đường mật",
+        "D": "Thấy rõ đoạn cuối ống mật chủ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Tam chứng Charcot trong sỏi đường mật chính, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau quặn mật",
+        "B": "Sốt lạnh run",
+        "C": "Gan to",
+        "D": "Vàng da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Bệnh nhân nữ, 40 tuổi, đau thượng vị liên tục sau ăn khoảng 30 phút, đau lan lên vai kèm sốt và ói. Khám Murphy (+). Bệnh nhân có khả năng bị",
+      "options": {
+        "A": "Viêm túi mật cấp",
+        "B": "Viêm ruột thừa cấp",
+        "C": "Viêm tụy cấp",
+        "D": "Sỏi túi mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Biến chứng thường gặp và nguy hiểm của sỏi đường mật chính là",
+      "options": {
+        "A": "Tắc ruột do sỏi mật",
+        "B": "Hội chứng Mirrizi",
+        "C": "Áp xe túi mật",
+        "D": "Viêm tụy cấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Tam chứng Charcot điển hình bao gồm các triệu chứng sau, NGOẠI TRỪ",
+      "options": {
+        "A": "Đau quặn mật",
+        "B": "Sốt lạnh run",
+        "C": "Tiêu phân đen",
+        "D": "Vàng da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Các phương tiện dùng để thám sát đường mật trong lúc mổ, NGOẠI TRỪ",
+      "options": {
+        "A": "Chụp đường mật (IOC)",
+        "B": "Siêu âm qua nội soi (LUS)",
+        "C": "Nội soi đường mật (IBE)",
+        "D": "Chụp đường mật qua Kehr"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Nguyên nhân của sỏi sắc tố nâu:",
+      "options": {
+        "A": "Bệnh lý tán huyết, tạo hồng cầu không hiệu quả.",
+        "B": "Chế độ ăn thiếu đạm, hẹp đường mật, nhiễm trùng đường mật.",
+        "C": "Giới nữ, tuổi từ 40 trở lên, thể trạng mập.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Phương pháp nào hiện nay được xem là lựa chọn đầu tay trong điều trị sỏi ống mật chủ?",
+      "options": {
+        "A": "Phẫu thuật nội soi mở ống mật chủ lấy sỏi",
+        "B": "Mổ mở lấy sỏi và đặt dẫn lưu Kehr",
+        "C": "Can thiệp lấy sỏi qua nội soi mật tụy ngược dòng (ERCP)",
+        "D": "Tán sỏi ngoài cơ thể"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Tam chứng Charcot điển hình (trong sỏi ống mật chủ) bao gồm các triệu chứng sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau quặn mật",
+        "B": "Sốt lạnh run",
+        "C": "Gan to",
+        "D": "Vàng da"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}
