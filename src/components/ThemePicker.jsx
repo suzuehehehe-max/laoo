@@ -1,17 +1,28 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Palette, Sun, Moon, BookOpen, Check } from 'lucide-react';
+import { Palette, Check, Sun, Moon } from 'lucide-react';
+import { isDarkTheme } from '../utils/storage';
 
-export const THEME_MODES = [
-  { id: 'light', label: 'Sáng', Icon: Sun },
-  { id: 'sepia', label: 'Vàng giấy', Icon: BookOpen },
-  { id: 'dark', label: 'Tối', Icon: Moon },
+export const LIGHT_THEME_MODES = [
+  { id: 'light', label: 'Trắng sáng', bg: '#f8fafc', border: '#cbd5e1' },
+  { id: 'sepia', label: 'Vàng giấy', bg: '#f3ebd8', border: '#c9b892' },
+  { id: 'matcha', label: 'Xanh matcha', bg: '#e9f2ec', border: '#b0ceb9' },
+  { id: 'sky', label: 'Sương mai', bg: '#eaf2fa', border: '#acc7e4' },
+  { id: 'lavender', label: 'Oải hương', bg: '#f1ecf9', border: '#bfb0e2' },
+  { id: 'blush', label: 'Hồng phấn', bg: '#f9edf1', border: '#d7b2c0' },
+  { id: 'paper', label: 'Xám giấy', bg: '#e8ecef', border: '#b2bcc7' },
+];
+
+export const DARK_THEME_MODES = [
+  { id: 'dark', label: 'Tối than', bg: '#14171c', border: '#434c5e' },
+  { id: 'midnight', label: 'Xanh đêm', bg: '#111827', border: '#415478' },
+  { id: 'forest', label: 'Rừng đêm', bg: '#121c18', border: '#3f5e52' },
 ];
 
 export const ACCENT_COLORS = [
   { id: 'teal', label: 'Xanh ngọc', swatch: '#0d7a6f', swatchDark: '#22a396' },
   { id: 'blue', label: 'Xanh dương', swatch: '#2563eb', swatchDark: '#60a5fa' },
   { id: 'lavender', label: 'Tím pastel', swatch: '#7c5cbf', swatchDark: '#b79ced' },
-  { id: 'peach', label: 'Hồng đào', swatch: '#d95d6e', swatchDark: '#f48c9a' },
+  { id: 'peach', label: 'Hồng đào', swatch: '#d45265', swatchDark: '#f48c9a' },
   { id: 'amber', label: 'Cam ấm', swatch: '#c95b16', swatchDark: '#f59449' },
   { id: 'mono', label: 'Đen tối giản', swatch: '#1e242b', swatchDark: '#e5e7eb' },
 ];
@@ -38,8 +49,41 @@ export default function ThemePicker({ theme, accent, onChangeTheme, onChangeAcce
     };
   }, [open]);
 
+  const darkActive = isDarkTheme(theme);
   const currentAccent = ACCENT_COLORS.find((c) => c.id === accent) || ACCENT_COLORS[0];
-  const activeSwatch = theme === 'dark' ? currentAccent.swatchDark : currentAccent.swatch;
+  const activeSwatch = darkActive ? currentAccent.swatchDark : currentAccent.swatch;
+
+  const renderBgOption = (item, isDarkItem) => {
+    const isSelected = theme === item.id;
+    return (
+      <button
+        key={item.id}
+        type="button"
+        id={`theme-opt-${item.id}`}
+        className={`theme-swatch-btn ${isSelected ? 'active' : ''}`}
+        onClick={() => onChangeTheme(item.id)}
+        aria-pressed={isSelected}
+      >
+        <span
+          className="theme-bg-dot"
+          style={{
+            backgroundColor: item.bg,
+            borderColor: item.border,
+          }}
+          aria-hidden="true"
+        >
+          {isSelected && (
+            <Check
+              size={10}
+              strokeWidth={3}
+              color={isDarkItem ? '#e6eaf0' : '#0f172a'}
+            />
+          )}
+        </span>
+        <span className="theme-swatch-name">{item.label}</span>
+      </button>
+    );
+  };
 
   return (
     <div className="theme-picker-wrap" ref={wrapRef}>
@@ -50,7 +94,7 @@ export default function ThemePicker({ theme, accent, onChangeTheme, onChangeAcce
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
         aria-haspopup="dialog"
-        title="Tùy chỉnh chế độ nền và tông màu riêng cho thiết bị này"
+        title="Tùy chỉnh 10 màu nền dịu mắt và 6 tông màu chủ đạo riêng cho thiết bị này"
       >
         <Palette size={15} />
         <span
@@ -65,27 +109,25 @@ export default function ThemePicker({ theme, accent, onChangeTheme, onChangeAcce
           className="theme-popover"
           id="theme-picker-popover"
           role="dialog"
-          aria-label="Tùy chỉnh giao diện"
+          aria-label="Tùy chỉnh màu giao diện"
         >
           <div className="theme-section">
-            <span className="theme-section-label">Chế độ nền</span>
-            <div className="theme-mode-grid">
-              {THEME_MODES.map(({ id, label, Icon }) => {
-                const isSelected = theme === id;
-                return (
-                  <button
-                    key={id}
-                    type="button"
-                    id={`theme-opt-${id}`}
-                    className={`theme-mode-btn ${isSelected ? 'active' : ''}`}
-                    onClick={() => onChangeTheme(id)}
-                    aria-pressed={isSelected}
-                  >
-                    <Icon size={14} />
-                    <span>{label}</span>
-                  </button>
-                );
-              })}
+            <span className="theme-section-label">Màu nền (10 tông dịu mắt)</span>
+
+            <div className="theme-subgroup-title">
+              <Sun size={12} />
+              <span>Dịu mắt (Sáng)</span>
+            </div>
+            <div className="theme-swatch-grid">
+              {LIGHT_THEME_MODES.map((item) => renderBgOption(item, false))}
+            </div>
+
+            <div className="theme-subgroup-title" style={{ marginTop: '0.62rem' }}>
+              <Moon size={12} />
+              <span>Ban đêm (Tối)</span>
+            </div>
+            <div className="theme-swatch-grid">
+              {DARK_THEME_MODES.map((item) => renderBgOption(item, true))}
             </div>
           </div>
 
@@ -94,7 +136,7 @@ export default function ThemePicker({ theme, accent, onChangeTheme, onChangeAcce
             <div className="accent-swatch-grid">
               {ACCENT_COLORS.map((item) => {
                 const isSelected = accent === item.id;
-                const dotColor = theme === 'dark' ? item.swatchDark : item.swatch;
+                const dotColor = darkActive ? item.swatchDark : item.swatch;
                 return (
                   <button
                     key={item.id}
@@ -113,7 +155,7 @@ export default function ThemePicker({ theme, accent, onChangeTheme, onChangeAcce
                         <Check
                           size={11}
                           strokeWidth={3}
-                          color={theme === 'dark' && item.id === 'mono' ? '#111619' : '#ffffff'}
+                          color={darkActive && item.id === 'mono' ? '#14171c' : '#ffffff'}
                         />
                       )}
                     </span>

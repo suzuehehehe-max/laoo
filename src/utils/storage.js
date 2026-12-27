@@ -4,8 +4,24 @@ export const ACCENT_KEY = 'medquiz_accent';
 export const FONT_SCALE_KEY = 'medquiz_font_scale';
 export const AUTO_NEXT_KEY = 'medquiz_auto_next';
 
-export const VALID_THEMES = ['light', 'dark', 'sepia'];
+export const VALID_THEMES = [
+  'light',
+  'sepia',
+  'matcha',
+  'sky',
+  'lavender',
+  'blush',
+  'paper',
+  'dark',
+  'midnight',
+  'forest',
+];
+export const DARK_THEMES = ['dark', 'midnight', 'forest'];
 export const VALID_ACCENTS = ['teal', 'blue', 'lavender', 'peach', 'amber', 'mono'];
+
+export function isDarkTheme(value) {
+  return DARK_THEMES.includes(value);
+}
 
 export function sanitizeTheme(value) {
   return VALID_THEMES.includes(value) ? value : 'light';
