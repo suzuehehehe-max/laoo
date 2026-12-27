@@ -1,0 +1,1629 @@
+{
+  "id": "tran-khi-mang-phoi-va-ho-ra-mau",
+  "title": "Tràn khí màng phổi và ho ra máu",
+  "category": "Lao",
+  "source": "raw_pdfs/TRÀN_KHÍ_MÀNG_PHỔI_VÀ_HO_RA_MÁU_Lao_135_câu_hỏi.pdf",
+  "totalQuestions": 135,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Bước quan trọng nhất khi cấp cứu bệnh nhân ho ra máu nặng là:",
+      "options": {
+        "A": "Cho bệnh nhân thở oxy.",
+        "B": "Làm thông thoáng đường thở.",
+        "C": "Truyền máu bồi hoàn lượng máu mất.",
+        "D": "Sử dụng thuốc co mạch mạnh."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Biện pháp xử trí cuối cùng trong ho ra máu mức độ nặng và trung bình là:",
+      "options": {
+        "A": "Truyền máu tươi",
+        "B": "Sử dụng Seduxen 10mg",
+        "C": "Nội soi phế quản làm nghiệm pháp tắc nghẽn nhân tạo",
+        "D": "Cắt bỏ thùy phổi cấp cứu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ho ra máu là sự khạc máu trong hoặc sau cơn ho, máu phải có nguồn gốc từ dưới thanh môn",
+        "B": "Ho ra máu là sự khạc ra máu trong hoặc sau cơn ho, máu phải có nguồn gốc từ vùng hầu họng",
+        "C": "Ho ra máu đe dọa tình trạng người bệnh, chủ yếu do tắc nghẽn đường hô hấp",
+        "D": "Ho ra máu là triệu chứng của nhiều bệnh lý tại lồng ngực hoặc ngoài lồng ngực"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Hội chứng nào có biểu hiện giãn phế quản lan tỏa, tổn thương các xoang sau và đảo lộn phủ tạng",
+      "options": {
+        "A": "Kartagener",
+        "B": "Pancoast - Tobias",
+        "C": "Pièrre - Marie",
+        "D": "Claude - Horner - Bernard"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Nấm Aspergillus fumigatus:",
+      "options": {
+        "A": "Là loại nấm mốc.",
+        "B": "Hay gây bệnh ở người lao phổi đã lành bệnh, luôn luôn ở dạng u nấm.",
+        "C": "Hiện diện nhiều trong môi trường không khí và cộng sinh với người ở đường hô hấp trên.",
+        "D": "Cả A và C đều đúng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Hình ảnh mực nước - hơi trên X - quang phổi tiêu chuẩn, CHỌN CÂU ĐÚNG",
+      "options": {
+        "A": "Vừa tràn khí, vừa tràn dịch màng phổi",
+        "B": "Tràn khí màng phổi có tổn thương nhu mô phổi cùng bên",
+        "C": "Tràn khí màng phổi lượng nhiều",
+        "D": "Tràn khí màng phổi có dây chằng dính"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Định nghĩa đúng về ho ra máu:",
+      "options": {
+        "A": "Ho ra máu là sự khạc máu trước hoặc trong cơn ho, máu có nguồn gốc từ trên thanh môn.",
+        "B": "Là sự khạc máu trong hoặc sau cơn ho, máu có nguồn gốc từ dưới thanh môn.",
+        "C": "Là sự khạc máu trước hoặc trong hoặc sau cơn ho, máu có nguồn gốc từ dưới thanh môn.",
+        "D": "Là sự khạc máu trước hoặc trong hoặc sau cơn ho, máu có nguồn gốc từ trên thanh môn."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Các thuốc nào sau đây dùng để co mạch trong ho ra máu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Adrenalin",
+        "B": "Vasopressin",
+        "C": "Glanclulrin",
+        "D": "Acetylcystein"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Nguyên nhân ho ra máu thường gặp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hội chứng Kartagener.",
+        "B": "Viêm phế quản mạn.",
+        "C": "Hội chứng Goodpasture.",
+        "D": "Ung thư phế quản phổi."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Nhóm thuốc làm dịu sử dụng trong xử trí ho ra máu bao gồm, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Seduxen, Dextromethorphan, Glandutrin",
+        "B": "Phenobarbital, Glandutrin, Clopheniramin",
+        "C": "Seduxen, Terpin codein, Phenobarbital",
+        "D": "Clopheniramin, Seduxen, Transamin"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Tràn khí màng phổi có valve:",
+      "options": {
+        "A": "Là một cấp cứu nội khoa",
+        "B": "Áp lực khí trong khoang màng phổi không tăng theo thời gian",
+        "C": "Lỗ thủng ở màng phổi tạng mở ra ở thì thở ra và đóng lại ở thì hít vào",
+        "D": "Câu A, C đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Tiêu chuẩn tràn khí màng phổi nặng trên X - quang phổi chuẩn, CHỌN CÂU SAI",
+      "options": {
+        "A": "Tràn khí màng phổi có tổn thương nhu mô phổi cùng bên",
+        "B": "Tràn khí màng phổi 1 bên, bất kể số lượng",
+        "C": "Tràn khí màng phổi có dây chằng dính",
+        "D": "Vừa tràn khí vừa tràn dịch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Kỹ thuật chống tái phát có nguy cơ gây xơ hóa phổi Asbestose",
+      "options": {
+        "A": "Phẫu thuật cắt bỏ thùy phổi hư",
+        "B": "Phun bột talc vào khoang màng phổi",
+        "C": "Bơm Tetracyclin vào khoang màng phổi",
+        "D": "Đốt điện các bóng khí thũng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Nếu hệ thống ống dẫn lưu tràn khí màng phổi chỉ có 1 bình thì sẽ không đảm bảo được nguyên tắc nào:",
+      "options": {
+        "A": "Kín",
+        "B": "Vô trùng",
+        "C": "Một chiều",
+        "D": "Chọn cả 3 câu trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Vai trò của bình Jeanneret trong dẫn lưu khí kín:",
+      "options": {
+        "A": "Tránh nhiễm trùng ngược dòng.",
+        "B": "Đảm bảo áp lực âm trong khoang màng phổi.",
+        "C": "Kiểm soát áp lực hút của máy hút.",
+        "D": "Câu A, B và C đều đúng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Cơ chế bệnh sinh của ho ra máu:",
+      "options": {
+        "A": "Do sự đứt các mạch máu trong quá trình xâm lấn ăn mòn mạch máu của các bệnh lý",
+        "B": "Do sự tăng tính thấm thành mạch",
+        "C": "Do vỡ các mạch máu tăng sinh trên các vùng tổn thương của phổi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Xử trí ho ra máu mức độ nhẹ:",
+      "options": {
+        "A": "Giảm ho, co mạch qua đường khí dung",
+        "B": "Giảm ho, co mạch qua đường uống",
+        "C": "Dùng thuốc, tìm ra nguyên nhân sớm và điều trị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Nguyên nhân gây tràn khí màng phổi tự phát thứ phát",
+      "options": {
+        "A": "Tràn khí màng phổi do lao và di chứng lao phổi,COPD",
+        "B": "Tràn khí màng phổi sau chọc hút dịch màng phổi, sinh thiết màng phổi",
+        "C": "Tràn khí màng phổi do xơ phổi tiến triển ở người trẻ tuổi",
+        "D": "Tràn khí màng phổi do viêm phổi tụ cầu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Triệu chứng tràn khí màng phổi",
+      "options": {
+        "A": "Rung thanh tăng",
+        "B": "Rì rào phế nang giảm",
+        "C": "Gõ đục",
+        "D": "Gõ vang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Bệnh nhân 55 tuổi đang điều trị lao, X quang phổi tràn khí màng phổi (T), đường kính liềm khí 1.5cm, SpO₂ 97%/FiO₂ 21%. Xử trí:",
+      "options": {
+        "A": "Đặt catheter dẫn lưu khí.",
+        "B": "Mở màng phổi đặt dẫn lưu.",
+        "C": "Chỉ cho thở oxy liều cao.",
+        "D": "Không cần cho nhập viện"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Trong hệ thống dẫn lưu màng phổi kín 3 bình, bình Jeanneret đóng vai trò quan trọng là:",
+      "options": {
+        "A": "Thu dịch",
+        "B": "Tạo van một chiều",
+        "C": "Kiểm soát áp lực hút liên tục",
+        "D": "Bình đệm thu khí, không thể thay thế"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Phân loại theo áp lực thì tràn khí màng phổi gồm, chọn câu sai:",
+      "options": {
+        "A": "Tràn khí màng phổi áp lực dương: áp lực màng phổi lớn hơn áp lực khí trời",
+        "B": "Tràn khí màng phổi áp lực âm: áp lực màng phổi nhỏ hơn áp lực khí trời",
+        "C": "Tràn khí màng phổi áp lực bằng không: áp lực màng phổi bằng áp lực khí trời",
+        "D": "Tràn khí màng phổi áp lực dương: áp lực trong khoang màng phổi sẽ tăng dần qua chu kì hô hấp và là một cấp cứu ngoại khoa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Vị trí thường gặp của bóng Blebs:",
+      "options": {
+        "A": "Đỉnh phổi",
+        "B": "Cạnh rốn phổi",
+        "C": "Đáy phổi",
+        "D": "Không có vị trí đặc biệt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Trong hệ thống ống dẫn lưu tràn khí màng phổi bình 2 giúp đảm bảo được nguyên tắc nào:",
+      "options": {
+        "A": "Kín.",
+        "B": "Một chiều.",
+        "C": "Vô trùng.",
+        "D": "Chọn cả 3 câu trên."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Về mô học ung thư phế quản phổi gặp chủ yếu ở dạng:",
+      "options": {
+        "A": "Ung thư trung tâm",
+        "B": "Loại biểu mô",
+        "C": "Ung thư tế bào nhỏ",
+        "D": "Cả A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Bệnh nhân nam, 53 tuổi đang điều trị lao, đột ngột lên cơn khó thở, khám thấy: lồng ngực di động kém, bên cao bên thấp. Cận lâm sàng ưu tiên trên bệnh nhân này là:",
+      "options": {
+        "A": "Chụp cắt lớp vi tính",
+        "B": "X-quang phổi thẳng",
+        "C": "Hô hấp kí",
+        "D": "Siêu âm phổi màng phổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Thuốc nào sau đây có tác dụng xử trí ho ra máu:",
+      "options": {
+        "A": "Prothionamid",
+        "B": "Bedaquilin",
+        "C": "Pipolphène",
+        "D": "Aminoglycosid"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Khám thực thể trong bệnh cảnh ho ra máu:",
+      "options": {
+        "A": "Rales phế quản",
+        "B": "Hội chứng 3 tăng",
+        "C": "A và B sai",
+        "D": "A và B đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Dấu hiệu Hamman trong tràn khí trung thất",
+      "options": {
+        "A": "Tiếng cọ trung thất trong cả thì tâm thu và tâm trương",
+        "B": "Tiếng thổi ống nghe ở thì thở ra",
+        "C": "Tiếng cọ màng phổi thì thở ra và cuối thì hít vào",
+        "D": "Tiếng cọ trung thất thì tâm thu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Biến chứng của việc sử dụng lực hút cao trong hệ thống dẫn lưu, CHỌN CÂU SAI",
+      "options": {
+        "A": "Chấn thương nhu mô phổi",
+        "B": "Lỗ thủng lâu lành",
+        "C": "Shock thần kinh X",
+        "D": "Phù phổi cấp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Tràn khí chấn thương gồm:",
+      "options": {
+        "A": "Do chấn thương thật sự",
+        "B": "Do cố ý của thầy thuốc",
+        "C": "Do tai biến của thầy thuốc",
+        "D": "Cả A,B,C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Bù máu tươi trên bệnh nhân ho ra máu nặng và trung bình nếu máu tiếp tục chảy nhiều hoặc dung tích hồng cầu dưới:",
+      "options": {
+        "A": "10%",
+        "B": "20%",
+        "C": "30%",
+        "D": "40%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Mục đích xử trí tràn khí màng phổi, CHỌN CÂU SAI",
+      "options": {
+        "A": "Chống tái phát",
+        "B": "Tạo lại áp suất âm",
+        "C": "Cho nhu mô phổi nở dính vào lồng ngực",
+        "D": "Điều trị nguyên nhân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Tràn khí màng phổi tự phát nguyên phát, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": {
+        "A": "Vô căn, lành tính",
+        "B": "Dung nạp tốt: tràn khí lượng vừa, ít gây khó thở, bệnh nhân chịu đựng được",
+        "C": "A đúng, B sai",
+        "D": "A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Tràn khí màng phổi phải sử dụng thuốc kháng lao",
+      "options": {
+        "A": "Tràn khí màng phổi do COPD",
+        "B": "Tràn khí màng phổi do di chứng lao",
+        "C": "Tràn khí màng phổi do viêm phổi tụ cầu",
+        "D": "Tràn khí màng phổi do lao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Xử trí tràn khí màng phổi lượng ít như thế nào",
+      "options": {
+        "A": "Không can thiệp",
+        "B": "Dẫn lưu khí bằng catheter",
+        "C": "Mở màng phổi dẫn lưu tối thiểu",
+        "D": "Hệ thống dẫn lưu kín"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trên lâm sàng, nguồn gốc máu chảy thường gặp nhất trong ho ra máu là:",
+      "options": {
+        "A": "Hệ thống mạch máu chức năng.",
+        "B": "Hệ thống mạch máu dinh dưỡng.",
+        "C": "Hệ động mạch chủ.",
+        "D": "Cả 3 đều đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Liều lượng Tetracyclin bơm vào khoang màng phổi",
+      "options": {
+        "A": "100 - 500 mg/1 lần bơm",
+        "B": "500 - 1000 mg/1 lần bơm",
+        "C": "1000 - 1500 mg/1 lần bơm",
+        "D": "1500 - 2000 mg/1 lần bơm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Hiện tượng hypervascularisation có thể gặp ở:",
+      "options": {
+        "A": "Lao phổi đang tiến triển.",
+        "B": "Lao phổi đang điều trị.",
+        "C": "Lao phổi đã điều trị.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Phân loại tràn khí màng phổi dựa vào",
+      "options": {
+        "A": "Tùy thuộc vào vị trí lỗ thủng",
+        "B": "Dựa vào nguyên nhân bệnh",
+        "C": "Dựa vào mức độ khó thở",
+        "D": "Dựa vào X - quang phổi chuẩn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Bệnh nhân lao phổi cũ xuất hiện đột ngột khó thở dữ dội, HA 80/50 mmHg, một bên ngực gõ vang và mất rì rào phế nang. Xử trí ưu tiên nhất là:",
+      "options": {
+        "A": "Chụp X-quang phổi cấp cứu",
+        "B": "Thở oxy liều cao rồi theo dõi",
+        "C": "Chọc giải áp màng phổi ngay",
+        "D": "Gây dính màng phổi bằng Talc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Sự dày lên của lá tạng",
+      "options": {
+        "A": "Cho tiên lượng xấu về sự nở ra của phổi",
+        "B": "Đe dọa thành lập ổ mủ màng phổi",
+        "C": "A đúng, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Bóng khí mỏng bleb gặp ở:",
+      "options": {
+        "A": "Tiểu thùy Miller trong khí thũng trung tâm tiểu thùy",
+        "B": "Tiểu thùy Miller trong khí thũng toàn bộ tiểu bộ",
+        "C": "Thành màng phổi tạng trong khí thũng phổi",
+        "D": "Trong tràn khí màng phổi tự phát, nguyên phát"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Thuốc KHÔNG dùng trong điều trị cấp cứu trên bệnh nhân ho ra máu bị suy hô hấp:",
+      "options": {
+        "A": "Adrenoxyl",
+        "B": "Acid tranexamic",
+        "C": "Vitamin K1",
+        "D": "Morphin"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Chọn câu sai khi nói về bóng blebs:",
+      "options": {
+        "A": "Vỡ bóng blebs gây ra tràn khí màng phổi tự phát nguyên phát",
+        "B": "Là khoảng khí tích tụ trong màng phổi thành",
+        "C": "Thường nằm ở đỉnh phổi",
+        "D": "Có đường kính nhỏ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Có mấy biện pháp tạo áp suất âm trong khoang màng phổi",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Nhóm thuốc làm dịu sử dụng trong xử trí ho ra máu bao gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Seduxen",
+        "B": "Phenobarbital",
+        "C": "Glandutrin",
+        "D": "Các anti-histamin H1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Bình quan trọng nhất trong hệ thống dẫn lưu kín",
+      "options": {
+        "A": "Bình 1",
+        "B": "Bình 2",
+        "C": "Bình 3",
+        "D": "3 bình quan trọng như nhau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trong hệ thống dẫn lưu kín trong tràn khí màng phổi, bình được cấu tạo để có vai trò như van nước, cho phép khí đi 1 chiều ra khỏi màng phổi:",
+      "options": {
+        "A": "Bình 1",
+        "B": "Bình 2",
+        "C": "Bình 3",
+        "D": "Bình 1 và 3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "CHỌN CÂU ĐÚNG, ho ra máu:",
+      "options": {
+        "A": "Luôn có tiền triệu cảnh báo.",
+        "B": "Máu trong cơn ho có thể thấy đuôi khái huyết.",
+        "C": "Máu đỏ tươi hay đỏ sẫm, nhiều bọt, có thể lẫn đàm, nhu mô phổi hoại tử.",
+        "D": "Khám thực thể tại phổi có thể phát hiện hội chứng 3 giảm."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Bệnh nhân nam 25 tuổi không có tiền sử hút thuốc lá, không có bệnh lý phổi nền, xuất hiện khó thở, Xquang phổi tràn khí màng phổi (T), đường kính liềm khí 2.5cm. Xử trí:",
+      "options": {
+        "A": "Đặt catheter dẫn lưu khí kín",
+        "B": "Mở màng phổi đặt dẫn lưu",
+        "C": "Chỉ cho thở oxy liều cao",
+        "D": "Không cần cho nhập viện"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Theo phân loại ho ra máu của châu Âu, ho ra máu nặng khi:",
+      "options": {
+        "A": "dưới 100ml/ngày.",
+        "B": "Lớn hơn 200 - 250ml/ngày.",
+        "C": "Hoặc >600ml/ngày hoặc >500ml/lần.",
+        "D": "Hoặc >600ml/lần hoặc >500ml/ngày."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Triệu chứng Xquang phổi trong bệnh cảnh ho ra máu:",
+      "options": {
+        "A": "Đông đặc 1 vùng phổi",
+        "B": "Hình ảnh hạt kê sau ho ra máu",
+        "C": "A và B sai",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Bệnh nhân nam, 30 tuổi, vào viện vì khó thở và ho ra máu, có tiền sử loét dạ dày, từng nhập viện 1 lần vì nôn ra máu và tiêu phân đen. Lần này bệnh nhân có đi tiêu phân đen 1 lần. Kết luận nào sau đây là đúng nhất:",
+      "options": {
+        "A": "Máu này có nguồn gốc từ đường tiêu hóa vì nôn ra máu có kèm tiêu phân đen.",
+        "B": "Máu này có nguồn gốc từ tai mũi họng.",
+        "C": "Máu này có nguồn gốc từ đường hô hấp dưới vì đã loại trừ các nguyên nhân tai mũi họng, tính chất máu lẫn bọt, có máu cục đỏ tươi và đỏ sậm.",
+        "D": "Cần xem xét tính chất máu của bệnh nhân và thực hiện Xquang, nọi soi dạ dày để loại trừ nguyên nhân."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Đặc điểm ho ra máu của viêm phế quản, phổi cấp tính, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Gây ho ra máu lượng nhiều.",
+        "B": "Đàm trắng đục, có mủ.",
+        "C": "Máu lẫn vào đàm, làm cho đàm nâu hoặc rỉ sét.",
+        "D": "Luôn có bệnh cảnh cấp tính với khó thở tăng dần."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Đối với người bệnh ho ra máu nhẹ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Người bệnh không cần nhập viện.",
+        "B": "Người bệnh sinh hoạt tại giường, hạn chế vận động.",
+        "C": "Nên sớm tìm được nguyên nhân và điều trị.",
+        "D": "Người bệnh phải nằm viện vì ho ra máu nhẹ có thể chuyển sang nặng bất cứ lúc nào."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Nhờ vào máy Kuss, người ta chia tràn khí màng phổi làm mấy loại theo áp lực",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Ho ra máu tắc nghẽn do:",
+      "options": {
+        "A": "Bệnh nhân ho ra máu lượng nhiều.",
+        "B": "Bệnh nguyên nhân là cấp tính.",
+        "C": "Giảm khả năng ho khạc của bệnh nhân.",
+        "D": "A và c đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Hiện tượng tăng tưới máu (Hypervascularisation) ở phổi:",
+      "options": {
+        "A": "Xuất phát từ hệ thống mạch máu chức năng.",
+        "B": "Gặp trong vùng tổn thương mới hoặc đã cũ.",
+        "C": "Ít khi là nguyên nhân gây ho ra máu",
+        "D": "Gây ho ra máu sét đánh."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Ho ra máu sét đánh, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Chẩn đoán xác định khi bệnh nhân nhập viện.",
+        "B": "Do sự tràn ngập máu trong phế nang và mô kẽ.",
+        "C": "Do vỡ mạch Rasmussen.",
+        "D": "Định nghĩa tiếng anh là Hemoptysie foudroyante"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Những triệu chứng cảnh báo ho ra máu:",
+      "options": {
+        "A": "Cảm giác bồn chồn.",
+        "B": "Nóng sau xương ức.",
+        "C": "Vị kim loại trong miệng.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Bệnh nhân nam 24 tuổi bị tràn khí màng phổi tự phát lần thứ hai cùng bên phải. Sau dẫn lưu, chụp X- quang thấy phổi nở hoàn toàn và bệnh nhân ổn định 48h. Hướng xử trí điều trị tiếp theo là:",
+      "options": {
+        "A": "Chỉ định rút ống dẫn lưu và theo dõi ngoại trú",
+        "B": "Dùng kháng sinh và giữ ống dẫn lưu thêm một tuần",
+        "C": "Gây dính nội khoa qua ống dẫn lưu",
+        "D": "Chỉ định can thiệp ngoại khoa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Tràn khí máu màng phổi có valve:",
+      "options": {
+        "A": "Là một cấp cứu nội khoa",
+        "B": "Áp lực khí trong khoang màng phổi tăng dần theo thời gian",
+        "C": "Lỗ thủng ở màng phổi tạng mở ra ở thì hít vào và đóng lại ở thì thở ra",
+        "D": "A, B và c đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Thuốc nào sau đây không có tác dụng xử trí ho ra máu:",
+      "options": {
+        "A": "Morphine",
+        "B": "Sandostatine",
+        "C": "Pipolphène",
+        "D": "Seduxen"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Triệu chứng trên Xquang phổi quy ước của ho ra máu:",
+      "options": {
+        "A": "Đông đặc một vùng phổi không có hệ thống.",
+        "B": "Đông đặc một vùng phổi có hệ thống.",
+        "C": "Hình ảnh hạt kê sau ho ra máu.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Cấp cứu ho ra máu, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": {
+        "A": "Tư thế người bệnh: đầu thấp chân cao.",
+        "B": "Tư thế người bệnh có thể nằm nghiêng sang bên tổn thương.",
+        "C": "Việc làm đầu tiên là phải đảm bảo hô hấp, hút hết máu ở vùng mũi, họng, hầu.",
+        "D": "Cả A, B, C đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Cơ chế ho ra máu do tăng tính thấm thành mạch thường gặp trong bệnh cảnh nào:",
+      "options": {
+        "A": "Lao phổi đào hang",
+        "B": "Bệnh dị ứng, miễn dịch",
+        "C": "Bệnh lý tim trái",
+        "D": "B,C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Đuôi khái huyết là:",
+      "options": {
+        "A": "Cục máu đông",
+        "B": "Sậm màu",
+        "C": "Được đóng khuôn bởi các phế nang",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Ho ra máu do Aspergillus fumigatus chẩn đoán dựa vào:",
+      "options": {
+        "A": "Chụp X quang cây phế quản cản quang.",
+        "B": "CT scanner phổi.",
+        "C": "Soi đàm trực tiếp 6 lần trong 6 ngày, kết quả (+) ít nhất 4 lần.",
+        "D": "Nội soi phế quản."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Bệnh nhân lao phổi ho ra máu mức độ vừa, huyết động ổn định. Thuốc có cơ chế ức chế tiêu sợi huyết có thể sử dụng để kiểm soát chảy máu là:",
+      "options": {
+        "A": "Tranexamic acid đường tĩnh mạch",
+        "B": "Promethazine đường tĩnh mạch chậm",
+        "C": "Bedaquiline đường uống hằng ngày",
+        "D": "Prothionamide đường uống hằng ngày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Hemoptysie foudroyante là gì:",
+      "options": {
+        "A": "Chứng phổi biệt lập.",
+        "B": "Ho ra máu tắt nghẽn.",
+        "C": "Ho ra máu loại nặng.",
+        "D": "Ho ra máu sét đánh."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Xử trí cấp cứu ho ra máu nặng và trung bình sau đây là đúng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đảm bảo sự thông thương đường hô hấp",
+        "B": "Thở oxy qua mask hoặc sonde mũi với FiO₂ thích hợp",
+        "C": "Đặt bệnh nhân nằm tư thế Fowler",
+        "D": "Chọn tĩnh mạch tốt nhất ở ngoại biên, rút máu làm xét nghiệm và truyền dung dịch đẳng trương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "CHỌN CÂU SAI về ho ra máu:",
+      "options": {
+        "A": "Có 2 dạng lâm sàng: ho ra máu sét đánh và ho ra máu tắc nghẽn",
+        "B": "Ho ra máu sét đánh được chẩn đoán thông qua thăm khám lâm sàng bệnh nhân",
+        "C": "Ho ra máu tắc nghẽn do tắc nghẽn đường hô hấp bởi máu",
+        "D": "Ho ra máu sét đánh còn gọi là: Hemoptysie foudroyante"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Tính chất của tràn khí màng phổi tự phát nguyên phát: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Lành tính ở người trẻ.",
+        "B": "Ở người có thể trạng cao gầy.",
+        "C": "Rất hay tái phát.",
+        "D": "Có tính lây truyền."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Ho ra máu cấp tính, khó thở ngày càng tăng dần, nghĩ đến:",
+      "options": {
+        "A": "Viêm phế quản mãn.",
+        "B": "Bệnh lý tim trái",
+        "C": "Do nấm Aspergillus fumigatus.",
+        "D": "Viêm phổi."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Những bệnh lý có gây tổn thương màng phế nang mao mạch sẽ gây ho ra máu có nguồn gốc từ:",
+      "options": {
+        "A": "Hệ thống mạch máu dinh dưỡng.",
+        "B": "Hệ thống mạch máu chức năng.",
+        "C": "Hệ động mạch chủ.",
+        "D": "Cả 3 đều đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Trường hợp thông dẫn lưu màng phổi kín 3 bình, chức năng chính của bình jeanneret là gì?",
+      "options": {
+        "A": "Kiểm soát áp lực hút của hệ thống",
+        "B": "Đóng vai trò như một van nước một chiều",
+        "C": "Chứa các chất tiết từ khoang màng phổi",
+        "D": "Làm ấm và làm ẩm không khí đi vào máy hút"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Tiêu chuẩn tràn khí màng phổi nặng trên X-quang phổi chuẩn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tràn khí màng phổi khu trú lượng nhiều",
+        "B": "Tràn khí màng phổi có dày chằng dính",
+        "C": "Tràn khí màng phổi có tổn thương nhu mô phổi cùng bên",
+        "D": "Vừa tràn khí vừa tràn dịch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Bệnh nhân nam 25 tuổi, tiền sử hút thuốc, nhập viện do tràn khí màng phổi tự phát. Bệnh nhân đã được đặt Catheter dẫn lưu khí. Tuy nhiên, sau 36 giờ theo dõi, X-quang kiểm tra thấy vẫn còn nhiều khí trong khoang màng phổi và xuất hiện tràn khí dưới da lớn quanh vùng đặt ống. Chỉ định can thiệp tiếp theo:",
+      "options": {
+        "A": "Rút Catheter, băng kín và để bệnh nhân tự hồi phục",
+        "B": "Mở màng phổi dẫn lưu tối thiểu dùng hệ thống bình dẫn lưu kín",
+        "C": "Mở lồng ngực phẫu thuật cắt bỏ một bên phổi khẩn cấp",
+        "D": "Bơm bột Talc qua Catheter hiện tại để gây dính"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Chỉ định tháo bỏ bình 1 trong hệ thống dẫn lưu khí kín:",
+      "options": {
+        "A": "Khi xuất hiện máu (dịch đỏ) trong bình",
+        "B": "Khi bệnh nhân đau.",
+        "C": "Khi không thấy dịch xuất tiết từ khoang màng phổi.",
+        "D": "Khi khí trong ống dẫn lưu không còn ra theo nhịp thở của bệnh nhân."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "X quang phổi của bệnh lý tim trái có đặc điểm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các đường Kerley, nhất là đường A và B",
+        "B": "Mờ hình cánh bướm.",
+        "C": "Dấu hiệu ống nhòm ở rốn phổi, kiểu tăng áp trước mao mạch.",
+        "D": "Dãy mờ hình nan hoa."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Bệnh nhân nam, 45 tuổi, nhập viện ho máu đỏ tươi, lượng 180ml/24giờ qua, 3 tháng nay, bệnh nhân ho máu phải nhập viện nhiều lần, và thường ho máu tình cờ khi đi lại, trong thời gian này không biểu hiện sốt, không sụt cân. Tiền sử đã điều trị lao phổi khoảng 2 năm trước. X-quang ngực thẳng ở vùng đỉnh phổi phải có hình ảnh một hang khí có thành mỏng, bên trong có khối mờ tròn lệch thấp, xung quanh khối có vùng sáng liềm khí phía trên, kèm thâm nhiễm vùng xung quanh. Các nhận định sau: (1) Điều trị triệt căn ho máu trường hợp trên là phương pháp ngoại khoa. (2) Tư thế an toàn cho bệnh nhân là nằm đầu thấp, nghiêng phải. (3) Nguyên nhân ho máu khả năng nhất là do di chứng của lao phổi. Phát biểu trên đúng hay sai?",
+      "options": {
+        "A": "(1) Đúng; (2) Sai; (3) Sai",
+        "B": "(1) Đúng; (2) Đúng; (3) Đúng",
+        "C": "(1) Sai; (2) Đúng; (3) Sai",
+        "D": "(1) Sai; (2) Sai; (3) Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Ý nghĩa của bình số 1 trong hệ thống dẫn lưu kín",
+      "options": {
+        "A": "Tránh nhiễm trùng",
+        "B": "Cho phép khí đi 1 chiều ra khỏi màng phổi",
+        "C": "Kiểm soát áp lực hút",
+        "D": "Cho phép khí đi dễ dàng ra khỏi màng phổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Chỉ định chống tái phát tràn khí màng phổi",
+      "options": {
+        "A": "Tràn khí màng phổi chấn thương",
+        "B": "Tràn khí màng phổi tự phát thứ phát tái phát cùng 1 bên",
+        "C": "Tràn khí màng phổi tự phát nguyên phát tái phát",
+        "D": "Tràn khí màng phổi tự phát vô căn lành tính"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Thuốc thuộc nhóm cầm máu bằng cách co mạch là",
+      "options": {
+        "A": "Sandostatine",
+        "B": "Post-hypophyse",
+        "C": "S-cycloserine",
+        "D": "Ethionamide"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "CHỌN CÂU SAI về cấp cứu ho ra máu:",
+      "options": {
+        "A": "Các thuốc làm dịu được người bệnh sử dụng khi ho dữ dội, vật vã, hốt hoảng.",
+        "B": "Việc làm đầu tiên là chỉ định nội soi phế quản để cầm máu.",
+        "C": "Phẫu thuật cắt bỏ thùy phổi cấp cứu là xử trí cuối cùng.",
+        "D": "Các thuốc làm dịu không được sử dụng khi bệnh nhân ho ra máu dọa tắc nghẽn."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Kỹ thuật nội khoa dùng để chống tái phát tràn khí màng phổi là:",
+      "options": {
+        "A": "Bơm rửa khoang màng phổi bằng nước muối",
+        "B": "Gây dính màng phổi bằng bột Talc hoặc Tetracyclin",
+        "C": "Chọc tháo khí bằng kim nhỏ",
+        "D": "Cho bệnh nhân nằm nghiêng bên lành"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Thuốc co mạch dùng trong ho ra máu CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các dẫn xuất adrenalin chỉ có tác dụng trên mạch máu làm co các mao mạch",
+        "B": "Hormon thùy sau tuyến yên, tác dụng co mạch và cơ trơn không chọn lọc",
+        "C": "Các thuốc tăng cường yếu tố đông máu, bền thành mạch đóng vai trò chính trong điều trị ho ra máu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Tiêu chuẩn chẩn đoán tràn khí màng phổi trên X - quang phổi chuẩn, CHỌN CÂU SAI",
+      "options": {
+        "A": "Tăng sáng ở trung tâm hoặc 1 bên phổi, hoặc cả 2 bên phổi",
+        "B": "Mất các vân phổi trên vùng tăng sáng này",
+        "C": "Thấy được lá tạng màng phổi",
+        "D": "Xô đẩy các thành phần giải phẫu lân cận vùng tràn khí"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Điều trị cấp cứu ho ra máu:",
+      "options": {
+        "A": "Co mạch",
+        "B": "Thuốc làm bền thành mạch",
+        "C": "An thần, giảm ho",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Bệnh nhân nam, 45 tuổi, nhập viện vì ho máu đỏ tươi ngày 1, lượng 180ml/24 giờ. 3 tháng nay, bệnh nhân ho máu phải nhập viện nhiều lần, và thường ho máu tình cờ khi đi lại, không biểu hiện sốt, không sụt cân trong thời gian này. Tiền sử đã điều trị lao phổi khoảng 2 năm trước. X-quang ngực thẳng ở vùng đỉnh phổi phải có hình ảnh một hang khí có thành mỏng, bên trong có khối mờ tròn lệch thấp, xung quanh khối có vùng sáng liềm khí phía trên, kèm thâm nhiễm vùng xung quanh. Các nhận định sau: (1) Điều trị triệt căn ho máu trường hợp trên là phương pháp ngoại khoa. (2) Tư thế an toàn cho bệnh nhân là nằm đầu thấp, nghiêng phải. (3) Nguyên nhân ho máu khả năng nhất là do di chứng của lao phổi. Phát biểu trên đúng hay sai?",
+      "options": {
+        "A": "(1) Đúng; (2) Đúng; (3) Đúng",
+        "B": "(1) Đúng; (2) Sai; (3) Sai",
+        "C": "(1) Sai; (2) Sai; (3) Sai",
+        "D": "(1) Sai; (2) Đúng; (3) Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Phát biểu nào sau đây về ho ra máu mức độ nhẹ là đúng: 1. Bệnh nhân được sinh hoạt tại giường, hạn chế vận động, chế độ ăn nhẹ 2. Dùng thuốc chủ yếu đường tĩnh mạch 3. Sớm tìm ra nguyên nhân và điều trị 4. Khi chuyển sang ho ra máu mức độ nặng thường có triệu chứng cảnh báo trước",
+      "options": {
+        "A": "1 - 2",
+        "B": "1 - 3",
+        "C": "1 - 2 - 3",
+        "D": "1 - 2 - 3 - 4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Một người bệnh đã từng điều trị lao phổi trong quá khứ, xuất hiện triệu chứng ho máu dai dẳng. Nghĩ nhiều đến:",
+      "options": {
+        "A": "Nhiễm nấm C. neoformans",
+        "B": "Nhiễm nấm P. carinii",
+        "C": "Nhiễm nấm A. fumigatus",
+        "D": "Nhiễm nấm Candida"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Bệnh nhân có chỉ định sử dụng thuốc làm dịu trong ho ra máu nặng và trung bình NGOẠI TRỪ:",
+      "options": {
+        "A": "Bệnh nhân suy hô hấp và dọa tắc nghẽn",
+        "B": "Bệnh nhân đang vật vã",
+        "C": "Bệnh nhân hốt hoảng nhiều",
+        "D": "Bệnh nhân ho dữ dội"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Dấu hiệu tiên lượng nặng trên X-quang tràn khí màng phổi là:",
+      "options": {
+        "A": "Vừa có tràn khí, vừa có tổn thương nhu mô đối bên",
+        "B": "Tràn khí màng phổi có tràn dịch màng phổi đối bên",
+        "C": "Tràn khí màng phổi hai bên, bất kể số lượng",
+        "D": "Vừa tràn khí màng phổi, vừa đẩy lệch khí-phế quản"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Triệu chứng nào sau đây không phải của tràn khí màng phổi",
+      "options": {
+        "A": "Diễn tiến đột ngột",
+        "B": "Đau xé ngực, đau như dao đâm",
+        "C": "Diễn tiến theo thời gian",
+        "D": "Ho khan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Thời điểm đánh giá thất bại điều trị với phương pháp đặt ống dẫn lưu khí kín là sau khi đặt ống dẫn lưu bao lâu:",
+      "options": {
+        "A": "1 tuần",
+        "B": "2 tuần",
+        "C": "3 tuần",
+        "D": "4 tuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Thuốc co mạch dùng trong cấp cứu ho ra máu có tác dụng co mạch và cơ trơn không chọn lọc, có tác dụng cầm máu tốt nhưng gây nhiều tác dụng phụ là:",
+      "options": {
+        "A": "Các dẫn xuất của adrenaline",
+        "B": "Hormone của thùy sau tuyến yên",
+        "C": "Nhóm thuốc tăng đông máu",
+        "D": "Nhóm thuốc làm dịu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Chống chỉ định dùng nhóm thuốc cầm máu thuộc hormone thùy sau tuyến yên:",
+      "options": {
+        "A": "Thai phụ",
+        "B": "Bệnh lý mạch vành",
+        "C": "Bệnh lý mạch máu não",
+        "D": "Câu A, B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Nguồn gốc máu chảy trong ho ra máu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hệ động mạch chủ",
+        "B": "Hệ thống mạch máu dinh dưỡng",
+        "C": "Hệ thống mạch máu chức năng",
+        "D": "Hệ tĩnh mạch chủ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Cơ chế gây tràn khí màng phổi do bệnh phổi tắc nghẽn (COPD)",
+      "options": {
+        "A": "Do vỡ các bóng blebs",
+        "B": "Do vỡ các bóng khí thũng",
+        "C": "Do vỡ các hang lao và màng phổi",
+        "D": "Do di chứng lao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Nguyên nhân gây tử vong do ho ra máu:",
+      "options": {
+        "A": "Mất máu quá nhiều",
+        "B": "Sốc giảm thể tích",
+        "C": "Máu tràn ngập phế nang",
+        "D": "Kích thích thần kinh phó giao cảm gây co thắt khí phế quản"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Một bệnh nhân từng điều trị lao phổi, xuất hiện ho ra máu tái phát nhiều lần, X-quang thấy hình ảnh “lục lạc”. Nghĩ đến chẩn đoán:",
+      "options": {
+        "A": "Khí phế thũng",
+        "B": "Nhiễm nấm Aspergillus fumigatus",
+        "C": "Giãn phế quản",
+        "D": "Nhiễm trùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Hội chứng lấp đầy phế nang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chỉ số tim phổi >1/2",
+        "B": "Dấu hiệu ống nhòm ở rốn phổi với kiểu thay đổi của tăng áp tĩnh mạch phổi",
+        "C": "Tràn dịch rãnh liên thùy bé",
+        "D": "Tràn dịch màng phổi tự do"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Nam 32 tuổi vào viện sau tai nạn giao thông. Bệnh nhân kích thích, khó thở tăng nhanh, mạch 132 lần/phút, HA 80/50 mmHg. Khám: lồng ngực phải giảm li động, gõ vang, mất rì rào phế nang bên phải. Xử lý ưu tiên nhất là:",
+      "options": {
+        "A": "Chụp X-quang ngực tại giường để xác định chẩn đoán",
+        "B": "Chọc giải áp màng phổi ngay rồi dẫn lưu thích hợp.",
+        "C": "Siêu âm màng phổi để đánh giá lượng khí trong khoang",
+        "D": "Thở oxy lưu lượng cao rồi đánh g iá lại huyết động"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Liều lượng bột talc phun vào khoang màng phổi",
+      "options": {
+        "A": "2 - 3 gam/ 1 lần phun",
+        "B": "3 - 4 gam/1 lần phun",
+        "C": "4 - 5 gam/1 lần phun",
+        "D": "5 - 6 gam/ 1 lần phun"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Điều trị hiệu quả nhất u nấm phổi Aspergillus:",
+      "options": {
+        "A": "Kháng nấm.",
+        "B": "Phẫu thuật cắt bỏ khối u nấm.",
+        "C": "Chỉ cần điều trị triệu chứng ho ra máu.",
+        "D": "Không cần điều trị vì khối nấm chỉ khu trú trong hang lao cũ không gây hại gì cả."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Tính chất máu trong ho ra máu:",
+      "options": {
+        "A": "Lẫn lộn máu tươi và máu cục",
+        "B": "Máu lẫn bọt, đỏ tươi, không có máu cục, pH kiềm.",
+        "C": "pH acid.",
+        "D": "Máu lẫn bọt, có máu cục, lẫn thức ăn."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Nguyên nhân ho ra máu do lao phổi:",
+      "options": {
+        "A": "Hội chứng Kartagener.",
+        "B": "Lao tái phát.",
+        "C": "Viêm phế quản mạn.",
+        "D": "Xơ phổi."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Thuốc nào sau đây được sử dụng trong cấp cứu ho ra máu nhưng không thuộc nhóm co mạch:",
+      "options": {
+        "A": "Octreotide.",
+        "B": "Post hypophyse.",
+        "C": "Transamin.",
+        "D": "Câu A, C đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Trong các ý sau đây, ý nào không đúng khi nói về tràn khí màng phổi tự phát nguyên phát",
+      "options": {
+        "A": "Tuổi 18 - 40",
+        "B": "Nam>nữ, gấp 3 lần",
+        "C": "Có tính di truyền",
+        "D": "Người có thể trạng cao và gầy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Ho ra máu do tăng tính thấm thành mạch gặp trong các bệnh cảnh: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Liên quan đến dị ứng.",
+        "B": "Liên quan đến miễn dịch.",
+        "C": "Bệnh lý tim trái.",
+        "D": "Bệnh lý tim phải."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Cơ chế ho ra máu thường gặp nhất trên lâm sàng là:",
+      "options": {
+        "A": "Tăng tính thấm thành mạch do tình trạng viêm nhiễm",
+        "B": "Đứt mạch máu trong quá trình xâm lấn, ăn mòn mạch máu của các bệnh lý",
+        "C": "Sự vỡ mạch máu tăng sinh khi gặp yếu tố tăng áp lực trong lồng ngực",
+        "D": "Do tổn thương mới hoặc tiến triển của lao phổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Nghiệm pháp bơm tiêm để xác định loại áp lực của tràn khí màng phổi, CHỌN CÂU ĐÚNG",
+      "options": {
+        "A": "Phải để bơm tiêm nằm ngang, song song với mặt đất",
+        "B": "Để bơm tiêm vuông góc với mặt đất",
+        "C": "Bơm tiêm nghiêng 45° so với mặt đất",
+        "D": "Bơm tiêm nghiêng 30° so với mặt đất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Các thuốc dùng trong cấp cứu ho ra máu:",
+      "options": {
+        "A": "Vasopressinne tiêm mạch chậm.",
+        "B": "Seduxen 10mg tiêm bắp hoặc tiêm tĩnh mạch.",
+        "C": "A đúng, B sai.",
+        "D": "A, B đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Bệnh nhân nam 60 tuổi, tiền sử lao phổi cũ, đột ngột đau xé ngực phải, khó thở dữ dội. Khám thấy lồng ngực phải phồng to, mất di động, gõ vang, rì rào phế nang mất hoàn toàn. Mạch 120 lần/phút, HA 80/50 mmHg. Xử trí cấp cứu ngay tại chỗ cho bệnh nhân là:",
+      "options": {
+        "A": "Chụp X-quang phổi ngay để ước lượng mức độ tràn khí",
+        "B": "Bơm thuốc bột Talc vào màng phổi ngay để gây dính",
+        "C": "Cho thở oxy và chuyển viện ngay, cấm mọi can thiệp ngoại khoa",
+        "D": "Chọc hút dẫn lưu khí bằng Catheter ngay lập tức để giải áp lực màng phổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Nguyên nhân gây tràn khí màng phổi do lao và di chứng lao phổi, CHỌN CÂU SAI",
+      "options": {
+        "A": "Do vỡ hang lao vào khoang màng phổi",
+        "B": "Do vỡ nốt lao vào khoang màng phổi",
+        "C": "Do di chứng lao phổi",
+        "D": "Do vỡ các kén khí vào khoang màng phổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Hiện tượng Hypervascularisation là sự ho ra máu do:",
+      "options": {
+        "A": "Sự đứt các mạch máu trong quá trình xâm lấn, ăn mòn mạch máu của các bệnh lý.",
+        "B": "Sự tăng tính thấm và thoát hồng cầu qua thành mạch.",
+        "C": "Vỡ các mạch máu tăng sinh trên các vùng tổn thương phổi mới hoặc cũ.",
+        "D": "Cả 3 đều sai."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "CHỌN CÂU SAI. Các nguyên nhân ít gặp gây TKMP tự phát",
+      "options": {
+        "A": "Viêm phổi tụ cầu",
+        "B": "Sacoidose",
+        "C": "Tràn khí màng phổi do lao và di chứng lao",
+        "D": "Pneumocystic carinii"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Hiện tượng tăng tưới máu ở phổi:",
+      "options": {
+        "A": "Xuất phát từ hệ thống mạch máu chức năng",
+        "B": "Gặp trong vùng tổn thương mới hoặc đã cũ",
+        "C": "Ít khi là nguyên nhân gây ho ra máu",
+        "D": "Gây ho ra máu sét đánh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Nhu mô phổi được cấp máu bởi:",
+      "options": {
+        "A": "Động mạch phế quản.",
+        "B": "Động mạch phổi.",
+        "C": "Động mạch khí quản.",
+        "D": "Động mạch đốt sống."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Phân loại ho ra máu dựa vào số lượng máu ho khạc ra, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": {
+        "A": "Nhẹ, tổng lượng máu ho khạc ra trong 24h <100ml",
+        "B": "Nặng, tổng lượng máu ho khạc ra trong 12h >200 - 250ml",
+        "C": "A đúng, B sai",
+        "D": "A sai, B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Chẩn đoán xác định ho ra máu chủ yếu dựa vào:",
+      "options": {
+        "A": "Tính chất máu khạc ra ngoài",
+        "B": "Hình ảnh nội soi máu tràn ngập khí phế quản",
+        "C": "CT scan",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Trong hệ thống dẫn lưu màng phổi kín 3 bình, bộ phận nào đóng vai trò quan trọng nhất?",
+      "options": {
+        "A": "Bình thu dịch",
+        "B": "Bình tạo van một chiều",
+        "C": "Bình kiểm soát áp lực hút liên tục",
+        "D": "Hệ thống dây dẫn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Bệnh nhân nam 70 tuổi có suy tim phân suất tống máu bảo tồn. Vào viện vì lý do khó thở và ho ra máu. Khám có ran ẩm hai đáy phổi. X-quang ngực có sung huyết phổi và đường Kerley B. Siêu âm tim cho thấy nhĩ trái lớn và áp lực đổ đầy thất trái tăng. Không có bằng chứng bệnh phổi mạn tính. Cơ chế ho ra máu phù hợp nhất là:",
+      "options": {
+        "A": "Tăng áp phổi tiền mao mạch",
+        "B": "Tăng áp phổi phối hợp tiền và sau mao mạch",
+        "C": "Tăng áp phổi sau mao mạch",
+        "D": "Tăng áp phổi do bệnh lý động mạch phổi nguyên phát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Trong tràn khí màng phổi tự phát, lỗ thủng nằm ở đâu",
+      "options": {
+        "A": "Lá thành",
+        "B": "Lá tạng",
+        "C": "Rốn phổi",
+        "D": "Cả lá thành và lá tạng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Phân loại khí phế thũng dựa theo tổn thương hiện diện ở:",
+      "options": {
+        "A": "Phân thùy Fowler.",
+        "B": "Tiểu thùy thứ cấp.",
+        "C": "Phân thùy Lingula.",
+        "D": "Tiểu thùy sơ cấp."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Bình Jeanneret trong dẫn lưu khí kín có tác dụng",
+      "options": {
+        "A": "Tránh sai sót hình “φ”",
+        "B": "Đảm bảo áp lực âm trong khoang màng phổi",
+        "C": "Kiểm soát áp lực hút của máy hút",
+        "D": "A và C đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Lực hút lý tưởng trong hệ thống dẫn lưu kín",
+      "options": {
+        "A": "5 - 10 cmH2O",
+        "B": "10 - 15 cmH2O",
+        "C": "15 - 20 cmH2O",
+        "D": "20 - 25 cmH2O"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Bệnh nhân nam 38 tuổi vào viện khai khạc ra máu đỏ tươi lẫn máu cục, lượng ít. DHST M: 86l/p; HA: 120/70mmHg; NT: 18l/p Tiền sử: lao phổi đã điều trị cách 5 năm. Cận lâm sàng nghĩ đầu tiên giúp chẩn đoán nguyên nhân máu chảy:",
+      "options": {
+        "A": "AFB",
+        "B": "X quang ngực thẳng",
+        "C": "Nội soi thực quản dạ dày",
+        "D": "CT scan ngực"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Bệnh nhân nam 45 tuổi, lao phổi đang điều trị, xuất hiện ho ra máu lượng ít, không khó thở, SpO: 97%, huyết động ổn định. Bệnh nhân lo lắng nhiều và ho kích thích liên tục. Các thuốc thuộc nhóm thuốc làm dịu có thể được sử dụng trong tình huống này là:",
+      "options": {
+        "A": "Midazolam, Dextromethorphan, Clomipramin",
+        "B": "Phenobarbital, Glandutrin, Clopheniramin",
+        "C": "Diazepam, Aminazin, Phenobarbital",
+        "D": "Diazepam, Phenobarbital, Clomipramin"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Ung thư phế quản phổi có triệu chứng dễ lẫn lộn với:",
+      "options": {
+        "A": "Viêm phế quản mạn do thuốc lá",
+        "B": "Ung thư phổi",
+        "C": "A và B sai",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Ung thư phế quản phổi chủ yếu gặp trong:",
+      "options": {
+        "A": "Ung thư phổi nguyên phát",
+        "B": "Ung thư phổi thứ phát",
+        "C": "Cả A và B đều sai",
+        "D": "Cả A và B đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Bệnh nhân 45 tuổi có tiền sử hút thuốc lá và đã điều trị lao phổi, xuất hiện khó thở. X - quang phổi tràn khí màng phổi (T), đường kính liềm khí 1cm. Xử trí:",
+      "options": {
+        "A": "Đặt catheter dẫn lưu khí kín",
+        "B": "Mở màng phổi đặt dẫn lưu",
+        "C": "Chỉ cho thở Oxy liều cao và theo dõi",
+        "D": "Không cần cho nhập viện"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Phân loại ho ra máu:",
+      "options": {
+        "A": "Ho ra máu nhẹ là tổng lượng máu khạc trong 24h dưới 100ml.",
+        "B": "Tổng lượng máu khạc trong 24h >200 - 250ml là ho ra máu loại nặng.",
+        "C": "Ho ra máu trung bình là tổng lượng đàm khạc trong 24h >100ml - <200ml",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "id": "chuong-trinh-chong-lao-quoc-gia",
+  "title": "Chương trình chống lao quốc gia",
+  "category": "Lao",
+  "source": "raw_pdfs/CHƯƠNG_TRÌNH_CHỐNG_LAO_QUỐC_GIA_Lao_62_câu_hỏi.pdf",
+  "totalQuestions": 62,
+  "questions": [
+    {
+      "id": 1,
+      "question": "DOTS chất lượng cao có nghĩa là:",
+      "options": {
+        "A": "Bệnh nhân lao nên điều trị theo đúng phác đồ của chương trình chống lao quốc gia",
+        "B": "Nhân viên y tế phải giám sát toàn bộ quá trình điều trị của bệnh nhân lao",
+        "C": "Nhân viên y tế phải dặn dò bệnh nhân lao uống thuốc đúng liều. đều đặn và đủ thời gian",
+        "D": "Tầm soát tất cả những bệnh nhân có triệu chứng nghi lao tại bệnh viện chuyên khoa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Bệnh nhân nam 45 tuổi, đến khám vì ho khạc đàm 3 tuần. Khai thác tiền sử ghi nhận cách đây 6 tháng, bệnh nhân từng được chẩn đoán lao phổi AFB (+) và được cấp thuốc điều trị tại trạm y tế. Tuy nhiên, sau khi uống thuốc được 20 ngày, bệnh nhân bị ngứa da nên đã tự ý ngưng thuốc từ đó đến nay. Lần này xét nghiệm đàm cho kết quả AFB (+). Phân loại chẩn đoán theo tiền sử điều trị của bệnh nhân là:",
+      "options": {
+        "A": "Lao phổi mới",
+        "B": "Lao phổi bỏ trị",
+        "C": "Lao phổi thất bại",
+        "D": "Lao phổi tái phát"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Chiến lược 2X là chiến lược mới trong chẩn đoán lao bao gồm:",
+      "options": {
+        "A": "X-quang ngực và CT scan ngực",
+        "B": "X-quang ngực và Gene Xpert",
+        "C": "X-quang ngực và AFB",
+        "D": "AFB và Gene Xpert"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Bệnh nhân nữ 35 tuổi, chẩn đoán lao phổi AFB (-), điều trị phác đồ A1 đến cuối tháng thứ 2. Xét nghiệm AFB đàm (+); GeneXpert đàm MTB (+), và không kháng Rifampicin. Phân tích tình huống này:",
+      "options": {
+        "A": "Đây là trường hợp thất bại điều trị cần cấy MGIT",
+        "B": "Dùng RHZE thêm 1 tháng và xét nghiệm lại AFB vào cuối tháng thứ 3",
+        "C": "Chuyển RHE, xét nghiệm lại AFB vào cuối tháng thứ 3",
+        "D": "Nghi ngờ kháng thuốc, hội chẩn thay đổi phác đồ điều trị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Chọn trường hợp đủ tiêu chuẩn để đánh giá là \"Thất bại điều trị\":",
+      "options": {
+        "A": "Bệnh nhân lao phổi, tác dụng phụ của thuốc trên đường tiêu hóa nên đã ngừng uống thuốc liên tục 3 tháng nay",
+        "B": "Bệnh nhân lao phổi AFB (-), sau khi kết thúc phác đồ, xét nghiệm Xpert MTB (+)/RIF (-)",
+        "C": "Bệnh nhân lao màng bụng đang điều trị liều 41 quá mẫn da nặng và đã dùng phác đồ mới",
+        "D": "Bệnh nhân lao phổi AFB (+) ban đầu, sau 5 tháng điều trị xét nghiệm ít nhất 1 mẫu đàm AFB (+++)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Mục tiêu cơ bản của Chương trình chống lao quốc gia, trừ:",
+      "options": {
+        "A": "Giảm tỷ lệ mắc bệnh",
+        "B": "Giảm tỷ lệ chết và tỷ lệ nhiễm lao",
+        "C": "Giảm tỷ lệ tái phát",
+        "D": "Giảm tối đa nguy cơ phát sinh tình trạng kháng thuốc của vi khuẩn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Bệnh nhân nữ 34 tuổi được chẩn đoán lao phổi dựa vào lâm sàng và hình ảnh học; AFB, Xpert và nuôi cấy trước điều trị đều âm tính. Bệnh nhân đã dùng đủ thời gian của phác đồ, hết triệu chứng và tổn thương X- quang cải thiện. Kết quả điều trị là:",
+      "options": {
+        "A": "Khỏi bệnh",
+        "B": "Hoàn thành điều trị",
+        "C": "Chưa thể đánh giá",
+        "D": "Thất bại điều trị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Người bệnh \"lao bỏ trị\" được định nghĩa là người đã điều trị thuốc chống lao từ 1 tháng trở lên nhưng tự ý ngừng điều trị liên tục trong thời gian là:",
+      "options": {
+        "A": "20 ngày",
+        "B": "01 tháng",
+        "C": "02 tháng",
+        "D": "03 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Bệnh nhân điều trị lao phổi có bằng chứng vi khuẩn học, đến hết phác đồ, xét nghiệm đánh giá kết thúc điều trị ghi nhận: AFB đàm mẫu 1 và mẫu 2 đều âm. Kết luận thế nào phù hợp nhất?",
+      "options": {
+        "A": "Khỏi bệnh",
+        "B": "Hoàn thành điều trị",
+        "C": "Chưa thể đánh giá",
+        "D": "Thất bại điều trị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phác đồ điều trị lao mới cho trẻ em. Theo chương trình chống lao quốc gia là:",
+      "options": {
+        "A": "2RHZE/4RH",
+        "B": "2RHZE/4RHE",
+        "C": "2RHZS/4RHE",
+        "D": "2RHZS/4RH"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Bệnh nhân điều trị lao phổi không bằng chứng vi khuẩn học, đến hết phác đồ, xét nghiệm đánh giá kết thúc điều trị ghi nhận: AFB đàm lần 1 và lần 2 đều âm tính. Kết luận thế nào phù hợp nhất?",
+      "options": {
+        "A": "Khỏi bệnh",
+        "B": "Hoàn thành điều trị",
+        "C": "Chưa thể đánh giá",
+        "D": "Thất bại điều trị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đại dịch HIV/AIDS đã làm tăng số bệnh nhân lao",
+      "options": {
+        "A": "25%",
+        "B": "30%",
+        "C": "35%",
+        "D": "40%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Số lượng bệnh nhân lao đồng nhiễm HIV vào năm 2002",
+      "options": {
+        "A": "0.45%",
+        "B": "1%",
+        "C": "4.45%",
+        "D": "3.03%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Tỷ lệ đa kháng thuốc trong bệnh nhân lao mới ở Việt Nam",
+      "options": {
+        "A": "<3%",
+        "B": ">3%",
+        "C": "<5%",
+        "D": ">5%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Thời gian giám sát chặt chẽ việc điều trị của bệnh nhân lao ở giai đoạn tấn công",
+      "options": {
+        "A": "1 tháng",
+        "B": "2 tháng",
+        "C": "3 tháng",
+        "D": "4 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Đối với bệnh nhân lao tái phát hoặc bệnh lao nghi có kháng thuốc sẽ dùng công thức điều trị lại:",
+      "options": {
+        "A": "2SRHZE/1HRZE/5R3H3E3",
+        "B": "2(S)RHZ(E)/4RH(E)",
+        "C": "2SRHZ/4RH",
+        "D": "2SRHZE/5HRZE/R3H3E3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Để tiếp tục duy trì và nâng cao chất lượng DOTS cần thực hiện",
+      "options": {
+        "A": "Dự phòng và kiểm soát lao đã kháng thuốc",
+        "B": "Phát huy tính chủ động và cộng đồng của bệnh nhân lao",
+        "C": "Tăng cường phối hợp y tế công – tư",
+        "D": "Chuẩn hóa công tác điều trị giám sát chặt chẽ sự tuân thủ điều trị của bệnh nhân lao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Phương pháp DOTS điều trị bệnh lao bằng",
+      "options": {
+        "A": "Kanamycin",
+        "B": "Rifampicin",
+        "C": "Ciprofloxacine",
+        "D": "Cefotaxime"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Bệnh nhân đang điều trị lao nhạy cảm. Ở tháng thứ 2, kết quả âm hóa đàm. Tuy nhiên, đến tháng thứ 5 bệnh nhân ho nhiều lại. Bác sĩ chỉ định lấy mẫu đàm làm xét nghiệm. Tiêu chuẩn nào sau đây để kết luận bệnh nhân có \"vi khuẩn dương tính trở lại\"?",
+      "options": {
+        "A": "Ít nhất 01 mẫu cấy dương tính",
+        "B": "Có ít nhất 02 mẫu cấy liên tiếp cách nhau ít nhất 2 giờ đều cho kết quả dương tính",
+        "C": "Có ít nhất 02 mẫu AFB cách nhau ít nhất 07 ngày đều cho kết quả dương tính",
+        "D": "Ít nhất 01 mẫu AFB dương tính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Hoạt động then chốt trong chương trình chống lao quốc gia hiện nay:",
+      "options": {
+        "A": "Soi đàm trực tiếp tại tuyến huyện khi bệnh nhân có các triệu chứng như lao",
+        "B": "Chụp X quang phổi chuẩn tầm soát các đối tượng có yếu tố dịch tễ của bệnh lao",
+        "C": "Điều trị lao theo đúng phác đồ của chương trình chống lao quốc gia",
+        "D": "Chuyển bệnh nhân lao đến các bệnh viện chuyên khoa khám và điều trị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Trong các giải pháp thực hiện của chương trình chống lao quốc gia, giải pháp then chốt hiện nay là:",
+      "options": {
+        "A": "Giải pháp về tài chính",
+        "B": "Giải pháp về truyền thông",
+        "C": "Giải pháp về nhân lực",
+        "D": "Giải pháp về chính sách pháp luật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Đường lối chiến lược của chương trình chống lao quốc gia là:",
+      "options": {
+        "A": "Là chiến lược DOST",
+        "B": "Là chiến lược DOTS",
+        "C": "Là chiến lược TODS",
+        "D": "Là chiến lược TOSD"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Chương trình chống lao Việt Nam phấn đấu đạt mục tiêu toàn cầu do chương trình y tế thế giới đề ra, CHỌN CÂU SAI",
+      "options": {
+        "A": "Phát hiện ít nhất 50% số bệnh nhân lao phổi AFB (+) mới xuất hiện hàng năm",
+        "B": "Điều trị khỏi cho ít nhất 85% số bệnh nhân lao phổi AFB (+) đã phát hiện được bằng hóa trị liệu ngắn ngày có kiểm soát",
+        "C": "Phát hiện ít nhất 70% số bệnh nhân lao phổi AFB (+) mới xuất hiện hàng năm",
+        "D": "B và C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Tỷ lệ tử vong do lao chiếm bao nhiêu trong tổng số mọi nguyên nhân",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "30%",
+        "D": "35%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Tại tuyến quận, huyện phát hiện bệnh lao bằng phương pháp",
+      "options": {
+        "A": "Xét nghiệm đàm trực tiếp",
+        "B": "Chụp X - quang tim phổi",
+        "C": "PCR",
+        "D": "Nuôi cấy đàm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Các yếu tố cấu thành chiến lược DOTS, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phát hiện thụ động nguồn lây bằng soi đàm trực tiếp",
+        "B": "Cung cấp thuốc chống lao đầy đủ với chất lượng tốt",
+        "C": "Có hệ thống ghi chép và báo cáo tốt, chính xác",
+        "D": "Điều trị bệnh lao có kiểm soát bằng hóa trị liệu dài ngày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Các nguyên nhân chính làm bệnh lao không bị tiêu diệt mà còn bùng phát trở lại",
+      "options": {
+        "A": "Sự xuất hiện của đại dịch HIV/AIDS",
+        "B": "Tình trạng nghèo đói",
+        "C": "Tính chủ quan của loài người",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Nhiệm vụ của tuyến trung ương trong tổ chức công tác chống lao, NGOẠI TRỪ",
+      "options": {
+        "A": "Lập kế hoạch hàng năm và ước tính nhu cầu kinh phí",
+        "B": "Tổ chức thực hiện hoạt động chống lao trong cả nước",
+        "C": "Tổ chức kiểm tra, giám sát lượng giá hoạt động",
+        "D": "Đề ra đường lối chiến lượng phòng chống lao cho tuyến huyện"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Trường hợp nào sau đây đủ tiêu chuẩn để đánh giá là \"Thất bại điều trị\"?",
+      "options": {
+        "A": "Bệnh nhân lao phổi đang điều trị tháng thứ 2 thay đổi phác đồ do men gan tăng cao gấp 5 lần",
+        "B": "Bệnh nhân lao phổi AFB (-), sau 5 tháng điều trị nhập viện xét nghiệm Xpert MTB (+)/RIF (-)",
+        "C": "Bệnh nhân lao phổi không chịu được tác dụng phụ của thuốc nên đã ngừng uống thuốc liên tục 2,5 tháng nay",
+        "D": "Bệnh nhân lao phổi AFB (+) ban đầu, sau 5 tháng điều trị xét nghiệm ít nhất 1 mẫu đàm AFB (+)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Bệnh nhân lao được xếp vào nhóm \"Không theo dõi được\" khi người bệnh không được điều trị hoặc ngừng điều trị liên tục trong khoảng thời gian ít nhất là bao lâu?",
+      "options": {
+        "A": "Từ 02 tháng trở lên",
+        "B": "Từ 01 tháng trở lên",
+        "C": "Từ 03 tháng trở lên",
+        "D": "Từ 20 ngày trở lên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Kỹ thuật Gene Xpert MTB/RIF phát hiện được trực khuẩn lao kháng thuốc:",
+      "options": {
+        "A": "Ceftazidim",
+        "B": "Rifampicin",
+        "C": "Amoxicillin",
+        "D": "Penicillin"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Hoạt động cụ thể của chương trình chống lao, NGOẠI TRỪ",
+      "options": {
+        "A": "Đào tạo huấn luyện",
+        "B": "Cung cấp thuốc men, các y dụng cụ",
+        "C": "Điều trị",
+        "D": "Phối hợp hoạt động với các chương trình y tế quốc gia khác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Vaccine BCG",
+      "options": {
+        "A": "Tiêm ngừa cho trẻ em <1 tuổi",
+        "B": "Phòng ngừa bệnh lao suốt đời",
+        "C": "Phòng ngừa các thể lao cấp như lao kê, lao màng não",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Vắc xin BCG dự phòng lao cho trẻ dưới một tuổi được chỉ định",
+      "options": {
+        "A": "Tiêm trong da",
+        "B": "Tiêm dưới da",
+        "C": "Tiêm bắp",
+        "D": "Tiêm mạch chậm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Bệnh nhân đang điều trị lao phổi AFB(+). Cuối tháng thứ 2, xét nghiệm AFB đàm đã âm tính. Tuy nhiên, xét nghiệm đàm đánh giá kết thúc phác đồ, kết quả trả về là AFB đàm mẫu 1 (+); AFB đàm mẫu 2 (+). Đánh giá kết quả điều trị bệnh nhân này là gì?",
+      "options": {
+        "A": "Thất bại điều trị",
+        "B": "Khỏi bệnh",
+        "C": "Hoàn thành điều trị",
+        "D": "Chưa thể đánh giá"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Bệnh nhân nữ 35 tuổi, chẩn đoán lao phổi AFB (+), điều trị phác đồ A1 được 5 tháng. Xét nghiệm đàm tháng thứ 5 kết quả AFB (+). Kết quả GeneXpert cho thấy không kháng Rifampicin. Phân tích tình huống này:",
+      "options": {
+        "A": "Đây là trường hợp thất bại điều trị, cần chuyển phác đồ lao đa kháng",
+        "B": "Bệnh nhân tuân thủ điều trị kém, cần giáo dục lại và tiếp tục phác đồ cũ",
+        "C": "Đây là trường hợp thất bại điều trị, cần làm kháng sinh đồ hàng 1 để điều chỉnh thuốc",
+        "D": "Chỉ là sự hiện diện của xác vi khuẩn lao, tiếp tục điều trị cho đủ 6 tháng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Vắc-xin B.C.G giúp:",
+      "options": {
+        "A": "Tạo miễn dịch chủ động đối với bệnh lao",
+        "B": "Phòng ngừa bệnh lao suốt đời",
+        "C": "Trẻ em dưới 5 tuổi không nhiễm vi trùng lao",
+        "D": "Phòng ngừa các thể lao cấp như lao kê, lao màng não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Bệnh lao nước ta có thể xếp vào loại nào ở khu vực Tây Thái Bình Dương",
+      "options": {
+        "A": "Nhẹ",
+        "B": "Trung bình",
+        "C": "Nặng",
+        "D": "Rất nặng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Phác đồ điều trị lao màng não theo chương trình CLQG:",
+      "options": {
+        "A": "2RHZE(S)/10RHE",
+        "B": "2RHZE/4RHE",
+        "C": "2RHZE/6RH",
+        "D": "2SRHZE/1HRZE/5R3H3E3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trường hợp nào sau đây KHÔNG đủ tiêu chuẩn để đánh giá là \"Thất bại điều trị\"?",
+      "options": {
+        "A": "Bệnh nhân lao phổi đang điều trị tháng thứ 4 dừng phác đồ do men gan tăng cao gấp 8 lần",
+        "B": "Bệnh nhân lao phổi AFB (+) phát hiện kháng thêm với Fluoroquinolone ở tháng thứ 3 của phác đồ",
+        "C": "Bệnh nhân lao phổi không chịu được tác dụng phụ của thuốc nên tự ý ngừng uống thuốc liên tục 2,5 tháng nay",
+        "D": "Bệnh nhân lao phổi AFB (+) ban đầu, sau 5 tháng điều trị xét nghiệm 2 mẫu đàm AFB vẫn liên tục (+)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Nhiệm vụ của tuyến tỉnh trong tổ chức công tác chống lao, NGOẠI TRỪ",
+      "options": {
+        "A": "Thực hiện kiểm tra tiêm phòng vaccine BCG cho trẻ sơ sinh và trẻ dưới 1 tuổi",
+        "B": "Tuyên truyền giáo dục sức khỏe về bệnh lao",
+        "C": "Đào tạo cán bộ chuyên khoa lao cấp huyện, xã",
+        "D": "Kiểm tra, giám sát hoạt động chống lao tại huyện, xã"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Công thức điều trị lao phổi riêng cho trẻ em theo phương pháp DOTS",
+      "options": {
+        "A": "2RHZ/2RH",
+        "B": "2RHZ/4RH",
+        "C": "2RHZ/6RH",
+        "D": "2RHZ/8RH"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Bệnh nhân nữ 28 tuổi, cách đây 1 năm từng điều trị lao màng bụng đã dùng 6 tháng thuốc kháng lao và được chương trình phân loại là \"Hoàn thành điều trị\". Nay bệnh nhân đến khám vì ho khạc đàm kéo dài, X-quang thâm nhiễm 2 phế trường, được chẩn đoán lao phổi AFB (+). Phân loại chẩn đoán theo tiền sử điều trị của bệnh nhân là:",
+      "options": {
+        "A": "Lao phổi mới",
+        "B": "Lao phổi tái phát",
+        "C": "Lao phổi điều trị lại sau bỏ trị",
+        "D": "Phân loại tiền sử điều trị khác."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Chương trình tiêm chủng quốc gia, BCG được tiêm cho đối tượng nào",
+      "options": {
+        "A": "Trẻ sơ sinh và dưới 1 tuổi",
+        "B": "Trẻ 1 - 5 tuổi",
+        "C": "Trẻ 5 - 10 tuổi",
+        "D": "Trẻ 10 - 15 tuổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Một bệnh nhân lao phổi đang điều trị được ghi nhận đã âm hóa vi khuẩn học. Trong quá trình theo dõi, kết quả xét nghiệm AFB đảm lần 1 (+). Sau đó 8 ngày, xét nghiệm lần 2 tiếp tục (+). Nhận định sau đây phù hợp nhất về đánh giá khả năng đáp ứng vi khuẩn học là:",
+      "options": {
+        "A": "Xác định thất bại điều trị, vì chỉ cần một mẫu xét nghiệm dương tính sau khi đã âm hóa",
+        "B": "Xác định vi khuẩn dương tính trở lại vì có 2 mẫu dương liên tiếp cách nhau ít nhất 7 ngày",
+        "C": "Chưa đủ cơ sở xác định về vi khuẩn học vì hai mẫu AFB dương phải lấy trong ngày, cách nhau ít nhất 2 giờ",
+        "D": "Xác định vi khuẩn dương tính trở lại nếu có thêm tổn thương mới trên X-quang phổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Giải pháp chuyên môn kỹ thuật, nghiệp vụ trong phòng chống lao:",
+      "options": {
+        "A": "Dùng kỹ thuật cao nhằm phát hiện bệnh lao trong cộng đồng",
+        "B": "Kĩ thuật nhằm phát hiện sớm và điều trị khỏi cho bệnh nhân lao",
+        "C": "Phối hợp nhiều phương tiện kĩ thuật nhằm phát hiện bệnh lao",
+        "D": "Bệnh nhân lao nên được chẩn đoán và điều trị tại tuyến tỉnh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Chẩn đoán lao phổi AFB ( - ) được thực hiện ở tuyến nào",
+      "options": {
+        "A": "Trung ương",
+        "B": "Tỉnh",
+        "C": "Quận, huyện",
+        "D": "Xã, phường"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Vấn đề chiến lược hiện nay của chương trình chống lao quốc gia cần phải có giải pháp triệt để hướng tới mục tiêu thanh toán bệnh lao là:",
+      "options": {
+        "A": "Hệ thống y tế cơ sở còn hạn chế",
+        "B": "Khả năng tài chính hạn chế",
+        "C": "Mạng lưới triển khai DOTS chưa bao phủ",
+        "D": "Thách thức trong công tác giải quyết tình trạng đề kháng kháng sinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Bệnh nhân nữ 55 tuổi, tiền sử đã điều trị lao hạch cách đây 10 năm. Bệnh nhân không tái khám đánh giá kết quả điều trị sau đó. Hiện tại bệnh nhân vào viện vì ho máu. X-quang ngực ghi nhận tổn thương dạng hang thành dày, xung quanh nhiều đám mờ không đồng nhất, AFB đàm (+++). Phân loại chẩn đoán theo tiền sử điều trị lao của bệnh nhân là:",
+      "options": {
+        "A": "Lao phổi mới",
+        "B": "Lao phổi sau hoàn thành",
+        "C": "Lao phổi tái phát",
+        "D": "Lao phổi điều trị lại khác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Khi đánh giá kết quả điều trị lao, tiêu chuẩn nào sau đây để kết luận bệnh nhân có \"vi khuẩn dương tính trở lại\"?",
+      "options": {
+        "A": "Ít nhất 01 mẫu cấy dương tính",
+        "B": "Có ít nhất 02 mẫu cấy liên tiếp cách nhau ít nhất 2 giờ đều cho kết quả dương tính",
+        "C": "Có ít nhất 02 mẫu AFB cách nhau ít nhất 07 ngày đều cho kết quả dương tính",
+        "D": "Ít nhất 01 mẫu AFB dương tính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Bệnh nhân nam, 45 tuổi, tiền sử đái tháo đường típ 2 đang kiểm soát tốt. Bệnh nhân được chẩn đoán lao phổi AFB (+) và khởi trị bằng phác đồ lao 2RHZE/4RHE. Trong 2 tháng qua, bệnh nhân tuân thủ điều trị, có người nhà giám sát dùng thuốc. Hiện tại lâm sàng cải thiện rõ rệt: bệnh nhân hết sốt, giảm ho khạc đàm nhiều, tăng 3 kg. Tuy nhiên, kết quả xét nghiệm soi AFB vào cuối tháng thứ 2 vẫn cho kết quả dương tính (+). Quyết định xử trí nào sau đây là phù hợp nhất đối với bệnh nhân này:",
+      "options": {
+        "A": "Chuyển sang giai đoạn duy trì bằng phác đồ RHE, đồng thời gửi mẫu đàm làm xét nghiệm GeneXpert",
+        "B": "Tiếp tục giai đoạn tấn công với RHZE thêm một tháng và xét nghiệm lại AFB đàm vào cuối tháng thứ 3",
+        "C": "Chẩn đoán thất bại điều trị giai đoạn tấn công, chuyển sang phác đồ lao đa kháng thuốc có Fluoroquinolone",
+        "D": "Tạm ngưng phác đồ điều trị lao hiện tại để chờ kết quả nuôi cấy và kháng sinh đồ, sau đó sẽ điều chỉnh thuốc theo kết quả vi sinh học"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Tổ chức đơn vị chống lao tuyến tỉnh, NGOẠI TRỪ",
+      "options": {
+        "A": "Khoa lao trong trung tâm phòng chống bệnh xã hội",
+        "B": "Khoa lao trong trung tâm y tế dự phòng",
+        "C": "Trạm chống lao",
+        "D": "Khoa nhiễm bệnh viện đa khoa tỉnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Ai là người tìm ra nguyên nhân gây bệnh lao - trực khuẩn lao (Mycobacteria Tuberculosis)",
+      "options": {
+        "A": "Robert Koch",
+        "B": "Hyppocrate",
+        "C": "Florence Siebert",
+        "D": "Landouzsy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Người bệnh \"Lao mới\" được định nghĩa là người chưa bao giờ điều trị thuốc chống lao hoặc mới sử dụng thuốc trong bao lâu?",
+      "options": {
+        "A": "20 ngày",
+        "B": "01 tháng",
+        "C": "06 tháng",
+        "D": "03 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Mỗi liệu trình điều trị lao phổi mới theo phương pháp DOTS kéo dài",
+      "options": {
+        "A": "6 - 7 tháng",
+        "B": "6 - 8 tháng",
+        "C": "6 - 9 tháng",
+        "D": "Cả 3 đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Bệnh nhân nữ 55 tuổi, tiền sử cách đây 2 năm từng điều trị lao phổi AFB (+). Kết thúc phác đồ 6 tháng, bệnh nhân có kết quả xét nghiệm đàm tháng thứ 5 âm tính nhưng vì lý do cá nhân nên không làm xét nghiệm đàm ở tháng thứ 6. Hồ sơ tuyến dưới đánh giá bệnh nhân \"Hoàn thành điều trị\". Hiện tại bệnh nhân vào viện vì ho ra máu, X-quang có hang và AFB (+). Phân loại chẩn đoán theo tiền sử điều trị của bệnh nhân là:",
+      "options": {
+        "A": "Lao phổi không theo dõi được",
+        "B": "Lao phổi sau hoàn thành",
+        "C": "Lao phổi tái phát",
+        "D": "Tiền sử điều trị khác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Các yếu tố cấu thành chiến lược DOTS, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phát hiện thụ động nguồn lây bằng kỹ thuật nhuộm Ziehl Neelsen",
+        "B": "Điều trị bệnh lao có kiểm soát bằng hoá trị liệu dài ngày",
+        "C": "Cung cấp thuốc chống lao đầy đủ với chất lượng tốt.",
+        "D": "Có hệ thống ghi chép và báo cáo tốt, chính xác"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Tổ chức nào chỉ đạo toàn bộ hoạt động chống lao",
+      "options": {
+        "A": "Bộ y tế",
+        "B": "Bệnh viện lao phổi trung ương",
+        "C": "Sở y tế",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Tỷ lệ bệnh nhân mới mắc có AFB (+) so với tổng bệnh lao ở Việt Nam",
+      "options": {
+        "A": "65/100000",
+        "B": "75/100000",
+        "C": "85/100000",
+        "D": "90/100000"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Chương trình chống lao quốc gia được thành lập",
+      "options": {
+        "A": "9/1994",
+        "B": "10/1994",
+        "C": "11/1994",
+        "D": "12/1994"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Bệnh nhân đang điều trị lao phổi AFB (+). Cuối tháng thứ 2, xét nghiệm AFB đàm đã âm tính. Tuy nhiên, xét nghiệm đàm đánh giá kết thúc phác đồ, kết quả trả về là AFB đàm mẫu 1 (+); AFB đàm mẫu 2 (-). Đánh giá kết quả điều trị bệnh nhân này là gì?",
+      "options": {
+        "A": "Thất bại điều trị",
+        "B": "Khỏi bệnh",
+        "C": "Hoàn thành điều trị",
+        "D": "Chưa thể đánh giá"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Tổ chức chống lao ở tuyến huyện gồm",
+      "options": {
+        "A": "Khám soi đàm phát hiện bệnh lao",
+        "B": "Chỉ định điều trị, cấp thuốc",
+        "C": "Chuyển bệnh nhân về điều trị theo dõi tại xã",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

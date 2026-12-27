@@ -1,0 +1,45 @@
+{
+  "id": "tran-khi-mang-phoi-va-ho-ra-mau-tinh-huong",
+  "title": "Tràn khí màng phổi và ho ra máu (Tình huống)",
+  "category": "Lao",
+  "source": "raw_pdfs/TRÀN_KHÍ_MÀNG_PHỔI_VÀ_HO_RA_MÁU_Bao_gồm__3_câu_hỏi.png",
+  "totalQuestions": 3,
+  "questions": [
+    {
+      "id": 1,
+      "question": "[Tình huống lâm sàng] Bệnh nhân nam, 50 tuổi, vào viện vì ho ra máu, ước tính lượng máu khoảng 500ml. Tiền sử: Lao phổi đã 2 năm (đã điều trị), đái tháo đường, nghiện rượu. — Phân loại mức độ ho ra máu trên bệnh nhân này:",
+      "options": {
+        "A": "Loại nhẹ.",
+        "B": "Loại nặng.",
+        "C": "Loại trung bình.",
+        "D": "Chưa xác định được mức độ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "[Tình huống lâm sàng] Bệnh nhân nam, 50 tuổi, vào viện vì ho ra máu, ước tính lượng máu khoảng 500ml. Tiền sử: Lao phổi đã 2 năm (đã điều trị), đái tháo đường, nghiện rượu. — Nguyên nhân gây ho ra máu trên bệnh nhân này nghĩ nhiều đến:",
+      "options": {
+        "A": "Lao phổi tái phát.",
+        "B": "Giãn phế quản.",
+        "C": "Bệnh nấm phổi Aspergillus fumigatus.",
+        "D": "Ung thư phổi ghép."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "[Tình huống lâm sàng] Bệnh nhân nam, 50 tuổi, vào viện vì ho ra máu, ước tính lượng máu khoảng 500ml. Tiền sử: Lao phổi đã 2 năm (đã điều trị), đái tháo đường, nghiện rượu. — Xử trí trên bệnh nhân này, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khai thông đường thở.",
+        "B": "Nằm đầu cao.",
+        "C": "Thở oxy qua sonde mũi/mask với FiO₂ thích hợp.",
+        "D": "Lập 2 đường truyền tĩnh mạch."
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

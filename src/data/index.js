@@ -2,6 +2,14 @@ import daiCuongBenhLao from './dai-cuong-benh-lao.json';
 import laoSoNhiem from './lao-so-nhiem.json';
 import laoPhoiChung from './lao-phoi-chung.json';
 import dieuTriLao from './dieu-tri-lao.json';
+import laoMangBung from './lao-mang-bung.json';
+import laoKeVaLaoCapTinhKhac from './lao-ke-va-lao-cap-tinh-khac.json';
+import laoMangNao from './lao-mang-nao.json';
+import laoMangPhoi from './lao-mang-phoi.json';
+import laoHach from './lao-hach.json';
+import chuongTrinhChongLaoQuocGia from './chuong-trinh-chong-lao-quoc-gia.json';
+import tranKhiMangPhoiVaHoRaMau from './tran-khi-mang-phoi-va-ho-ra-mau.json';
+import tranKhiMangPhoiVaHoRaMauTinhHuong from './tran-khi-mang-phoi-va-ho-ra-mau-tinh-huong.json';
 
 import ungThuDaDay from './ung-thu-da-day.json';
 import bienChungLoetDaDayTaTrang from './bien-chung-loet-da-day-ta-trang.json';
@@ -44,6 +52,14 @@ export const QUIZ_SETS = [
   laoSoNhiem,
   laoPhoiChung,
   dieuTriLao,
+  laoMangBung,
+  laoKeVaLaoCapTinhKhac,
+  laoMangNao,
+  laoMangPhoi,
+  laoHach,
+  chuongTrinhChongLaoQuocGia,
+  tranKhiMangPhoiVaHoRaMau,
+  tranKhiMangPhoiVaHoRaMauTinhHuong,
 
   // Môn: Ngoại bệnh lý I
   ungThuDaDay,

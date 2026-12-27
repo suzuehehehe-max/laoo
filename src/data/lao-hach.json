@@ -1,0 +1,549 @@
+{
+  "id": "lao-hach",
+  "title": "Lao hạch",
+  "category": "Lao",
+  "source": "raw_pdfs/LAO_HẠCH_Lao_45_câu_hỏi.pdf",
+  "totalQuestions": 45,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vi khuẩn lao gây bệnh lao hạch chủ yếu là:",
+      "options": {
+        "A": "M. bovis",
+        "B": "M. tuberculosis",
+        "C": "M. africanum",
+        "D": "Cả 3 câu đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Biện pháp quan trọng nhất trong phòng chống lao hạch ở trẻ em:",
+      "options": {
+        "A": "Tiêm BCG",
+        "B": "Phát hiện nguồn lây",
+        "C": "A và B sai",
+        "D": "A và B đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Khi điều trị lao hạch phải tuân theo, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Đúng phác đồ",
+        "B": "Đúng nguyên tắc",
+        "C": "A, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Xẹp phổi do hạch trung thất chèn ép trong lao sơ nhiễm thường gặp ở phân thùy",
+      "options": {
+        "A": "S1",
+        "B": "S5",
+        "C": "Tháp đáy",
+        "D": "S6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Bệnh nhâng và có nn nữ 22 tuổi đang điều trị giai đoạn củng cố lao hạch cổ. Hạch lớn 4 cm, mềm, bập bềnh, da phủ mỏguy cơ tự vỡ. Can thiệp tại chỗ phủ hợp nhất là:",
+      "options": {
+        "A": "Rạch rộng hạch rồi đặt ống dẫn lưu",
+        "B": "Chọc hút hạch bằng kim qua da lành",
+        "C": "Cắt toàn bộ chuỗi hạch cổ tổn thương",
+        "D": "Theo dõi hạch cho đến khi tự vỡ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Bệnh nhân lao hạch vùng bẹn đã hoàn thành đủ phác đồ. Hiện bệnh nhân không còn triệu chứng toàn thân; hạch giảm từ 4 cm còn 1,5 cm, không đau và không hóa mềm. Xử trí phù hợp nhất là:",
+      "options": {
+        "A": "Kéo dài phác đồ kháng lao",
+        "B": "Sinh thiết lại hạch",
+        "C": "Theo dõi lâm sàng định kỳ",
+        "D": "Ưu tiên phẫu thuật cắt hạch để ngừa tái phát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Cần can thiệp ngoại khoa khi hạch to lên hay áp xe hoá mủ sau khoảng thời gian điều trị bao lâu:",
+      "options": {
+        "A": "2 – 3 tháng",
+        "B": "1 – 2 tháng",
+        "C": "3 – 4 tháng",
+        "D": "5 – 6 tháng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Lao hạch thường kết hợp với",
+      "options": {
+        "A": "Lao kê phổi",
+        "B": "Phế quản phế viêm lao",
+        "C": "Lao phổi, lao màng phổi, lao màng bụng",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Bệnh nhân có hạch cổ không đau, tăng dần trong 4 tháng, kèm sụt cân. Bước tiếp theo phù hợp là:",
+      "options": {
+        "A": "Điều trị thử lao",
+        "B": "Chọc hút hạch",
+        "C": "Dùng corticosteroid",
+        "D": "Theo dõi thêm 3 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Trong lao hạch ngoại biên:",
+      "options": {
+        "A": "Nhóm hạch bẹn hay gặp nhất",
+        "B": "Nhóm hạch bẹn chiếm 70%",
+        "C": "Nhóm hạch cổ chiếm 70% - 80%",
+        "D": "Nhóm hạch cổ chiếm 90%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Tỉ lệ lao hạch trong nhóm lao ngoài phổi",
+      "options": {
+        "A": "< 20%",
+        "B": "20 – 30%",
+        "C": "30 – 40%",
+        "D": "> 40%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Nang lao thường nằm trong vùng nào của hạch:",
+      "options": {
+        "A": "Vùng vỏ.",
+        "B": "Vùng cận vỏ.",
+        "C": "Vùng xoang tủy.",
+        "D": "Vùng tủy."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Câu nào sau đây đúng với vùng vỏ nông trong hạch lympho:",
+      "options": {
+        "A": "Các nang lympho chủ yếu chứa lympho bào B",
+        "B": "Các nang lympho chủ yếu chứa lympho bào T",
+        "C": "Vùng này chủ yếu là các lympho bào T và rất ít lympho bào B",
+        "D": "Cả 3 câu đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Bệnh nhân lao phổi có hạch thượng đòn phải, không ghi nhận tổn thương da hoặc nhiễm trùng vùng cổ. Con đường lan truyền phù hợp nhất là:",
+      "options": {
+        "A": "Theo hệ bạch huyết từ tổn thương trong lồng ngực",
+        "B": "Theo đường máu từ tổn thương trong nhu mô phổi",
+        "C": "Theo đường tiếp cận từ đỉnh phổi lên vùng cổ",
+        "D": "Theo đường niêm mạc từ hầu họng đến vùng cổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Ở Việt Nam, đối với người lớn, lao hạch đứng hàng thứ mấy trong các thể lao ngoài phổi:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Phát biểu nào sau đây là sai:",
+      "options": {
+        "A": "Vi khuẩn lao trong hạch phát triển ở môi trường bazơ, hoặc sống ngoài lòng các tế bào",
+        "B": "Ethambutol rất kém hiệu quả trong lao hạch",
+        "C": "3 loại thuốc chính được sử dụng là: Rif, INH, PZA",
+        "D": "Hạch lao không là nguồn lây cho xã hội, nên không cần chú trọng dịch tễ học"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Giai đoạn nhuyễn hóa của lao hạch có đặc điểm:",
+      "options": {
+        "A": "Hạch nhỏ lại và biến mất",
+        "B": "Hạch mềm dần, da sưng đỏ nhưng không nóng, vỡ tạo lỗ dò lâu lành",
+        "C": "Hạch trở nên cứng như đá",
+        "D": "Hạch gây chèn ép mạch máu lớn gây phù"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Bệnh nhân lao phổi phát hiện thêm hạch thượng đòn phải. Cơ chế giải thích phù hợp nhất sự liên quan giữa hai tổn thương này là:",
+      "options": {
+        "A": "Dẫn lưu bạch huyết từ phổi và trung thất về hạch",
+        "B": "Lan trực tiếp từ đỉnh phổi sang mô hạch vùng cổ",
+        "C": "Phát tán đường máu từ phổi đến riêng hạch vùng cổ",
+        "D": "Xâm nhập trực tiếp từ da vùng cổ vào mô hạch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Giai đoạn nào sau đây không thuộc sinh bệnh học của lao hạch:",
+      "options": {
+        "A": "Viêm phù nề chèn ép",
+        "B": "Hoại tử bã đậu",
+        "C": "Ăn mòn vỡ hạch",
+        "D": "Hang lao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Triệu chứng ít gặp trong lao hạch",
+      "options": {
+        "A": "Hạch cổ (P) sưng to",
+        "B": "Hoại tử bã đậu trong hạch",
+        "C": "Triệu chứng nhiễm trùng",
+        "D": "Kích thước hạch không đều nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Một bệnh nhân nam có khối hạch vùng cổ phải, kích thước 3 cm, chắc, không đau, không nóng đỏ. Hạch dính vào nhau thành chuỗi. Chọc hút kim nhỏ thấy chất hoại tử bã đậu. Chẩn đoán phân biệt quan trọng nhất cần đặt ra ở bệnh nhân này là:",
+      "options": {
+        "A": "Viêm hạch mủ do tụ cầu",
+        "B": "Ung thư hạch",
+        "C": "Phản ứng hạch sau tiêm vắc xin",
+        "D": "Hạch trong bệnh lý HIV/AIDS"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Lao hạch chiếm tỉ lệ bao nhiêu trong lao ngoài phổi:",
+      "options": {
+        "A": "< 10%",
+        "B": "> 50%",
+        "C": "75%",
+        "D": "18%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Cấu trúc nang lao từ ngoài vào trong là:",
+      "options": {
+        "A": "Tế bào dạng biểu bì, vùng lympho, vùng trung tâm có tế bào khổng lồ Langerhans",
+        "B": "Tế bào dạng biểu bì, vùng trung tâm, vùng lympho",
+        "C": "Vùng trung tâm, vùng lympho, tế bào dạng biểu bì",
+        "D": "Vùng lympho, tế bào dạng biểu bì, vùng trung tâm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Chất bã đậu chảy vào lòng phế quản gây tắc nghẽn hoặc lan tràn vi khuẩn lao đến các vùng khác của phổi thuộc giai đoạn nào trong cơ chế bệnh sinh của lao hạch:",
+      "options": {
+        "A": "Viêm phù nề chèn ép",
+        "B": "Hoại tử bã đậu ăn mòn và vỡ hạch",
+        "C": "Tạo lỗ dò và lành sẹo",
+        "D": "Cả 3 câu đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Tính chất hạch lao:",
+      "options": {
+        "A": "Sưng, đau.",
+        "B": "Nóng, đau.",
+        "C": "Đỏ, nóng.",
+        "D": "Sưng, đỏ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Nguyên nhân gây bệnh lao hạch chủ yếu:",
+      "options": {
+        "A": "M. tuberculosis",
+        "B": "M. bovis",
+        "C": "M. africanum",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Độ tuổi ít gặp lao hạch ở người lớn là",
+      "options": {
+        "A": "Nam trên 60 tuổi",
+        "B": "Nam dưới 60 tuổi",
+        "C": "Nữ trên 60 tuổi",
+        "D": "Nữ dưới 60 tuổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Bệnh nhi có nổi hạch cổ, có bằng chứng tổn thương lao tiến triển trên X - Quang là:",
+      "options": {
+        "A": "50%",
+        "B": "60%",
+        "C": "70%",
+        "D": "80%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Tính chất của hạch trong lao hạch:",
+      "options": {
+        "A": "Hạch sưng to, không đều, không đau, mật độ chắc, mặt nhẵn, không nóng",
+        "B": "Hạch xuất hiện nhanh, lớn nhanh, sốt, đau",
+        "C": "Hạch to, không đau, máu có nhiều bạch cầu non",
+        "D": "Hạch sưng to đều, đau, mật độ chắc, mặt nhẵn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Thuốc không được chọn trong điều trị lao hạch vì chỉ có tác dụng diệt vi khuẩn ngoại bào (thấm qua màng tế bào kém)",
+      "options": {
+        "A": "Ethambutol",
+        "B": "Streptomycin",
+        "C": "Rifampicin",
+        "D": "Isoniazid"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Theo Ranke thì lao hạch xuất hiện giai đoạn nào:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Diễn tiến nào của lao hạch không điều trị:",
+      "options": {
+        "A": "Hạch mềm, đỏ, xì mủ, để lại sẹo sâu",
+        "B": "Hạch cứng, đỏ, xì mủ, để lại sẹo sâu",
+        "C": "Hạch mềm, đỏ, không xì mủ, để lại sẹo sâu",
+        "D": "Hạch mềm, đỏ, xì mủ, không để lại sẹo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Chỉ định chọc hút hạch lao khi dọa vỡ nhằm:",
+      "options": {
+        "A": "Tránh sẹo xấu",
+        "B": "Giúp thu ngắn thời gian dùng kháng lao",
+        "C": "Tránh reo rắc trực khuẩn lao",
+        "D": "Giúp giảm triệu chứng đau và sốt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Lao hạch sau khi điều trị thuốc kháng lao",
+      "options": {
+        "A": "Nhỏ lại sau 2 tháng tấn công",
+        "B": "Không thay đổi kích thước",
+        "C": "Kích thước to dần",
+        "D": "Nhỏ lại sau 6 - 12 tháng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "CHỌN CÂU ĐÚNG trong dịch tễ học lao hạch:",
+      "options": {
+        "A": "Chủ yếu là thể lao tái phát sau lao sơ nhiễm",
+        "B": "Lao hạch là thể nặng nhiều biến chứng, gây tử vong cao",
+        "C": "Lứa tuổi thường gặp nhất là trẻ em dưới 5 tuổi",
+        "D": "Nam nhiều hơn nữ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong lao hạch:",
+      "options": {
+        "A": "Thường có sốt",
+        "B": "Chỉ có 25 – 30% có sốt",
+        "C": "Bệnh nhân có sốt nhẹ về chiều, đáp ứng với kháng sinh thông thường",
+        "D": "A, B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Mức độ hạch lympho bị ảnh hưởng trong và sau lao nguyên phát phụ thuộc vào những yếu tố, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tuổi",
+        "B": "Giới",
+        "C": "Dân tộc",
+        "D": "Tôn giáo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Tỉ lệ lao hạch vùng trung thất là:",
+      "options": {
+        "A": "5%",
+        "B": "10%",
+        "C": "15%",
+        "D": "20%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Vị trí hạch lao thường ở:",
+      "options": {
+        "A": "Nhóm hạch bẹn.",
+        "B": "Nhóm hạch nách.",
+        "C": "Nhóm hạch cổ.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Nhóm hạch cạnh khí quản nằm ở: CHỌN CÂU ĐÚNG NHẤT:",
+      "options": {
+        "A": "Trung thất sau",
+        "B": "Trung thất giữa",
+        "C": "Trung thất trước",
+        "D": "Trung thất trước và giữa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Triệu chứng cận lâm sàng của lao hạch, CHỌN CÂU SAI:",
+      "options": {
+        "A": "IDR ≥ 15mm",
+        "B": "VS tăng.",
+        "C": "Sinh thiết hạch thấy nang lao.",
+        "D": "Lympho máu ngoại vi > 50%."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Người lớn có nổi hạch cổ kèm bất thường trên X - Quang ngực:",
+      "options": {
+        "A": "30%",
+        "B": "40%",
+        "C": "50%",
+        "D": "60%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Vị trí thường gặp hạch cổ (P) trong lao hạch là do",
+      "options": {
+        "A": "Tổn thương lao trên đỉnh phổi (P)",
+        "B": "Cấu trúc của hệ bạch huyết",
+        "C": "Cấu trúc giải phẫu của phổi",
+        "D": "Vị trí hạch gần phổi (P)"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Thuốc hiệu quả trong lao hạch, NGOẠI TRỪ:",
+      "options": {
+        "A": "Rif",
+        "B": "INH",
+        "C": "PZA",
+        "D": "Ethambutol"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Các yếu tố thuận lợi mắc lao hạch, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiếp xúc trực tiếp với nguồn lây thường xuyên",
+        "B": "Phụ nữ có thai",
+        "C": "Nhiễm trùng tại hạch có vi khuẩn thường",
+        "D": "Trẻ chưa tiêm BCG"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

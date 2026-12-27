@@ -1,0 +1,885 @@
+{
+  "id": "lao-mang-nao",
+  "title": "Lao màng não",
+  "category": "Lao",
+  "source": "raw_pdfs/LAO_MÀNG_NÃO_Lao_73_câu_hỏi.pdf",
+  "totalQuestions": 73,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Theo tiêu chuẩn đồng thuận Marais (2010) trong chẩn đoán lao màng não, phát biểu sau đây là ĐÚNG NHẤT:",
+      "options": {
+        "A": "AFB đàm (+) thuộc 1 trong các tiêu chí ngoài thần kinh trung ương",
+        "B": "Gồm 4 tiêu chí: lâm sàng, hóa sinh dịch não tủy, CT/MRI sọ và bằng chứng lao ngoài thần kinh trung ương",
+        "C": "Khi có hình ảnh thần kinh, Marais = 10 điểm, chẩn đoán có khả năng lao màng não",
+        "D": "Trong tiêu chí về lâm sàng, bệnh nhân có tiền sử lao phổi là quan trọng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Liều Rifampicin trong điều trị lao màng não:",
+      "options": {
+        "A": "3mg/kg.",
+        "B": "5mg/kg.",
+        "C": "10mg/kg.",
+        "D": "15mg/kg."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Liều dùng Dexamethasone ở tuần thứ 2 trong lao màng não:",
+      "options": {
+        "A": "0,1mg/kg/ngày",
+        "B": "0,3mg/kg/ngày",
+        "C": "1mg/kg/ngày",
+        "D": "3mg/kg/ngày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Yếu tố thuận lợi trong bệnh lao màng não",
+      "options": {
+        "A": "Ở vùng lưu hành bệnh lao cao",
+        "B": "Sống chung với gia đình có người lao màng não",
+        "C": "Không tiêm ngừa bệnh lao",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Theo dõi điều trị lao màng não, chọc DNT sau:",
+      "options": {
+        "A": "2 tuần điều trị thất bại",
+        "B": "1 tháng điều trị tấn công",
+        "C": "2 tháng điều trị thành công.",
+        "D": "3 tháng điều trị thành công"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Liều tấn công corticoid trong điều trị lao màng não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "giai đoạn 1: dexamethasone 0,3mg/kg/ngày",
+        "B": "giai đoạn 2: dexamethasone 0,4mg/kg/ngày",
+        "C": "giai đoạn 3: dexamethasone 0,5mg/kg/ngày",
+        "D": "giai đoạn 1: methylprednisolone 1mg/kg/ngày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong lao màng não, streptomycin được dùng trong giai đoạn, NGOẠI TRỪ:",
+      "options": {
+        "A": "giai đoạn 1",
+        "B": "giai đoạn 2",
+        "C": "giai đoạn 3",
+        "D": "cả b và c"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Lao màng não thường gặp ở đối tượng nào, NGOẠI TRỪ:",
+      "options": {
+        "A": "tiền căn mắc bệnh lao chưa điều trị triệt để",
+        "B": "tiếp xúc thường xuyên với nguồn lây chính, đặc biệt là đối với người già",
+        "C": "suy giảm miễn dịch",
+        "D": "chưa tiêm BCG hoặc tiêm không đúng kỹ thuật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Theo tiêu chuẩn đồng thuận Marais (2010) trong chẩn đoán lao màng não, phát biểu sau đây là ĐÚNG NHẤT:",
+      "options": {
+        "A": "Tổng điểm các tiêu chí của Marais với tối thiểu là 1 điểm, tối đa là 20 điểm",
+        "B": "Gồm 4 tiêu chí: lâm sàng, hóa sinh dịch não tủy, CT/MRI sọ và bằng chứng lao ngoài thần kinh trung ương",
+        "C": "Khi không có hình ảnh thần kinh, Marais = 10đ, chẩn đoán có khả năng lao màng não",
+        "D": "Trong tiêu chí về lâm sàng, triệu chứng viêm màng não < 5 ngày là quan trọng, với điểm cao nhất"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Đặc điểm DNT nào KHÔNG PHÙ HỢP trong lao màng não:",
+      "options": {
+        "A": "tế bào tăng, ưu thế lympho",
+        "B": "phản ứng pandy (+)",
+        "C": "phân ly đạm tế bào khi chưa có biến chứng",
+        "D": "đường và muối luôn giảm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Lao màng não người lớn gồm các giai đoạn:",
+      "options": {
+        "A": "2 giai đoạn: tổn thương khu trú, màng não toàn diện",
+        "B": "2 giai đoạn: rối loạn cảm giác, rối loạn vận động",
+        "C": "2 giai đoạn: tiền triệu, bộc phát",
+        "D": "3 giai đoạn: tiền triệu, bộc phát, hồi phục"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Khi áp dụng tiêu chuẩn Marais để chẩn đoán lao màng não, tiêu chuẩn hình ảnh thần kinh nào dưới đây có giá trị gợi ý chẩn đoán cao nhất:",
+      "options": {
+        "A": "Hình ảnh vi nhồi máu vùng nhân bèo và đại não",
+        "B": "Não úng thủy hay tràn dịch não thất",
+        "C": "Dấu hiệu viêm mạch máu gây hẹp lòng mạch",
+        "D": "Tăng đậm độ vùng nền trước bơm thuốc cản quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Bệnh nhân lao màng não, nam giới, nặng 40kg, Glasgow 10đ, chức năng gan thận bình thường, y lệnh corticoid đúng nhất ở tuần thứ 5 là",
+      "options": {
+        "A": "Dexamethasone 0,5 mg 8 viên (uống)",
+        "B": "Dexamethasone 0,5 mg 6 viên (uống)",
+        "C": "Dexamethasone 4 mg 2 ống (TMC)",
+        "D": "Dexamethasone 4 mg 1 ống (TMC)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "HC màng não do lao NGOẠI TRỪ:",
+      "options": {
+        "A": "nhức đầu, táo bón",
+        "B": "cổ cứng",
+        "C": "kernig (+)",
+        "D": "Babinski (+)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Bệnh nhân nam, 25 tuổi. Vào viện vì đau đầu tăng dần trong 3 tuần, kèm sốt nhẹ, nôn và nhìn mờ. Khám ghi nhận dấu Kernig (+), bệnh nhân tỉnh nhưng chậm chạp. Dịch não tủy màu vàng chanh, protein 2,1 g/L, bạch cầu 280 tế bào/uL, lympho 65%, glucose dịch não tủy/máu = 0,21. Xpert MTB/RIF dịch não tủy âm tính. MRI não ghi nhận tăng bắt thuốc màng não nền và giãn nhẹ não thất. Quyết định lâm sàng tiếp theo phù hợp nhất cho bệnh nhân này:",
+      "options": {
+        "A": "Khởi trị phác đồ lao, Corticosteroid toàn thân 6-8 tuần.",
+        "B": "Chờ kết quả nuôi cấy dịch não tủy rồi quyết định điều trị",
+        "C": "Khởi trị phác đồ lao mới 6 tháng có Moxifloxacin",
+        "D": "Chọc dịch não tủy lần 2 để quyết định điều trị."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Muốn phòng lao màng não trong cộng đồng phải, NGOẠI TRỪ:",
+      "options": {
+        "A": "tiêm chủng vaccin BCG",
+        "B": "nâng cao sức đề kháng cơ thể",
+        "C": "trẻ em tránh tiếp xúc với nguồn lây",
+        "D": "điều trị nội trú lâu dài cho bệnh nhân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Vai trò của Corticosteroid trong điều trị lao màng não là:",
+      "options": {
+        "A": "Diệt vi khuẩn lao",
+        "B": "Giảm viêm, hạn chế di chứng và giảm tỷ lệ tử vong",
+        "C": "Thay thế thuốc kháng lao giai đoạn duy trì",
+        "D": "Tăng hấp thu thuốc kháng lao vào não"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Phác đồ điều trị lao màng não theo chương trình chống lao quốc gia:",
+      "options": {
+        "A": "2SHRZ/10RHE.",
+        "B": "2HRZE/4RHE.",
+        "C": "2HRZE/6RH.",
+        "D": "2SHRZE/1HRZE/5R3H3E3."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Bệnh nhân đang điều trị lao màng não, dấu hiệu quan trọng cảnh báo tình trạng dãn não thất là:",
+      "options": {
+        "A": "Nôn ói",
+        "B": "Co giật, tri giác sụt giảm",
+        "C": "Nhức đầu",
+        "D": "Sốt cao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Bệnh nhân đang điều trị lao màng não, có dấu hiệu co giật cần nên làm thêm xét nghiệm gì?",
+      "options": {
+        "A": "Đây là di chứng của lao màng não, tiếp tục dùng thuốc lao và thuốc chống động kinh",
+        "B": "Chụp CT Scan sọ não để loại trừ dãn não thất",
+        "C": "Chọc dò dịch não tủy",
+        "D": "Chỉ cần cho thuốc chống co giật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Các chỉ định sử dụng Corticoides trong bệnh lao",
+      "options": {
+        "A": "Lao màng bụng nhằm tránh dính ruột",
+        "B": "Lao màng phổi khí dịch tái lập quá nhanh",
+        "C": "Lao màng não",
+        "D": "A, B, C đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Yếu tố trong dịch não tủy tiên lượng nặng trong lao màng não",
+      "options": {
+        "A": "Protein",
+        "B": "LDH",
+        "C": "Glucose",
+        "D": "ADA"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Liều dùng Dexamethasone ở tuần thứ 4 trong lao màng não:",
+      "options": {
+        "A": "0,3mg/kg",
+        "B": "3mg/kg",
+        "C": "0,1mg/kg",
+        "D": "1mg/kg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Chống chỉ định corticoid:",
+      "options": {
+        "A": "viêm não",
+        "B": "lao màng não",
+        "C": "lao màng phổi",
+        "D": "lao màng ngoài tim"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Chỉ định chọc dò dịch não tủy trong lao màng não NGOẠI TRỪ:",
+      "options": {
+        "A": "HC tăng áp lực nội sọ",
+        "B": "lao màng não giai đoạn I",
+        "C": "lao phổi+co giật",
+        "D": "lao kê"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Bệnh nhân nam, 35 tuổi, nhập viện vi sốt, đau đầu kéo dài 2 tuần. Khám lâm sàng: cổ cứng (-), đồng tử 2 bên đều. Chưa ghi nhận tiếp xúc người mắc lao. Kết quả chọc dò dịch não tủy: đại thể trong suốt, bạch cầu 120 tb/uL. (70% lympho), protein 1,5 g/L, glucose dịch não tủy/máu = 0,3. X-quang phổi ghi nhận hình ảnh tổn thương dạng nốt 1-1,5mm phân bố đều khắp phế trường. Hiện tại bệnh viện đang hỏng máy chụp cắt lớp vi tính sọ não. Nhận định lâm sàng trường hợp này là:",
+      "options": {
+        "A": "Chẩn đoán có thể lao màng não và bắt đầu điều trị lao",
+        "B": "Chẩn đoán có thể lao màng não, cần chọc dịch não tủy lần 2 ngay để quyết định điều trị",
+        "C": "Chẩn đoán có khả năng lao màng não và bắt đầu điều trị",
+        "D": "Nghi ngờ lao màng não, cần chuyển đến cơ sở có máy chụp cắt lớp vi tính sọ để xác định mức chẩn đoán"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "CHỌN CÂU SAI khi nói về lao màng não:",
+      "options": {
+        "A": "XN DNT: lymphocyte chiếm ưu thế trong công thức tế bào",
+        "B": "với triệu chứng rối loạn vận động cần chẩn đoán phân biệt với u não, abcess não",
+        "C": "đặc tính về đạm và tế bào trong DNT tương tự trong viêm màng não mủ cụt đầu",
+        "D": "cần phải loại trừ chắc chắn viêm não trước khi sử dụng corticoid"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Trước HC màng não cần phân biệt với bệnh lý sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm màng não do virus quai bị",
+        "B": "Viêm màng não do lao",
+        "C": "Xuất huyết não",
+        "D": "Viêm tủy cắt ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Tổn thương dây thần kinh sọ thường gặp trong lao màng não:",
+      "options": {
+        "A": "Dây thần kinh vận nhãn.",
+        "B": "Dây thần kinh mặt.",
+        "C": "Dây thần kinh sinh ba.",
+        "D": "Dây thần kinh thiệt hầu."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Thời gian dùng corticosteroid hiệu quả trong lao màng não",
+      "options": {
+        "A": "4 tuần",
+        "B": "8 tuần",
+        "C": "6 tuần",
+        "D": "10 tuần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Các trường hợp lao màng não tiên lượng xấu, NGOẠI TRỪ:",
+      "options": {
+        "A": "trẻ <1 tuổi",
+        "B": "glucose DNT < 20mg%",
+        "C": "glucose DNT > 20mg%",
+        "D": "hôn mê"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Tiêu chuẩn chẩn đoán lao màng não, NGOẠI TRỪ:",
+      "options": {
+        "A": "CT scan sọ",
+        "B": "nuôi cấy DNT",
+        "C": "PCR DNT",
+        "D": "soi trực tiếp DNT"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Một bệnh nhi 4 tuổi sống cùng bố bị lao phổi, vào viện với tình trạng khó ngủ, hay giật mình, nói sảng, xanh xao, kèm đau đầu, nôn ói 5 ngày. Nghi ngờ lao màng não ở giai đoạn:",
+      "options": {
+        "A": "Giai đoạn tiền triệu",
+        "B": "Giai đoạn bộc phát",
+        "C": "Giai đoạn cuối cùng",
+        "D": "Giai đoạn phục hồi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Chỉ số xét nghiệm DNT nào phù hợp với lao màng não:",
+      "options": {
+        "A": "Đạm 20mg%",
+        "B": "tế bào DNT 50 con/mm³.",
+        "C": "đường DNT > ½ đường máu",
+        "D": "muối 140 mg/l"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Nói về lao màng não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "rất ít gặp ở trẻ <1 tuổi",
+        "B": "đứng thứ 3 sau lao phổi và lao màng phổi",
+        "C": "chủ yếu do vi khuẩn lao người",
+        "D": "có thể do vi khuẩn lao bò và MA"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong giai đoạn I của lao màng não triệu chứng nào không có",
+      "options": {
+        "A": "Nhức đầu",
+        "B": "Sốt",
+        "C": "Đau cơ",
+        "D": "Giảm tri giác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Thụ thể ảnh hưởng đến tính mẫn cảm của kí chủ trong lao màng não",
+      "options": {
+        "A": "INF gamma",
+        "B": "TNF alpha",
+        "C": "Interleukin 6",
+        "D": "Toll - like"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Khi áp dụng tiêu chuẩn Marais để chẩn đoán lao màng não, tiêu chuẩn lâm sàng nào dưới đây có giá trị gợi ý chẩn đoán cao nhất? Chọn câu ĐÚNG NHẤT:",
+      "options": {
+        "A": "Diễn biến bệnh cấp tính, thường dưới 5 ngày",
+        "B": "Tổn thương dây thần kinh sọ nặng",
+        "C": "Thay đổi tính tình",
+        "D": "Có tiếp xúc người lao phổi trong vòng 1 năm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Tiên lượng xấu đối với bệnh lao màng não không phụ thuộc vào yếu tố nào sau đây",
+      "options": {
+        "A": "Protein dịch não tủy tăng trên 2g/dL",
+        "B": "Glucose dịch não tủy < 20% Glucose máu",
+        "C": "Áp lực nội sọ > 40 cmH20",
+        "D": "Giai đoạn muộn của bệnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Bệnh nhân nam, 45 tuổi, nhập viện trong tình trạng đau đầu dữ dội, nôn vọt và lơ mơ, cổ cứng (+). Xét nghiệm đàm trực tiếp AFB (+++). Dịch não tủy có màu vàng chanh trong, protein 2,0 g/L, bạch cầu 350 tb/uL (85% lympho), glucose dịch/máu = 0,3. Bệnh nhân được khởi trị phác đồ thuốc kháng lao SHRZE. Quyết định như thế nào về việc sử dụng Dexamethasone cho bệnh nhân này:",
+      "options": {
+        "A": "Không dùng Dexamethasone vì người bệnh có hang lao tiến triển và AFB dương tính mạnh, làm bùng phát lao lan tỏa",
+        "B": "Cần tạm hoãn Dexamethasone cho đến khi xét nghiệm đàm chuyển âm tính",
+        "C": "Khởi trị ngay Dexamethasone tĩnh mạch liều 0,4 mg/kg cùng phác đồ do lợi ích bảo vệ màng não",
+        "D": "Sử dụng Dexamethasone liều thấp 0,1 mg/kg để tránh làm nặng thêm tình trạng lao phổi đang có"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Dấu Brudzinski dương tính được mô tả là:",
+      "options": {
+        "A": "Gõ gối gây rung giật cơ",
+        "B": "Gập cổ làm bệnh nhân co đùi vào bụng",
+        "C": "Duỗi cổ gây đau lan xuống tay",
+        "D": "Nâng chân gây đau thần kinh tọa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Sử dụng Dexamethasone trong lao màng não, liều lượng hàng ngày khi giảm liều ở tuần thứ 3:",
+      "options": {
+        "A": "0,4mg/kg",
+        "B": "0,2mg/kg",
+        "C": "0,5mg/kg",
+        "D": "0,3mg/kg"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Triệu chứng thường gặp trong giai đoạn tiền triệu của lao màng não",
+      "options": {
+        "A": "Nhức đầu",
+        "B": "Mệt mỏi",
+        "C": "Đau cơ",
+        "D": "Nôn ói"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Bệnh nhân lao màng não được điều trị đầy đủ thuốc kháng lao. Dexamethasone được phối hợp nhằm:",
+      "options": {
+        "A": "Cải thiện khả năng sống còn và kết cục lâm sàng",
+        "B": "Cải thiện tri giác và giảm nguy cơ kháng thuốc",
+        "C": "Tăng thấm rifampicin và giảm thời gian điều trị",
+        "D": "Giảm độc tính thuốc và tăng khả năng dung nạp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Bệnh nhân nam, lao màng não, cân nặng 50kg, Glasgow 10đ, chức năng gan thận bình thường, y lệnh corticoid đúng nhất tuần thứ 1 là:",
+      "options": {
+        "A": "Methylprednisolone 40mg 3 lọ (TMC)",
+        "B": "Methylprednisolone 40mg 4 lọ (TMC)",
+        "C": "Dexamethasone 4mg 5 ống (TMC)",
+        "D": "Dexamethasone 4mg 4 ống (TMC)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Bệnh nhân lao màng não, nam giới nặng 50kg, Glasgow 10đ, chức năng gan thận bình thường, y lệnh corticoid đúng nhất ở tuần thứ 2 là:",
+      "options": {
+        "A": "Methylprednisolone 40mg 2 lọ (TMC)",
+        "B": "Methylprednisolone 40mg 4 lọ (TMC)",
+        "C": "Dexamethasone 4mg 3 ống (TMC)",
+        "D": "Dexamethasone 4mg 4 ống (TMC)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Phác đồ điều trị lao màng não theo chương trình CLQG hiện nay:",
+      "options": {
+        "A": "2(S)HRZE/10RHE",
+        "B": "2RHZE/10RHZ",
+        "C": "2(S)RHZE/10RHZ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Khi áp dụng tiêu chuẩn Marais để chẩn đoán lao màng não, tiêu chuẩn hình ảnh thần kinh nào dưới đây có giá trị gợi ý chẩn đoán cao nhất:",
+      "options": {
+        "A": "Hình ảnh vi nhồi máu vùng nhân nền và thân não",
+        "B": "Sự hiện diện của các u lao tại bán cầu đại não hoặc vùng tiểu não",
+        "C": "Tăng ngấm thuốc cản quang tại nền sọ kèm theo dấu hiệu não úng thủy",
+        "D": "Dấu hiệu viêm mạch máu gây hẹp lòng mạch và giảm đậm độ vùng nền trước bơm thuốc cản quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Đặc tính của lao màng não trong xét nghiệm sinh hóa và tế bào:",
+      "options": {
+        "A": "Tế bào rất nhiều, đạm tương đối thấp",
+        "B": "Tế bào tăng cao, đạm tăng cao",
+        "C": "Tế bào tăng cao, đạm giảm nhiều",
+        "D": "Tế bào giảm, đạm giảm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Lao màng não giai đoạn 3, Glasgow bao nhiêu điểm:",
+      "options": {
+        "A": "<14",
+        "B": "<13",
+        "C": "<12",
+        "D": "<11"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Các thể lao nặng, NGOẠI TRỪ:",
+      "options": {
+        "A": "lao màng não",
+        "B": "lao kê",
+        "C": "lao xương khớp",
+        "D": "hang lao 2cm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong lao màng não thần kinh nào bị chèn ép, NGOẠI TRỪ:",
+      "options": {
+        "A": "II",
+        "B": "IV",
+        "C": "III và VI",
+        "D": "I"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Bệnh nhân nam, 35 tuổi, nhập viện vì sốt kéo dài 2 tuần, đau đầu dữ dội và lú lẫn nhẹ. Khám lâm sàng: cổ cứng (+), đồng tử 2 bên không đều. Tiền sử sống cùng nhà với người anh trai đang điều trị lao phổi tháng thứ 2. Kết quả chọc dò dịch não tủy: đại thể trong suốt, bạch cầu 250 tb/µL (80% lympho), protein 1,5 g/L, glucose dịch não tủy/máu = 0,4. X-quang phổi ghi nhận hình ảnh tổn thương dạng hang thành dày, xung quanh có thâm nhiễm và vài dải xơ vùng đỉnh phổi phải. Hiện tại bệnh viện đang hỏng máy chụp cắt lớp vi tính sọ não. Quyết định lâm sàng nào sau đây là phù hợp nhất:",
+      "options": {
+        "A": "Bắt đầu điều trị phác đồ lao màng não cho bệnh nhân",
+        "B": "Chờ kết quả GeneXpert dịch não tủy hoặc cấy dương tính để bắt đầu điều trị",
+        "C": "Yêu cầu chuyển tuyến để chụp cắt lớp vi tính sọ não để xác định chắc chắn mức độ chẩn đoán",
+        "D": "Chọc dịch não tủy lần 2, cân nhắc dùng kháng sinh phổ rộng liều cao trong thời gian đợi kết quả"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Bệnh nhân lao màng não sau 10 ngày điều trị, sốt giảm nhưng xuất hiện đau đầu tăng dần, nôn vọt và ngủ gà. Biến chứng cần được ưu tiên loại trừ là:",
+      "options": {
+        "A": "Giãn não thất tiến triển",
+        "B": "Nhồi máu não do viêm mạch nội sọ",
+        "C": "Hạ natri máu do tăng tiết ADH",
+        "D": "Bệnh não gan do độc tính thuốc kháng lao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Theo tiêu chuẩn đồng thuận Marais (2010) trong chẩn đoán lao màng não, phát biểu sau đây là ĐÚNG NHẤT:",
+      "options": {
+        "A": "Gồm 4 tiêu chí: lâm sàng, tế bào dịch não tủy, CT/MRI sọ và bằng chứng lao ngoài thần kinh trung ương",
+        "B": "Hình ảnh lao ruột trên siêu âm là bằng chứng hỗ trợ chẩn đoán lao màng não",
+        "C": "Có thể chẩn đoán mà không cần xét nghiệm dịch não tủy",
+        "D": "Khi có hình ảnh thần kinh, Marais = 12, chẩn đoán có thể lao màng não"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Chỉ định dùng corticoid, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": {
+        "A": "giai đoạn nặng",
+        "B": "albumin DNT tăng",
+        "C": "có viêm não kèm theo",
+        "D": "tất cả các giai đoạn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Yếu tố tiên lượng nặng ở bệnh lao màng não:",
+      "options": {
+        "A": "Đạm DNT < 30 mg%",
+        "B": "Muối > 120 mg/L",
+        "C": "Đường DNT < 20 mg%",
+        "D": "Tế bào < 5 con/mm³"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Di chứng của lao màng não NGOẠI TRỪ:",
+      "options": {
+        "A": "Liệt nửa người",
+        "B": "Mờ mắt",
+        "C": "Động kinh",
+        "D": "Tiểu khó"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Các dấu hiệu tiên lượng nặng trong lao màng não:",
+      "options": {
+        "A": "Trẻ em <1 tuổi và người già",
+        "B": "Thời gian trước điều trị đặc hiệu kéo dài",
+        "C": "Bệnh nhân tỉnh, có kèm bệnh mạn tính",
+        "D": "Glucose DNT/máu >20%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Trong vùng dịch tễ lưu hành bệnh lao thấp, lao màng não thường gặp",
+      "options": {
+        "A": "Trẻ em sau lao sơ nhiễm",
+        "B": "Trẻ em do lao tái hoạt động",
+        "C": "Người lớn sau lao sơ nhiễm",
+        "D": "Người lớn do lao tái hoạt động"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Phác đồ nào sau đây được lựa chọn điều trị lao màng não:",
+      "options": {
+        "A": "IA",
+        "B": "IB",
+        "C": "IIIA",
+        "D": "IIIB"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Bệnh nhân nam, 45 tuổi, nhập viện vì đau đầu, nôn vọt và lơ mơ, cổ cứng (+). Xét nghiệm đàm AFB (+++), X-quang phổi tổn thương dạng hang 2 đỉnh phổi và thâm nhiễm lan tỏa toàn phế trường 2 phổi. Dịch não tủy có màu vàng chanh trong, protein 2,0 g/L, bạch cầu 350 tb/µL (85% lympho), glucose dịch/máu = 0,3. Quyết định điều trị như thế nào cho bệnh nhân này:",
+      "options": {
+        "A": "Khởi động phác đồ điều trị 2RHZE/4RHE kết hợp Ceftriaxone 4 g/ngày",
+        "B": "Khởi động phác đồ điều trị 2RHZES/4RHE",
+        "C": "Khởi động phác đồ B1 có Streptomycin kết hợp Dexamethasone liều 0,4 mg/kg",
+        "D": "Khởi động phác đồ B1 không Streptomycin kèm Dexamethasone liều thấp 0,1 mg/kg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Bệnh nhân lao màng não, nam giới, nặng 30kg, Glasgow 10đ, chức năng gan thận bình thường, y lệnh corticoid đúng nhất ở tuần thứ 2 là",
+      "options": {
+        "A": "Methylprednisolone 40mg 2 lọ (TMC)",
+        "B": "Methylprednisolone 40mg 3 lọ (TMC)",
+        "C": "Dexamethasone 4mg 2 ống (TMC)",
+        "D": "Dexamethasone 4mg 2.5 ống (TMC)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Chỉ định chọc dò DNT, NGOẠI TRỪ:",
+      "options": {
+        "A": "lao màng não giai đoạn 2",
+        "B": "lao kê phổi",
+        "C": "lao màng não giai đoạn 1",
+        "D": "lao phổi và màng phổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Lao màng não có thể gây:",
+      "options": {
+        "A": "viêm não",
+        "B": "viêm màng não",
+        "C": "A HOẶC B",
+        "D": "cả A và B"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Liều dùng Dexamethasone ở tuần thứ 6 trong lao màng não",
+      "options": {
+        "A": "0,1 mg/kg/ngày",
+        "B": "0,3 mg/kg/ngày",
+        "C": "3 mg/ngày",
+        "D": "3 mg/kg/ngày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Một bệnh nhân người lớn có biểu hiện nhức đầu dai dẳng kéo dài cả tháng, kèm chóng mặt và ù tai, chưa có dấu màng não rõ rệt. Dạng lâm sàng của lao màng não phù hợp với mô tả này là:",
+      "options": {
+        "A": "Dạng vận động",
+        "B": "Dạng tâm thần",
+        "C": "Dạng cảm giác",
+        "D": "Dạng co giật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Điều trị lao màng não giai đoạn sớm, điều trị nào sau đây KHÔNG PHÙ HỢP:",
+      "options": {
+        "A": "Phối hợp nhiều thuốc",
+        "B": "tấn công mạnh",
+        "C": "phối hợp corticoid",
+        "D": "điều trị ngoại trú"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Chọn phác đồ đúng điều trị lao màng não:",
+      "options": {
+        "A": "người lớn: 2SRHZ(E)/4RH(E)",
+        "B": "trẻ em <5t: 2HRZ(E)/ 10RH(E)",
+        "C": "người lớn: 2RHZS(E)/RHSE/5R3H3Z3",
+        "D": "trẻ em <5t: 2RHZ/ZRH/5R3H3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Biện pháp điều trị lao màng não CHỌN CÂU SAI:",
+      "options": {
+        "A": "phối hợp thuốc kháng lao, tấn công liều cao",
+        "B": "kháng sinh phòng bội nhiễm hô hấp và tiết niệu",
+        "C": "cho ăn uống qua sonde càng sớm càng tốt",
+        "D": "cho sonde tiểu khi bệnh nhân bí tiểu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Trong tổng số bệnh nhân lao ngoài phổi ở người lớn, lao màng não chiếm:",
+      "options": {
+        "A": "10%",
+        "B": "11%",
+        "C": "12%",
+        "D": "13%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "CHỌN CÂU KHÔNG ĐÚNG:",
+      "options": {
+        "A": "Corticoid được lựa chọn sử dụng trong lao màng não là Dexamethason",
+        "B": "Tổn thương thần kinh sọ hay gặp nhất là dây III",
+        "C": "Tam chứng cơ năng của HC màng não: Nhức đầu, nôn vọt, táo bón",
+        "D": "Corticoid được chỉ định trong tất cả trường hợp lao màng não"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Phác đồ lao màng não:",
+      "options": {
+        "A": "2SRHZE/RHZE/5RH",
+        "B": "2SRHZE/ 4RHE",
+        "C": "2SRHZ/RHZE/5RH",
+        "D": "2SRHZE/10RHZ"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

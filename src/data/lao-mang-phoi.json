@@ -1,0 +1,895 @@
+{
+  "id": "lao-mang-phoi",
+  "title": "Lao màng phổi",
+  "category": "Lao",
+  "source": "raw_pdfs/LAO_MÀNG_PHỔI_Lao_74_câu_hỏ.pdf",
+  "totalQuestions": 74,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Phác đồ điều trị lao màng phổi mới ở người lớn:",
+      "options": {
+        "A": "2RHZE/4RHE",
+        "B": "2SRHZE/RHZE/5RHE",
+        "C": "2RHZ/4RH",
+        "D": "2RHZE/10RHE"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Diễn tiến tốt của lao màng phổi với điều trị thuốc kháng lao đúng nguyên tắc:",
+      "options": {
+        "A": "Tràn dịch tái lập lại sau chọc hút dịch tích cực.",
+        "B": "Hết dịch sau 2 tuần điều trị",
+        "C": "Dày dính màng phổi sau 30 ngày điều trị",
+        "D": "Hình thành ổ cặn màng phổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Xét nghiệm dịch màng phổi giúp nghĩ nhiều đến lao màng phổi:",
+      "options": {
+        "A": "Ghi chú Cộng đồng 0 ÊNG TƯ 22:24 16/11/26 Sửa Xóa h hóa dịch: lbumin: 40 - 70 g/L. Phản ứng Rivalta (+). ường: 30 - 100 mg% (Đường trong dịch giảm do vi khuẩn và tế bào viêm tiêu thụ). DH: > 200 UI/L (Thể hiện tình trạng viêm nhiều). H: Khoảng 7,3 (Hơi toan nhẹ). DA (Adenosine Deaminase): > 40 U/L (Rất có giá trị chẩn đoán lao, độ nhạy 91%, đặc hiệu 89%). ải thích: ADA là enzyme do tế bào Lympho T tiết ra khi được hoạt hóa chống lại vi khuẩn lao. FN-gamma (Interferon gamma): > 61,7 pg/mL (Độ nhạy 84%, đặc hiệu cực cao 96%).",
+        "B": "Đường = 20 mg%; Rivalta (-); ADA < 40 U/L",
+        "C": "LDH < 200 UI/L; Rivalta (+); ADA > 40 U/L",
+        "D": "Rivalta (+); pH = 8; Đường > 30 mg%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Giai đoạn viêm phổi khô do lao xuất hiện trong thời gian nào:",
+      "options": {
+        "A": "<12h",
+        "B": "<24h",
+        "C": "24 - 48h",
+        "D": "48 - 72h"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Thể lao ngoài phổi thường gặp nhất sau lao hạch",
+      "options": {
+        "A": "Lao màng phổi",
+        "B": "Lao màng bụng",
+        "C": "Lao màng não",
+        "D": "Lao kê"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Chỉ định tháo dịch trong lao màng phổi:",
+      "options": {
+        "A": "Khi bệnh nhân có khó thở, nặng ngực nhiều",
+        "B": "Khi bệnh nhân ho khan nhiều",
+        "C": "Khi bệnh nhân sốt cao",
+        "D": "Khi bệnh nhân yêu cầu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Sự thay đổi yếu tố nào sau đây gây nên tràn dịch màng phổi dịch thấm:",
+      "options": {
+        "A": "Tăng tính thấm thành mạch.",
+        "B": "Tăng áp suất thủy tĩnh.",
+        "C": "Tăng áp suất keo.",
+        "D": "Tắc mạch bạch huyết."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Chỉ định tháo dịch trong lao màng phổi:",
+      "options": {
+        "A": "Khi bệnh nhân có khó thở, nặng ngực nhiều",
+        "B": "Khi bệnh nhân ho khan nhiều",
+        "C": "Khi bệnh nhân sốt cao",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Chẩn đoán tràn dịch màng phổi khu trú thể trên hoành dựa vào dấu hiệu nào sau đây:",
+      "options": {
+        "A": "Jose Remy",
+        "B": "Chiều rộng cơ hoành",
+        "C": "Bề dày cơ hoành",
+        "D": "A với C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Nguyên nhân gây tràn dịch tiết màng phổi hàng đầu ở Việt Nam là",
+      "options": {
+        "A": "Ác tính",
+        "B": "Lao",
+        "C": "Virus",
+        "D": "Suy tim"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Đặc điểm nào có trong tràn dịch lượng trung bình của thể tràn dịch tự do trong lao màng phổi:",
+      "options": {
+        "A": "500 - 2000ml",
+        "B": "Dưới rốn",
+        "C": "Đường cong Damoiseau",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Bệnh nhân nam, 25 tuổi, tiền sử khỏe mạnh. Nhập viện vì sốt nhẹ về chiều, ho khan và khó thở tăng dần trong 3 tuần nay. Khám lâm sàng có hội chứng 3 giảm ở 1/2 dưới phổi phải. X-quang ngực ghi nhận tràn dịch màng phổi phải lượng nhiều. Kết quả chọc dò dịch màng phổi: dịch tiết, màu vàng chanh, bạch cầu 1500 tb/µL (ưu thế lympho 90%), ADA = 85 U/L. Xét nghiệm Xpert MTB/RIF dịch màng phổi: âm tính. Bệnh nhân hiện tại nhịp thở 24 lần/phút, SpO₂ 96% khí trời, than khó thở nhiều khi nằm. Quyết định can thiệp điều trị nào sau đây là phù hợp cho bệnh nhân này:",
+      "options": {
+        "A": "Khởi trị phác đồ lao kết hợp Corticosteroid toàn thân trong 4-6 tuần",
+        "B": "Tiến hành mở màng phổi đặt ống dẫn lưu dịch liên tục",
+        "C": "Khởi trị phác đồ chống lao 6 tháng",
+        "D": "Điều trị kháng sinh phổ rộng và sinh thiết màng phổi để chẩn đoán xác định"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "ADA dịch màng phổi trong chẩn đoán lao màng phổi có độ đặc hiệu cao hơn khi:",
+      "options": {
+        "A": "Dịch màng phổi là dịch tiết",
+        "B": "Thành phần lympho dịch màng phổi chiếm ưu thế.",
+        "C": "Thành phần neutrophil dịch màng phổi chiếm ưu thế.",
+        "D": "Thành phần lympho máu ngoại vi chiếm ưu thế"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Bệnh nhân nam, 25 tuổi. Nhập viện vì khó thở tăng dần trong 3 tuần nay. Khám lâm sàng có hội chứng 3 giảm ở 1/2 dưới phổi phải. X-quang ngực tràn dịch màng phổi phải lượng nhiều. Xét nghiệm dịch màng phổi: dịch tiết, màu vàng chanh, bạch cầu 1500 tb/µL (ưu thế lympho 90%), ADA = 25 U/L. Xét nghiệm Xpert MTB/RIF dịch màng phổi: âm tính. Bệnh nhân hiện tại nhịp thở 24 lần/phút, SpO₂ 96% khí trời, than khó thở nhiều khi nằm. Quyết định lâm sàng tiếp theo phù hợp nhất cho bệnh nhân này:",
+      "options": {
+        "A": "Khởi trị phác đồ lao kết hợp Corticosteroid toàn thân trong 4-6 tuần",
+        "B": "Tiến hành mở màng phổi đặt ống dẫn lưu dịch liên tục",
+        "C": "Khởi trị phác đồ chống lao 6 tháng",
+        "D": "Sinh thiết màng phổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Chỉ định sinh thiết màng phổi:",
+      "options": {
+        "A": "Tràn dịch màng phổi dịch tiết chưa loại trừ ung thư màng phổi.",
+        "B": "Tràn dịch màng phổi dịch thấm.",
+        "C": "Tràn mủ màng phổi.",
+        "D": "A và C đúng."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Lao màng phổi tràn dịch khu trú ở những vị trí nào:",
+      "options": {
+        "A": "Tràn dịch vùng nách",
+        "B": "Tràn dịch rãnh liên thùy",
+        "C": "Tràn dịch trung thất",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Ở Việt Nam lao màng phổi:",
+      "options": {
+        "A": "Xuất hiện sớm, 3 - 4 tháng sau sơ nhiễm lao.",
+        "B": "Hiếm khi đi sau lao màng não.",
+        "C": "Bệnh thường gặp vào mùa thu.",
+        "D": "Tuổi mắc bệnh: Thường gặp > 60 tuổi."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Bệnh nhân nam, 45 tuổi, nhập viện vì sốt, lói ngực trái khi ho. Xét nghiệm đàm AFB (+++), X- quang phổi tổn thương dạng hang đỉnh phổi (T) kèm đám mờ lan tỏa toàn phế trường phổi (T), tràn dịch màng phổi (P) lượng nhiều. Dịch màng phổi có màu vàng chanh trong, bạch cầu 350 tb/ul. (85% lympho), ADA 90 U/L. Quyết định điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "Khởi động phác đồ điều trị 2RHZES/4RHE kết hợp ceftriaxone 2g/ngày",
+        "B": "Khởi động phác đồ điều trị 2RHZE/4RHE, tháo dịch khi khó thở",
+        "C": "Khởi động phác đồ B1 có Streptomycin kết hợp Dexamethasone liều 0,4mg/kg",
+        "D": "Khởi động phác đồ B1 không Streptomycin kèm Dexamethasone liều thấp 0,1mg/kg"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Bệnh nhân nam, 55 tuổi, tràn dịch màng phổi (T) lượng nhiều, chọc dịch màng phổi ra dịch tiết, màu vàng sậm, 300 tế bào, lympho 100%, PCR lao ( - ). Xử trí tiếp theo là:",
+      "options": {
+        "A": "Điều trị lao màng phổi sớm.",
+        "B": "Tạm thời dùng thuốc kháng lao.",
+        "C": "Sinh thiết màng phổi kết hợp với điều trị kháng lao.",
+        "D": "Sinh thiết màng phổi và lấy dịch màng phổi làm Cell block."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "LDH:",
+      "options": {
+        "A": "Men tham gia trong chu trình chuyển hóa yếm khí",
+        "B": "Men tham gia trong chu trình chuyển hóa hiếu khí",
+        "C": "Tăng lên trong bệnh phẩm do tác nhân vi sinh vật gây ra",
+        "D": "Câu A, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Theo tiêu chuẩn Light, dịch màng phổi là dịch tiết khi tỷ lệ LDH dịch/LDH máu đạt:",
+      "options": {
+        "A": "> 0,5",
+        "B": "> 0,6",
+        "C": "< 0,5",
+        "D": "> 0,2"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Lao màng phổi thường gặp nhất ở lứa tuổi nào:",
+      "options": {
+        "A": "Mọi lứa tuổi",
+        "B": "10 - 15 tuổi",
+        "C": "16 - 30 tuổi",
+        "D": ">30 tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Ý nghĩa của xét nghiệm LDH dịch màng phổi trong lao màng phổi:",
+      "options": {
+        "A": "Xác định nguyên nhân",
+        "B": "Theo dõi quá trình viêm",
+        "C": "Xác định dịch thấm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "LDH viết đầy đủ là:",
+      "options": {
+        "A": "Lactate dehydrogenas",
+        "B": "High density lipoprotein",
+        "C": "Low density lipoprotein",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Lao màng phổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là do hậu quả hoặc do vỡ 1 ổ lao phổi vào màng phổi.",
+        "B": "Do sự xâm lấn trực tiếp của VK từ ổ sơ nhiễm vào đường máu, bạch mạch vào màng phổi.",
+        "C": "Những chất Lymphokines trong dịch màng phổi viêm làm tăng tính thấm thành mạch và thay đổi hoạt tính của các tế bào sợi của màng phổi.",
+        "D": "Là nguyên nhân hàng đầu gây tràn dịch màng phổi dịch thấm."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Tập vật lý trị liệu trong lao màng phổi nhằm mục đích:",
+      "options": {
+        "A": "Giảm thông khí",
+        "B": "Giúp giảm dịch nhanh.",
+        "C": "Chống dày dính màng phổi",
+        "D": "A, C đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Tỷ lệ tế bào lympho chiếm ưu thế trong dịch màng phổi có giá trị chẩn đoán xác định nguyên nhân:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "CHỌN CÂU ĐÚNG: Tiêu chuẩn Light trong tràn dịch dịch tiết:",
+      "options": {
+        "A": "Protein DMP/ Protein máu >0.6",
+        "B": "LDH DMP/ LDH máu >0.5",
+        "C": "LDH DMP >2/3 giới hạn trên bình thường của LDH máu",
+        "D": "Albumin: 40 - 70 g/l"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Sinh thiết màng phổi để chẩn đoán bệnh lý tràn dịch màng phổi dịch tiết có đặc điểm:",
+      "options": {
+        "A": "Bệnh nhân < 40 tuổi",
+        "B": "Tế bào Lympho chiếm ưu thế",
+        "C": "ADA < 40 UI/L",
+        "D": "Tất cả các trường hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Ở Việt Nam lao màng phổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xuất hiện sớm, 3 - 4 tháng sau sơ nhiễm lao.",
+        "B": "Thường đi sau lao màng não.",
+        "C": "Tuổi mắc bệnh: Thường gặp 16 - 35 tuổi.",
+        "D": "Dễ phân biệt với ung thư màng phổi."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Thể điển hình lao màng phổi tràn dịch tự do thì dịch có màu gì:",
+      "options": {
+        "A": "Vàng chanh",
+        "B": "Trắng đục",
+        "C": "Trắng trong",
+        "D": "Vàng sậm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Nguyên tắc điều trị lao màng phổi:",
+      "options": {
+        "A": "Điều trị đặc hiệu",
+        "B": "Điều trị triệu chứng",
+        "C": "Vật lý trị liệu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Điều kiện thuận lợi gây bệnh lao màng phổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Mệt nhọc.",
+        "B": "Thiếu ăn.",
+        "C": "Khí hậu lạnh",
+        "D": "Cơ địa dị ứng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Ho trong lao màng phổi thể tràn dịch tăng lên khi:",
+      "options": {
+        "A": "Khi ngồi",
+        "B": "Khi nằm nghiêng bên tràn dịch",
+        "C": "Khi nằm nghiêng bên không tràn dịch",
+        "D": "Khi thay đổi tư thế"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "De Fancis, Albanc, Klosk đề xuất sinh thiết màng phổi bằng kim khi nào:",
+      "options": {
+        "A": "1810",
+        "B": "1880",
+        "C": "1882",
+        "D": "1955"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Triệu chứng nào không có trong lao màng phổi đơn thuần:",
+      "options": {
+        "A": "Ho khan",
+        "B": "Ho khạc đàm",
+        "C": "Khó thở",
+        "D": "Đau ngực"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Tràn dịch màng phổi do viêm tụy:",
+      "options": {
+        "A": "Thường bên trái",
+        "B": "Đau vùng thượng vị lan ra sau lưng",
+        "C": "Amylase máu và trong dịch màng phổi tăng cao",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Triệu chứng đau ngực trong lao phổi là do:",
+      "options": {
+        "A": "Tổn thương phế quản.",
+        "B": "Tổn thương mạch máu.",
+        "C": "Tổn thương màng phổi.",
+        "D": "A và C đều đúng."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Hậu quả tất nhiên của lao màng phổi không được điều trị:",
+      "options": {
+        "A": "Xẹp phổi",
+        "B": "Dày dính màng phổi, canxi hóa màng phổi",
+        "C": "Viêm phổi",
+        "D": "Nhiễm trùng huyết"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Liều corticoid trong điều trị lao màng phổi:",
+      "options": {
+        "A": "Prednisone 0.5mg/kg/ngày",
+        "B": "Prednisone 1mg/kg/ngày",
+        "C": "Prednisone 1.5mg/kg/ngày",
+        "D": "Prednisone 2mg/kg/ngày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Đặc điểm sinh thiết màng phổi trong lao màng phổi:",
+      "options": {
+        "A": "Kỹ thuật gây nhiều tai biến",
+        "B": "Kết quả dương tính nhiều và nhanh hơn cấy",
+        "C": "Độ nhạy 90%",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Kim được dùng trong sinh thiết màng phổi",
+      "options": {
+        "A": "Kim Abrams, Kim Franseer",
+        "B": "Kim Abrams, kim castelain",
+        "C": "Kim Castelain, kim westcott",
+        "D": "A, B, C đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Tập vật lý trị liệu trong lao màng phổi nhằm mục đích:",
+      "options": {
+        "A": "Giúp thuốc vào khoang màng phổi tốt hơn",
+        "B": "Giúp dịch thoái lui nhanh",
+        "C": "Chống dày dính màng phổi",
+        "D": "A, C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Dấu hiệu tràn dịch trên hoành là:",
+      "options": {
+        "A": "Dấu Bernou",
+        "B": "Dấu Jose Remy",
+        "C": "Dấu Hampton",
+        "D": "Dấu Westermark"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Dấu hiệu nào không nghĩ đến tràn dịch màng phổi:",
+      "options": {
+        "A": "Khoang gian sườn hẹp",
+        "B": "Lồng ngực bên tổn thương di động kém",
+        "C": "Gõ đục",
+        "D": "Rung thanh giảm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Xét nghiệm có độ đặc hiệu cao trong chẩn đoán lao màng phổi:",
+      "options": {
+        "A": "PCR.",
+        "B": "Soi trực tiếp dịch màng phổi.",
+        "C": "Cấy dịch màng phổi.",
+        "D": "Sinh thiết màng phổi."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Ở nước ta lao màng phổi chiếm tỉ lệ bao nhiêu:",
+      "options": {
+        "A": "24%",
+        "B": "32.9%",
+        "C": "39.2%",
+        "D": "42%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Điều trị lao màng phổi, xét các phát biểu sau: (1) Phối hợp corticoid trong 6–8 tuần; (2) Điều trị với phác đồ 2RHZES/4RHE; (3) Chọc tháo dịch màng phổi thường xuyên để giải áp và chống dày dính màng phổi; (4) Tập vật lý trị liệu hô hấp luôn là cần thiết. Có bao nhiêu PHÁT BIỂU ĐÚNG:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Giai đoạn viêm phổi màng phổi khám sẽ thấy:",
+      "options": {
+        "A": "Rung thanh tăng",
+        "B": "Tiếng thổi ống",
+        "C": "Tiếng cọ màng phổi",
+        "D": "Gõ vang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "CHỌN CÂU SAI: Khi nói về vật lý trị liệu trong điều trị lao màng phổi:",
+      "options": {
+        "A": "Cho bệnh nhân thở sớm để tránh di chứng dày dính",
+        "B": "Thời gian tập thở kéo dài 6 tháng, tập mỗi ngày",
+        "C": "Kết quả được đánh giá bằng X Quang phổi",
+        "D": "Kết quả được đánh giá bằng chức năng hô hấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Vai trò quan trọng nhất của tập vật lý trị liệu trong lao màng phổi là gì?",
+      "options": {
+        "A": "Tăng hấp thu dịch, đặc biệt 2 tuần đầu điều trị",
+        "B": "Chống dày dính màng phổi",
+        "C": "Tăng hiệu quả hấp thu thuốc kháng lao",
+        "D": "Giảm phản ứng miễn dịch tại màng phổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Lao màng phổi chiếm tỉ lệ bao nhiêu:",
+      "options": {
+        "A": "20%",
+        "B": "24%",
+        "C": "30%",
+        "D": "36%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Bệnh nhân nam, 50 tuổi, tràn dịch màng phổi (T) lượng nhiều, chọc dịch màng phổi ra dịch tiết, màu vàng sậm, lympho 90%, ADA 20UI/L, PCR lao (-). Xử trí tiếp theo là:",
+      "options": {
+        "A": "Điều trị lao màng phổi",
+        "B": "Điều trị kháng sinh thông thường",
+        "C": "Sinh thiết màng phổi kết hợp với điều trị kháng lao",
+        "D": "Sinh thiết màng phổi và lấy dịch màng phổi làm Cell block"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Yếu tố nào không có trong dịch màng phổi",
+      "options": {
+        "A": "Protein > 30 g/l",
+        "B": "Rivanta (+)",
+        "C": "Khó tìm thấy trực khuẩn lao",
+        "D": "LDH giảm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Tràn dịch khu trú trên hoành trái trong lao màng phổi có hình ảnh trên X-quang là:",
+      "options": {
+        "A": "Dấu Jose Remy",
+        "B": "Góc Bernou tù",
+        "C": "Hình ảnh bướu mỡ",
+        "D": "Dấu dày cơ hoành"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Đường lan truyền CHÍNH của vi khuẩn lao ra màng phổi:",
+      "options": {
+        "A": "Là hậu quả hoặc do vỡ 1 ổ lao vào màng phổi",
+        "B": "Tổn thương lao ở nhu mô phổi gần màng phổi tiến triển đến xâm nhập vào màng phổi",
+        "C": "Do sự xâm lấn trực tiếp của trực khuẩn lao từ ổ sơ nhiễm vào đường máu, bạch huyết sau đó vào màng phổi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Tràn dịch vùng nách thể khu trú trong lao màng phổi cho hình ảnh trên X quang là gì:",
+      "options": {
+        "A": "Dấu Jose Remy",
+        "B": "Góc Bernou tù",
+        "C": "Hình ảnh bướu ma",
+        "D": "Dấu dày cơ hoành"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Chọc dò màng phổi trong lao màng phổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là thủ thuật nhất thiết phải làm để xác định thật sự có tràn dịch.",
+        "B": "Dịch màng phổi rút ra lần đầu phải được làm xét nghiệm ngay.",
+        "C": "Trong lao màng phổi điển hình, dịch rút ra có màu vàng chanh.",
+        "D": "Dịch rút ra có màu hồng hoặc vàng đục hay đã thành mủ."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Kết quả dịch màng phổi của một bệnh nhân là dịch tiết, 200 tế bào, ADA 4000 UI/L phát biểu nào sau đây là đúng",
+      "options": {
+        "A": "Chưa thể loại trừ mủ màng phổi",
+        "B": "ADA cao nên có thể chẩn đoán lao màng phổi và cho thuốc lao ngay",
+        "C": "Chưa thể loại trừ ung thư màng phổi",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Để phát hiện AFB trong dịch màng phổi, cần phải có ít nhất bao nhiêu vi khuẩn trong 1ml dịch màng phổi:",
+      "options": {
+        "A": "10⁴",
+        "B": "10⁵",
+        "C": "10⁶",
+        "D": "10⁷"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Khi mở màng phổi đặt dẫn lưu lúc chọc kim thăm dò kéo pittong ra thấy xuất hiện khí trong ống và sau đó pittong bị kéo ngược trở lại, việc tiếp theo nên làm là",
+      "options": {
+        "A": "Tiến hành mở màng phổi vì kim vào được khoang màng phổi",
+        "B": "Tiến hành gây tê tại chỗ chuẩn bị mở màng phổi",
+        "C": "Kim thăm dò đã vào nhu mô phổi xem xét lại chẩn đoán và vị trí mở màng phổi",
+        "D": "Tiến hành đặt dẫn lưu bằng Catheter"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "pH dịch màng phổi bao nhiêu nghĩ đến lao:",
+      "options": {
+        "A": "pH # 7.3",
+        "B": "pH # 7.64",
+        "C": "pH # 7",
+        "D": "pH # 6.6"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Lao màng phổi nếu được điều trị thì:",
+      "options": {
+        "A": "Sốt mất sau 2 tuần",
+        "B": "Sốt mất sau 4 tuần",
+        "C": "Sốt mất sau 8 tuần",
+        "D": "Sốt mất sau 10 tuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Lao màng phổi nếu không điều trị tỉ lệ trở thành lao nhu mô phổi là bao nhiêu:",
+      "options": {
+        "A": "60%",
+        "B": "65%",
+        "C": "70%",
+        "D": "80%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Tiêu chuẩn Light: dịch tiết có ... dịch màng phổi > 2/3 giới hạn trên bình thường của máu. \"...\" là:",
+      "options": {
+        "A": "Lactate Dihydrogenase",
+        "B": "Lactate Dihydrogen",
+        "C": "Lactate Dehydrogenase",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Điều trị lao màng phổi gồm:",
+      "options": {
+        "A": "Tháo hết dịch màng phổi để chống dày dính",
+        "B": "Sử dụng Dexamethason trong 6-8 tuần",
+        "C": "Tập vật lý trị liệu luôn là cần thiết",
+        "D": "Sử dụng phác đồ 2ZREHS/4HRE"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Chỉ định corticoid trong lao màng phổi:",
+      "options": {
+        "A": "Dịch màng phổi tái lập nhanh",
+        "B": "Có sự phản ứng mạnh mẽ của cơ thể khi sốt cao",
+        "C": "A,B đều sai",
+        "D": "A,B đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Triệu chứng lâm sàng của viêm màng phổi do lao:",
+      "options": {
+        "A": "Sốt cao, kéo dài, khởi phát từ từ thường gặp nhất.",
+        "B": "Ho khạc đàm do kích thích màng phổi, tăng thêm khi thay đổi tư thế, ho từng cơn ngắn",
+        "C": "Lói ngực bên bị bệnh, giảm khi nghỉ ngơi, tăng lên khi làm việc và nhất khi ho.",
+        "D": "Khó thở do dịch chèn ép vào mô phổi hoặc do bệnh nhân sợ đau."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Yếu tố nào sau đây gợi ý đến tràn dịch màng phổi ác tính:",
+      "options": {
+        "A": "Tràn dịch màng phổi lượng nhiều nhưng không đẩy lệch trung thất",
+        "B": "ADA > 40 UI/L",
+        "C": "PCR lao dịch màng phổi ( - )",
+        "D": "Lympho dịch màng phổi chiếm ưu thế"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Ý nào sau đây không thuộc tiêu chuẩn Light:",
+      "options": {
+        "A": "Protein DMP / protein máu > 0. 5",
+        "B": "LDH DMP > 2/3 giới hạn trên bình thường của LDH máu",
+        "C": "LDH máu > 200 U/L",
+        "D": "LDH DMP / LDH máu > 0. 6"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Trong tuần đầu tràn dịch màng phổi do lao, tế bào trong dịch màng phổi chủ yếu",
+      "options": {
+        "A": "Neutrophils",
+        "B": "Lymphocytes",
+        "C": "Eosinophils",
+        "D": "Mesothelial cells"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Ở trẻ em lao màng phổi thường gặp ở độ tuổi nào:",
+      "options": {
+        "A": "<1 tuổi",
+        "B": "1 - 4 tuổi",
+        "C": "5 - 9 tuổi",
+        "D": "10 - 15 tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Điều kiện thuận lợi gây lao màng phổi:",
+      "options": {
+        "A": "Trẻ em được tiêm phòng BCG đầy đủ",
+        "B": "Đang điều trị lao",
+        "C": "Lao sơ nhiễm, phát hiện muộn hoặc không được điều trị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Tiêu chuẩn vàng chẩn đoán lao màng phổi",
+      "options": {
+        "A": "Soi tìm AFB đàm dương tính",
+        "B": "Soi tìm AFB dịch màng phổi dương tính",
+        "C": "Sinh thiết có nang lao ở màng phổi tạng",
+        "D": "B, C đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}
