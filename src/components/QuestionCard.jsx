@@ -9,6 +9,7 @@ import {
   RotateCcw,
 } from 'lucide-react';
 import QuestionNote from './QuestionNote';
+import QuestionImages from './QuestionImages';
 
 export default function QuestionCard({
   question,
@@ -29,6 +30,7 @@ export default function QuestionCard({
   hasPrev,
   hasNext,
   optionOrder,
+  onOpenLightbox,
 }) {
   if (!question) {
     return (
@@ -104,6 +106,8 @@ export default function QuestionCard({
       </header>
 
       <h2 className="question-text">{question.question}</h2>
+
+      <QuestionImages question={question} onOpenLightbox={onOpenLightbox} />
 
       <div className="options-list" role="radiogroup" aria-label={`Đáp án câu ${question.id}`}>
         {keys.map((letter) => {

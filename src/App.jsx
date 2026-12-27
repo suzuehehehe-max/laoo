@@ -46,6 +46,7 @@ import ReviewView from './components/ReviewView';
 import LessonMenu from './components/LessonMenu';
 import AuthButton from './components/AuthButton';
 import ThemePicker from './components/ThemePicker';
+import ImageLightbox from './components/ImageLightbox';
 
 const NUMBER_TO_LETTER = ['A', 'B', 'C', 'D'];
 
@@ -165,6 +166,25 @@ export default function App() {
   });
   const [examState, setExamState] = useState(null);
 
+  // Fullscreen image lightbox state (shared across Practice, Exam, and Review)
+  const [lightbox, setLightbox] = useState(null);
+
+  const handleOpenLightbox = useCallback(
+    (payload) => {
+      cancelAutoNext();
+      setLightbox(payload);
+    },
+    [cancelAutoNext]
+  );
+
+  const handleCloseLightbox = useCallback(() => {
+    setLightbox(null);
+  }, []);
+
+  const handleChangeLightboxIndex = useCallback((nextIndex) => {
+    setLightbox((prev) => (prev ? { ...prev, index: nextIndex } : prev));
+  }, []);
+
   useEffect(() => {
     activeQuizIdRef.current = activeQuizId;
   }, [activeQuizId]);
@@ -204,7 +224,8 @@ export default function App() {
 
   useEffect(() => {
     cancelAutoNext();
-  }, [mode, cancelAutoNext]);
+    setLightbox(null);
+  }, [mode, activeQuizId, cancelAutoNext]);
 
   // Subscribe to Firebase Auth state
   useEffect(() => {
@@ -854,6 +875,7 @@ export default function App() {
   // Conflict-free keyboard shortcuts: 1-4 answer, A/D or Arrows nav, B bookmark
   useEffect(() => {
     const onKeyDown = (e) => {
+      if (lightbox) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const tag = e.target?.tagName?.toLowerCase();
       if (
@@ -912,6 +934,7 @@ export default function App() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [
+    lightbox,
     mode,
     currentPracticeQuestion,
     examState,
@@ -1262,6 +1285,7 @@ export default function App() {
                   onNext={goPracticeNext}
                   hasPrev={currentPracticeIndex > 0}
                   hasNext={currentPracticeIndex < visiblePracticeQuestions.length - 1}
+                  onOpenLightbox={handleOpenLightbox}
                 />
               </div>
 
@@ -1476,6 +1500,7 @@ export default function App() {
                   onNext={() => goExamIndex(examState.currentIndex + 1)}
                   hasPrev={examState.currentIndex > 0}
                   hasNext={examState.currentIndex < examState.questions.length - 1}
+                  onOpenLightbox={handleOpenLightbox}
                 />
               </div>
 
@@ -1503,9 +1528,16 @@ export default function App() {
             notes={notes}
             onToggleBookmark={handleToggleBookmark}
             onChangeNote={handleChangeNote}
+            onOpenLightbox={handleOpenLightbox}
           />
         )}
       </main>
+
+      <ImageLightbox
+        lightbox={lightbox}
+        onClose={handleCloseLightbox}
+        onChangeIndex={handleChangeLightboxIndex}
+      />
 
       {toast && (
         <div role="status" id="app-toast" className={`toast-banner ${toast.type}`}>

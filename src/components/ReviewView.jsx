@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Search, Eye, EyeOff, Bookmark } from 'lucide-react';
 import QuestionNote from './QuestionNote';
+import QuestionImages from './QuestionImages';
 
 function normalizeSearch(str) {
   return str
@@ -17,6 +18,7 @@ export default function ReviewView({
   notes,
   onToggleBookmark,
   onChangeNote,
+  onOpenLightbox,
 }) {
   const [query, setQuery] = useState('');
   const [showAnswers, setShowAnswers] = useState(true);
@@ -133,6 +135,8 @@ export default function ReviewView({
                 </div>
 
                 <h3 className="review-q-text">{q.question}</h3>
+
+                <QuestionImages question={q} onOpenLightbox={onOpenLightbox} compact />
 
                 <div className="review-options">
                   {Object.entries(q.options).map(([letter, text]) => {
