@@ -1,0 +1,1355 @@
+{
+  "id": "thoat-vi-ben-dui",
+  "title": "Thoát vị bẹn - đùi",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/THOÁT_VỊ_BẸN_-_ĐÙI_Ngoại_bệnh_lý_I_113_câu_hỏi.pdf",
+  "totalQuestions": 113,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vị trí thường xảy ra thoát vị thành bụng nhất là:",
+      "options": {
+        "A": "Thượng vị",
+        "B": "Rốn",
+        "C": "Vùng bẹn – đùi",
+        "D": "Bờ ngoài đường cung"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Cấu trúc nào sau đây KHÔNG tạo nên tam giác Hesselbach:",
+      "options": {
+        "A": "Dây chằng Poupart",
+        "B": "Dây chằng Cooper",
+        "C": "Động mạch thượng vị dưới",
+        "D": "Bờ ngoài cơ thẳng bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Giới hạn của lỗ cơ lược, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gân kết hợp",
+        "B": "Ngành trên xương mu",
+        "C": "Cơ thắt lưng chậu",
+        "D": "Động mạch thượng vị dưới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Yếu tố thuận lợi dẫn đến thoát vị bẹn ở người trưởng thành là:",
+      "options": {
+        "A": "Tinh hoàn bên phải xuống chậm hơn bên trái",
+        "B": "Sự suy yếu của thành bụng ở người lớn tuổi",
+        "C": "Có vết mổ hay thương tích vùng bẹn",
+        "D": "Táo bón kinh niên vô căn hoặc do u đại tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Yếu tố thuận lợi dẫn đến thoát vị bẹn ở người trưởng thành là:",
+      "options": {
+        "A": "Tồn tại ống phúc tinh mạc hoặc ống Nuck",
+        "B": "Sự suy yếu của thành bụng ở người lướn tuổi",
+        "C": "Có vết mổ hay thương tích vùng bẹn",
+        "D": "Tiểu khó do tăng sinh lành tính tuyến tiền liệt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Yếu tố thuận lợi dẫn đến thoát vị bẹn ở người trưởng thành là:",
+      "options": {
+        "A": "Tinh hoàn bên phải xuống chậm hơn bên trái",
+        "B": "Sự suy yếu của thành bụng ở người lướn tuổi",
+        "C": "Có vết mổ hay thương tích vùng bẹn",
+        "D": "Ho kéo dài do viêm phế quản mạn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Yếu tố thuận lợi dẫn đến thoát vị bẹn ở người trưởng thành là:",
+      "options": {
+        "A": "Tinh hoàn bên phải xuống chậm hơn bên trái",
+        "B": "Sự suy yếu của thành bụng ở người lướn tuổi",
+        "C": "Có vết mổ hay thương tích vùng bẹn",
+        "D": "Cổ trướng, khối u lớn trong ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Phát biểu nào sau đây là ĐÚNG khi nói về dịch tễ học của thoát vị bẹn – đùi:",
+      "options": {
+        "A": "Tỷ lệ nam giới mắc thoát vị đùi cao hơn nữ giới",
+        "B": "Đa số các thoát vị vùng bẹn – đùi là thoát vị trực tiếp",
+        "C": "Nam giới dưới 40 tuổi dễ mắc thoát vị bẹn trực tiếp",
+        "D": "Khoảng một nửa trường hợp nam giới mắc thoát vị đùi sẽ có kèm theo thoát vị gián tiếp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Phát biểu nào sau đây là ĐÚNG khi nói về dịch tễ học của thoát vị bẹn – đùi:",
+      "options": {
+        "A": "Tỷ lệ nam giới mắc thoát vị đùi cao hơn nữ giới",
+        "B": "Đa số các thoát vị thành bụng xảy ra ở vùng bẹn – đùi",
+        "C": "Nam giới dưới 40 tuổi dễ mắc thoát vị bẹn trực tiếp",
+        "D": "Thoát vị đùi chiếm 50% thoát vị ở vùng bẹn đùi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phát biểu nào sau đây là ĐÚNG khi nói về dịch tễ học của thoát vị bẹn – đùi:",
+      "options": {
+        "A": "Tỷ lệ nam giới mắc thoát vị bẹn cao hơn nữ giới",
+        "B": "Khoảng 1/3 các thoát vị thành bụng xảy ra ở vùng bẹn – đùi",
+        "C": "Nam giới dưới 40 tuổi dễ mắc thoát vị bẹn trực tiếp",
+        "D": "Thoát vị bẹn chiếm 10% thoát vị ở vùng bẹn đùi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Phát biểu nào sau đây là KHÔNG ĐÚNG:",
+      "options": {
+        "A": "Thoát vị bẹn gián tiếp thường gặp bên phải",
+        "B": "Thoát vị đùi thường gặp bên trái",
+        "C": "Thiếu hụt collagen mô có thể dẫn đến thoát vị bẹn trực tiếp",
+        "D": "Thoát vị bẹn trực tiếp thường gặp ở người lớn tuổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Thoát vị bẹn đùi chiếm khoảng 2/3 các thoát vị thành bụng và 2/3 trong số đó là thoát vị gián tiếp.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Thoát vị bẹn đùi chiếm khoảng 2/3 các thoát vị thành bụng và 2/3 trong số đó là thoát vị trực tiếp.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Thoát vị bẹn đùi chiếm khoảng 1/3 các thoát vị thành bụng và 2/3 trong số đó là thoát vị trực tiếp.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Yếu tố nguy cơ gây thoát vị bẹn ở người trưởng thành, NGOẠI TRỪ:",
+      "options": {
+        "A": "Béo phì",
+        "B": "Bệnh phổi tắc nghẽn mạn tính",
+        "C": "Sỏi niệu quản",
+        "D": "Thai kỳ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Yếu tố nguy cơ gây thoát vị bẹn ở người trưởng thành, NGOẠI TRỪ:",
+      "options": {
+        "A": "Béo phì",
+        "B": "Bệnh phổi tắc nghẽn mạn tính",
+        "C": "Cơn đau quặn thận",
+        "D": "Thẩm phân phúc mạc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Các yêu cầu khi chẩn đoán và lên kế hoạch điều trị thoát vị bẹn – đùi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chẩn đoán xác định và chẩn đoán phân biệt",
+        "B": "Chẩn đoán các yếu tố ảnh hưởng tái phát",
+        "C": "Chẩn đoán các yếu tố nguy cơ khi phẫu thuật",
+        "D": "Chẩn đoán biến chứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Khi thực hiện nghiệm pháp chạm ngón, thoát vị đùi sẽ:",
+      "options": {
+        "A": "Chạm đầu ngón tay",
+        "B": "Chạm mặt bên ngón tay",
+        "C": "Không chạm vào ngón tay",
+        "D": "Chạm vào đốt ngón tay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Vị trí thực hiện nghiệm pháp chạm ngón là:",
+      "options": {
+        "A": "Lỗ bẹn sâu",
+        "B": "Lỗ bẹn nông",
+        "C": "Tam giác Hesselbach",
+        "D": "Lỗ cơ lược"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Phát biểu nào sau đây KHÔNG đúng:",
+      "options": {
+        "A": "Thoát vị bẹn trực tiếp không thể bị nghẹt",
+        "B": "Thoát vị đùi rất dễ bị nghẹt",
+        "C": "Thoát vị bẹn gián tiếp có thể bị nghẹt",
+        "D": "Thoát vị bẹn trực tiếp, thoát vị bẹn gián tiếp và thoát vị đùi đều có thể bị nghẹt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Khi làm nghiệm pháp chặn lỗ bẹn sâu, thoát vị bẹn trực tiếp sẽ:",
+      "options": {
+        "A": "Không xuất hiện",
+        "B": "Xuống bìu",
+        "C": "Xuất hiện",
+        "D": "Không thể áp dụng nghiệm pháp này để khám thoát vị bẹn trực tiếp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Chọn câu ĐÚNG:",
+      "options": {
+        "A": "Thoát vị bẹn trực tiếp nằm ngoài tam giác Hesselbach",
+        "B": "Thoát vị bẹn trực tiếp nằm trong tam giác Hesselbach",
+        "C": "Thoát vị bẹn gián tiếp nằm trong tam giác Hesselbach",
+        "D": "Thoát vị đùi nằm trong tam giác Hesselbach"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Thoát vị bẹn trực tiếp thường được chẩn đoán phân biệt với các bệnh lý sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tràn dịch màng tinh",
+        "B": "Phình động mạch đùi",
+        "C": "Viêm hạch bẹn",
+        "D": "U mỡ thành bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Thoát vị bẹn trực tiếp thường được chẩn đoán phân biệt với các bệnh lý sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "U tinh hoàn",
+        "B": "Phình động mạch đùi",
+        "C": "Viêm hạch bẹn",
+        "D": "U mỡ thành bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Các yếu tố nguy cơ dẫn đến tái phát sau mổ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hút thuốc lá",
+        "B": "Phì đại tiền liệt tuyến",
+        "C": "Táo bón kéo dài",
+        "D": "Tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Loại thoát vị có tỷ lệ nghẹt cao nhất trong tất cả các thoát vị thành bụng là:",
+      "options": {
+        "A": "Thoát vị bẹn gián tiếp",
+        "B": "Thoát vị đùi",
+        "C": "Thoát vị bịt",
+        "D": "Thoát vị rốn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Biến chứng nghiêm trọng của thoát vị là:",
+      "options": {
+        "A": "Chấn thương khối thoát vị",
+        "B": "Thoát vị nghẹt",
+        "C": "Thoát vị kẹt",
+        "D": "Loét da ở vị trí thoát vị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Đặc điểm giúp phân biệt phân biệt thoát vị kẹt và thoát vị nghẹt:",
+      "options": {
+        "A": "Vị trí",
+        "B": "Kích thước khối thoát vị",
+        "C": "Khả năng đẩy lên được",
+        "D": "Mức độ sưng, đau của khối thoát vị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Trong chẩn đoán thoát vị bẹn-đùi, siêu âm có thể: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xác định được nội dung trong khối thoát vị bẹn.",
+        "B": "Xác định ruột trong khối thoát vị nghẹt bị hoại tử",
+        "C": "Xác định được bệnh nang nước thừng tinh.",
+        "D": "Xác định được bệnh tràn dịch màng tinh."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Trong chẩn đoán thoát vị bẹn-đùi, vai trò của siêu âm có thể: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xác định được nội dung trong khối thoát vị bẹn.",
+        "B": "Xác định thoát vị bẹn nghẹt hay không nghẹt.",
+        "C": "Xác định được bệnh nang nước thừng tinh.",
+        "D": "Không có đáp án sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Biến chứng của thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thoát vị kẹt",
+        "B": "Thoát vị nghẹt",
+        "C": "Tắc ruột",
+        "D": "Chảy máu khối thoát vị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Điều nào sau đây là SAI khi nói về thoát vị bẹn nghẹt:",
+      "options": {
+        "A": "Bệnh nhân có khối thoát vị và đau khắp bụng kèm ói",
+        "B": "Một khối thoát vị bình thường có thể nghẹt bất kỳ lúc nào",
+        "C": "Thoát vị nghẹt cần phải phẫu thuật cấp cứu",
+        "D": "Dễ dàng loại trừ thoát vị nghẹt bằng khám lâm sàng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Tình huống lâm sàng: Bệnh nhân nam, 86, vào viện vì đau khối phòng vùng bẹn phải, tiền sử khối phồng xuất hiện khi làm việc nặng, khối phồng mất khi nghỉ ngơi. Khám lâm sàng, ghi nhận khối phồng vùng bẹn, ấn không xẹp, đau nhiều, da vùng khối phồng viêm đỏ. Chẩn đoán lâm sàng trên bệnh nhân này là:",
+      "options": {
+        "A": "Thoát vị bẹn nghẹt",
+        "B": "Thoát vị bẹn dính",
+        "C": "Thoát vị bẹn tinh hoàn, mào tinh hoàn",
+        "D": "Viêm tinh hoàn, mào tinh hoàn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Bệnh nhân nam, 86, vào viện vì đau khối phòng vùng bẹn phải, tiền sử khối phồng xuất hiện khi làm việc nặng, khối phồng mất khi nghỉ ngơi. Khám lâm sàng, ghi nhận khối phồng vùng bẹn, ấn không xẹp, đau nhiều, da vùng khối phồng viêm đỏ.Những thăm khám cần thực hiện thêm trong khám lâm sàng để giúp chẩn đoán là:",
+      "options": {
+        "A": "Thăm khám tinh hoàn",
+        "B": "Nghiệm pháp chẹn lỗ bẹn sau",
+        "C": "Nghiệm pháp chạm ngón",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Bệnh nhân nam, 86, vào viện vì đau khối phòng vùng bẹn phải, tiền sử khối phồng xuất hiện khi làm việc nặng, khối phồng mất khi nghỉ ngơi. Khám lâm sàng, ghi nhận khối phồng vùng bẹn, ấn không xẹp, đau nhiều, da vùng khối phồng viêm đỏ.Để giúp chẩn đoán xác định, những cận lâm sàng đầu tay có thể áp dụng là:",
+      "options": {
+        "A": "Siêu âm vùng bẹn bìu",
+        "B": "Chụp cắt lớp vi tính",
+        "C": "Chụp cộng hưởng từ vùng chậu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Bệnh nhân nữ, 86, vào viện vì đau vùng bẹn phải kèm chướng bụng, bí trung tiện, không bí đại tiện, tiền sử không ghi nhân khối phồng vùng bẹn. Khám lâm sàng, không ghi nhận khối phồng vùng bẹn, siêu âm bụng: ghi nhận các quai ruột chướng hơi. Chẩn đoán lâm sàng có thể nghĩ đến trên bệnh nhân này là:",
+      "options": {
+        "A": "Tắc ruột non",
+        "B": "Thoát vị đùi nghẹt",
+        "C": "Thoát vị bịt",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Bệnh nhân nữ, 86, vào viện vì đau vùng bẹn phải kèm chướng bụng, bí trung tiện, không bí đại tiện, tiền sử không ghi nhân khối phồng vùng bẹn. Khám lâm sàng, không ghi nhận khối phồng vùng bẹn, siêu âm bụng: ghi nhận các quai ruột chướng hơi.Những thăm khám cần thực hiện thêm trong khám lâm sàng để giúp chẩn đoán là:",
+      "options": {
+        "A": "Thăm trực tràng",
+        "B": "Khám sẹo mổ thành bụng",
+        "C": "Dấu hiệu Howship-Romberg",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Bệnh nhân nữ, 86, vào viện vì đau vùng bẹn phải kèm chướng bụng, bí trung tiện, không bí đại tiện, tiền sử không ghi nhân khối phồng vùng bẹn. Khám lâm sàng, không ghi nhận khối phồng vùng bẹn, siêu âm bụng: ghi nhận các quai ruột chướng hơi. Xử trí tiếp theo trong trường hợp này là:",
+      "options": {
+        "A": "Siêu âm bụng lại sau 6 – 12 giờ theo dõi",
+        "B": "Chụp x quang bụng không chuẩn bị",
+        "C": "Chụp cắt lớp vi tính bụng – tiểu khung",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Bệnh nhân nam 16 tuổi, bìu to 2 tháng nay, không có triệu chứng cơ năng gì khác. Thăm khám ghi nhận 1 khối to vùng bìu, kích thước 6cm, ấn không xẹp, không đau. Với dữ kiện đã có, chẩn đoán phù hợp nhất là, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tràn dịch màng tinh hoàn",
+        "B": "Dãn tĩnh mạch thừng tinh",
+        "C": "Thoát vị bẹn",
+        "D": "Xoắn tinh hoàn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Bệnh nhân nam 16 tuổi, bìu to 2 tháng nay, không có triệu chứng cơ năng gì khác. Thăm khám ghi nhận 1 khối to vùng bìu, kích thước 6cm, ấn không xẹp, không đau. Tiếp theo cần làm trên bệnh nhân này là:",
+      "options": {
+        "A": "Siêu âm vùng bẹn bìu",
+        "B": "Nghiệm pháp soi đèn",
+        "C": "Chọc hút dịch",
+        "D": "Chụp cắt lớp vi tính"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Bệnh nhân nữ, 30 tuổi, vào viện vì khối phồng bẹn trái xuống tới môi lớn, khối phồng có lúc ấn xẹp, không đau. Với dữ kiện đã có, chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Thoát vị bẹn trực tiếp",
+        "B": "Thoát vị môi lớn",
+        "C": "Thoát vị đùi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Bệnh nhân nữ, 30 tuổi, vào viện vì khối phồng bẹn đùi trái, thăm khám khối phồng nằm dưới nếp bẹn, khối phồng ấn xẹp hoàn toàn, không đau. Với dữ kiện đã có, chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Thoát vị môi lớn",
+        "B": "Thoát vị đùi",
+        "C": "Bướu bã",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Bệnh nhân nữ, 30 tuổi, vào viện vì khối phồng bẹn đùi trái, thăm khám khối phồng nằm dưới nếp bẹn, khối phồng ấn xẹp 1 phần, đẩy trượt, không đau. Với dữ kiện đã có, chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Thoát vị môi lớn",
+        "B": "Thoát vị đùi",
+        "C": "Bướu bã",
+        "D": "Bướu mỡ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Bệnh nhân nữ, 30 tuổi, vào viện vì khối phồng bẹn đùi trái, thăm khám khối phồng nằm dưới nếp bẹn, mềm, đập theo nhịp mạch, ấn không đau. Với dữ kiện đã có, chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Bệnh phình động mạch",
+        "B": "Thoát vị đùi",
+        "C": "Bướu bã",
+        "D": "Bướu mỡ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Bệnh nhân 26 tuổi có một khối vùng bẹn phải khoảng 3 năm nay. Khám sờ được một khối không có mạch đập và xuống tới bìu. Chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Thoát vị bẹn trực tiếp",
+        "B": "Thoát vị bẹn gián tiếp",
+        "C": "Thoát vị đùi",
+        "D": "Thoát vị Spigel"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Chống chỉ định của phẫu thuật điều trị thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bệnh nhân có yếu tố nguy cơ phẫu thuật",
+        "B": "Trẻ em < 2 tuổi",
+        "C": "Bệnh nhân có yếu tố nguy cơ tái phát cao",
+        "D": "Bệnh nhân có sẹo mổ cũ vùng bụng dưới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Độ tuổi phù hợp để phẫu thuật điều trị thoát vị thoát vị bẹn bẩm sinh ở trẻ em là:",
+      "options": {
+        "A": "Mổ ngay khi phát hiện lúc sinh",
+        "B": "Từ 30 ngày tuổi đến dưới 1 năm tuổi",
+        "C": "Từ sau 1 tuổi đến dưới 2 tuổi",
+        "D": "Từ 2 tuổi trở lên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Các quy tắc chung của phẫu thuật điều trị thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Làm giảm khẩu kính của thừng tinh",
+        "B": "Xử trí túi thoát vị",
+        "C": "Làm hẹp lỗ bẹn sâu và tăng cường thành bẹn sau",
+        "D": "Đặt mảnh ghép với mọi trường hợp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Chọn câu ĐÚNG khi nói về phẫu thuật điều trị thoát vị bẹn:",
+      "options": {
+        "A": "Tuyệt đối không được cắt cơ nâng bìu để làm giảm khẩu kính thừng tinh",
+        "B": "Cắt phải dây chằng tròn là một biến chứng nghiêm trọng khi phẫu thuật thoát vị bẹn ở nữ",
+        "C": "Không phải trường hợp nào cũng có thể đặt mảnh ghép nhân tạo",
+        "D": "Đối với thoát vị bẹn trực tiếp phải cắt bỏ túi thoát vị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Chọn câu ĐÚNG khi nói về phẫu thuật điều trị thoát vị bẹn:",
+      "options": {
+        "A": "Tuyệt đối không được cắt cơ nâng bìu để làm giảm khẩu kính thừng tinh",
+        "B": "Cắt phải dây chằng tròn là một biến chứng nghiêm trọng khi phẫu thuật thoát vị bẹn ở nữ",
+        "C": "Đối với túi thoát vị gián tiếp có thể chỉ cần bóc tách trọn vẹn và đẩy vào trong",
+        "D": "Không cần phải bảo tồn bó mạch thừng tinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Cấu trúc không cần bảo tồn khi phẫu tích thừng tinh:",
+      "options": {
+        "A": "Bó mạch thừng tinh",
+        "B": "Ống dẫn tinh",
+        "C": "Cơ nâng bìu",
+        "D": "Bó mạch thượng vị dưới"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Cấu trúc bên trong ống Nuck ở nữ là:",
+      "options": {
+        "A": "Dây chằng tròn tử cung",
+        "B": "Dây chằng rộng",
+        "C": "Dây chằng tử cung - cùng",
+        "D": "Dây chằng tử cùng - buồng trứng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Các phương pháp phẫu thuật điều trị thoát vị bẹn sử dụng mô tự thân, NGOẠI TRỪ:",
+      "options": {
+        "A": "McVay",
+        "B": "Bassini",
+        "C": "Shouldice",
+        "D": "Lichtenstein"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Cấu trúc KHÔNG được sử dụng trong phẫu thuật Bassini:",
+      "options": {
+        "A": "Dây chằng bẹn",
+        "B": "Gân kết hợp",
+        "C": "Mạc ngang",
+        "D": "Dây chằng Cooper"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Cấu trúc KHÔNG được sử dụng trong phẫu thuật McVay:",
+      "options": {
+        "A": "Dây chằng lược",
+        "B": "Dây chằng bẹn",
+        "C": "Dây chằng khuyết",
+        "D": "Gân kết hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Ưu điểm của phương pháp McVay so với các phương pháp sử dụng mô tự thân khác:",
+      "options": {
+        "A": "Ít đau",
+        "B": "Dễ thực hiện",
+        "C": "Rẻ tiền",
+        "D": "Điều trị được thoát vị đùi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Ưu điểm của phẫu thuật Shouldice:",
+      "options": {
+        "A": "Dễ thực hiện",
+        "B": "Không phụ thuộc độ chắc của mô",
+        "C": "Điều trị được thoát vị đùi",
+        "D": "Vững chắc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Phương pháp phục hồi thành bẹn thường được sử dụng trong các trường hợp thoát vị bẹn nghẹt chưa hoại tử ruột:",
+      "options": {
+        "A": "Bassini",
+        "B": "Shouldice",
+        "C": "McVay",
+        "D": "Lichtenstein"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Khuyết điểm của phẫu thuật Lichtenstein:",
+      "options": {
+        "A": "Khó thực hiện",
+        "B": "Phụ thuộc vào độ chắc của mô",
+        "C": "Đau nhiều sau mổ",
+        "D": "Dễ bị nhiễm trùng mảnh ghép nếu không tuân thủ quy tắc vô khuẩn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Khuyết điểm của phẫu thuật Lichtenstein:",
+      "options": {
+        "A": "Khó thực hiện",
+        "B": "Phụ thuộc vào độ chắc của mô",
+        "C": "Đau nhiều sau mổ",
+        "D": "Đắt tiền so với sử dụng mảnh ghép tự thân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Ưu điểm của phẫu thuật Lichtenstein, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dễ thực hiện",
+        "B": "Không phụ thuộc vào độ chắc mô",
+        "C": "Không căng nên ít đau sau mổ",
+        "D": "Có thể điều trị được thoát vị đùi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Phẫu thuật khâu gân kết hợp và mạc ngang vào dây chằng bẹn là:",
+      "options": {
+        "A": "Phẫu thuật Bassini",
+        "B": "Phẫu thuật Shouldice",
+        "C": "Phẫu thuật McVay",
+        "D": "Phẫu thuật Lichtenstein"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Phẫu thuật khâu gấp nếp gân kết hợp và mạc ngang vào dây chằng bẹn là:",
+      "options": {
+        "A": "Phẫu thuật Bassini",
+        "B": "Phẫu thuật Shouldice",
+        "C": "Phẫu thuật McVay",
+        "D": "Phẫu thuật Lichtenstein"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Phẫu thuật khâu gân kết hợp và mạc ngang vào dây chằng lược là:",
+      "options": {
+        "A": "Phẫu thuật Bassini",
+        "B": "Phẫu thuật Shouldice",
+        "C": "Phẫu thuật McVay",
+        "D": "Phẫu thuật Lichtenstein"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Phẫu thuật điều trị cả thoát vị bẹn và thoát vị đùi là:",
+      "options": {
+        "A": "Phẫu thuật Bassini",
+        "B": "Phẫu thuật Shouldice",
+        "C": "Phẫu thuật McVay",
+        "D": "Phẫu thuật Lichtenstein"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Phương pháp phục hồi thành bẹn thường được sử dụng trong các trường hợp thoát vị bẹn nghẹt có hoại tử ruột:",
+      "options": {
+        "A": "Bassini",
+        "B": "Shouldice",
+        "C": "McVay",
+        "D": "Lichtenstein"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Phương pháp phục hồi thành bẹn thường được sử dụng trong các trường hợp thoát vị kẹt:",
+      "options": {
+        "A": "Bassini",
+        "B": "Shouldice",
+        "C": "McVay",
+        "D": "Lichtenstein"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Phương pháp phẫu thuật lý tưởng nhất dùng để điều trị thoát vị kẹt:",
+      "options": {
+        "A": "TEP",
+        "B": "TAPP",
+        "C": "Lichtenstein",
+        "D": "Shouldice"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Chỉ số g/m² trên mảnh ghép thể hiện:",
+      "options": {
+        "A": "Số gam vật liệu trên 1 m² mảnh ghép",
+        "B": "Khả năng chịu lực của mảnh ghép tính theo diện tích",
+        "C": "Số mắt lưới trên 1 m²",
+        "D": "Sức căng bề mặt của mảnh ghép phân bó theo diện tích"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG:",
+      "options": {
+        "A": "Phương pháp TEP phải xẻ lá phúc mạc thành để đi vào khoang tiền phúc mạc",
+        "B": "Phương pháp TAPP không được làm thủng lá phúc mạc thành",
+        "C": "TEP và TAPP là các phương pháp tiếp cận ngả sau",
+        "D": "Thời gian thực hiện TEP thường lâu hơn TAPP"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG:",
+      "options": {
+        "A": "Phương pháp TAAP phải xẻ lá phúc mạc thành để đi vào khoang tiền phúc mạc",
+        "B": "Phương pháp TAPP không được làm thủng lá phúc mạc thành",
+        "C": "TEP và TAPP là các phương pháp tiếp cận ngả trước",
+        "D": "Thời gian thực hiện TEP thường lâu hơn TAPP"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG:",
+      "options": {
+        "A": "Phương pháp TAAP phải xẻ lá phúc mạc tạng để đi vào khoang tiền phúc mạc",
+        "B": "Phương pháp TEP không được làm thủng lá phúc mạc thành",
+        "C": "TEP và TAPP là các phương pháp tiếp cận ngả trước",
+        "D": "Thời gian thực hiện TEP thường lâu hơn TAPP"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Đối tượng lý tưởng nhất của phẫu thuật nội soi điều trị thoát vị bẹn:",
+      "options": {
+        "A": "Bệnh nhân có sẹo mổ cũ vùng bụng dưới",
+        "B": "Bệnh nhân béo phì",
+        "C": "Bệnh nhân có thoát vị bẹn hai bên",
+        "D": "Bệnh nhân thoát vị kẹt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Phương pháp phẫu thuật lý tưởng nhất dùng để điều trị thoát vị bẹn, thoát vị đùi và thoát vị bịt:",
+      "options": {
+        "A": "TEP",
+        "B": "Lichtenstein",
+        "C": "McVay",
+        "D": "Shouldice"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Đào tạo phẫu thuật viên thoát vị nên đi theo trình tự nào sau đây:",
+      "options": {
+        "A": "Mổ mở → TEP → TAPP",
+        "B": "Mổ mở → TAPP → TEP",
+        "C": "TEP → TAPP → mổ mở",
+        "D": "TEP → mổ mở → TAPP"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Vật liệu làm mảnh ghép nhân tạo thường được sử dụng nhất hiện nay là:",
+      "options": {
+        "A": "Teflon",
+        "B": "Polyethylene",
+        "C": "Polypropylene",
+        "D": "Polyester"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Điều trị được lựa chọn đối với thoát vị bẹn tái phát sau phẫu thuật Lichtenstein là:",
+      "options": {
+        "A": "Phẫu thuật Phục hồi thành bụng nội soi TEP/ TAAP",
+        "B": "Phẫu thuật Bassini",
+        "C": "Phẫu thuật phục hồi thành bụng đi qua xoang bụng (TAAP)",
+        "D": "Chờ và quan sát vì nó có thể tự phục hồi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Điều trị tốt nhất được lựa chọn đối với thoát vị bẹn 2 bên nghẹt là:",
+      "options": {
+        "A": "Phẫu thuật TEP",
+        "B": "Phẫu thuật Bassini",
+        "C": "Phẫu thuật phục hồi thành bụng đi qua xoang bụng (TAAP)",
+        "D": "Phẫu thuật Lichtenstein"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Biến chứng nào KHÔNG gặp trong phẫu thuật nội soi điều trị thoát vị bẹn:",
+      "options": {
+        "A": "Bí tiểu",
+        "B": "Nhiễm trùng vết mổ",
+        "C": "Viêm tinh hoàn thiếu máu",
+        "D": "Viêm xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Phương pháp phẫu thuật điều trị thoát vị bẹn có tỷ lệ tái phát cao nhất:",
+      "options": {
+        "A": "Bassini",
+        "B": "McVay",
+        "C": "Shouldice",
+        "D": "Lichtenstein"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Các thần kinh có thể bị tổn thương khi phẫu thuật điều trị thoát vị bẹn ngả trước:",
+      "options": {
+        "A": "Thần kinh chậu bẹn",
+        "B": "Thần kinh chậu hạ vị",
+        "C": "Cả a và b đều sai",
+        "D": "Cả a và b đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Đau thần kinh mạn tính là đau kéo dài sau mổ thoát vị bẹn:",
+      "options": {
+        "A": "1 tuần trở lên",
+        "B": "3 tuần trở lên",
+        "C": "1 tháng trở lên",
+        "D": "3 tháng trở lên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Biến chứng sau phẫu thuật điều trị thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tụ máu vết mổ",
+        "B": "Tụ dịch vết mổ",
+        "C": "Tụ dịch ở bìu",
+        "D": "Tụ dịch ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Biến chứng sau phẫu thuật điều trị thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Phù chi dưới",
+        "B": "Phù bìu",
+        "C": "Phù mi mắt",
+        "D": "Viêm tinh hoàn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Biến chứng sau phẫu thuật điều trị thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tái phát",
+        "B": "Thoát vị đối bên",
+        "C": "Tổn thương bàng quang",
+        "D": "Bí tiểu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Các yếu tố nguy cơ của biến chứng viêm thiếu máu tinh hoàn sau phẫu thuật thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Phẫu thuật thoát vị bẹn tái phát",
+        "B": "Khâu cột lỗ bẹn sâu quá chặt",
+        "C": "Tinh hoàn ẩn",
+        "D": "Phẫu tích quá nhiều"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Các thần kinh có thể bị tổn thương trong phẫu thuật nội soi điều trị thoát vị bẹn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thần kinh bì đùi ngoài",
+        "B": "Nhánh sinh dục của thần kinh sinh dục đùi",
+        "C": "Nhánh đùi của thần kinh sinh dục đùi",
+        "D": "Thần kinh chậu hạ vị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Biến chứng thường gặp nhất sau phẫu thuật điều trị thoát vị bẹn là:",
+      "options": {
+        "A": "Bí tiểu",
+        "B": "Tụ máu vết mổ",
+        "C": "Đau mạn tính sau mổ",
+        "D": "Viêm teo tinh hoàn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Tụ máu vết mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất dễ nhiễm trùng; (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật nội soi; (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn. (4). Bí tiểu là biến chứng thường gặp ở phẫu thuật nội soi, thường thoáng quA. Số đặc điểm ĐÚNG:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn:(1). Bí tiểu sau mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất nghiêm trọng.; (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật mổ mở hơn nội soi; (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn.; (4). Đau mạn tính sau mổ thường do thần kinh mọc lên lưới, chiếm 10%. Số đặc điểm ĐÚNG:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Bí tiểu sau mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất nghiêm trọng.; (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật mổ mở hơn nội soi; (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn.; (4). Tụ máu vết mổ thường xảy ra sau mổ mở, tỷ lệ 1-2%.SỐ ĐẶC ĐIỂM ĐÚNG",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Tụ máu vết mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất dễ nhiễm trùng.; (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật nội soi; (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn.; (4). Bí tiểu là biến chứng thường gặp ở phẫu thuật nội soi, thường thoáng qua.",
+      "options": {
+        "A": "(1), (2) và (3)",
+        "B": "(1), (2) và (4)",
+        "C": "(1), (3) và (4)",
+        "D": "(2), (3) và (4)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Bí tiểu sau mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất nghiêm trọng.; (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật mổ mở hơn nội soi; (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn.; (4). Đau mạn tính sau mổ thường do thần kinh mọc lên lưới, chiếm 10%.",
+      "options": {
+        "A": "(1), (2) và (3)",
+        "B": "(1), (2) và (4)",
+        "C": "(1), (3) và (4)",
+        "D": "(2), (3) và (4)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Tụ máu vết mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất dễ nhiễm trùng.; (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật nội soi; (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn.; (4). Bí tiểu là biến chứng thường gặp ở phẫu thuật nội soi, thường thoáng qua. SÔ ĐẶC ĐIỂM SAI:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Bí tiểu sau mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất nghiêm trọng (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật mổ mở hơn nội soi (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn (4). Đau mạn tính sau mổ thường do thần kinh mọc lên lưới, chiếm 10%. Số đặc điểm SAI:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Khi nói về biến chứng của phẫu thuật điều trị thoát vị bẹn: (1). Bí tiểu sau mổ là biến chứng thường gặp nhất, cần can thiệp kịp thời vì rất nghiêm trọng (2). Nhiễm trùng vết mổ gặp nhiều ở phẫu thuật mổ mở hơn nội soi (3). Cột lỗ bẹn sâu quá chặt hoặc phẫu tích quá nhiều có thể làm thiếu máu nuôi tinh hoàn gây viêm teo tinh hoàn. (4). Tụ máu vết mổ thường xảy ra sau mổ mở, tỷ lệ 1-2% Số đặc điểm SAI:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Nhằm hạn chế nhiễm trùng vết mổ, công việc cần làm là:",
+      "options": {
+        "A": "Chuẩn bị kỹ da vùng mổ",
+        "B": "Kháng sinh 7 ngày sau mổ",
+        "C": "Không sử dụng phương pháp dây chằng bẹn để mổ thoát vị đùi",
+        "D": "Giải quyết các yếu tố nguy cơ tái phát"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Lựa chọn phương pháp phẫu thuật phù hợp nhằm tránh tái phát dựa vào:",
+      "options": {
+        "A": "Loại thoát vị và thực tế bệnh nhân",
+        "B": "Loại thoát vị và yếu tố nguy cơ",
+        "C": "Yếu tố nguy cơ và thực tế bệnh nhân",
+        "D": "Yếu tố nguy cơ tái phát và kháng sinh sử dụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Dự phòng tái phát thoát vị bẹn thực hiện cả trước và sau mổ:",
+      "options": {
+        "A": "Điều trị các bệnh lý gây ho, táo bón, bí tiểu,…",
+        "B": "Lựa chọn phẫu thuật phù hợp",
+        "C": "Mổ sớm khi có chẩn đoán thoát vị bẹn đùi",
+        "D": "Hạn chế nhiễm trùng vết mổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Để hạn chế nhiễm trùng trước mổ, lông vùng mổ nên được giữ nguyên sẽ giảm nhiễm trùng hơn là cạo lông.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân nữ 57 tuổi vào viện và khối phồng vùng bẹn trái đẩy lên được, không đen.Tiền sử bệnh nhân chưa ghi nhận bệnh lý nội khoa, PARA 2002 đã mổ lấy thai 2 lần cách đây 20 và 25 năm. Lựa chọn phương pháp phẫu thuật tối ưu cho bệnh nhân này:",
+      "options": {
+        "A": "TEP",
+        "B": "McVay",
+        "C": "Shouldice",
+        "D": "Lihtenstein có thảm sát thoát vị đùi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Một bệnh nhân đến khám vì khối phồng vùng bẹn, khi khám phát hiện một khối to khi bệnh nhân gắng sức nằm ở bờ ngoài cơ thẳng bụng, phía trên dây chằng bẹn và nằm phía trong của động mạch thượng vị dưới, khối không đau. Chẩn đoán có thể là",
+      "options": {
+        "A": "Thoát vị bẹn gián tiếp",
+        "B": "Thoát vị bẹn trực tiếp",
+        "C": "Thoát vị đùi",
+        "D": "Thoát vị bìu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Bệnh nhân thoát vị bẹn phải gián tiếp được chỉ định làm phẫu thuật Bassini, cấu trúc được sử dụng trong phẫu thuật này là",
+      "options": {
+        "A": "Dây chằng bẹn",
+        "B": "Dây chằng Cooper",
+        "C": "Liềm bẹn",
+        "D": "Mảnh ghép nhân tạo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Nhận xét phát biểu sau đây: (A) Thoát vị bẹn gián tiếp thường xuất hiện bên trái do (1) đại tràng xích ma bịt chặt ống đùi bên trái\":",
+      "options": {
+        "A": "A đúng, B đúng, A và B có liên quan",
+        "B": "A đúng, B sai",
+        "C": "A sai, B đúng",
+        "D": "A đúng, B đúng, A và B không liên quan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Bệnh nhân ghi nhận có khối to chứa ruột nằm ngoài tam giác Hasselbach. Chẩn đoán phù hợp là:",
+      "options": {
+        "A": "Thoát vị đùi",
+        "B": "Thoát vị bẹn trực tiếp",
+        "C": "Thoát vị Armyand",
+        "D": "Thoát vị bẹn gián tiếp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Bệnh nhân có khối bẹn xuất hiện đã lâu, mất khi ngủ, mềm, không đau. Biến chứng nghiêm trọng nhất cần cảnh giác trên bệnh nhân là:",
+      "options": {
+        "A": "Thoát vị kẹt",
+        "B": "Thoát vị nghẹt",
+        "C": "Vỡ phình mạch máu",
+        "D": "U di căn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Một bệnh nhân vừa được phẫu thuật Shouldice, biến chứng thường gặp nhất là:",
+      "options": {
+        "A": "Tụ dịch vết mổ",
+        "B": "Viêm tinh hoàn thiếu máu",
+        "C": "Bí tiểu",
+        "D": "Nhiễm trùng vết mổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Để giúp chẩn đoán xác định, những cận lâm sàng đầu tay có thể áp dụng:",
+      "options": {
+        "A": "Siêu âm vùng bẹn bìu",
+        "B": "Chụp cắt lớp vi tính",
+        "C": "Chụp cộng hưởng từ vùng chậu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Thoát vị bẹn đùi chiếm khoảng 1/3 các thoát vị thành bụng và 2/3 trong số đó là thoát vị trực tiếp:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Phát biểu nào sau đây KHÔNG đúng về thoát vị bẹn nghẹt?",
+      "options": {
+        "A": "Thoát vị bẹn trực tiếp không thể bị nghẹt",
+        "B": "Thoát vị đùi rất dễ bị nghẹt",
+        "C": "Thoát vị bẹn gián tiếp có thể bị nghẹt",
+        "D": "Thoát vị bẹn trực tiếp, thoát vị bẹn gián tiếp và thoát vị đùi đều có thể bị nghẹt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Bệnh nhân nam 16 tuổi, bìu to 2 tháng nay, không có triệu chứng cơ năng gì khác. Thăm khám ghi nhận 1 khối to vùng bìu, kích thước 6 cm, ấn không xẹp, không đau. Cận lâm sàng tiếp theo cần làm trên bệnh nhân này là:",
+      "options": {
+        "A": "Chọc hút dịch",
+        "B": "Siêu âm vùng bẹn bìu",
+        "C": "Chụp cắt lớp vi tính",
+        "D": "Nghiệm pháp soi đèn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Vị trí nào thường xảy ra thoát vị thành bụng nhất?",
+      "options": {
+        "A": "Thượng vị",
+        "B": "Rốn",
+        "C": "Vùng bẹn - đùi",
+        "D": "Bờ ngoài đường cung"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Phát biểu nào sau đây là ĐÚNG đối với phẫu thuật TEP điều trị thoát vị bẹn:",
+      "options": {
+        "A": "Phương pháp TEP phải xẻ lá phúc mạc thành để đi vào khoang tiền phúc mạc.",
+        "B": "Phương pháp TEP không được làm thủng lá phúc mạc thành.",
+        "C": "TEP là phương pháp tiếp cận theo ngả trước.",
+        "D": "Thời gian thực hiện TEP thường lâu hơn TAPP."
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

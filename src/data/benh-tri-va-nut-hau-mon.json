@@ -1,0 +1,1781 @@
+{
+  "id": "benh-tri-va-nut-hau-mon",
+  "title": "Bệnh trĩ và nứt hậu môn",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/BỆNH_TRĨ_VÀ_NỨT_HẬU_MÔN_Ngoại_bệnh_lý_I_148_câu_hỏi.pdf",
+  "totalQuestions": 148,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Các nguyên nhân sau đây làm cho áp lực xoang tĩnh mạch trĩ tăng khi đi tiêu, TRỪ:",
+      "options": {
+        "A": "Táo bón",
+        "B": "Tiêu chảy phân nước lượng nhiều",
+        "C": "Tiêu chảy phân nhầy kèm mót rặn",
+        "D": "Ngồi lâu khi đi tiêu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Liên quan đến bệnh trĩ, câu nào sau đây đúng:",
+      "options": {
+        "A": "Là bệnh lý phổ biến",
+        "B": "Phần lớn BN cần đến sự can thiệp về y khoa",
+        "C": "Phần lớn BN là nam giới",
+        "D": "Phần lớn BN ở độ tuổi 65-75"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Bệnh trĩ thường gặp ở những bệnh nhân:",
+      "options": {
+        "A": "Lao động nặng",
+        "B": "Viêm đại – trực tràng mạn tính",
+        "C": "Táo bón",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Vị trí các búi trĩ chính ở người trưởng thành là:",
+      "options": {
+        "A": "3h, 6h và 9h",
+        "B": "3h, 8h và 11h",
+        "C": "1h, 3h và 5h",
+        "D": "6h, 8h và 10h"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Vị trí thường gặp nhất của các búi trĩ trong ống hậu môn là:",
+      "options": {
+        "A": "Trái trước, phải trước và phải sau",
+        "B": "Phải trước, trái trước và trái sau",
+        "C": "Trái bên, phải trước và phải sau",
+        "D": "Trái trước, trái sau và phải bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Theo quan niệm hiện nay, trĩ là:",
+      "options": {
+        "A": "Sự phồng lên tự nhiên của các xoang tĩnh mạch trĩ của tấm đệm hậu môn",
+        "B": "Sự phồng lên bất thường của các xoang tĩnh mạch trĩ của tấm đệm hậu môn",
+        "C": "Sự tăng sinh tự nhiên của các xoang tĩnh mạch trĩ của tấm đệm hậu môn",
+        "D": "Sự tăng sinh bất thường của các xoang tĩnh mạch trĩ của tấm đệm hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Bệnh trĩ, chọn câu đúng nhất:",
+      "options": {
+        "A": "Là bệnh thường gặp ở vùng hậu môn trực tràng",
+        "B": "Là bệnh lành tính thường gặp nhất ở vùng hậu môn trực tràng sau bệnh áp xe - rò hậu môn và nứt hậu môn",
+        "C": "Là bệnh lành tính hiếm gặp",
+        "D": "Bệnh nhân thường đến khám trễ, khi trĩ sa nhiều"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Các nguyên nhân gây đau hậu môn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Trĩ độ 4",
+        "B": "Trĩ ngoại tắc mạch",
+        "C": "Trĩ sa nghẹt",
+        "D": "Nứt hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Khi nói về yếu tố thuận lợi của bệnh trĩ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tình trạng táo bón kéo dài làm ứ đọng máu trong đám rối trĩ tăng lên, búi trĩ xuất hiện và lớn dần, có thể sa ra ngoài hậu môn.",
+        "B": "Bệnh nhân có khối u ở đại tràng sigma-trực tràng và vùng chậu thường có biểu hiện ban đầu bằng bệnh trĩ",
+        "C": "Những bệnh nhân ho nhiều và kéo dài làm cản trở máu tĩnh mạch trở về đại tuần hoàn, dễ mắc bệnh trĩ",
+        "D": "Bệnh nhân bị hội chứng ruột kích thích cũng phải rặn nhiều và có thể dễ mắc bệnh trĩ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Khi nói về yếu tố thuận lợi của bệnh trĩ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tình trạng táo bón kéo dài làm ứ đọng máu trong đám rối trĩ tăng lên, búi trĩ xuất hiện và lớn dần, có thể sa ra ngoài hậu môn.",
+        "B": "Bệnh nhân có khối u ở đại tràng sigma-trực tràng và vùng chậu thường mót rặn sẽ dễ dẫn đến bệnh trĩ",
+        "C": "Những bệnh nhân ho nhiều và kéo dài làm cản trở máu tĩnh mạch trở về đại tuần hoàn, dễ mắc bệnh trĩ",
+        "D": "Bệnh nhân bị hội chứng ruột kích thích dẫn đến niêm mạc trực tràng bị kích thích liên tục và có thể dễ dẫn đến bệnh trĩ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Khi nói về yếu tố thuận lợi của bệnh trĩ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tình trạng táo bón kéo dài làm ứ đọng máu trong đám rối trĩ tăng lên, búi trĩ xuất hiện và lớn dần, có thể sa ra ngoài hậu môn.",
+        "B": "Bệnh nhân có khối u ở đại tràng sigma-trực tràng và vùng chậu thường mót rặn và thưỡng dẫn đến bệnh trĩ",
+        "C": "Những bệnh nhân ho nhiều và kéo dài làm tăng áp lực ổ bụng dẫn đến trĩ",
+        "D": "Bệnh nhân bị hội chứng ruột kích thích cũng phải rặn nhiều và có thể dễ mắc bệnh trĩ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Mẩu da thừa hậu môn là hậu quả của biến đổi bệnh lý nào sau đây:",
+      "options": {
+        "A": "Huyết khối búi trĩ nội",
+        "B": "Huyết khối búi trĩ ngoại",
+        "C": "Viêm quá phát da ống hậu môn do virus",
+        "D": "U xùi phần da ống hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Trĩ được gọi là trĩ triệu chứng khi:",
+      "options": {
+        "A": "Các búi trĩ thể hiện bằng các triệu chứng mà BN nhận biết được",
+        "B": "Các búi trĩ có biến chứng, thí dụ nghẹt",
+        "C": "Các búi trĩ hiện diện thường trực ở ngoài rìa hậu môn",
+        "D": "Các búi trĩ là biểu hiện của các bệnh lý thực thể"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Một người được gọi là “có bệnh trĩ” khi người đó có các biểu hiện sau đây, TRỪ:",
+      "options": {
+        "A": "Có các búi trĩ là các chỗ phồng lên của tấm đệm hậu môn",
+        "B": "Có các búi trĩ sa ra ngoài ống hậu môn",
+        "C": "Có các búi trĩ chảy máu mỗi khi đi tiêu",
+        "D": "Có các búi trĩ bị huyết khối"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trĩ triệu chứng và bệnh trĩ khác nhau ở:",
+      "options": {
+        "A": "Sự hiện diện của các búi trĩ",
+        "B": "Kích thước của các búi trĩ",
+        "C": "Triệu chứng mà các búi trĩ gây ra",
+        "D": "Thời gian tồn tại của các búi trĩ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Các hình thái lâm sàng nào sau đây của bệnh trĩ KHÔNG thể được chẩn đoán xác định bằng thăm khám lâm sàng:",
+      "options": {
+        "A": "Trĩ ngoại thuyên tắc",
+        "B": "Trĩ nội xuất huyết",
+        "C": "Trĩ sa độ 3",
+        "D": "Mẩu da thừa hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trĩ ngoại KHÔNG có diễn tiến nào sau đây:",
+      "options": {
+        "A": "Liên kết với trĩ nội để tạo thành trĩ hỗn hợp",
+        "B": "Liên kết với nhau tạo thành trĩ vòng",
+        "C": "Sa ra ngoài ống hậu môn, có thể bị nghẹt",
+        "D": "Hình thành huyết khối trong các xoang tĩnh mạch trĩ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Tính chất của búi trĩ ngoại:",
+      "options": {
+        "A": "Màu tím sẫm",
+        "B": "Bề mặt phẳng",
+        "C": "Ấn xẹp, buông phồng",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "BN có mẩu da thừa ống hậu môn thường đến khám bệnh vì lý do nào sau đây:",
+      "options": {
+        "A": "Đau nhức hậu môn",
+        "B": "Ngứa ngáy hậu môn",
+        "C": "Khó chịu vùng hậu môn khi đi tiêu",
+        "D": "Không thể vệ sinh sạch hậu môn sau khi đi tiêu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Chảy máu trong bệnh trĩ có đặc điểm nào sau đây đúng:",
+      "options": {
+        "A": "Chảy máu trước khi ra phân",
+        "B": "Máu đỏ, nhỏ giọt hay chảy thành tia",
+        "C": "Máu lẫn trong phân",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Trĩ nội có diễn tiến nào sau đây:",
+      "options": {
+        "A": "Liên kết với trĩ ngoại để tạo thành trĩ hỗn hợp",
+        "B": "Liên kết với nhau tạo thành trĩ vòng",
+        "C": "Sa ra ngoài ống hậu môn, có thể bị nghẹt",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Tư thế thăm khám trĩ phổ biến nhất:",
+      "options": {
+        "A": "Nằm, nghiêng trái",
+        "B": "Tư thế phụ khoa",
+        "C": "Đứng, khom lưng",
+        "D": "Ngồi xổm, rặn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Để chẩn đoán xác định trĩ sa độ 2-3 bằng thăm khám lâm sàng, BN cần được thăm khám ở tư thế nào sau đây:",
+      "options": {
+        "A": "Nằm nghiêng trái",
+        "B": "Tư thế phụ khoa",
+        "C": "Đứng, khom lưng",
+        "D": "Ngồi xổm, rặn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Đặc điểm nào sau đây KHÔNG đúng đối với trĩ nội:",
+      "options": {
+        "A": "Có thể gây đau",
+        "B": "Có thể gây chảy máu",
+        "C": "Có thể liên kết tạo thành vòng",
+        "D": "Có thể sa ra ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Nguyên nhân làm cho búi trĩ nội dễ bị chảy máu là:",
+      "options": {
+        "A": "Trĩ nội dễ bị sang chấn khi đi tiêu",
+        "B": "Lưu lượng máu trong xoang tĩnh mạch trĩ trên cao",
+        "C": "Áp lực máu trong xoang tĩnh mạch trĩ trên cao",
+        "D": "Bề mặt niêm mạc trên búi trĩ nội mỏng, dễ vỡ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Nguyên nhân làm cho búi trĩ ngoại dễ bị huyết khối là:",
+      "options": {
+        "A": "Có sự bế tắc tuần hoàn trong các xoang tĩnh mạch trĩ dưới",
+        "B": "Có sự ứ trệ tuần hoàn trong các xoang tĩnh mạch trĩ dưới",
+        "C": "Có sự hiện diện các yếu tố đông máu trong các xoang tĩnh mạch trĩ dưới",
+        "D": "Thành các xoang tĩnh mạch trĩ dưới dễ bị tổn thương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Một người được gọi là “có bệnh trĩ” khi người đó có các biểu hiện sau đây:",
+      "options": {
+        "A": "Có các búi trĩ chảy máu mỗi khi đi tiêu",
+        "B": "Có các búi trĩ bị nhiễm trùng",
+        "C": "Có các búi trĩ bị huyết khối",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Mẩu da thừa hậu môn là hậu quả của biến đổi bệnh lý nào sau đây:",
+      "options": {
+        "A": "Huyết khối búi trĩ nội",
+        "B": "Huyết khối búi trĩ ngoại",
+        "C": "Viêm quá phát da ống hậu môn do virus",
+        "D": "U xùi phần da ống hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "CHỌN CÂU SAI: tính chất của búi trĩ ngoại:",
+      "options": {
+        "A": "Màu tím sẫm",
+        "B": "Bề mặt phẳng",
+        "C": "Mật độ chắc",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Triệu chứng thường gặp nhất của bệnh trĩ:",
+      "options": {
+        "A": "Chảy máu",
+        "B": "Khối sa ra ngoài hậu môn khi đại tiện",
+        "C": "Đau hậu môn khi đại tiện",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Nguyên nhân gây đại tiện ra máu:",
+      "options": {
+        "A": "Bệnh trĩ",
+        "B": "Bệnh K đại – trực tràng",
+        "C": "Bệnh túi thừa đại tràng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Biến chứng của bệnh trĩ:",
+      "options": {
+        "A": "Tắc mạch",
+        "B": "Ngứa hậu môn",
+        "C": "Xơ hóa thành mẩu da thừa",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Biến chứng của bệnh trĩ là:",
+      "options": {
+        "A": "Tắc mạch",
+        "B": "Ung thư hóa",
+        "C": "Chảy mủ hậu môn",
+        "D": "Áp xe hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Biến chứng của bệnh trĩ là:",
+      "options": {
+        "A": "Sa và nghẹt búi trĩ",
+        "B": "Sa trực tràng",
+        "C": "Thoát vị trực tràng kiểu túi",
+        "D": "Sa sinh dục"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Biến chứng của bệnh trĩ là:",
+      "options": {
+        "A": "Xơ hóa búi trĩ thành mẩu da thừa",
+        "B": "Xơ hóa búi trĩ thành sẹo hẹp hậu môn",
+        "C": "Xơ hóa búi tri thành u hậu môn",
+        "D": "Xơ hóa búi trĩ thành rò hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Triệu chứng tiêu máu trong bệnh trĩ:",
+      "options": {
+        "A": "Máu đỏ tươi",
+        "B": "Máu bầm như máu cá",
+        "C": "Máu lẫn trong phân",
+        "D": "Máu đen như bã cà phê"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Mức độ chảy máu trong bệnh trĩ:",
+      "options": {
+        "A": "Thành tia",
+        "B": "Nhỏ giọt dính bồn vệ sinh",
+        "C": "Dính giấy vệ sinh khi lau hậu môn",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Để chẩn đoán xác định bệnh trĩ nói chung, phương tiện chẩn đoán cận lâm sàng nào sau đây là bắt buộc:",
+      "options": {
+        "A": "Soi hậu môn và trực tràng, ống soi cứng",
+        "B": "Soi đại tràng",
+        "C": "X-quang trực tràng",
+        "D": "Đo áp lực cơ thắt trong"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Khi một BN đến khám bệnh vì các triệu chứng không điển hình của bệnh trĩ, phương tiện chẩn đoán cận lâm sàng nào sau đây nên được chỉ định trước tiên:",
+      "options": {
+        "A": "Siêu âm bụng",
+        "B": "CT bụng",
+        "C": "Nội soi trực tràng và đại tràng xích-ma, ống soi mềm",
+        "D": "Nội soi khung đại tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Triệu chứng chính của bệnh trĩ là:",
+      "options": {
+        "A": "Chảy máu và mót rặn",
+        "B": "Mót rặn và sụt cận",
+        "C": "Chảy máu và sa búi trĩ",
+        "D": "Chảy máu và ngứa hậu môn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Đau hậu môn trong bệnh trĩ có đặc điểm:",
+      "options": {
+        "A": "Luôn kèm theo búi trĩ sa ra ngoài",
+        "B": "Thường do trĩ tắc mạch hay sa nghẹt",
+        "C": "Luôn đi kèm với triệu chứng chảy máu",
+        "D": "Đau sau khi đi tiêu và kéo dài 15-30 phút"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Đau hậu môn trong bệnh trĩ có đặc điểm:",
+      "options": {
+        "A": "Luôn kèm theo búi trĩ sa ra ngoài",
+        "B": "Có thể do nứt kẽ hậu môn kèm theo",
+        "C": "Luôn đi kèm với triệu chứng chảy máu",
+        "D": "Đau trước khi đi tiêu và kéo dài 15-30 phút"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Triệu chứng của bệnh trĩ có đặc điểm:",
+      "options": {
+        "A": "Triệu chứng chính là chảy máu sau đi tiêu",
+        "B": "Triệu chứng chính là chảy dịch sau khi đi tiêu",
+        "C": "Triệu chứng chính là đau sau khi đi tiêu, phân rời rạc",
+        "D": "Triệu chứng chính là ngứa và cảm giác cộm ở hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Triệu chứng làm cho BN bị bệnh trĩ đến khám bệnh thường gặp nhất là:",
+      "options": {
+        "A": "Tiêu máu và khối sa ra ngoài hậu môn",
+        "B": "Tiêu máu và đau nhức vùng hậu môn",
+        "C": "Khối sa ra ngoài hậu môn và đau nhức vùng hậu môn",
+        "D": "Cảm giác ngứa ngáy khó chịu vùng hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Trĩ triệu chứng và bệnh trĩ khác nhau ở:",
+      "options": {
+        "A": "Tính chất của các triệu chứng mà các búi trĩ thể hiện",
+        "B": "Tính chất của tình trạng tăng áp lực trong các xoang tĩnh mạch trĩ",
+        "C": "Đối tượng người bệnh",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Đặc điểm của trĩ triệu chứng:",
+      "options": {
+        "A": "Tăng áp lực xoang tĩnh mạch trĩ thường xuyên",
+        "B": "Có thể chảy máu, sa, nghẹt",
+        "C": "Các búi phồng dãn tĩnh mạch hiện diện ở ống hậu môn, trực tràng và vùng chậu",
+        "D": "Câu A,B,C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "CHỌN CÂU SAI: đặc điểm của trĩ triệu chứng:",
+      "options": {
+        "A": "Tăng áp lực xoang tĩnh mạch trĩ thường xuyên",
+        "B": "Có thể chảy máu, sa, nghẹt",
+        "C": "Các búi phồng dãn tĩnh mạch hiện diện ở ống hậu môn, trực tràng và vùng chậu",
+        "D": "Không có bệnh lý tiềm ẩn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Các bệnh lý sau đây có thể gây ra trĩ triệu chứng, TRỪ",
+      "options": {
+        "A": "Suy van tĩnh mạch chậu trong",
+        "B": "Khối u vùng chậu chèn ép tĩnh mạch chậu trong",
+        "C": "Dò động-tĩnh mạch chậu trong",
+        "D": "Huyết khối tĩnh mạch chậu trong"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trĩ triệu chứng khác với bệnh trĩ ở các đặc điểm sau, TRỪ:",
+      "options": {
+        "A": "Áp lực xoang tĩnh mạch trĩ tăng thường xuyên",
+        "B": "Chỉ hiện diện ở ống hậu môn",
+        "C": "Điều trị trĩ triệu chứng phải là điều tri bệnh lý căn nguyên",
+        "D": "Có thể gây chảy máu nhiều nếu can thiệp trực tiếp vào búi trĩ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "CHỌN CÂU SAI: đặc điểm của trĩ triệu chứng:",
+      "options": {
+        "A": "Tăng áp lực xoang tĩnh mạch trĩ thường xuyên",
+        "B": "Có thể chảy máu nhưng không sa, nghẹt",
+        "C": "Các búi phồng dãn tĩnh mạch hiện diện ở ống hậu môn, trực tràng và vùng chậu",
+        "D": "Có bệnh lý tiềm ẩn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Tính chất của trĩ sa độ 2:",
+      "options": {
+        "A": "Búi phồng ra ngoài khi đi tiêu, phải đẩy mới lên được",
+        "B": "Búi phồng xuất hiện trên bề mặt tấm đệm hậu môn, chưa sa",
+        "C": "Búi phồng sa ra ngoài khi đi tiêu nhưng tự lên",
+        "D": "Búi phồng sa ra ngoài thường trực và có thể bị thắt nghẹt, dẫn đến hoại tử"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Tính chất của trĩ sa độ 1:",
+      "options": {
+        "A": "Búi phồng ra ngoài khi đi tiêu, phải đẩy mới lên được",
+        "B": "Búi phồng xuất hiện trên bề mặt tấm đệm hậu môn, chưa sa",
+        "C": "Búi phồng sa ra ngoài khi đi tiêu nhưng tự lên",
+        "D": "Búi phồng sa ra ngoài thường trực và có thể bị thắt nghẹt, dẫn đến hoại tử"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Tính chất của trĩ sa độ 4:",
+      "options": {
+        "A": "Búi phồng ra ngoài khi đi tiêu, phải đẩy mới lên được",
+        "B": "Búi phồng xuất hiện trên bề mặt tấm đệm hậu môn, chưa sa",
+        "C": "Búi phồng sa ra ngoài khi đi tiêu nhưng tự lên",
+        "D": "Búi phồng sa ra ngoài thường trực và có thể bị thắt nghẹt, dẫn đến hoại tử"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "CHỌN CÂU SAI: đặc điểm của trĩ triệu chứng:",
+      "options": {
+        "A": "Tăng áp lực xoang tĩnh mạch trĩ không thường xuyên",
+        "B": "Có thể chảy máu, sa, nghẹt",
+        "C": "Các búi phồng dãn tĩnh mạch hiện diện ở ống hậu môn, trực tràng và vùng chậu",
+        "D": "Có bệnh lý tiềm ẩn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Bệnh nhân phát hiện trĩ sa ra ngoài thành từng búi khi đại tiện phải dùng tay đẩy trĩ mới trở vào bên trong hậu môn. Đây là trĩ độ mấy:",
+      "options": {
+        "A": "Độ I.",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Chẩn đoán xác định trĩ nội độ I bằng cách:",
+      "options": {
+        "A": "Thăm khám hậu môn - trực tràng bằng tay",
+        "B": "Soi hậu môn - trực tràng bằng ống soi cứng",
+        "C": "Yêu cầu bệnh nhân rặn, thầy thuốc quan sát hậu môn",
+        "D": "Soi hậu môn – trực tràng bằng ống soi mềm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Tính chất của trĩ sa độ 3:",
+      "options": {
+        "A": "Búi phồng ra ngoài khi đi tiêu, phải đẩy mới lên được",
+        "B": "Búi phồng xuất hiện trên bề mặt tấm đệm hậu môn, chưa sa",
+        "C": "Búi phồng sa ra ngoài khi đi tiêu nhưng tự lên",
+        "D": "Búi phồng sa ra ngoài thường trực và có thể bị thắt nghẹt, dẫn đến hoại tử"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "“Trĩ sa độ 3” là thuật ngữ ám chỉ đến:",
+      "options": {
+        "A": "Trĩ nội sa",
+        "B": "Trĩ ngoại sa",
+        "C": "Trĩ hỗn hợp sa",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Triệu chứng sa búi trĩ khi đi tiêu trong bệnh trĩ:",
+      "options": {
+        "A": "Được Gorligher phân làm 4 độ cho trĩ nội và 2 độ cho trĩ ngoại",
+        "B": "Trĩ ngoại sa độ 3 phải dùng tay đẩy lên",
+        "C": "Trĩ độ IV nghĩ là trĩ sau ra ngoài, không đẩy lên ống hậu môn được",
+        "D": "Trĩ sa là triệu chứng ít gặp trong trĩ ngoại"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Phương pháp cắt trĩ vòng được áp dụng phổ biến tại Việt nam hiện nay là:",
+      "options": {
+        "A": "Cắt trĩ cả vòng theo Whitehead",
+        "B": "Cắt trĩ cả vòng theo Buie",
+        "C": "Cắt trĩ từng búi theo Milligan và Morgan",
+        "D": "Cắt trĩ vòng bằng stapler"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "CHỌN CÂU SAI: so với phương pháp cắt trĩ vòng, phương pháp cắt trĩ từng búi có đặc điểm khác biệt nào đây:",
+      "options": {
+        "A": "Thời gian phẫu thuật nhanh hơn",
+        "B": "Bảo tồn được toàn bộ tấm đệm hậu môn",
+        "C": "Lượng máu mất ít hơn",
+        "D": "Nguy cơ hẹp hậu môn thấp hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Nội dung điều trị bảo tồn một BN bệnh trĩ nào sau đây được cho là SAI:",
+      "options": {
+        "A": "Ăn nhiều rau quả, thực phẩm có nhiều chất xơ",
+        "B": "Nghỉ ngơi thường xuyên",
+        "C": "Tránh gắng sức khi đi tiêu",
+        "D": "Ngâm hậu môn với nước ấm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Nội dung điều trị bảo tồn một BN bệnh trĩ nào sau đây được cho là SAI:",
+      "options": {
+        "A": "Ăn nhiều rau quả, thực phẩm có nhiều chất xơ",
+        "B": "Nghỉ ngơi thường xuyên",
+        "C": "Sử dụng các thuốc xoa tại chỗ hay toạ dược",
+        "D": "Ngâm hậu môn với nước ấm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Chăm sóc sau mổ trĩ nào sau đây được cho là đúng:",
+      "options": {
+        "A": "Nhịn ăn uống tối thiểu 3-5 ngày",
+        "B": "Hạn chế truyền dịch",
+        "C": "Ngâm hậu môn với nước lạnh",
+        "D": "Câu a, b và c sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Phương pháp điều trị trĩ được áp dụng phổ biến nhất hiện nay là:",
+      "options": {
+        "A": "Thắt búi trĩ",
+        "B": "Chích xơ búi trĩ",
+        "C": "Huỷ búi trĩ",
+        "D": "Phẫu thuật cắt búi trĩ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Chăm sóc sau mổ trĩ nào sau đây được cho là đúng:",
+      "options": {
+        "A": "Nhịn ăn uống tối thiểu 3-5 ngày",
+        "B": "Truyền dịch để cung cấp năng lượng",
+        "C": "Kháng sinh 3-5 ngày sau mổ",
+        "D": "Ngâm hậu môn với nước lạnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Nguyên tắc phẫu thuật cắt trĩ nào sau đây đúng:",
+      "options": {
+        "A": "Cắt trĩ từng búi",
+        "B": "Bảo tồn phần da của ống hậu môn",
+        "C": "Bảo tồn cơ thắt trong nằm bên dưới",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Đặc điểm của phẫu thuật cắt trĩ theo phương pháp Ferguson:",
+      "options": {
+        "A": "Cắt trĩ từng búi, khâu kín vết thương",
+        "B": "Cắt trĩ từng búi, để hở vết thương",
+        "C": "Cắt trĩ vòng",
+        "D": "Câu a, b và c sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Trĩ nội KHÔNG có diễn tiến nào sau đây:",
+      "options": {
+        "A": "Liên kết với nhau tạo thành trĩ vòng",
+        "B": "Sa ra ngoài ống hậu môn, có thể bị nghẹt",
+        "C": "Chảy máu",
+        "D": "Bị teo lại, tạo thành mẫu da thừa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Một BN có trĩ sa độ 1 xuất huyết. Phương pháp điều trị nào sau đây là phương pháp được chọn lựa cho BN:",
+      "options": {
+        "A": "Điều trị bảo tồn",
+        "B": "Thắt búi trĩ",
+        "C": "Chích xơ búi trĩ",
+        "D": "Huỷ búi trĩ bằng laser hay nhiệt lạnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Chỉ định tốt nhất của điều trị bảo tồn ở BN mắc bệnh trĩ là:",
+      "options": {
+        "A": "Trĩ nội sa độ 1-2",
+        "B": "Trĩ nội sa độ 2-3",
+        "C": "Trĩ ngoại huyết khối",
+        "D": "Mẩu da thừa hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Một BN bị trĩ nội độ 2. Phương pháp điều trị nào sau đây có thể được chỉ định cho BN:",
+      "options": {
+        "A": "Điều trị bảo tồn",
+        "B": "Thắt búi trĩ",
+        "C": "Chích xơ búi trĩ",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Trong các di chứng sau mổ cắt trĩ sau đây, di chứng nào được xem là có dự hậu tốt nhất:",
+      "options": {
+        "A": "Sa niêm",
+        "B": "Mẩu da thừa",
+        "C": "Hẹp hậu môn",
+        "D": "Loét hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "So với phương pháp cắt trĩ vòng, phương pháp cắt trĩ từng búi có đặc điểm khác biệt nào đây:",
+      "options": {
+        "A": "Thời gian phẫu thuật nhanh hơn",
+        "B": "Bảo tồn được một phần tấm đệm hậu môn",
+        "C": "Nguy cơ hẹp hậu môn thấp hơn",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Một BN bị trĩ nội độ 4. Phương pháp điều trị nào sau đây có thể được chỉ định cho BN:",
+      "options": {
+        "A": "Thắt búi trĩ",
+        "B": "Chích xơ búi trĩ",
+        "C": "Huỷ búi trĩ",
+        "D": "Câu a, b và c sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Chăm sóc sau mổ trĩ nào sau đây được cho là đúng:",
+      "options": {
+        "A": "Cho ăn ngay sau mổ",
+        "B": "Truyền dịch để cung cấp năng lượng",
+        "C": "Kháng sinh 7-10 ngày sau mổ",
+        "D": "Ngâm hậu môn với nước lạnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Một BN bị trĩ nội độ 3. Phương pháp điều trị nào sau đây thường KHÔNG được chỉ định cho BN:",
+      "options": {
+        "A": "Thắt búi trĩ bằng dây thun",
+        "B": "Thắt động mạch chính của búi trĩ",
+        "C": "Huỷ búi trĩ",
+        "D": "Phẫu thuật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Điều trị bảo tồn có thể được chỉ định cho trường hợp bệnh trĩ nào sau đây:",
+      "options": {
+        "A": "Trĩ sa độ 1",
+        "B": "Trĩ sa độ 2",
+        "C": "Trĩ sa độ 3",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Chẩn đoán phân biệt với trĩ:",
+      "options": {
+        "A": "Polip trực tràng",
+        "B": "Sa trực tràng",
+        "C": "Sa trực tràng – âm đạo kiểu túi",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Các phương pháp điều trị trĩ ngoại tắc mạch:",
+      "options": {
+        "A": "Phẫu thuật",
+        "B": "Điều trị nội khoa",
+        "C": "Rạch lấy máu đông",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Mổ cắt trĩ theo phương pháp Fergurson là cắt tận gốc riêng lẻ từng búi trĩ và để hở",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Mổ cắt trĩ theo phương pháp Fergurson là cắt tận gốc riêng lẻ từng búi trĩ và khâu kín da với da, niêm mạc với niêm mạc",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Phẫu thuật Ferguson trong điều trị bệnh trĩ, NGOẠI TRỪ",
+      "options": {
+        "A": "Cắt riêng lẻ từng búi trĩ",
+        "B": "Thắt tận gốc các búi trĩ",
+        "C": "Khâu kín da với da, niêm mạc với niêm mạc",
+        "D": "Để hở da"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Phẫu thuật Milligan-Morgan trong điều trị bệnh trĩ, NGOẠI TRỪ",
+      "options": {
+        "A": "Cắt riêng lẻ từng búi trĩ",
+        "B": "Thắt tận gốc các búi trĩ",
+        "C": "Khâu kín da với da, niêm mạc với niêm mạc",
+        "D": "Để hở da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Một BN bị trĩ nội độ 4. Phương pháp điều trị nào sau đây có thể được chỉ định cho BN:",
+      "options": {
+        "A": "Thắt búi trĩ bằng dây thun",
+        "B": "Thắt động mạch chính của búi trĩ",
+        "C": "Phẫu thuật",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Một BN bị trĩ sa độ 4. Phương pháp điều trị thích hợp nhất đối với BN là:",
+      "options": {
+        "A": "Thắt búi trĩ",
+        "B": "Chích xơ búi trĩ",
+        "C": "Huỷ búi trĩ",
+        "D": "Phẫu thuật cắt búi trĩ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Phẫu thuật Longo điều trị trĩ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ít đau sau mổ",
+        "B": "Chỉ định tốt nhất cho trĩ nội độ III",
+        "C": "Có thể gặp biến chứng rò trực tràng – âm đạo",
+        "D": "Chỉ định điều trị cho tất cả các loại trĩ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Biến chứng thường gặp nhất sau phẫu thuật điều trị trĩ:",
+      "options": {
+        "A": "Bí tiểu",
+        "B": "Chảy máu",
+        "C": "Nhiễm trùng",
+        "D": "Hẹp hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Chăm sóc sau phẫu thuật điều trị trĩ, CHỌN CÂU SAI",
+      "options": {
+        "A": "Ngâm hậu môn trong nước ấm 2 – 3 lần/ngày",
+        "B": "Chế độ ăn nhiều rau, trái cây…",
+        "C": "Điều trị giảm đau tốt",
+        "D": "Nhịn ăn 2 ngày sau mổ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Ưu điểm lớn nhất của phương pháp cắt trĩ từng búi khâu kín so với phương pháp cắt trĩ từng búi để hở là:",
+      "options": {
+        "A": "Thời gian phẫu thuật nhanh hơn",
+        "B": "Rối loạn cảm giác hậu môn sau mổ thấp hơn",
+        "C": "Nguy cơ hẹp hậu môn sau mổ thấp hơn",
+        "D": "BN mau trở lại lao động bình thường hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Cơ chế bệnh sinh của nứt hậu môn.",
+      "options": {
+        "A": "Khối phân cứng",
+        "B": "Tăng trương lực cơ thắt trong hậu môn",
+        "C": "Do bệnh nhân ngồi lâu",
+        "D": "Cơ chế bệnh sinh chưa được xác định rõ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Nứt hậu môn thường gặp ở những bệnh nhân:",
+      "options": {
+        "A": "Từ 20 – 30 tuổi",
+        "B": "Từ 40 – 50 tuổi",
+        "C": "Lớn hơn 50 tuổi",
+        "D": "Thường gặp ở người già"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Bệnh nứt hậu môn thường gặp:",
+      "options": {
+        "A": "Nữ nhiều hơn nam giới",
+        "B": "Gặp ở người lớn tuổi",
+        "C": "Gặp ở người 20 – 30 tuổi",
+        "D": "a và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Nứt hậu môn mạn tính:",
+      "options": {
+        "A": "Xảy ra sau 6 tuần từ khi có triệu chứng đầu tiên",
+        "B": "Đau ít hơn giai đoạn cấp tính",
+        "C": "Tăng trương lực cơ thắt trong",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Vòng xoắn bệnh lý của nứt hậu môn.",
+      "options": {
+        "A": "Đau, co thắt cơ thắt ngoài, thiếu máu cục bộ tại vết nứt",
+        "B": "Táo bón, co thắt cơ thắt trong, thiếu máu cục bộ tại vết nứt",
+        "C": "Đau, co thắt cơ thắt trong, thiếu máu cục bộ tại vết nứt",
+        "D": "Đi cầu ra máu, đau, co thắt cơ thắt trong"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Triệu chứng chính của bệnh nhân nứt hậu môn",
+      "options": {
+        "A": "Đau hậu môn sau đại tiện",
+        "B": "Đại tiện ra máu",
+        "C": "Nhú phì đại",
+        "D": "Thay đổi thói quen đi cầu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Dấu hiệu thực thể chính của nứt hậu môn.",
+      "options": {
+        "A": "Da thừa chỉ điểm",
+        "B": "Nhú phì đại",
+        "C": "Vết loét ở hậu môn",
+        "D": "Vết nứt hình vợt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Dấu hiệu thực thể để chẩn đoán nứt hậu môn điển hình.",
+      "options": {
+        "A": "Vết nứt hình vợt",
+        "B": "Da thừa chỉ điểm",
+        "C": "Nhú phì đại",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Thăm khám để chẩn đoán nứt hậu môn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nhìn hậu môn.",
+        "B": "Sờ hậu môn – trực tràng",
+        "C": "Soi hậu môn bằng ống soi cứng",
+        "D": "Quay video lúc đại tiện"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Nứt hậu môn cấp tính, chọn câu đúng nhất.",
+      "options": {
+        "A": "Bờ vết nứt cao, đáy hồng",
+        "B": "Vết nứt bờ thấp, đáy hồng",
+        "C": "Vết nứt bờ cao, đáy có giả mạc",
+        "D": "Vết nứt bờ thấp, lộ cơ thắt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Nứt hậu môn mạn, chọn câu đúng nhất.",
+      "options": {
+        "A": "Vết nứt bờ cao, gồ ghề, lộ cơ thắt",
+        "B": "Vết nứt bờ cao, gồ ghề, đáy màu hồng",
+        "C": "Vết nứt bờ thấp, gồ ghề, lộ cơ thắt",
+        "D": "Vết nứt bờ thấp, gồ ghề, đáy màu hồng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Nứt hậu môn mạn, chọn câu đúng nhất.",
+      "options": {
+        "A": "Đau hậu môn sau đại tiện",
+        "B": "Vết nứt chảy máu",
+        "C": "Tổn thương ở hậu môn có hiện tượng sưng, nóng, đỏ, đau",
+        "D": "Đại tiện ra máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Chẩn đoán phân biệt với nứt hậu môn.",
+      "options": {
+        "A": "Polyp hậu môn",
+        "B": "Áp-xe hậu môn – trực tràng",
+        "C": "Polyp trực tràng",
+        "D": "Ung thư ống hậu môn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Vị trí thường gặp của nứt hậu môn:",
+      "options": {
+        "A": "Vị trí 3 giờ",
+        "B": "Vị trí 6 giờ",
+        "C": "Vị trí 9 giờ",
+        "D": "Vị trí 11 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Vị trí của nứt hậu môn.",
+      "options": {
+        "A": "Thường gặp ở vị trí 3 giờ và 6 giờ",
+        "B": "Thường gặp ở vị trí 3 giờ và 9 giờ",
+        "C": "Thường gặp ở vị trí 6 giờ và 9 giờ",
+        "D": "Thường gặp ở vị trí 6 giờ và 12 giờ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Chẩn đoán phân biệt với nứt hậu môn là:",
+      "options": {
+        "A": "Viêm khe hậu môn",
+        "B": "Bệnh Crohn",
+        "C": "Ung thư trực tràng",
+        "D": "Áp – xe hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Chẩn đoán phân biệt với nứt hậu môn",
+      "options": {
+        "A": "Ung thư ống hậu môn thể loét",
+        "B": "Ung thư trực tràng",
+        "C": "Rò trực tràng âm đạo",
+        "D": "Thoát vị trực tràng âm đạo kiểu túi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Điều trị nứt hậu môn.",
+      "options": {
+        "A": "Điều trị nội khoa nứt hậu môn cấp",
+        "B": "Điều trị ngoại khoa nứt hậu môn cấp",
+        "C": "Điều trị nội khoa nứt hậu môn mạn",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Các phương pháp điều trị nứt hậu môn.",
+      "options": {
+        "A": "Nong hậu môn",
+        "B": "Điều trị nội khoa bằng các thuốc chống táo bón và dãn cơ thắt trong",
+        "C": "Phẫu thuật cắt bên cơ thắt trong",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Điều trị nội khoa nứt hậu môn, chọn câu đúng nhất.",
+      "options": {
+        "A": "Chỉ định cho nứt hậu môn mạn tính",
+        "B": "Chỉ định cho nứt hậu môn cấp tính",
+        "C": "Chỉ định cho cả nứt hậu môn cấp và mãn tính",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Điều trị nội khoa nứt hậu môn.",
+      "options": {
+        "A": "Dùng thuốc làm mềm phân",
+        "B": "Chỉ định cho nứt hậu môn cấp tính",
+        "C": "Câu a, b sai",
+        "D": "Câu a, b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Nội dung điều trị nội khoa nứt hậu môn.",
+      "options": {
+        "A": "Chế độ ăn nhiều chất xơ, uống nhiều nước",
+        "B": "Sử dụng một số thuốc nhuận tràng",
+        "C": "Sử dụng một số thuốc nhóm Nitrate",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Điều trị nội khoa nứt hậu môn.",
+      "options": {
+        "A": "Sử dụng kháng sinh Cephalosporin thế hệ 3",
+        "B": "Sử dụng thuốc giảm đau",
+        "C": "Sử dụng thuốc kem glyceryl trinitrate",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Điều trị nứt hậu môn bằng thủ thuật, chọn nhiều câu đúng.",
+      "options": {
+        "A": "Nong hậu môn",
+        "B": "Tiêm Botulinum vào giữa cơ thắt trong và ngoài",
+        "C": "Cắt bên cơ thắt trong",
+        "D": "Câu A, B, và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Phẫu thuật điều trị nứt hậu môn.",
+      "options": {
+        "A": "Chỉ định cho nứt hậu môn mạn",
+        "B": "Chỉ định cho nứt hậu môn cấp",
+        "C": "Câu a và b sai",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Biến chứng của bệnh nứt hậu môn",
+      "options": {
+        "A": "Áp – xe hậu môn.",
+        "B": "Chảy máu hậu môn",
+        "C": "Bí tiểu",
+        "D": "Ung thư ống hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Phẫu thuật điều trị nứt hậu môn.",
+      "options": {
+        "A": "Cắt bên cơ thắt ngoài hậu môn",
+        "B": "Cắt bên cơ thắt trong hậu môn",
+        "C": "Cắt một phần cơ thắt ngoài và một phần cơ thắt trong",
+        "D": "Cắt bó dưới da cơ thắt ngoài hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Biến chứng của tiêm Botulinum điều trị nứt hậu môn.",
+      "options": {
+        "A": "Áp – xe hậu môn trực tràng",
+        "B": "Tụ máu vùng hậu môn trực tràng",
+        "C": "Mất tự chủ",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Biến chứng của nong hậu môn điều trị nứt hậu môn.",
+      "options": {
+        "A": "Mất tự chủ",
+        "B": "Nhiễm trùng vùng hậu môn trực tràng",
+        "C": "Bí tiểu",
+        "D": "Rò trực tràng âm đạo ở nữ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Biến chứng sau phẫu thậu cắt bên cơ thắt trong.",
+      "options": {
+        "A": "Mất tự chủ hậu môn",
+        "B": "Nhiễm trùng vùng tầng sinh môn",
+        "C": "Chảy máu",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Chế độ ăn sau phẫu thuật điều trị nứt hậu môn.",
+      "options": {
+        "A": "Ăn súp, cháo trong tuần đầu sau mổ",
+        "B": "Ăn uống khi có trung và đại tiện",
+        "C": "Uống nhiều nước",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Chế độ ăn uống sau phẫu thuật điều trị nứt hậu môn, chọn câu đúng nhất.",
+      "options": {
+        "A": "Có thể ăn uống ngay sau phẫu thuật",
+        "B": "Ăn nhiều thức ăn có hàm lượng chất xơ cao",
+        "C": "Chỉ uống nước khi bệnh nhân đã tiểu được",
+        "D": "Ăn cháo, súp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Biến chứng của phẫu thuật điều trị nứt hậu môn.",
+      "options": {
+        "A": "Rò trực tràng âm đạo ở nữ",
+        "B": "Viêm tuyến tiền liệt ở nam",
+        "C": "Trung tiện không kiểm soát",
+        "D": "Câu a, b, c đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Phẫu thuật cắt bên cơ thắt trong điều trị nứt hậu môn.",
+      "options": {
+        "A": "Không tái phát",
+        "B": "Tái phát thấp hơn nong hậu môn",
+        "C": "Tái phát thấp hơn tiêm botulinum",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Thương tổn của nứt hậu môn.",
+      "options": {
+        "A": "Vết nứt tại đệm hậu môn",
+        "B": "Vết nứt từ rìa hậu môn đến đường lược",
+        "C": "Vết nứt tại đường lược",
+        "D": "Vết nứt từ rìa hậu môn đến trên đường lược 2 cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Phân biệt nứt hậu môn cấp và mãn tính dựa vào, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đại thể của vết nứt",
+        "B": "Thời gian từ lúc có triệu chứng đầu tiên",
+        "C": "Bờ và đáy vết nứt",
+        "D": "Tình trạng đau hậu môn khi đi đại tiện"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Cơn đau điển hình của nứt hậu môn cấp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau dữ dội khi phân đi qua thương tổn",
+        "B": "Hết đau 10 – 15 phút",
+        "C": "Đau trở lại nhiều giờ rồi hết đau",
+        "D": "Đau dữ dội kèm chảy máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Cơn đau của nứt hậu môn cấp, NGOẠI TRỪ",
+      "options": {
+        "A": "Đau dữ dội khi phân đi qua thương tổn",
+        "B": "Bệnh nhân không dám ăn vì sợ đi đại tiện đau",
+        "C": "Trương lực cơ thắt trong co cứng",
+        "D": "Vết nứt lộ cơ thắt trong, màu hồng, có giả mạc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Cơn đau của nứt hậu môn mạn.",
+      "options": {
+        "A": "Đau dữ dội, bỏng rát",
+        "B": "Trương lực cơ thắt trong co cứng",
+        "C": "Cơn đau giảm đi hoặc mất",
+        "D": "Hiện tượng co thắt của cơ thắt trong giảm dần, thay vào đó là hiện tượng tăng trương lực cơ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Đặc điểm chảy máu trong bệnh lý nứt hậu môn. chọn câu đúng:",
+      "options": {
+        "A": "Máu đỏ tươi",
+        "B": "Máu đỏ tươi kèm máu bầm",
+        "C": "Máu trộn lẫn với phân",
+        "D": "Chảy máu đỏ tươi, máu bầm và kèm theo đàm nhầy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Điều trị nội khoa nứt hậu môn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thuốc làm giảm trương lực cơ nhóm glyceryl trinitrate và nhóm ức chế canxi",
+        "B": "Thuốc làm mềm phân",
+        "C": "Kem glyceryl trinitrate",
+        "D": "Ngâm hậu môn với nước ấm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Tác dụng của Botulinum.",
+      "options": {
+        "A": "Ức chế sự phóng thích acetylcholine tại màng trước synap",
+        "B": "Làm tắc nghẽn hoặc giảm bớt sự dẫn truyền thần kinh",
+        "C": "Làm cơ thắt trong dãn ra",
+        "D": "a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Phẫu thuật cắt bên cơ thắt trong.",
+      "options": {
+        "A": "Cắt từ bó trong cơ thắt ngoài đến đường lược",
+        "B": "Vết nứt không cần xử trí",
+        "C": "Có thể cắt da thừa và nhú phì đại",
+        "D": "a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Điều trị nứt hậu môn bằng Botulinum.",
+      "options": {
+        "A": "Tiêm từ 2,5 – 20 đơn vị vào mặt phẳng liên cơ thắt",
+        "B": "Tiêm tại vị trí 12 giờ",
+        "C": "Có thể gặp biến chứng mất tự chủ hậu môn vĩnh viễn",
+        "D": "Chỉ tiêm 1 lần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Nứt hậu môn cấp tính, chọn câu đúng nhất.",
+      "options": {
+        "A": "Xảy ra trong vòng 6 tuần từ khi có triệu chứng đầu tiên",
+        "B": "Xảy ra trong vòng 6 - 8 tuần từ khi có triệu chứng đầu tiên",
+        "C": "Xảy ra trong vòng < 4 tuần từ khi có triệu chứng đầu tiên",
+        "D": "Xảy ra trong vòng > 8 tuần từ khi có triệu chứng đầu tiên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Điều trị phẫu thuật nứt hậu môn, CHỌN CÂU SAI",
+      "options": {
+        "A": "Phẫu thuật khi điều trị nội khoa thất bại",
+        "B": "Phẫu thuật khi điều trị bằng thủ thuật thất bại",
+        "C": "Mục tiêu của điều trị là làm giảm hoạt động cơ thắt trong quá mức bằng cách cắt bên cơ thắt trong",
+        "D": "Tỉ lệ tái phát > 20%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "Phẫu thuật điều trị nứt hậu môn, CHỌN CÂU SAI",
+      "options": {
+        "A": "Cắt cơ thắt trong kiểu kín và mở cho kết quả tương đương nhau",
+        "B": "95% bệnh nhân hoàn toàn hết đau và lành vết thương",
+        "C": "Cắt cơ thắt trong kiểu kín có vết mổ nhỏ và lành nhanh",
+        "D": "Cắt cơ thắt trong kiểu kín có tỉ lệ tái phát nhiều hơn cắt mở"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Đặc điểm của phẫu thuật cắt trĩ theo phương pháp Ferguson:",
+      "options": {
+        "A": "Cắt trĩ từng búi, khâu kín vết thương",
+        "B": "Cắt trĩ từng búi, để hở vết thương",
+        "C": "Cắt trĩ vòng, khâu kín vết thương",
+        "D": "Cắt trĩ vòng, để hở vết thương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Biến chứng của bệnh trĩ nếu không điều trị là:",
+      "options": {
+        "A": "Tắc mạch",
+        "B": "Ung thư hoá",
+        "C": "Chảy mủ hậu môn",
+        "D": "Áp xe hậu môn trực tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Triệu chứng chảy máu đỏ tươi, không trộn với phân là đặc trưng trong bệnh lý",
+      "options": {
+        "A": "Lồng ruột",
+        "B": "Bệnh trĩ",
+        "C": "Ung thư trực tràng",
+        "D": "Lỵ amip"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "Hình thái lâm sàng bệnh trĩ gây đau đớn cho bệnh nhân là",
+      "options": {
+        "A": "Trĩ ngoại thuyên tắc",
+        "B": "Trĩ nội xuất huyết",
+        "C": "Trĩ sa độ 3",
+        "D": "Mẫu da thừa hậu môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "question": "Triệu chứng điển hình nhất của bệnh lý nứt hậu môn mạn tính là",
+      "options": {
+        "A": "Táo bón",
+        "B": "Chảy máu đỏ tươi",
+        "C": "Chảy dịch nhầy hậu môn",
+        "D": "Đau hậu môn sau đi tiêu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "question": "Triệu chứng thực thể phù hợp với chẩn đoán bệnh trĩ là:",
+      "options": {
+        "A": "Khối sượng cứng ở ống hậu môn",
+        "B": "Khối sưng tấy cạnh hậu môn",
+        "C": "Thiếu máu cấp hay mãn tính",
+        "D": "Một vết loét lâu lành ở ống hậu môn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "question": "Bệnh nhân được chỉ định phẫu thuật cắt trĩ. Phẫu thuật viên lựa chọn kỹ thuật cắt từng búi và khâu kín vết thương thay vì để hở. Lý do quan trọng nhất cho lựa chọn này là:",
+      "options": {
+        "A": "Giảm tỷ lệ tái phát sau phẫu thuật",
+        "B": "Giảm nguy cơ nhiễm trùng so với để hở",
+        "C": "Giảm đau và rút ngắn thời gian hồi phục sau mổ",
+        "D": "Giảm nguy cơ hẹp hậu môn về lâu dài"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 145,
+      "question": "Trong một ca phẫu thuật trĩ, phẫu thuật viên tiến hành cắt từng búi trĩ riêng lẻ, sau đó khâu đóng niêm mạc và da tại vị trí cắt. Phương pháp phẫu thuật được mô tả là:",
+      "options": {
+        "A": "Whitehead",
+        "B": "Milligan-Morgan",
+        "C": "Longo",
+        "D": "Ferguson"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 146,
+      "question": "Bệnh nhân được chẩn đoán nứt hậu môn mạn tính, đã điều trị nội khoa và tiêm botulinum nhưng không cải thiện. Phương pháp điều trị phẫu thuật phù hợp nhất là:",
+      "options": {
+        "A": "Tiêm botulinum lặp lại",
+        "B": "Rạch nứt hậu môn đơn thuần",
+        "C": "Cắt bên cơ thắt trong",
+        "D": "Nong hậu môn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "question": "Bệnh nhân nam 50 tuổi, sa búi trĩ khi đi tiêu, búi trĩ luôn nằm ngoài hậu môn và không tự co lên được, phải dùng tay đẩy nhưng không giữ được. Gần đây có chảy máu và đau. Phương pháp điều trị phù hợp nhất là:",
+      "options": {
+        "A": "Điều trị bảo tồn bằng thuốc",
+        "B": "Phẫu thuật cắt trĩ",
+        "C": "Chích xơ búi trĩ",
+        "D": "Thắt búi trĩ bằng vòng cao su"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 148,
+      "question": "Vị trí các búi trĩ chính ở người trưởng thành là:",
+      "options": {
+        "A": "3 giờ, 6 giờ và 9 giờ",
+        "B": "3 giờ, 8 giờ và 11 giờ",
+        "C": "1 giờ, 3 giờ và 5 giờ",
+        "D": "6 giờ, 8 giờ và 10 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}
