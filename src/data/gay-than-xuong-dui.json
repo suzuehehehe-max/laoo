@@ -1,0 +1,717 @@
+{
+  "id": "gay-than-xuong-dui",
+  "title": "Gãy thân xương đùi",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_THÂN_XƯƠNG_ĐÙI_Ngoại_bệnh_lý____59_câu_hỏi.pdf",
+  "totalQuestions": 59,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Theo phân loại gãy xương hở của Gustilo, cần tạo hình phủ khi gãy hở độ:",
+      "options": {
+        "A": "Độ II",
+        "B": "Độ IIIA",
+        "C": "Độ IIIB",
+        "D": "Độ IIIC"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Mô tả giới hạn của thân xương đùi:",
+      "options": {
+        "A": "Dưới mấu chuyển lớn đến cách bờ trên lồi cầu ngoài 5cm.",
+        "B": "Mấu chuyển lớn đến cách bờ trên lồi cầu ngoài 5cm",
+        "C": "Trên mấu chuyển lớn đến cách bờ trên lồi cầu ngoài 5cm.",
+        "D": "Dưới mấu chuyển bé đến cách bờ trên lồi cầu ngoài 5cm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Chỉ định đóng đinh Kuntscher điều trị gãy thân xương đùi:",
+      "options": {
+        "A": "Gãy 1/3 dưới",
+        "B": "Gãy 1/3 trên",
+        "C": "Gãy đơn giản 1/3 giữa",
+        "D": "Gãy không vững 1/3 giữa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Các kiểu di lệch ít gặp trong gãy thân xương đùi:",
+      "options": {
+        "A": "Chồng ngắn",
+        "B": "Di lệch xa",
+        "C": "Sang bên",
+        "D": "Xoay trục"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Dấu hiệu lâm sàng HIẾM gặp trong gãy thân xương đùi:",
+      "options": {
+        "A": "Dài chi",
+        "B": "Biến dạng",
+        "C": "Ngắn chi",
+        "D": "Bàn chân xoay ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Theo Winquist Hansen, gãy thân xương đùi phức tạp thuộc độ mấy:",
+      "options": {
+        "A": "Độ 4",
+        "B": "Độ 2",
+        "C": "Độ 1",
+        "D": "Độ 3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Theo Winquist Hansen, gãy xương đùi đơn giản thuộc độ mấy:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Điều này sau đây đúng khi nói về đặc điểm tuần hoàn xương đùi:",
+      "options": {
+        "A": "Màng xương nhận hệ thống mạch máu từ cơ",
+        "B": "Có 3 động mạch nuôi xương đoạn 1/3 giữa",
+        "C": "Mạch máu đầu xương cung cấp cho 2/3 ngoài xương",
+        "D": "Có 2 động mạch nuôi xương đoạn 1/3 dưới"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Đặc điểm tuần hoàn của xương đùi:",
+      "options": {
+        "A": "Động mạch đùi sâu chia 1 nhánh nuôi 1/3 trong vỏ xương",
+        "B": "Động mạch màng xương cấp máu cho 2/3 trong vỏ xương",
+        "C": "Động mạch dinh dưỡng cấp máu cho 2/3 trong vỏ xương",
+        "D": "Động mạch dinh dưỡng đi vào xương đùi ở phía trước đường ráp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phân loại gãy xương hở Gustilo giúp:",
+      "options": {
+        "A": "Tiên lượng nguy cơ nhiễm khuẩn",
+        "B": "Xác định tính phức tạp của tổn thương",
+        "C": "Định hướng điều trị",
+        "D": "Tiên lượng nguy cơ đoạn chi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Nguồn máu chính cấp máu cho thân xương đùi xuất phát từ đầu:",
+      "options": {
+        "A": "Động mạch mũ đùi trong",
+        "B": "Động mạch mũ đùi ngoài",
+        "C": "Động mạch đùi",
+        "D": "Động mạch đùi sâu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Chỉ định đóng đinh Kuntscher điều trị gãy thân xương đùi không áp dụng cho, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy không vững 1/3 giữa",
+        "B": "Gãy 1/3 trên",
+        "C": "Gãy 1/3 dưới",
+        "D": "Gãy đơn giản 1/3 giữa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Dị lệch trong gãy 1/3 trên xương đùi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gập góc, góc mở ra ngoài, ra sau",
+        "B": "Chồng ngắn",
+        "C": "Gập góc, góc mở vào trong, ra sau",
+        "D": "Dị lệch sang bên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Theo Winquist, gãy có đoạn 3 thuộc độ mấy:",
+      "options": {
+        "A": "Độ 3",
+        "B": "Độ 4",
+        "C": "Độ 5",
+        "D": "Độ 6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Chẩn đoán phân biệt gãy 1/3 dưới xương đùi với",
+      "options": {
+        "A": "Gãy liên mấu chuyển",
+        "B": "Gãy lồi cầu xương đùi",
+        "C": "Gãy mâm chày",
+        "D": "Gãy xương bánh chè"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Biến chứng muộn có thể gặp trong gãy thân xương đùi:",
+      "options": {
+        "A": "Chèn ép khoang",
+        "B": "Cal lệch",
+        "C": "Tổn thương mạch máu",
+        "D": "Tổn thương thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Bệnh nhân gãy thân xương đùi biến chứng tắc mạch máu do mỡ biểu hiện:",
+      "options": {
+        "A": "Tiểu cầu giảm",
+        "B": "Nước tiểu đỏ sậm",
+        "C": "Mạch chậm",
+        "D": "PCO2 máu giảm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Mô tả di lệch trong gãy 1/3 trên xương đùi nào là sai:",
+      "options": {
+        "A": "Chồng ngắn",
+        "B": "Gập góc, góc mở vào trong, ra sau",
+        "C": "Di lệch sang bên",
+        "D": "Gập góc, góc mở ra ngoài, ra sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Đặc điểm di lệch trong gãy 1/3 dưới xương đùi",
+      "options": {
+        "A": "Chồng ngắn, gập góc, góc mở vào trong, ra sau",
+        "B": "Di lệch xa, gập góc, góc mở vào trong, ra sau",
+        "C": "Chồng ngắn, gập góc, góc mở vào trong, ra trước",
+        "D": "Chồng ngắn, gập góc, góc mở ra trước và ra ngoài"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Theo Willeneggen khối lượng máu mất trung bình ngay khi gãy xương đùi",
+      "options": {
+        "A": "300 ml",
+        "B": "1000 ml",
+        "C": "1400 ml",
+        "D": "2400 ml"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Điều trị sơ cứu gãy thân xương đùi",
+      "options": {
+        "A": "Nẹp bất động chi gãy",
+        "B": "Giảm đau",
+        "C": "Bù lại khối lượng tuần hoàn đã mất",
+        "D": "Cả A, B, C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Chẩn đoán gãy xương đùi KHÔNG dựa vào:",
+      "options": {
+        "A": "Dấu hiệu chắc chắn, dấu hiệu không chắc chắn",
+        "B": "Dấu hiệu mất máu",
+        "C": "Bệnh sử",
+        "D": "X quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Tổn thương rách túi cùng cơ tứ đầu hay gặp ở vị trí nào của thân xương đùi:",
+      "options": {
+        "A": "Gãy lồi cầu đùi",
+        "B": "Gãy 1/3 giữa",
+        "C": "Gãy 1/3 trên",
+        "D": "Gãy 1/3 dưới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Điều nào đúng khi so sánh giữa đinh nội tủy và nẹp vít trong điều trị gãy thân xương đùi?",
+      "options": {
+        "A": "KHX nẹp vít luôn luôn lành xương trực tiếp",
+        "B": "KHX đinh nội tủy cần bóc tách phần mềm nhiều hơn",
+        "C": "Sau KHX nẹp vít bệnh nhân được đi sớm hơn",
+        "D": "KHX đinh nội tủy sinh lý hơn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Trong điều trị sơ cứu gãy thân xương đùi, giảm đau bằng gây tê ổ gãy áp dụng trong trường hợp nào, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy xương phức tạp",
+        "B": "Gãy xương hở",
+        "C": "Gãy xương kín",
+        "D": "Bệnh nhân có tổn thương kèm theo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Theo Winquist Hansen, gãy thân xương đùi có mảnh vỡ < 50% thân xương thuộc độ mấy:",
+      "options": {
+        "A": "Độ 0",
+        "B": "Độ 1",
+        "C": "Độ 2",
+        "D": "Độ 3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Dấu hiệu lâm sàng hay gặp trong gãy thân xương đùi:",
+      "options": {
+        "A": "Dài chi",
+        "B": "Gãy hở",
+        "C": "Chồng ngắn",
+        "D": "Bàn chân xoay ngoài"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Bờ chịu nén của thân xương đùi nằm ở:",
+      "options": {
+        "A": "Vỏ trong",
+        "B": "Vỏ trước",
+        "C": "Vỏ sau",
+        "D": "Vỏ ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Phương pháp đóng đinh nội tủy ngược dòng điều trị gãy thân xương đùi ở người lớn:",
+      "options": {
+        "A": "Đóng đinh nội tủy có chốt",
+        "B": "Đóng đinh Kuntscher",
+        "C": "Đóng đinh Rush",
+        "D": "Đóng đinh Ender"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Biến chứng nguy hiểm có thể gặp trong gãy đầu xa xương đùi là:",
+      "options": {
+        "A": "Tổn thương động mạch khoeo",
+        "B": "Chèn ép khoang",
+        "C": "Gãy xương hở",
+        "D": "Gãy phức tạp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Gãy xương đùi có đặc điểm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Lực chấn thương mạnh",
+        "B": "Dễ choáng chấn thương do đau và mất máu",
+        "C": "Dễ có chấn thương kèm theo",
+        "D": "Gặp nhiều ở người lớn tuổi vì loãng xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Biến chứng sớm tại chỗ có thể gặp trong gãy thân xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương mạch máu",
+        "B": "Tổn thương thần kinh",
+        "C": "Chèn ép khoang",
+        "D": "Can lệch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Gãy hở độ II(theo Gustilo), có đặc điểm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Độ II: vết thương từ 1 - 10cm",
+        "B": "Tổn thương phần mềm trung bình",
+        "C": "Xương gãy đơn giản",
+        "D": "Nguy cơ nhiễm trùng nặng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Hình thái di lệch trong gãy kín 1/3 dưới xương đùi:",
+      "options": {
+        "A": "Đoạn gần ra trước vào trong, đoạn xa ra sau góc mở ra ngoài và ra trước",
+        "B": "Đoạn gần ra ngoài và ra trước, đoạn xa xoay trong tạo 1 góc mở vào trong",
+        "C": "Đoạn gần lên trên, ra ngoài, đoạn xa ra sau tạo góc mở ra trước",
+        "D": "Đoạn gần kéo lên trên, ra ngoài và ra trước, đoạn xa lên trên vào trong tạo góc mở vào trong và ra sau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Biến chứng toàn thân nguy hiểm có thể gặp trong gãy xương đùi",
+      "options": {
+        "A": "Tổn thương mạch máu",
+        "B": "Tổn thương thần kinh",
+        "C": "Chèn ép khoang",
+        "D": "Tắc mạch máu do mỡ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Phương pháp điều trị nào lý tưởng nhất cho gãy kín thân xương đùi không biến chứng:",
+      "options": {
+        "A": "Kết hợp xương nẹp vít",
+        "B": "Đóng đinh nội tủy có chốt",
+        "C": "Đóng đinh Kuntscher",
+        "D": "Đóng đinh nội tủy có chốt, kín"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Nếu dựa vào chỉ số MESS để quyết định đoạn chi, trường hợp nào sau đây có chỉ định đoạn chi tuyệt đối:",
+      "options": {
+        "A": "Chỉ số MESS=6",
+        "B": "Chỉ số MESS=7",
+        "C": "Chỉ số MESS=8",
+        "D": "Chỉ số MESS=9"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Gãy hở độ IIIC theo Gustilo là kiểu gãy phức tạp kèm theo:",
+      "options": {
+        "A": "Tổn thương mạch máu",
+        "B": "Tổn thương mạch máu chính",
+        "C": "Tổn thương thần kinh chính",
+        "D": "Tổn thương mạch máu thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Gãy hở độ II theo Gustilo có đặc điểm:",
+      "options": {
+        "A": "Độ II: vết thương từ 1 - 10cm",
+        "B": "Tổn thương phần mềm nặng",
+        "C": "Xương gãy phức tạp",
+        "D": "Nguy cơ nhiễm khuẩn nặng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Gãy thân xương đùi nếu KHX bằng nẹp vít (theo nguyên lý Pauwels) thì nên đặt nẹp:",
+      "options": {
+        "A": "Mặt trước hoặc mặt ngoài xương đùi",
+        "B": "Mặt sau hoặc mặt ngoài xương đùi",
+        "C": "Mặt trong xương đùi",
+        "D": "Mặt sau xương đùi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Đặc điểm di lệch trong gãy 1/3 giữa xương đùi",
+      "options": {
+        "A": "Chồng ngắn, gập góc, góc mở vào trong, ra sau",
+        "B": "Di lệch xa, gập góc, góc mở vào trong, ra sau",
+        "C": "Chồng ngắn, gập góc, góc mở vào trong",
+        "D": "Chồng ngắn, gập góc, góc mở ra ngoài, ra sau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Gãy xương đùi có đặc điểm",
+      "options": {
+        "A": "Hay kèm theo gãy xương cẳng chân",
+        "B": "Dễ choáng chấn thương",
+        "C": "Dễ gây gãy xương hở",
+        "D": "Gặp nhiều ở người lớn tuổi vì loãng xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Bất động bằng nẹp gỗ tại hiện trường cho gãy thân xương đùi như thế nào là đúng:",
+      "options": {
+        "A": "Hai nẹp, một nẹp mặt trong, một nẹp mặt sau",
+        "B": "Ba nẹp, một nẹp mặt trong, một nẹp mặt ngoài, một nẹp mặt trước",
+        "C": "Hai nẹp, một nẹp mặt ngoài, một nẹp mặt trước",
+        "D": "Ba nẹp, một nẹp mặt trong, một nẹp mặt ngoài, một nẹp mặt sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Theo phân độ gãy xương của Gustilo, gãy hở độ II có đặc điểm sau:",
+      "options": {
+        "A": "Xương gãy phức tạp",
+        "B": "Vết thương < 1cm",
+        "C": "Tổn thương mô mềm ở mức độ trung bình",
+        "D": "Nguy cơ nhiễm trùng thấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Theo Winquist Hansen, gãy có đoạn thứ 3 thuộc độ mấy:",
+      "options": {
+        "A": "Độ 3",
+        "B": "Độ 4",
+        "C": "Độ 5",
+        "D": "Độ 6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Theo Willenegger khối lượng máu mất tối đa ngay khi gãy xương đùi",
+      "options": {
+        "A": "300ml",
+        "B": "1000ml",
+        "C": "1400ml",
+        "D": "2400ml"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Đứa bé 8 tuổi gãy 1/3 giữa xương đùi, di lệch chồng ngắn, bàn chân xoay ngoài. Lựa chọn phương pháp điều trị cho bệnh nhi:",
+      "options": {
+        "A": "Phẫu thuật kết hợp xương đinh nội tủy",
+        "B": "Phẫu thuật kết hợp xương nẹp vít",
+        "C": "Nắn bó bột chậu – lưng – chân",
+        "D": "Xuyên đinh kéo tạ liên tục qua lồi cầu đùi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Biến chứng muộn có thể gặp trong điều trị gãy thân xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Can lệch",
+        "B": "Chậm liền xương",
+        "C": "Khớp giả",
+        "D": "Can xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Đặc điểm tuần hoàn xương đùi",
+      "options": {
+        "A": "Đường ráp có động mạch nuôi xương đi vào",
+        "B": "Động mạch nuôi xương cung cấp cho 1/3 ngoài xương",
+        "C": "Động mạch nuôi xương cung cấp cho 1/3 trong xương",
+        "D": "Có 2 động mạch nuôi xương đoạn 1/3 dưới"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Tổn thương rách túi cùng cơ tứ đầu trong gãy thân xương đùi do:",
+      "options": {
+        "A": "Đoạn ngọa vi đâm thủng",
+        "B": "Đoạn trung tâm đâm thủng",
+        "C": "Đoạn trung gian đâm thùng",
+        "D": "Mảnh rời đâm thủng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Biến chứng nào không cần xử trí ngoại khoa trong điều trị gãy thân xương đùi:",
+      "options": {
+        "A": "Chậm liền xương",
+        "B": "Khớp giả",
+        "C": "Chèn ép khoang",
+        "D": "Tổn thương mạch máu thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Chỉ định đóng đinh Kuntscher điều trị gãy thân xương đùi KHÔNG áp dụng cho:",
+      "options": {
+        "A": "Gãy không vững 1/3 giữa",
+        "B": "Gãy 1/3 trên",
+        "C": "Gãy 1/3 dưới",
+        "D": "Cả A, B, C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Điều trị sơ cứu gãy thân xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nẹp bất động chi gãy",
+        "B": "Giảm đau",
+        "C": "Bù lại khối lượng tuần hoàn đã mất",
+        "D": "Chườm nóng để giữ ấm chi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Phương pháp kết hợp xương thực thụ nào KHÔNG áp dụng trong điều trị gãy kín thân xương đùi ở người lớn không có biến chứng là:",
+      "options": {
+        "A": "Kết hợp xương nẹp vít",
+        "B": "Đinh nội tuỷ có chốt",
+        "C": "Cố định ngoài",
+        "D": "Đinh nội tuỷ Kuntscher"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Theo phân độ gãy xương hở của Gustilo, gãy hở độ IIIB là:",
+      "options": {
+        "A": "Giống gãy hở độ IIIA kèm theo tổn thương mạch máu thần kinh",
+        "B": "Giống gãy hở độ IIIA kèm theo tổn thương thần kinh chính",
+        "C": "Giống gãy hở độ IIIA kèm theo khuyết hổng phần mềm",
+        "D": "Giống gãy hở độ IIIA kèm theo tổn thương mạch máu chính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong điều trị bằng gây tê ổ gãy ít được áp dụng trong:",
+      "options": {
+        "A": "Gãy xương phức hợp",
+        "B": "Nguy cơ chèn ép khoang hoặc đang bị chèn ép khoang",
+        "C": "Gãy xương ít di lệch",
+        "D": "Bệnh nhân có tổn thương kèm theo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Gãy thân xương đùi ở người lớn ít điều trị bảo tồn vì:",
+      "options": {
+        "A": "Gãy xương mất nhiều máu",
+        "B": "Khó nắn chỉnh và cố định bằng phương pháp bên ngoài",
+        "C": "Nếu không mổ xương không liền",
+        "D": "Bó bột dễ bị nhiễm trùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trong gãy 1/3 dưới xương đùi, đoạn gãy xa di lệch ra sau là do cơ nào kéo:",
+      "options": {
+        "A": "Cơ bụng chân",
+        "B": "Cơ khép ngắn",
+        "C": "Cơ thẳng đùi",
+        "D": "Cơ bán gân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Góc cổ - thân xương đùi KHÔNG có đặc điểm:",
+      "options": {
+        "A": "Là góc hợp bởi trục cổ và trục của thân xương đùi",
+        "B": "Có thể thay đổi theo tuổi",
+        "C": "Có thể khác nhau giữa các cá thể",
+        "D": "Giống nhau ở tất cả mọi người"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

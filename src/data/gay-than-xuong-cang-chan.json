@@ -1,0 +1,705 @@
+{
+  "id": "gay-than-xuong-cang-chan",
+  "title": "Gãy thân xương cẳng chân",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_THÂN_XƯƠNG_CẲNG_CHÂN_Ngoại_bệnh_lý____58_câu_hỏi.pdf",
+  "totalQuestions": 58,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vùng cẳng chân có mấy khoang",
+      "options": {
+        "A": "2 khoang",
+        "B": "3 khoang",
+        "C": "4 khoang",
+        "D": "5 khoang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Gustilo phân loại gãy xương hở dựa vào, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hình dạng vết thương",
+        "B": "Nguy cơ nhiễm khuẩn",
+        "C": "Mức độ tổn thương xương",
+        "D": "Tổn thương phần mềm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Đặc điểm giải phẫu xương cẳng chân:",
+      "options": {
+        "A": "2/3 giữa lăng trụ tam giác",
+        "B": "2/3 dưới lăng trụ tròn",
+        "C": "2/3 trên lăng trụ tam giác",
+        "D": "2/3 trên lăng trụ tròn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Định nghĩa gãy thân xương cẳng chân:",
+      "options": {
+        "A": "Gãy dưới khe khớp gối trong 3 khoát ngón tay đến trên mắt cá ngoài 3 khoát ngón tay",
+        "B": "Gãy xương chày có hoặc không kèm theo gãy xương mác",
+        "C": "Gãy xương chày hoặc gãy xương mác",
+        "D": "Chỉ gãy xương chày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Đặc điểm gãy hai xương cẳng chân, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dễ gãy hở",
+        "B": "Di lệch nhiều do lực cơ phân bố không đều",
+        "C": "Sốc chấn thương hiếm gặp",
+        "D": "Chỉ điều trị xương chày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong điều trị gãy thân hai xương cẳng chân, KHX mác khi:",
+      "options": {
+        "A": "Gãy xương mác có ảnh hưởng gọng chày mác",
+        "B": "Gãy xương mác không vững",
+        "C": "Gãy xương chày kèn gãy xương mác",
+        "D": "Gãy xương mác di lệch nhiều"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong điều trị gãy thân xương cẳng chân, đóng đinh nội tủy có chốt được chỉ định cho trường hợp sau:",
+      "options": {
+        "A": "Gãy 1/3 trên thân xương cẳng chân",
+        "B": "Gãy 1/3 giữa thân xương cẳng chân",
+        "C": "Gãy 1/ 3 dưới thân xương cẳng chân",
+        "D": "Gãy kín không biến chứng, gãy hở đơn giản đến sớm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Thần kinh mác nông đi cùng với động mạch nào",
+      "options": {
+        "A": "Không đi cùng động mạch nào",
+        "B": "Động mạch mác",
+        "C": "Động mạch chày sau",
+        "D": "Động mạch chày trước"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Gãy hở độ II (theo Gustilo), có đặc điểm",
+      "options": {
+        "A": "Độ II: Vết thương từ 1 - 10cm",
+        "B": "Tổn thương phần mềm nặng",
+        "C": "Xương gây phức tạp",
+        "D": "Nguy cơ nhiễm khuẩn nặng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Điều trị bảo tồn gãy kín thân xương cẳng chân, được bó bột:",
+      "options": {
+        "A": "Cẳng bàn chân",
+        "B": "Đùi bàn chân",
+        "C": "Chậu lưng chân",
+        "D": "Sarmiento"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Đặc điểm gãy thân xương chày:",
+      "options": {
+        "A": "Ít gặp cơ chế chấn thương gián tiếp",
+        "B": "Là loại gãy phạm khớp",
+        "C": "Thường gặp gãy xương hở",
+        "D": "Thường gặp cơ chế chấn thương năng lượng thấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Vùng cẳng chân có các khoang sau đây, NGOẠI TRỪ:",
+      "options": {
+        "A": "Khoang trước ngoài",
+        "B": "Khoang sau ngoài",
+        "C": "Khoang ngoài",
+        "D": "Khoang sau sâu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Triệu chứng lâm sàng đe dọa chèn ép khoang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau tự nhiên dữ dội tăng dần",
+        "B": "Đau khi sờ lên mặt da căng cứng",
+        "C": "Cảm giác tê bị, kiến bò",
+        "D": "Đau khi làm test căng cơ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Đặc điểm giải phẫu xương cẳng chân",
+      "options": {
+        "A": "Xương chày chịu lực toàn bộ chi dưới",
+        "B": "Xương chày chịu lực 8/9 trọng lượng cơ thể",
+        "C": "Xương mác chịu lực 1/9 trọng lượng cơ thể",
+        "D": "Xương chày chịu lực 90% trọng lực cơ thể"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Đâu không là dấu hiệu của dọa chèn ép khoang :",
+      "options": {
+        "A": "Đau khi sờ mặt da",
+        "B": "Giảm cảm giác nông",
+        "C": "Đau tự nhiên",
+        "D": "Đau khi co kéo cơ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Xử trí chèn ép khoang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cân nhắc kỹ giữa rạch giải áp khoang cứu chỉ và đoạn chỉ cứu mạng",
+        "B": "Để hở da sau khi rạch giải áp",
+        "C": "Khâu da hoặc ghép da thì 2",
+        "D": "Nên mổ KHX bên trong ngay khi rạch giải áp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Thần kinh mác sâu đi cùng với động mạch nào:",
+      "options": {
+        "A": "Động mạch chày sau",
+        "B": "Động mạch chày trước",
+        "C": "Động mạch mác",
+        "D": "Không đi cùng động mạch nào"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Phân loại gãy xương hở của Gustilo giúp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tiên lượng nguy cơ nhiễm khuẩn",
+        "B": "Xác định tính phức tạp của tổn thương",
+        "C": "Định hướng điều trị",
+        "D": "Tiên lượng nguy cơ đoạn chi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Trong gãy thân xương cẳng chân, bàn chân đổ ngoài ít gặp khi:",
+      "options": {
+        "A": "Gãy 1/3 giữa",
+        "B": "Gãy 1/3 dưới",
+        "C": "Gãy 1/3 trên",
+        "D": "Gãy đơn thuần xương chày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Xương cẳng chân được nuôi dưỡng bởi:",
+      "options": {
+        "A": "5 hệ mạch máu",
+        "B": "2 hệ mạch máu",
+        "C": "4 hệ mạch máu",
+        "D": "3 hệ mạch máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đặc điểm nào sau đây là đúng khi nói về gãy hai xương cẳng chân do lực chấn thương gián tiếp :",
+      "options": {
+        "A": "Xương chày và xương mác gãy ngang",
+        "B": "Đường gãy xương chày cao hơn xương mác",
+        "C": "Đường gãy xương chày thấp hơn xương mác",
+        "D": "Đường gãy xương chày ngang mức xương mác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Di lệch chấp nhận trong điều trị gãy thân xương cẳng chân, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chồng ngắn < 1cm",
+        "B": "Diện tiếp xúc mặt gãy > 50%",
+        "C": "Di lệch gập góc trong ngoài < 5°",
+        "D": "Di lệch xoay trong < 20°"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Bệnh nhân bị tai nạn giao thông có vết thương khoảng 1cm mặt trước trong cẳng chân trái lộ xương gãy đơn giản, phần mềm xung quanh không bầm tím, không sây sát, vết thương dơ nhiều đất đá. Phân độ Gustilo hợp lý nhất là:",
+      "options": {
+        "A": "IIIB",
+        "B": "I",
+        "C": "II",
+        "D": "IIIA"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Vùng cẳng chân có các khoang sau đây, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khoang trong",
+        "B": "Khoang sau sâu",
+        "C": "Khoang sau nông",
+        "D": "Cả b và c đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Trong gãy thân xương cẳng chân, kiểu gãy xương chày đơn thuần, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường gãy ngang",
+        "B": "Di lệch sang bên",
+        "C": "Không di lệch chồng ngắn hoặc rất ít",
+        "D": "Đường gãy chéo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Đặc điểm giải phẫu xương cẳng chân:",
+      "options": {
+        "A": "1/3 dưới lăng trụ tam giác",
+        "B": "1/3 giữa lăng trụ tam giác",
+        "C": "1/3 trên lăng trụ tam giác",
+        "D": "1/3 dưới lăng trụ tròn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Câu nào sau đây là sai khi nói về phương pháp kết hợp xương bằng đinh nội tủy?",
+      "options": {
+        "A": "Tiêu chuẩn vàng trong điều trị gãy thân xương đùi",
+        "B": "Giúp giữ được chiều dài chi",
+        "C": "Liền xương trực tiếp",
+        "D": "Tạo khối cal vững chắc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Lựa chọn nào là phù hợp trong điều trị gãy hở độ I 1/3G xương chày:",
+      "options": {
+        "A": "Cắt lọc vết thương + Đóng đinh nội tủy",
+        "B": "Cắt lọc vết thương + Nẹp vít",
+        "C": "Cắt lọc vết thương + Cố định ngoài",
+        "D": "Cắt lọc vết thương + Nẹp bột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Điều trị gãy hở mâm chày Gustilo IIIA, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nắn chỉnh ổ gãy",
+        "B": "Bất động bằng khung cố định ngoài",
+        "C": "Cắt lọc",
+        "D": "Bất động bằng nẹp vít"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Khi so sánh giữa điều trị kết hợp xương bằng đinh nội tủy với nẹp vít ở bệnh nhân gãy kín đơn giản 1/3 giữa xương cẳng chân, điều nào sau đây KHÔNG CHÍNH XÁC:",
+      "options": {
+        "A": "Đinh nội tủy cho phép bệnh nhân đi lại sớm hơn",
+        "B": "Nẹp vít ít được ưu tiên lựa chọn hơn",
+        "C": "Đóng đinh nội tủy sinh lý hơn",
+        "D": "Nẹp vít hạn chế tổn thương màng xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Với cơ chế chấn thương gián tiếp thường gặp kiểu gãy nào:",
+      "options": {
+        "A": "Gãy hai xương cẳng chân đồng mức",
+        "B": "Gãy xương chày đơn thuần",
+        "C": "Gãy xương mác đơn thuần",
+        "D": "Gãy hai xương cẳng chân khác mức"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Di lệch nào không chấp nhận trong điều trị gãy thân xương cẳng chân:",
+      "options": {
+        "A": "Di lệch gập góc trước sau <10°",
+        "B": "Diện tiếp xúc mặt gãy >50%",
+        "C": "Di lệch gập góc trong ngoài <10°",
+        "D": "Chồng ngắn <1cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Phát biểu nào sau đây là ĐÚNG khi nói về phân loại AO cho gãy thân xương cẳng chân:",
+      "options": {
+        "A": "Phân loại gãy thân xương cẳng chân theo AO là 24, trong đó 2 là cẳng chân và 4 là thân xương",
+        "B": "Phân loại gãy thân xương cẳng chân theo AO là 42, trong đó 4 là cẳng chân và 2 là thân xương",
+        "C": "Phân loại gãy thân xương cẳng chân theo AO là 42, trong đó 4 là thân xương và 2 là cẳng chân",
+        "D": "Phân loại gãy thân xương cẳng chân theo AO là 24, trong đó 2 là thân xương và 4 là cẳng chân"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong điều trị gãy kín thân xương cẳng chân, đóng đinh Kuntscher được chỉ định cho trường hợp sau",
+      "options": {
+        "A": "Gãy 1/3 trên thân xương cẳng chân",
+        "B": "Gãy 1/3 giữa thân xương cẳng chân",
+        "C": "Gãy 1/3 dưới thân xương cẳng chân",
+        "D": "Gãy vững 1/3 giữa thân xương cẳng chân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Theo thống kê của H. Willenegger, số lượng máu mất tối đa trong gãy xương cẳng chân là:",
+      "options": {
+        "A": "300ml",
+        "B": "400ml",
+        "C": "500ml",
+        "D": "600ml"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Đặc điểm sau phẫu thuật đóng đinh nội tủy gãy xương chày vững:",
+      "options": {
+        "A": "Xương gãy liền kiểu trực tiếp",
+        "B": "Bắt buộc lấy dụng cụ sớm ngay khi liền xương",
+        "C": "Nguy cơ viêm xương cao",
+        "D": "Bệnh nhân có thể chống chân đi sớm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong gãy thân xương cẳng chân kiểu gãy ngang, đường gãy xương mác thường:",
+      "options": {
+        "A": "Ngang xương chày",
+        "B": "Xa xương chày",
+        "C": "Thấp hơn xương chày",
+        "D": "Cao hơn xương chày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong gãy thân xương cẳng chân, gãy kiểu xoắn ốc thì:",
+      "options": {
+        "A": "Đường gãy xương mác ngang đường gãy xương chày",
+        "B": "Đường gãy xương mác thấp hơn đường gãy xương chày",
+        "C": "Đường gãy xương mác cao hơn đường gãy xương chày",
+        "D": "Đường gãy xương chày cao hơn đường gãy xương mác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Bệnh nhân bị vết thương cắt gọn cẳng chân 2 ngày, vết thương có giả mạc, xung quanh vết thương nề đỏ. Là bác sĩ ở trạm y tế, cách xử trí đúng nhất:",
+      "options": {
+        "A": "Khâu kín vết thương",
+        "B": "Khâu thưa vết thương",
+        "C": "Cắt lọc, rửa, để hở vết thương",
+        "D": "Xém mép vết thương khâu lại"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Thống kê cho thấy gãy thân xương cẳng chân hay gặp ở vị trí",
+      "options": {
+        "A": "1/3 trên",
+        "B": "1/3 giữa",
+        "C": "1/3 dưới",
+        "D": "Chỗ nối 1/3 giữa và 1/3 dưới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong điều trị gãy thân xương cẳng chân, biến chứng khớp giả ít gặp ở vị trí",
+      "options": {
+        "A": "1/3 trên thân xương cẳng chân",
+        "B": "1/3 giữa thân xương cẳng chân",
+        "C": "Cả A và B sai",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Thần kinh nào dễ bị tổn thương khi gãy cổ xương mác:",
+      "options": {
+        "A": "Thần kinh mác chung",
+        "B": "Thần kinh chày trước",
+        "C": "Thần kinh chày sau",
+        "D": "Thần kinh mác"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Trong điều trị bảo tồn gãy xương cẳng chân, cần đảm bảo, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Di lệch chồng ngắn nhỏ hơn 2cm",
+        "B": "Di lệch sang bên < 1/2 thân xương",
+        "C": "Di lệch gập góc < 5 độ (trong - ngoài), < 10 độ (trước - sau)",
+        "D": "Đảm bảo liền xương và thẩm mỹ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Trong điều trị gãy thân hai xương cẳng chân, kết hợp xương mác khi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy hở xương mác",
+        "B": "Gãy xương mác có ảnh hưởng gọng chày mác",
+        "C": "Gãy xương mác thấp < 7cm",
+        "D": "Gãy xương mác không vững"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Trong gãy xương cẳng chân, kiểu gãy xoắn, đường gãy xương mác",
+      "options": {
+        "A": "Cao hơn xương chày",
+        "B": "Thấp hơn xương chày",
+        "C": "Ngang xương chày",
+        "D": "Cả A, B, C sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Kết hợp xương bên trong cho các trường hợp gãy xương cẳng chân:",
+      "options": {
+        "A": "Trong rạch giải áp khoang",
+        "B": "Gãy hở đơn giản, đến sớm",
+        "C": "Gãy hở đã được xử lý kháng sinh sớm",
+        "D": "Gãy hở đến sớm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Trong điều trị gãy thân xương cẳng chân, biến chứng khớp giả thường gặp ở vị trí.",
+      "options": {
+        "A": "Mâm chày",
+        "B": "1/3 trên thân xương cẳng chân",
+        "C": "1/3 giữa thân xương cẳng chân",
+        "D": "1/3 dưới thân xương cẳng chân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong gãy thân xương cẳng chân, kết hợp xương mác khi",
+      "options": {
+        "A": "Gãy cả xương chày và xương mác",
+        "B": "Gãy xương mác đơn thuần",
+        "C": "Gãy xương mác thấp, có ảnh hưởng gọng chày mác",
+        "D": "Khi gãy 1/3 xương mác có di lệch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Phân loại gãy xương hở của Gustilo giúp :",
+      "options": {
+        "A": "Tiên lượng loại vi khuẩn",
+        "B": "Xác định thời điểm phẫu thuật",
+        "C": "Lựa chọn phương pháp kết hợp xương",
+        "D": "Tiên lượng nguy cơ đoạn chi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Điều nào sau đây là sai khi nói về hai xương cẳng chân:",
+      "options": {
+        "A": "Xương chày chịu lực chính 90%",
+        "B": "Gãy đoạn 1/3 dưới xương chày khó đặt nẹp",
+        "C": "1/3 dưới xương chày có hình lăng trụ tròn",
+        "D": "1/3 trên xương chày có hình lăng trụ tam giác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Xương cẳng chân được nuôi dưỡng bởi mấy hệ mạch máu:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "A, B, C sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Điều nào sau đây là sai khi so sánh giữa điều trị đóng đinh nội tủy với kết hợp xương nẹp vít ở bệnh nhân gãy kín đơn giản 1/3G xương cẳng chân, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đóng đinh nội tủy hạn chế tổn thương màng xương",
+        "B": "KHX nẹp vít sinh lý hơn",
+        "C": "Đinh nội tủy cho phép bệnh nhân đi lại sớm hơn",
+        "D": "KHX nẹp vít ít được ưu tiên lựa chọn hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Câu nào sau đây là ĐÚNG khi nói về sự lành xương khi đóng đinh nội tủy có chốt xương chày:",
+      "options": {
+        "A": "Lành xương thì đầu",
+        "B": "Sự lành xương không có cal xương",
+        "C": "Sự lành xương có cal xương",
+        "D": "Cal xương không thể theo dõi trên Xquang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Gãy hở độ IIIC (theo Gustilo) là kiểu gãy phức tạp kèm theo",
+      "options": {
+        "A": "Tổn thương mạch máu",
+        "B": "Tổn thương mạch máu chính",
+        "C": "Tổn thương thần kinh chính",
+        "D": "Tổn thương mạch máu, thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Ở cẳng chân, khoang sau sâu chứa thần kinh và mạch máu nào:",
+      "options": {
+        "A": "Thần kinh mác chung và động mạch mác",
+        "B": "Thần kinh chày và động mạch chày sau",
+        "C": "Thần kinh mác sâu và động mạch chày trước",
+        "D": "Thần kinh mác sâu và động mạch chày sau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Gustilo(1984) phân loại xương hở dựa vào các yếu tố sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dựa vào kích thước vết thương",
+        "B": "Dựa vào tổn thương phần mềm",
+        "C": "Dựa vào tổn thương xương",
+        "D": "Dưa vào thời gian tổn thương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Gãy thân xương cẳng chân",
+      "options": {
+        "A": "Dưới 2 mâm chày đến mắt cá trong, có hoặc không kèm gãy xương mác từ cổ đến mắt cá ngoài",
+        "B": "Dưới 2 mâm chày đến mắt cá ngoài, có hoặc không kèm gãy xương mác từ cổ đến mắt cá ngoài",
+        "C": "Dưới 2 mâm chày đến mắt cá trong, có kèm gãy xương mác từ cổ đến mắt cá ngoài",
+        "D": "Dưới 2 lồi cầu mâm chày đến mắt cá trong, không kèm gãy xương các từ cổ đến mắt cá ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trong gãy thân xương cẳng chân, KHÔNG nên kết hợp xương bên trong nếu:",
+      "options": {
+        "A": "Gãy hở có nguy cơ nhiễm khuẩn",
+        "B": "Gãy hở độ II đến sớm",
+        "C": "Gãy kín không biến chứng",
+        "D": "Gãy hở độ I đến sớm"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

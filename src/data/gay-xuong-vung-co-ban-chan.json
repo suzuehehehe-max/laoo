@@ -1,0 +1,537 @@
+{
+  "id": "gay-xuong-vung-co-ban-chan",
+  "title": "Gãy xương vùng cổ bàn chân",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_XƯƠNG_VÙNG_CỔ_BÀN_CHÂN_Ngoại_bệnh_lý____44_câu_hỏi.pdf",
+  "totalQuestions": 44,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Cấu trúc giải phẫu quan trọng nhất liên quan đến hai mắt cá chân:",
+      "options": {
+        "A": "Màng hoạt dịch",
+        "B": "Dây chằng",
+        "C": "Gân cơ",
+        "D": "Mặt sụn khớp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Điều trị thích hợp cho gãy 2 mắt cá kiểu Weber C1 có di lệch là:",
+      "options": {
+        "A": "Mổ kết hợp xương",
+        "B": "Mổ kết hợp xương + bó bột",
+        "C": "Mổ kết hợp xương + khóa gọng chày mác dưới",
+        "D": "Mổ kết hợp xương + khóa gọng chày mác dưới + bó bột"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Gãy vùng 2 nền xương bàn ngón chân 5 thường do cơ chế:",
+      "options": {
+        "A": "Lực nén ép",
+        "B": "Lực tác động lặp đi lặp lại",
+        "C": "Bàn chân đột ngột gấp mặt lòng",
+        "D": "Lực kéo dãn dọc trục"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Theo Danis Weber, gãy loại B có đặc điểm là",
+      "options": {
+        "A": "Mắt cá ngoài gãy ngang gọng chày mác, đường gãy chéo",
+        "B": "Mắt cá ngoài gãy ngang gọng chày mác, đường gãy ngang",
+        "C": "Mắt cá ngoài gãy dưới gọng chày mác, đường gãy chéo",
+        "D": "Mắt cá ngoài gãy dưới gọng chày mác, đường gãy ngang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Mục tiêu điều trị của gãy xương gót là:",
+      "options": {
+        "A": "Liền xương",
+        "B": "Phục hồi các mặt khớp",
+        "C": "Tăng bề rộng xương gót",
+        "D": "Tăng góc Bohler"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Bệnh nhân gãy 2 mắt cá có thể chịu lực 1 phần trên chân gãy sau thời gian:",
+      "options": {
+        "A": "Ngay sau mổ",
+        "B": "2 tuần sau mổ",
+        "C": "4 tuần sau mổ",
+        "D": "6 tuần sau mổ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Tập vận động sau mổ kết hợp xương mắt cá:",
+      "options": {
+        "A": "Bó bột bất động khớp cổ chân, đi chịu lực hoàn toàn",
+        "B": "Có thể tập chủ động cổ chân sớm, đi chịu lực hoàn toàn",
+        "C": "Bó bột bất động khớp cổ chân, đi chịu lực một phần",
+        "D": "Có thể tập chủ động cổ chân sớm, đi không chịu lực"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Theo Danis Weber, tổn thương trong gãy mắt cá loại B:",
+      "options": {
+        "A": "Gãy mắt cá trong kèm đứt một phần dây chằng chày mác dưới",
+        "B": "Gãy mắt cá ngoài kèm đứt một phần dây chằng chày mác dưới",
+        "C": "Gãy mắt cá ngoài kèm đứt hoàn toàn dây chằng chày mác trước",
+        "D": "Gãy mắt cá trong kèm đứt hoàn toàn dây chằng chày mác trước"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Bệnh nhân gãy xương gót có góc Bohler > 0, mặt khớp di lệch nhiều, điều trị phù hợp là:",
+      "options": {
+        "A": "Điều trị bảo tồn.",
+        "B": "Mổ kết hợp xương",
+        "C": "Nâng đối gót + bó bột",
+        "D": "Nâng đối gót + kết hợp xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Theo Danis Weber, tổn thương luôn có trong gãy mắt cá loại B:",
+      "options": {
+        "A": "Gãy mắt cá ngoài",
+        "B": "Gãy hai mắt cá",
+        "C": "Gãy mắt cá trong",
+        "D": "Đứt dây chằng delta"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Bệnh nhân gãy 2 mắt cá, sau mổ kết hợp xương, nếu cần bó bột thì loại bột phù hợp nhất là:",
+      "options": {
+        "A": "Bột Sarmiento",
+        "B": "Bột cẳng bàn chân",
+        "C": "Bột giày ống",
+        "D": "Bột ống"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Bệnh nhân gãy xương gót có góc Bohler < 0, mặt khớp ít di lệch, điều trị phù hợp là:",
+      "options": {
+        "A": "Điều trị bảo tồn",
+        "B": "Mổ kết hợp xương",
+        "C": "Nâng đồi gót + bó bột",
+        "D": "Nâng đồi gót + kết hợp xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Bệnh nhân gãy 2 mắt cá có thể chịu lực hoàn toàn trên chân gãy sau thời gian:",
+      "options": {
+        "A": "4 tuần sau mổ",
+        "B": "6 tuần sau mổ",
+        "C": "12 tuần sau mổ",
+        "D": "Có thể chịu lực ngay sau mổ nếu chất lượng xương tốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong gãy nền xương bàn ngón 5 MRI thường được dùng để:",
+      "options": {
+        "A": "Chẩn đoán",
+        "B": "Phát hiện khớp giả",
+        "C": "Phát hiện gãy mõi",
+        "D": "Đánh giá kết quả điều trị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Theo Danis Weber, gãy mắt cá loại A thường do cơ chế",
+      "options": {
+        "A": "Khép",
+        "B": "Dạng và xoay ngoài",
+        "C": "Khép và xoay trong",
+        "D": "Dạng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Bệnh nhân gãy xương gót cần chú ý tổn thương kèm theo:",
+      "options": {
+        "A": "Gãy xương cẳng chân",
+        "B": "Gãy xương chậu",
+        "C": "Chấn thương sọ não",
+        "D": "Chấn thương cột sống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Thành phần KHÔNG cấu tạo nên góc Bohler :",
+      "options": {
+        "A": "Mỏm khớp trước",
+        "B": "Mỏm khớp sau",
+        "C": "Củ xương gót",
+        "D": "Mỏm chân đế sân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Trong gãy nền xương bàn ngón chân 5, CT scan thường được dùng để:",
+      "options": {
+        "A": "Chẩn đoán",
+        "B": "Phát hiện khớp giả",
+        "C": "Phát hiện gãy mỏi",
+        "D": "Đánh giá kết quả điều trị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Trong gãy hai mắt cá, cận lâm sàng nào có giá trị chẩn đoán tất cả tổn thương:",
+      "options": {
+        "A": "X-quang",
+        "B": "Siêu âm",
+        "C": "Cộng hưởng từ",
+        "D": "CT scan"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Điều trị thích hợp cho gãy 2 mắt cá kiểu Weber B có di lệch là:",
+      "options": {
+        "A": "Nắn + bó bột",
+        "B": "Mổ kết hợp xương",
+        "C": "Mổ kết hợp xương + bó bột",
+        "D": "Mổ kết hợp xương + khóa gọng chày mác dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Dây chằng có thể tổn thương trong gãy hai mắt cá kiểu Weber A:",
+      "options": {
+        "A": "Thường ít tổn thương dây chằng trong kiểu gãy này",
+        "B": "Dây chằng delta và dây chằng chày mác dưới",
+        "C": "Dây chằng chày mác dưới",
+        "D": "Dây chằng delta"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Vị trí trên xương bàn ngón 5 bàn chân khi gãy dễ dẫn đến khớp giả nhất là:",
+      "options": {
+        "A": "Điểm tiếp giáp giữa thân xương và nền xương",
+        "B": "Thân xương",
+        "C": "Chỏm xương",
+        "D": "Điểm bám dây chằng gót bàn chân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Góc Bohler bình thường :",
+      "options": {
+        "A": "30 – 45 độ",
+        "B": "15 – 30 độ",
+        "C": "25 – 40 độ",
+        "D": "20 – 35 độ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Theo Danis Weber, gãy loại A có đặc điểm:",
+      "options": {
+        "A": "Mắt cá ngoài gãy ngang gọng chày mác, đường gãy chéo",
+        "B": "Mắt cá ngoài gãy ngang gọng chày mác, đường gãy ngang",
+        "C": "Mắt cá ngoài gãy dưới gọng chày mác, đường gãy chéo",
+        "D": "Mắt cá ngoài gãy dưới gọng chày mác, đường gãy ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Bệnh nhân gãy 2 mắt cá, sau mổ cần chăm sóc",
+      "options": {
+        "A": "Đi lại với nạn, không chống chân gãy",
+        "B": "Đi lại bình thường",
+        "C": "Không được đi lại",
+        "D": "Đi lại với nạn, không chống nhẹ chân gãy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Theo Danis Weber, gãy mắt cá loại B thường do cơ chế:",
+      "options": {
+        "A": "Khép",
+        "B": "Dạng",
+        "C": "Xoay trong",
+        "D": "Xoay ngoài"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Theo Danis Weber, gãy mắt cá loại A thường do cơ chế:",
+      "options": {
+        "A": "Khép và xoay trong",
+        "B": "Dạng",
+        "C": "Khép",
+        "D": "Dạng và xoay ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Theo Danis Weber, gãy loại B có đặc điểm:",
+      "options": {
+        "A": "Luôn kèm gãy mắt cá trong",
+        "B": "Mắt cá trong có thể gãy hoặc đứt dây chằng delta",
+        "C": "Mắt cá trong có thể gãy hoặc không",
+        "D": "Mắt cá trong không gãy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Bệnh nhân gãy mắt cá, được chỉ định điều trị bảo tồn, cần lưu ý:",
+      "options": {
+        "A": "Không chống chân chân đau",
+        "B": "Cho chống chân chịu lực hoàn toàn với bột",
+        "C": "Cho chống chân chịu lực một phần với bột",
+        "D": "Không được đi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Phim X quang xương gót thẳng nhằm:",
+      "options": {
+        "A": "Xác định bề rộng xương gót",
+        "B": "Xác định diện khớp sên sau",
+        "C": "Xác định góc Bohler",
+        "D": "Xác định diện khớp chày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Khớp cổ chân có cấu tạo từ:",
+      "options": {
+        "A": "3 xương",
+        "B": "5 xương",
+        "C": "6 xương",
+        "D": "4 xương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Phim X - quang xương gót nghiêng nhằm:",
+      "options": {
+        "A": "Xác định bề rộng xương gót",
+        "B": "Xác định diện khớp sên sau",
+        "C": "Xác định diện khớp chày",
+        "D": "Xác định góc Bohler"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Cơ chế gây gãy xương gót thường là:",
+      "options": {
+        "A": "Cơ chế trực tiếp",
+        "B": "Lực giằng kéo",
+        "C": "Cơ chế gián tiếp",
+        "D": "Gãy do mỏi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Theo Danis Weber, gãy loại B thường do cơ chế:",
+      "options": {
+        "A": "Khép",
+        "B": "Dạng",
+        "C": "Xoay trong",
+        "D": "Xoay ngoài"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Theo Danis Weber, gãy loại C có đặc điểm:",
+      "options": {
+        "A": "Mắt cá ngoài gãy ngang gọng chày mác, đường gãy chéo",
+        "B": "Mắt cá ngoài gãy ngang gọng chày mác, đường gãy ngang",
+        "C": "Mắt cá ngoài gãy trên gọng chày mác, đường gãy chéo",
+        "D": "Mắt cá ngoài gãy trên gọng chày mác, đường gãy ngang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Bệnh nhân gãy 2 mắt cá, sau mổ cần chăm sóc:",
+      "options": {
+        "A": "Bất động khớp cổ chân nếu xương gãy phức tạp",
+        "B": "Tập vận động cổ chân nhằm tránh cứng khớp",
+        "C": "Bất động cổ chân nhằm tránh di lệch thứ phát",
+        "D": "Bất động khớp cổ chân nếu kết hợp xương không vững"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Theo Danis Weber, gãy loại C2 có tổn thương khác so với C1:",
+      "options": {
+        "A": "Gãy mắt cá trong",
+        "B": "Rách màng gian cốt",
+        "C": "Đứt dây chằng chày mác dưới",
+        "D": "Đứt dây chằng delta"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Tổn thương luôn có trong gãy mắt cá kiểu Weber C:",
+      "options": {
+        "A": "Gãy mắt cá ngoài, mắt cá trong và dây chằng chày mác dưới",
+        "B": "Gãy mắt cá ngoài, mắt cá trong và dây chằng delta",
+        "C": "Gãy mắt cá ngoài và dây chằng chày mác dưới",
+        "D": "Gãy mắt cá ngoài và dây chằng delta"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Bệnh nhân gãy 2 mắt cá, nếu đã được mổ kết hợp xương vững, chế độ chăm sóc:",
+      "options": {
+        "A": "Không cần bất động khớp cổ chân",
+        "B": "Cần bó bột bất động khớp cổ chân 4 tuần",
+        "C": "Cần bó bột bất động khớp cổ chân 2 tuần",
+        "D": "Có thể tập khớp cổ chân sau 2 - 4 ngày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Gãy xương gót, nếu góc Bohler không được phục hồi sẽ ảnh hưởng:",
+      "options": {
+        "A": "Chức năng đi lại của bệnh nhân sẽ bị ảnh hưởng",
+        "B": "Khớp cổ chân bệnh nhân sẽ bị thoái hoá dẫn đến cứng khớp",
+        "C": "Xương gãy sẽ khó liền dẫn đến khớp giả",
+        "D": "Xương gãy liền lệch nhưng ít ảnh hưởng chức năng đi lại"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Theo Danis Weber, gãy loại C thường do cơ chế:",
+      "options": {
+        "A": "Khép",
+        "B": "Dạng",
+        "C": "Khép và xoay trong",
+        "D": "Dạng và xoay ngoài"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Tổn thương luôn có trong gãy mắt cá kiểu Weber B:",
+      "options": {
+        "A": "Gãy mắt cá ngoài và mắt cá trong",
+        "B": "Gãy mắt cá ngoài và dây chằng delta",
+        "C": "Gãy mắt cá ngoài và dây chằng chày mác dưới",
+        "D": "Gãy mắt cá ngoài, mắt cá trong và dây chằng chày mác dưới"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Phương pháp kết hợp xương trong gãy nền xương bàn chân ngón 5, NGOẠI TRỪ:",
+      "options": {
+        "A": "Vít xốp",
+        "B": "Nẹp vít",
+        "C": "Buộc 2 vòng chỉ thép néo ép",
+        "D": "Kim Kirschner và chỉ thép số 8"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Bệnh nhân gãy hai mắt cá, được phẫu thuật kết hợp xương và cố định khớp chày mác dưới, vít cố định khớp chày mác dưới nên lấy ra:",
+      "options": {
+        "A": "Khi liền xương",
+        "B": "Sau 6 tháng",
+        "C": "Sau 6 tuần",
+        "D": "Không cần lấy ra"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

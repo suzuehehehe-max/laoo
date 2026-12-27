@@ -1,0 +1,693 @@
+{
+  "id": "gay-co-xuong-dui",
+  "title": "Gãy cổ xương đùi",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_CỔ_XƯƠNG_ĐÙI_Ngoại_bệnh_lý_II_57_câu_hỏi.pdf",
+  "totalQuestions": 57,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Nếu điều trị gãy cổ xương đùi bằng phương pháp bỏ chỏm cần lưu ý bệnh nhân",
+      "options": {
+        "A": "Có thể chống chân đi lại sớm sau mổ",
+        "B": "Không được sử dụng nạng để đi lại",
+        "C": "Phải mang nẹp Zimmer trong vòng 1 tháng đầu sau mổ",
+        "D": "Không được chống chân tổn thương trong vòng 1 tháng đầu sau mổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Tiên lượng gãy cổ xương đùi tốt nhất",
+      "options": {
+        "A": "Delbet 1, Pauwels loại 1, Garden 1",
+        "B": "Delbet 3, Pauwels loại 3, Garden 1",
+        "C": "Delbet 2, Pauwels loại 2, Garden 1",
+        "D": "Delbet 3, Pauwels loại 1, Garden 1"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Triệu chứng bàn chân đổ ngoài KHÔNG có trong gãy xương đùi loại",
+      "options": {
+        "A": "Garden 1",
+        "B": "Garden 2",
+        "C": "Garden 3",
+        "D": "Garden 1 và 2"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Pauwels phân loại gãy cổ xương đùi dựa vào:",
+      "options": {
+        "A": "Mức độ di lệch",
+        "B": "Mức độ tổn thương",
+        "C": "Hướng đường gãy",
+        "D": "Vị trí gãy"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Phân loại gãy cổ xương đùi dựa vào sự di lệch của các bè xương của tác giả nào:",
+      "options": {
+        "A": "Swiontkowski",
+        "B": "Garden",
+        "C": "Pauwels",
+        "D": "Delbet"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Bệnh nhân nữ 70 tuổi, được chẩn đoán gãy cổ xương đùi trái Garden III do tai nạn giao thông. Trước chấn thương bệnh nhân thường xuyên đi bộ mỗi ngày > 10km. Phương pháp điều trị hợp lý :",
+      "options": {
+        "A": "Thay khớp háng bán phần",
+        "B": "Thay khớp háng toàn phần",
+        "C": "Kết hợp xương bằng vít xốp",
+        "D": "Xuyên đinh kéo tạ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Phân loại Pauwels trong gãy cổ xương đùi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Loại I: góc tạo thành dưới 30°",
+        "B": "Loại III: góc tạo thành lớn hơn 50°",
+        "C": "Loại IV: góc tạo thành lớn hơn 100°",
+        "D": "Loại II: góc tạo thành từ 30 - 50°"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Các phương pháp điều trị ngoại khoa gãy cổ xương đùi, giữ lại chỏm",
+      "options": {
+        "A": "Kết hợp xương",
+        "B": "Thay khớp háng bán phần",
+        "C": "Thay khớp háng toàn phần",
+        "D": "Bó bột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Tiên lượng gãy cổ xương đùi xấu nhất:",
+      "options": {
+        "A": "Delbet 1, Pauwels loại 3, Garden 4",
+        "B": "Delbet 3, Pauwels loại 3, Garden 3",
+        "C": "Delbet 2, Pauwels loại 2, Garden 2",
+        "D": "Delbet 3, Pauwels loại 1, Garden 4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Pauwels phân loại gãy cổ xương đùi dựa vào:",
+      "options": {
+        "A": "Góc tạo bởi mặt phẳng ngang và hướng đường gãy",
+        "B": "Góc tạo bởi mặt phẳng dọc và hướng đường gãy",
+        "C": "Hướng di lệch",
+        "D": "Mức độ gập góc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Delbet phân loại gãy cổ xương đùi dựa vào:",
+      "options": {
+        "A": "Vị trí gãy",
+        "B": "Hướng đường gãy",
+        "C": "Mức độ di lệch",
+        "D": "Khả năng nắn chỉnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Các phương pháp điều trị gãy cổ xương đùi",
+      "options": {
+        "A": "Kết hợp xương",
+        "B": "Thay khớp háng bán phần",
+        "C": "Thay khớp háng toàn phần",
+        "D": "Cả a, b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Nguyên nhân thường gặp gãy cổ xương đùi ở người trẻ:",
+      "options": {
+        "A": "Tai nạn sinh hoạt",
+        "B": "Tai nạn giao thông",
+        "C": "Do gãy xương bệnh lý",
+        "D": "Gãy xương do mỏi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Nguyên nhân gãy cổ xương đùi:",
+      "options": {
+        "A": "Tai nạn sinh hoạt ở người cao tuổi",
+        "B": "Tai nạn giao thông ở người trẻ",
+        "C": "Gãy xương bệnh lý",
+        "D": "Có thể do nhiều nguyên nhân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Bệnh nhân nữ 70 tuổi, được chẩn đoán gãy cổ xương đùi trái Garden III do tai nạn sinh hoạt. Bệnh nhân có di chứng tai biến mạch máu não yếu 1/2 người trái 5 năm. Phương pháp điều trị hợp lý:",
+      "options": {
+        "A": "Xuyên định kéo tạ",
+        "B": "Kết hợp xương bằng vít xốp",
+        "C": "Thay khớp háng bán phần",
+        "D": "Thay khớp háng toàn phần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Tiên lượng liền xương xấu nhất theo phân loại Delber:",
+      "options": {
+        "A": "Loại 1",
+        "B": "Loại 2",
+        "C": "Loại 3",
+        "D": "Loại 4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Biến chứng toàn thân muộn thường gặp trong gãy cổ xương đùi là:",
+      "options": {
+        "A": "Loét tì đè",
+        "B": "Nhiễm trùng",
+        "C": "Cứng khớp",
+        "D": "Thoái hóa khớp háng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Các biến chứng có thể gặp trong điều trị gãy cổ xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khớp giả",
+        "B": "Hoại tử chỏm",
+        "C": "Thoái hóa khớp háng",
+        "D": "Sốc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Nguồn mạch nuôi cổ - chỏm xương đùi",
+      "options": {
+        "A": "Động mạch dây chằng tròn",
+        "B": "Nhánh động mạch mũ trước",
+        "C": "Nhánh động mạch mũ sau",
+        "D": "A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Chỉ định thay khớp háng cho bệnh nhân gãy cổ xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy cổ xương đùi ở người cao tuổi",
+        "B": "Gãy cổ xương đùi tiên lượng khó liền xương",
+        "C": "Gãy cổ xương đùi hư chỏm/ổ cối",
+        "D": "Gãy cổ xương đùi, chất lượng xương còn tốt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Các vị trí có thể gặp trong gãy cổ xương đùi",
+      "options": {
+        "A": "Gãy sát chỏm",
+        "B": "Gãy chân cổ",
+        "C": "Gãy cổ chính danh",
+        "D": "Có thẻ bất cứ vị trí nào"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Góc cổ - thân xương đùi:",
+      "options": {
+        "A": "115 - 125 độ",
+        "B": "125 - 135 độ",
+        "C": "135 - 145 độ",
+        "D": "115 - 145 độ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Di lệch bàn chân đỗ ngoài trong gãy cổ xương đùi do",
+      "options": {
+        "A": "Cơ căng mạc đùi, sức nặng của chân",
+        "B": "Cơ thẳng đùi co kéo, sức nặng của chân",
+        "C": "Cơ rộng ngoài co kéo, sức nặng của chân",
+        "D": "Cơ thẳng co kéo, sức nặng của chân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Chỉ định phẫu thuật cho bệnh nhân gãy cổ xương đùi phụ thuộc vào các yếu tố:",
+      "options": {
+        "A": "Tuổi",
+        "B": "Chất lượng xương",
+        "C": "Tính chất tổn thương",
+        "D": "Cả ba yếu tố trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Bohler phân loại gãy cổ xương đùi dựa vào:",
+      "options": {
+        "A": "Vị trí",
+        "B": "Hướng đường gãy",
+        "C": "Mức độ di lệch",
+        "D": "Trục đoạn tạo bởi đoạn gần và đoạn xa của cổ xương đùi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Góc cổ- thân xương đùi:",
+      "options": {
+        "A": "115-125 độ",
+        "B": "135-145 độ",
+        "C": "115-145 độ",
+        "D": "125-135 độ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Gãy cổ xương đùi xương khó liền vì, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hai mặt gãy không áp sát vào nhau",
+        "B": "Gãy trong bao",
+        "C": "Dinh dưỡng kém",
+        "D": "Cơ chèn vào 2 mặt gãy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Dựa vào phân loại gãy cổ xương đùi của Garden, loại nào tiên lượng tốt nhất",
+      "options": {
+        "A": "Garden 1",
+        "B": "Garden 2",
+        "C": "Garden 3",
+        "D": "Garden 4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Đặc điểm giải phẫu cổ xương đùi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bè chịu lực căng ở phía ngoài",
+        "B": "Bè chịu lực ép ở phía trong",
+        "C": "Tam giác Ward là vùng khỏe nhất vì các bè xương chồng lên nhau",
+        "D": "Các bè xương xếp chồng lên nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Nguồn mạch nuôi cổ - chỏm xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Động mạch dây chằng tròn",
+        "B": "Nhánh động mạch mũ trước",
+        "C": "Nhánh động mạch mũ sau",
+        "D": "Các mạch tứ cơ hình lê"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "“Đường gãy vòng hết chu vi, cổ xương đùi rời chỏm xương đùi, đoạn xa di lệch bị kéo lên trên nhưng ít, lâm sàng có ngắn chi và bàn chân xoay ngoài” là phân loại Garden:",
+      "options": {
+        "A": "III",
+        "B": "II",
+        "C": "IV",
+        "D": "I"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Gãy cổ xương đùi có thoái hóa khớp háng kèm theo nên sử dụng phương pháp điều trị:",
+      "options": {
+        "A": "Kết hợp xương bằng đinh Knowles",
+        "B": "Kết hợp xương bằng vít xốp",
+        "C": "Thay khớp háng bán phần",
+        "D": "Thay khớp háng toàn phần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Triệu chứng ngắn chi không có trong gãy cổ xương đùi loại",
+      "options": {
+        "A": "Garden 1, 2",
+        "B": "Garden 2, 3",
+        "C": "Garden 3, 4",
+        "D": "Cả a, b, c"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Đặc điểm cơ chế và nguyên nhân chấn thương trong gãy cổ xương đùi:",
+      "options": {
+        "A": "Người lớn tuổi thường có cơ chế chấn thương năng lượng thấp",
+        "B": "Người trẻ tuổi thường có nguyên nhân là tai nạn thể thao",
+        "C": "Người lớn tuổi thường có nguyên nhân chủ yếu là tai nạn giao thông",
+        "D": "Người trẻ tuổi thường có nguyên nhân là tai nạn sinh hoạt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Biến chứng có thể xảy ra sau phẫu thuật thay khớp háng ở bệnh nhân gãy cổ xương đùi",
+      "options": {
+        "A": "Gãy thân xương đùi vị trí quanh chuỗi nhân tạo",
+        "B": "Khớp giả",
+        "C": "Chậm liền xương",
+        "D": "Can lệch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Những lưu ý đối với bệnh nhân thay khớp háng nhân tạo, NGOẠI TRỪ",
+      "options": {
+        "A": "Hạn chế gấp và khép chân",
+        "B": "Không được ngồi xổm",
+        "C": "Đi nạng càng lâu càng tốt",
+        "D": "Tái khám ngay khi có dấu hiệu nhiễm trùng trên cơ thể"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Điều nào chưa đúng với tình trạng gãy cổ xương đùi:",
+      "options": {
+        "A": "Liên quan đến tình trạng loãng xương",
+        "B": "Nữ nhiều hơn nam",
+        "C": "Liên quan đến tuổi",
+        "D": "Gặp nhiều ở người trẻ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Quyết định thay khớp háng bán phần hay toàn phần cho bệnh nhân gãy cổ xương đùi phụ thuộc vào yếu tố, NGOẠI TRỪ:",
+      "options": {
+        "A": "Có tổn thương ổ cối kèm theo hay không",
+        "B": "Có gãy chỏm kèm theo hay không",
+        "C": "Nhu cầu vận động của bệnh nhân",
+        "D": "Có hoại tử chỏm kèm theo hay không"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Delbet phân gãy cổ xương đùi thành:",
+      "options": {
+        "A": "3 loại",
+        "B": "4 loại",
+        "C": "2 loại",
+        "D": "5 loại"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Dự hậu xấu sau kết hợp xương điều trị gãy cổ xương đùi:",
+      "options": {
+        "A": "Trật khớp háng",
+        "B": "Teo cơ",
+        "C": "Can lệch",
+        "D": "Khớp giả và/hoặc hoại tử chỏm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Di lệch bàn chân đỗ ngoài trong gãy cổ xương đùi do",
+      "options": {
+        "A": "Co cơ trọng lượng chi, tác nhân chấn thương",
+        "B": "Trọng lực chi thể",
+        "C": "Co cơ",
+        "D": "Tác nhân chấn thương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Tiên lượng liền xương tốt nhất theo phân loại Delbet",
+      "options": {
+        "A": "Loại 2",
+        "B": "Loại 3",
+        "C": "Loại 4",
+        "D": "Loại 5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "“Đường gãy đi vòng hết cổ xương đùi, không có di lệch trên phim, đường gãy vòng hết chu vi cổ xương đùi, lâm sàng không có biến dạng chi” là phân loại Garden:",
+      "options": {
+        "A": "IV",
+        "B": "I",
+        "C": "III",
+        "D": "II"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Bệnh nhân nam 39 tuổi, được chẩn đoán gãy cổ xương đùi trái Garden III do tai nạn giao thông giờ thứ 5. Phương pháp điều trị hợp lý:",
+      "options": {
+        "A": "Thay khớp háng toàn phần",
+        "B": "Xuyên đinh kéo tạ",
+        "C": "Thay khớp háng bán phần",
+        "D": "Kết hợp xương bằng vít xốp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Nếu điều trị gãy cổ xương đùi bằng phương pháp bỏ chỏm cần lưu ý bệnh nhân:",
+      "options": {
+        "A": "Tránh các tư thế xấu dễ gây trật khớp háng",
+        "B": "Không được sử dụng nạng để đi lại",
+        "C": "Không được chống chân tổn thương trong vòng 1 tháng đầu sau mổ",
+        "D": "Phải mang nẹp Zimmer trong vòng 1 tháng đầu sau mô"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Đặc điểm giải phẫu quan trọng liên quan đến các triệu chứng lâm sàng để phân biệt giữa gãy cổ xương đùi và gãy liên mấu chuyển là:",
+      "options": {
+        "A": "Hệ thống mạch máu vùng cổ xương đùi nhiều hơn so với vùng liên mấu chuyển",
+        "B": "Cơ quanh bám vào cổ xương đùi nhiều hơn vùng liên mấu chuyển",
+        "C": "Cổ xương đùi có cấu trúc xương khác với vùng liên mấu chuyển",
+        "D": "Cổ xương đùi nằm trong bao khớp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Nguyên nhân gãy cổ xương đùi ở người cao tuổi",
+      "options": {
+        "A": "Tai nạn sinh hoạt",
+        "B": "Tai nạn giao thông ở người trẻ",
+        "C": "Gãy xương hở bệnh lý",
+        "D": "Do nhiều nguyên nhân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Nguyên nhân gãy cổ xương đùi",
+      "options": {
+        "A": "Tai nạn sinh hoạt ở người cao tuổi",
+        "B": "Tai nạn giao thông ở người trẻ",
+        "C": "Cả A, B sai",
+        "D": "Cả A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Các kiểu di lệch hay gặp nhất trong gãy xương đùi",
+      "options": {
+        "A": "Chồng ngắn",
+        "B": "Di lệch xa",
+        "C": "Sang bên",
+        "D": "Xoay trục"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Các vị trí có thể gặp trong gãy cổ xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy sát chỏm",
+        "B": "Gãy liên mấu chuyển",
+        "C": "Gãy chân cổ",
+        "D": "Gãy cổ chính danh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Tổn thương giải phẫu bệnh có thể gặp trong gãy cổ xương đùi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương xương",
+        "B": "Tổn thương mạch máu",
+        "C": "Tổn thương bao khớp",
+        "D": "Đứt cơ hình lê"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Biến chứng toàn thân trong gãy cổ xương đùi là:",
+      "options": {
+        "A": "Hoại tử chỏm",
+        "B": "Teo cơ",
+        "C": "Cứng khớp",
+        "D": "Thuyên tắc tĩnh mạch sâu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Góc cổ–thân xương đùi:",
+      "options": {
+        "A": "Nghiêng trước khoảng 50°",
+        "B": "Nghiêng trước khoảng 30°",
+        "C": "Nghiêng trước khoảng 40°",
+        "D": "Nghiêng trước khoảng 20°"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Tổn thương giải phẫu bệnh trong gãy cổ xương đùi:",
+      "options": {
+        "A": "Tổn thương xương",
+        "B": "Tổn thương mạch máu",
+        "C": "Tổn thương bao khớp",
+        "D": "A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Theo phân loại của Bohler, gãy cổ xương đùi thể nào chiếm ưu thế",
+      "options": {
+        "A": "Thể dạng",
+        "B": "Thể khép",
+        "C": "Thể gấp",
+        "D": "Thể duỗi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Điểm yếu của cổ xương đùi nằm ở vị trí:",
+      "options": {
+        "A": "Chân chỏm xương đùi",
+        "B": "Trung tâm cổ xương đùi",
+        "C": "Tam giác Ward",
+        "D": "Chân cổ xương đùi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Đặc điểm khi sơ cứu bệnh nhân gãy cổ xương đùi:",
+      "options": {
+        "A": "Nên bất động sớm cho bệnh nhân",
+        "B": "Có thể bất động bằng nẹp đùi–cẳng–bàn chân",
+        "C": "Có thể bất động bằng nẹp Zimmer",
+        "D": "Có thể bất động bằng nẹp cẳng–bàn chân"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

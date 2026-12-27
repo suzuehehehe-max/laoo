@@ -6,6 +6,11 @@ import dieuTriLao from './dieu-tri-lao.json';
 import gayThanXuongCanhTay from './gay-than-xuong-canh-tay.json';
 import gayXuongVungKhuyu from './gay-xuong-vung-khuyu.json';
 import gayXuongVungCangTay from './gay-xuong-vung-cang-tay.json';
+import gayXuongChau from './gay-xuong-chau.json';
+import gayCoXuongDui from './gay-co-xuong-dui.json';
+import gayThanXuongDui from './gay-than-xuong-dui.json';
+import gayThanXuongCangChan from './gay-than-xuong-cang-chan.json';
+import gayXuongVungCoBanChan from './gay-xuong-vung-co-ban-chan.json';
 
 import daiCuongUTuy from './dai-cuong-u-tuy.json';
 import thoatViDiaDem from './thoat-vi-dia-dem.json';
@@ -29,6 +34,11 @@ export const QUIZ_SETS = [
   gayThanXuongCanhTay,
   gayXuongVungKhuyu,
   gayXuongVungCangTay,
+  gayXuongChau,
+  gayCoXuongDui,
+  gayThanXuongDui,
+  gayThanXuongCangChan,
+  gayXuongVungCoBanChan,
 
   // Môn: Ngoại bệnh lý III
   daiCuongUTuy,
