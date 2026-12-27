@@ -3,6 +3,13 @@ import laoSoNhiem from './lao-so-nhiem.json';
 import laoPhoiChung from './lao-phoi-chung.json';
 import dieuTriLao from './dieu-tri-lao.json';
 
+import ungThuDaDay from './ung-thu-da-day.json';
+import bienChungLoetDaDayTaTrang from './bien-chung-loet-da-day-ta-trang.json';
+import chanThuongVaVetThuongBung from './chan-thuong-va-vet-thuong-bung.json';
+import viemTuiMat from './viem-tui-mat.json';
+import viemRuotThuaCap from './viem-ruot-thua-cap.json';
+import tacRuotCoHoc from './tac-ruot-co-hoc.json';
+
 import gayThanXuongCanhTay from './gay-than-xuong-canh-tay.json';
 import gayXuongVungKhuyu from './gay-xuong-vung-khuyu.json';
 import gayXuongVungCangTay from './gay-xuong-vung-cang-tay.json';
@@ -29,6 +36,14 @@ export const QUIZ_SETS = [
   laoSoNhiem,
   laoPhoiChung,
   dieuTriLao,
+
+  // Môn: Ngoại bệnh lý I
+  ungThuDaDay,
+  bienChungLoetDaDayTaTrang,
+  chanThuongVaVetThuongBung,
+  viemTuiMat,
+  viemRuotThuaCap,
+  tacRuotCoHoc,
 
   // Môn: Ngoại bệnh lý II
   gayThanXuongCanhTay,

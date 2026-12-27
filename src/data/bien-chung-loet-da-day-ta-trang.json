@@ -1,0 +1,1151 @@
+{
+  "id": "bien-chung-loet-da-day-ta-trang",
+  "title": "Biến chứng loét dạ dày - tá tràng",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/BIẾN_CHỨNG_LOÉT_DẠ_DÀY_-_TÁ_TRÀNG_Ngoại_bệnh_lý_I_96c.pdf",
+  "totalQuestions": 96,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Đặc điểm chảy máu do loét dạ dày – tá tràng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hay gặp ở bệnh nhân dưới 40 tuổi",
+        "B": "Có tiền sử loét dạ dày – tá tràng",
+        "C": "Chảy máu tái phát nhiều lần",
+        "D": "Có tiền sử dùng thuốc kháng viên NSAIDs"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Thương tổn chảy máu trong loét dạ dày – tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chảy máu từ niêm mạc xung quanh ổ loét",
+        "B": "Chảy máu ở mép ổ loét thường khó cầm",
+        "C": "Chảy máu từ các mạch máu ở đáy ổ loét",
+        "D": "Chảy máu do ổ loét sâu thủng vào các động mạch lớn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Thương tổn chảy máu trong loét dạ dày – tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chảy máu từ niêm mạc xung quanh ổ loét",
+        "B": "Chảy máu ở mép ổ loét thường tự cầm",
+        "C": "Chảy máu từ các mạch máu ở đáy ổ loét",
+        "D": "Chảy máu do ổ loét sâu thủng vào các động mạch nhỏ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Triệu chứng lâm sàng của xuất huyết tiêu hóa do loét dạ dày – tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nôn ra máu tươi hoặc máu đỏ sẩm lẫn máu cục",
+        "B": "Đại tiện phân đen hoặc nâu đỏ",
+        "C": "Thăm khám thường có các dấu hiệu bệnh gan mật",
+        "D": "Thăm trực tràng: có phân đen"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Triệu chứng lâm sàng của xuất huyết tiêu hóa do loét dạ dày – tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nôn ra máu tươi hoặc máu đỏ sẩm lẫn máu cục",
+        "B": "Đại tiện phân đen hoặc nâu đỏ",
+        "C": "Thăm khám không có các dấu hiệu bệnh gan mật",
+        "D": "Đa phần không có dấu hiệu bệnh loét dạ dày – tá tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Triệu chứng lâm sàng của xuất huyết tiêu hóa do loét dạ dày – tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nôn ra máu tươi hoặc máu đỏ sẫm lẫn máu cục",
+        "B": "Đại tiện phân đen hoặc nâu đỏ",
+        "C": "Thăm khám không có các dấu hiệu bệnh gan mật",
+        "D": "Thăm trực tràng có máu đỏ tươi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Triệu chứng lâm sàng của xuất huyết tiêu hóa do loét dạ dày – tá tràng, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Thăm khám thường có các dấu hiệu bệnh gan mật",
+        "B": "Đa phần không có dấu hiệu bệnh loét dạ dày – tá tràng",
+        "C": "Thăm trực tràng có máu đỏ tươi",
+        "D": "Nôn ra máu tươi hoặc máu đỏ sẩm lẫn máu cục"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Chảy máu do ổ loét sâu thủng có thể thủng vào các động mạch lớn nào sau đây, NGOẠI TRỪ:",
+      "options": {
+        "A": "Động mạch vị tá tràng",
+        "B": "Động mạch mạc treo tràng trên",
+        "C": "Động mạch lách",
+        "D": "Động mạch vị trái"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Vai trò của nội soi trong xuất huyết tiêu hóa do loét dạ dày – tá tràng, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Nên nội soi sau xuất huyết 24h",
+        "B": "Soi khi huyết động không ổn định",
+        "C": "Giúp đánh giá tình trạng chảy máu",
+        "D": "Không xác định nguy cơ chảy máu tái phát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Vai trò của nội soi trong xuất huyết tiêu hóa do loét dạ dày – tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là phương tiện quan trọng nhất trong chẩn đoán",
+        "B": "Cần được thực hiện sớm trong vòng 12 - 24 giờ",
+        "C": "Soi thực hiện khi huyết động chưa ổn định",
+        "D": "Giúp đánh giá tình trạng chảy máu theo xếp loại Forrest"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Xếp loại Ib theo phân loại Forrest là:",
+      "options": {
+        "A": "Thấy mạch máu",
+        "B": "Có cục máu đông",
+        "C": "Có chấm khác màu",
+        "D": "Chảy rỉ rả"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Tình trạng chảy máu theo phân loại của Forrest, thường gặp nhất loại nào:",
+      "options": {
+        "A": "Chảy thành vòi",
+        "B": "Chảy rỉ rả",
+        "C": "Có chấm khác màu",
+        "D": "Không thấy chảy máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Xếp loại IIb theo phân loại Forrest là:",
+      "options": {
+        "A": "Thấy mạch máu",
+        "B": "Có cục máu đông",
+        "C": "Có chấm khác màu",
+        "D": "Chảy rỉ rả"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Xếp loại IIc theo phân loại Forrest là:",
+      "options": {
+        "A": "Thấy mạch máu",
+        "B": "Có chấm khác màu",
+        "C": "Có cục máu đông",
+        "D": "Chảy rỉ rả"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Soi có cục máu đông, theo phân loại Forrest là:",
+      "options": {
+        "A": "Ia",
+        "B": "Ib",
+        "C": "IIa",
+        "D": "IIb"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Triệu chứng cơ năng chủ yếu trong thủng ổ loét dạ dày là:",
+      "options": {
+        "A": "Nôn dữ dội.",
+        "B": "Đau thường xuyên dữ dội.",
+        "C": "Đau đột ngột, dữ dội vùng thượng vị",
+        "D": "Đau đột ngột vùng thường vị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Triệu chứng cơ năng chủ yếu trong thủng ổ loét dạ dày là:",
+      "options": {
+        "A": "Nôn dữ dội.",
+        "B": "Đau thường xuyên dữ dội.",
+        "C": "Đau đột ngột, dữ dội vùng thượng vị",
+        "D": "Bí trung đại tiện"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Triệu chứng thực thể chủ yếu trong thủng ổ loét dạ dày tá tràng đến sớm là:",
+      "options": {
+        "A": "Bụng cứng như gỗ",
+        "B": "Gõ mất vùng đục trước gan",
+        "C": "Gõ đục vùng thấp",
+        "D": "Gõ đục hai mạng sườn và hố chậu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Nguyên nhân thường nhất gây hẹp môn vị là:",
+      "options": {
+        "A": "Loét tá tràng",
+        "B": "Loét dạ dày",
+        "C": "Ung thư môn vị",
+        "D": "Ung thư tá tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Hình ảnh X quang dạ dày - tá tràng cản quang cơ bản nhất trong hẹp môn vị ở giai đọan muộn:",
+      "options": {
+        "A": "Ứ đọng dịch dạ dày",
+        "B": "Hình ảnh tuyết rơi",
+        "C": "Hình ảnh tăng sóng nhu động dạ dày",
+        "D": "Dạ dày hình đáy chậu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Trong hẹp môn vị dấu Bouveret gọi là dương tính khi:",
+      "options": {
+        "A": "Nhìn thấy sóng nhu động dạ dày tự nhiên ở vùng thượng vị",
+        "B": "Dùng tay kích thích ở vùng thượng vị thấy sóng nhu động dạ dày ở dưới bàn tay thăm khám",
+        "C": "Dùng tay kích thích vùng quanh rốn thấy sóng nhu động dạ dày",
+        "D": "Bệnh nhân đau, sau đó trung tiện được thì giảm đau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Trong hẹp môn vị dấu Kussmaul gọi là dương tính khi:",
+      "options": {
+        "A": "Nhìn thấy sóng nhu động dạ dày tự nhiên ở vùng thượng vị",
+        "B": "Dùng tay kích thích ở vùng thượng vị thấy sóng nhu động dạ dày ở dưới bàn tay thăm khám",
+        "C": "Dùng tay kích thích vùng thượng vị thấy sóng nhu động dạ dày",
+        "D": "Bệnh nhân đau, sau đó trung tiện được thì giảm đau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Chỉ số nhịp tim và huyết áp tâm thu thay đổi thế nào trong sốc mất máu độ 2:",
+      "options": {
+        "A": "Nhịp tim < 100 l/ph, HA: bình thường",
+        "B": "Nhịp tim > 100 l/ph, HA: bình thường",
+        "C": "Nhịp tim 100 - 120 l/ph, HA: giảm",
+        "D": "Nhịp tim 100 - 120 l/ph, HA: bình thường"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Loét Curling là loại loét dạ dày xảy ra trên bệnh nhân bị:",
+      "options": {
+        "A": "Chấn thương sọ não",
+        "B": "Bị bỏng",
+        "C": "Chấn thương ngực",
+        "D": "Tắc ruột cơ học"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Loét Cushing là loại loét dạ dày xảy ra trên bệnh nhân bị:",
+      "options": {
+        "A": "Chấn thương sọ não",
+        "B": "Bị bỏng",
+        "C": "Chấn thương ngực",
+        "D": "Tắc ruột cơ học"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Biểu hiện nào sau đây thường gặp trong hẹp môn vị do loét hơn là hẹp môn vị do ung thư:",
+      "options": {
+        "A": "BN 65 tuổi",
+        "B": "Dạ dày dãn to",
+        "C": "Thiếu máu nhược sắc",
+        "D": "Khối u vùng thượng vị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Biểu hiện nào sau đây thường gặp trong bán hẹp môn vị hơn là hẹp môn vị hoàn toàn:",
+      "options": {
+        "A": "Nôn ói không thường xuyên",
+        "B": "Dấu hiệu mất nước",
+        "C": "Bụng lõm lòng thuyền",
+        "D": "Dấu hiệu Bouveret"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Dấu hiệu lâm sàng nào sau đây KHÔNG đặc trưng cho giai đoạn cuối của hẹp môn vị:",
+      "options": {
+        "A": "Suy kiệt nặng",
+        "B": "Mất nước nặng",
+        "C": "Dấu hiệu Bouveret",
+        "D": "Dấu hiệu óc ách"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Nguyên nhân gây hẹp môn vị thường gặp nhất:",
+      "options": {
+        "A": "Ung thư dạ dày",
+        "B": "Loét dạ dày tá tràng",
+        "C": "Ung thư tụy",
+        "D": "Nang giả tụy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Nghiệm pháp đánh giá có sự ứ đọng thường xuyên trong dạ dày, một tiêu chuẩn chẩn đoán hẹp môn vị giai đoạn mất bù, nên được thực hiện vào thời điểm nào sau đây:",
+      "options": {
+        "A": "Sáng sớm, khi mới ngủ dậy",
+        "B": "Trước bữa ăn trưa",
+        "C": "Sau bữa ăn chiều",
+        "D": "Buổi tối, trước khi ngũ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Trong giai đoạn cuối của hẹp môn vị, các chẩn đoán phân biệt sau đây nên được nghĩ đến trước tiên:",
+      "options": {
+        "A": "Ung thư hang vị",
+        "B": "Liệt dạ dày",
+        "C": "Hội chứng bó mạch mạc treo tràng trên",
+        "D": "Tắc hỗng tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "CHỌN CÂU SAI: Đặc trưng của giai đoạn còn bù của hẹp môn vị:",
+      "options": {
+        "A": "Dạ dày dãn",
+        "B": "Dạ dày tăng co bóp",
+        "C": "Dạ dày bị ứ đọng thường xuyên",
+        "D": "Nôn nhưng không thường xuyên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Đặc điểm nôn trong giai đoạn sau của hẹp môn vị, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là triệu chứng bao giờ cũng có",
+        "B": "Nôn muộn sau khi ăn",
+        "C": "Thường có lẫn dịch mật",
+        "D": "Nôn được thì hết đau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Khi nói về triệu chứng của hẹp môn vị, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau thượng vị từng cơn, bụng lõm lòng thuyền và mất nước.",
+        "B": "Thể trạng suy kiệt, dấu hiệu Bouveret và táo bón.",
+        "C": "Nôn ói ra mật, dấu hiệu Kussmaul và có thể triệu chứng của hạ calci/máu.",
+        "D": "Lắc óc ách khi đói, dấu hiệu tuyết rơi và dạ dày dãn to khi soi và chụp dạ dày."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Dấu hiệu có giá trị quan trọng bậc nhất trong chẩn đoán thủng ổ loét dạ dày tá tràng:",
+      "options": {
+        "A": "Đau đột ngột dữ dội",
+        "B": "Bí trung đại tiện",
+        "C": "Mất vùng đục trước gan",
+        "D": "Co cứng thành bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Vị trí của ổ loét dạ dày bị thủng thường nằm ở:",
+      "options": {
+        "A": "Mặt sau",
+        "B": "Mặt trước",
+        "C": "Mặt bên phía bờ cong nhỏ",
+        "D": "Mặt bên phía bờ cong lớn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Đặc điểm nào sau đây là của bệnh lý thủng ổ loét dạ dày tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đây là một cấp cứu ngoại khoa thường gặp",
+        "B": "Phần lớn bệnh có triệu chứng điển hình",
+        "C": "Thủng dạ dày nhiều hơn thủng tá tràng",
+        "D": "Bệnh tương đối dễ chẩn đoán trên lâm sàng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Hơi tự do trong xoang bụng hiện diện với tần suất cao nhất trong bệnh lý nào sau đây:",
+      "options": {
+        "A": "Thủng dạ dày",
+        "B": "Thủng ruột non",
+        "C": "Thủng đại tràng",
+        "D": "Thủng bàng quang do can thiệp niệu khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Để tìm hơi tự do trong xoang bụng, ngoài X quang ngực thẳng đứng, tư thế chụp X-quang nào sau đây có thể được chấp nhận:",
+      "options": {
+        "A": "X quang bụng nghiêng trái",
+        "B": "X quang bụng nghiêng trái tìm hơi tự do",
+        "C": "X quang bụng nghiêng phải",
+        "D": "X quang bụng nghiêng phải tìm hơi tự do"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Máu chảy thành dòng trong loét dạ dày – tá tràng khi nội soi dạ dày tá tràng, theo phân loại Forrest là:",
+      "options": {
+        "A": "Ia",
+        "B": "Ib",
+        "C": "IIa",
+        "D": "IIb"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Đặc điểm nào sau đây là của bệnh lý thủng ổ loét dạ dày tá tràng:",
+      "options": {
+        "A": "Đây là một cấp cứu ngoại khoa thường gặp",
+        "B": "Phần lớn bệnh có triệu chứng điển hình",
+        "C": "Bệnh tương đối dễ chẩn đoán trên lâm sàng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Liềm hơi trong ổ bụng khi bị thủng dạ dày chiếm:",
+      "options": {
+        "A": "0.8",
+        "B": "0.3",
+        "C": "0.2",
+        "D": "0.5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Trong thủng ổ loét dạ dày – tá tràng, co cứng thành bụng là dấu hiệu:",
+      "options": {
+        "A": "Khi có khi không",
+        "B": "Không có giá trị chẩn đoán",
+        "C": "Ít gặp",
+        "D": "Bao giờ cũng có nhưng ở mức độ khác nhau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Tiêu chuẩn điều trị bảo tồn thủng ổ loét tá tràng nào sau đây được cho là SAI:",
+      "options": {
+        "A": "Sinh hiệu ổn định",
+        "B": "Bụng xẹp",
+        "C": "Siêu âm: xoang bụng có ít dịch",
+        "D": "X quang: thuốc cản quang không dò vào xoang bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Hệ thống phân loại Forrest dùng đê đánh giá (qua nội soi) nguy cơ chảy máu tái phát. Theo bạn, dấu hiệu nào sau đây được đánh giá là Forrest IIc:",
+      "options": {
+        "A": "Ổ loét đang phun máu",
+        "B": "Đáy ổ loét có chồi mạch máu hay nốt sắc tố",
+        "C": "Đáy ổ loét có cục máu đông",
+        "D": "Đáy ổ loét có điểm sắc tố"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Trong giai đoạn đầu của nghẹt môn vị, các chẩn đoán phân biệt sau đây nên được nghĩ đến, TRỪ:",
+      "options": {
+        "A": "Ung thư hang vị",
+        "B": "Liệt dạ dày",
+        "C": "Hội chứng bó mạch mạc treo tràng trên",
+        "D": "Ung thứ tá tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Trong hai thập niên trở lại đây, tần suất loét dạ dày-tá tràng giảm dần. Lý do của hiện tượng này:",
+      "options": {
+        "A": "Giảm tần suất nhiễm H. pylori",
+        "B": "Giảm tần suất sử dụng thuốc kháng viêm non-steroid",
+        "C": "Giảm tác động gây sang chấn của ngoại cảnh",
+        "D": "Hiệu quả của các loại thuốc diệt H. pylori"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Vị trí lỗ thủng ổ loét dạ dày - tá tràng thường gặp:",
+      "options": {
+        "A": "Ở mặt sau dạ dày",
+        "B": "Ở mặt sau tá tràng",
+        "C": "Ở mặt trước dạ dày, tá tràng",
+        "D": "Thủng ở dạ dày nhiều hơn ở tá tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Kiểu đau kinh điển của thủng ổ loét dạ dày tá tràng là:",
+      "options": {
+        "A": "Đau như xé",
+        "B": "Đau như lửa đốt",
+        "C": "Đau như thắt ruột",
+        "D": "Đau như dao đâm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Tư thế giảm đau “nằm im bất động” theo kinh điển là của:",
+      "options": {
+        "A": "Viêm tụy mãn",
+        "B": "Giun chui ống mật",
+        "C": "Tắc ruột do thắt nghẹt",
+        "D": "Thủng ổ loét dạ dày tá tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Khi triệu chứng thủng ổ loét dạ dày - tá tràng không rõ ràng cần phân biệt với:",
+      "options": {
+        "A": "Nhồi máu cơ tim",
+        "B": "Viêm tuỵ cấp tính",
+        "C": "Viêm phổi thùy",
+        "D": "Giun chui ống mật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong thủng ổ loét dạ dày - tá tràng, dấu hiệu bụng cứng như gỗ là một triệu chứng bao giờ cũng có nhưng ở các mức độ khác nhau và có giá trị bậc nhất trong chẩn đoán:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong thủng ổ loét dạ dày - tá tràng, bí trung đại tiện là một dấu hiệu muộn vì thường là nó biểu hiện một tình trạng viêm phúc mạc toàn thể làm liệt ruột, ruột mất nhu động",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Chụp Xquang trong thủng ổ loét dạ dày tá tràng nhằm mục đích:",
+      "options": {
+        "A": "Tìm liềm hơi dưới cơ hoành",
+        "B": "Tìm các mức hơi dịch",
+        "C": "Tìm bóng gan lớn",
+        "D": "Tìm dấu hiệu mờ đục vùng thấp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Đo điện tâm đồ trong thủng ổ loét dạ dày tá tràng nhằm mục đích:",
+      "options": {
+        "A": "Chẩn đoán phân biệt nhồi máu cơ tim",
+        "B": "Xét nghiệm thường quy",
+        "C": "Chỉ nên làm ở những bệnh nhân có bệnh tim có sẵn",
+        "D": "Rối loạn điện giải sẽ ảnh hướng đến điện tâm đồ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Triệu chứng lâm sàng đặc thù nhất của hẹp môn vị ở giai đọan sau:",
+      "options": {
+        "A": "Đau sau ăn",
+        "B": "Nôn ra dịch và thức ăn sớm",
+        "C": "Nôn ra dịch và thức ăn của bửa ăn trước còn lại",
+        "D": "Đau và chướng bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Triệu chứng lâm sàng của hẹp môn vị trong giai đọan sau bao gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bụng lõm lòng thuyền",
+        "B": "Nôn ra dịch và thức ăn của bửa ăn trước còn lại",
+        "C": "Dấu óc ách lúc đói",
+        "D": "Dấu Bouveret (+)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Tình trạng choáng trong thủng ổ loét dạ dày - tá tràng được ghi nhận:",
+      "options": {
+        "A": "Mạch tăng, huyết áp hạ",
+        "B": "Nhiệt độ tăng, mạch, huyết áp đều tăng",
+        "C": "Mạch, nhiệt độ, huyết áp đều giảm",
+        "D": "Huyết áp hạ, mạch tăng, nhiệt độ bình thường hoặc giảm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Tỷ lệ thành công qua can thiệp nội soi cầm máu trong loét dạ dày tá tràng:",
+      "options": {
+        "A": "70-75%",
+        "B": "85-95%",
+        "C": "80-85%",
+        "D": ">95%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Tỷ lệ tự cầm máu trong chảy máu tiêu hóa do loét dạ dày tá tràng:",
+      "options": {
+        "A": "70-75%",
+        "B": "85-95%",
+        "C": "80-85%",
+        "D": ">95%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Vai trò của nội soi cầm máu trong chảy máu do loét dạ dày tá tràng là, NGOẠI TRỪ:",
+      "options": {
+        "A": "Giúp nhận ra tổn thương và định vị chảy máu",
+        "B": "Đánh giá nguy cơ chảy máu lại",
+        "C": "Điều trị",
+        "D": "Có thể thực hiện được ngay khi bệnh nhân sốc nặng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Tiêu chuẩn điều trị bảo tồn thủng ổ loét tá tràng nào sau đây được cho là SAI:",
+      "options": {
+        "A": "Sinh hiệu ổn định",
+        "B": "Không sốt",
+        "C": "Bụng không dày mỡ",
+        "D": "Siêu âm: xoang bụng không có dịch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Công thức diệt H. pylori thường là:",
+      "options": {
+        "A": "Một loại thuốc giảm tiết và hai loại kháng sinh",
+        "B": "Một loại thuốc giảm tiết và một loại kháng sinh",
+        "C": "Một loại kháng sinh và hai loại thuốc giảm tiết",
+        "D": "Hai loại thuốc giảm tiết"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Tiêu chuẩn điều trị bảo tồn thủng ổ loét tá tràng nào sau đây được cho là SAI:",
+      "options": {
+        "A": "Sinh hiệu ổn định",
+        "B": "Không sốt",
+        "C": "X quang: thuốc cản quang không dò vào xoang bụng",
+        "D": "Câu a,b,c sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Phẫu thuật khâu thủng ổ loét dạ dày tá tràng có mục đích:",
+      "options": {
+        "A": "Điều trị biến chứng thủng",
+        "B": "Điều trị loét",
+        "C": "Vừa điều trị loét vừa điều trị thủng",
+        "D": "Điều trị tạm bợ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Chuẩn bị bệnh nhân trước phẫu thuật khâu thủng ổ loét dạ dày tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đặt ống thông dạ dày",
+        "B": "Kháng sinh phòng nhiễm trùng",
+        "C": "Chuẩn bị 2 đơn vị máu toàn phần",
+        "D": "Ký giấy cam đoan và giải thích gia đình"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Điều kiện chung để áp dụng các phương pháp phẫu thuật điều trị bệnh loét khi có biến chứng thủng là, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thủng đến sau 24 giờ.",
+        "B": "Toàn trạng bệnh nhân cho phép kéo dài thời gian mổ.",
+        "C": "Phẫu thuật viên có kinh nghiệm.",
+        "D": "Ê kíp gây mê và trang thiết bị đầy đủ."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Đối với phẫu thuật cắt bán phần dạ dày, nên thực hiện trong các điều kiện sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ổ loét mềm mại",
+        "B": "Ổ loét thủng lần hai, hay có chảy máu hoặc hẹp môn vị.",
+        "C": "Bệnh nhân đến sớm trước 12 giờ, ổ bụng sạch, chưa có viêm phúc mạc.",
+        "D": "Toàn trạng tốt."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Chuẩn bị trước mổ bệnh nhân thủng ổ loét dạ dày tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khi có chẩn đoán xác định và chỉ định mổ, cho bệnh nhân dùng thuốc giảm đau",
+        "B": "Đặt ống thông dạ dày",
+        "C": "Điều trị kháng sinh là cần thiết để chống nhiễm trùng",
+        "D": "Cho bệnh nhân uống thuốc ức chế bơm proton và diệt trừ H. pylori"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Chuẩn bị trước mổ bệnh nhân thủng ổ loét dạ dày tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khi có chẩn đoán xác định và chỉ định mổ, cho bệnh nhân dùng thuốc giảm đau",
+        "B": "Đặt ống thông dạ dày",
+        "C": "Cho bệnh nhân uống kháng sinh nhằm giảm nguy cơ nhiễm trùng từ ổ loét",
+        "D": "Bồi hoàn nước và điện giải là cần thiết"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Khi nói về phẫu thuật nội soi khâu lổ thủng dạ dày tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hiệu quả phẫu thuật tương đương mổ mở",
+        "B": "Thời gian nằm viện ngắn và thẩm mỹ hơn mổ mở",
+        "C": "Nên dùng cho những ổ loét thủng sớm (trước 24 giờ) và phẫu thuật viên thành thạo",
+        "D": "Bệnh nhân không có các bệnh lý mạn tính ảnh hưởng đến bơm hơi ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Khâu lỗ thủng đơn thuần trong thủng ổ loét dạ dày tá tràng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là phương pháp điều trị tạm bợ.",
+        "B": "Phẫu thuật đơn giản, ít tai biến và biến chứng",
+        "C": "Phẫu thuật được tiến hành nhanh chóng",
+        "D": "Cần điều trị loét và nhiễm H. pylori sau mổ."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Mục đích hút, rửa dạ dày trong hẹp môn vị, NGOẠI TRỪ:",
+      "options": {
+        "A": "Giảm bớt viêm nhiễm",
+        "B": "Giảm bớt phù nề, co thắt",
+        "C": "Không cần thiết vì gây khó chịu cho bệnh nhân",
+        "D": "Chuẩn bị cho phẫu thuật tốt hơn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Đặc trưng của giai đoạn mất bù của nghẹt môn vị:",
+      "options": {
+        "A": "Dạ dày dãn",
+        "B": "Dạ dày tăng co bóp",
+        "C": "Dạ dày bị ứ đọng thường xuyên",
+        "D": "Câu A,B,C sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Đặc trưng của giai đoạn cuối của nghẹt môn vị là:",
+      "options": {
+        "A": "Dạ dày dãn to",
+        "B": "Dạ dày mất trương lực",
+        "C": "Dạ dày không còn co bóp",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Nhánh thần kinh Latarjet là:",
+      "options": {
+        "A": "Nhánh thần kinh X trước sau khi phân nhánh gan",
+        "B": "Nhánh thần kinh X sau sau khi phân nhánh tạng",
+        "C": "Nhánh gan của thần kinh X trước",
+        "D": "Câu A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Các phương pháp tạo hình môn vị, NGOẠI TRỪ:",
+      "options": {
+        "A": "Heneke - Mikulicz",
+        "B": "Billroth",
+        "C": "Jaboulay",
+        "D": "Finney"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Nguyên tắc điều trị hẹp môn vị là:",
+      "options": {
+        "A": "Hẹp môn vị thực thể là chỉ định điều trị ngoại khoa tuyệt đối",
+        "B": "Điều trị nội khoa bằng thuốc chống co thắt, ức chế tiết, không đáp ứng mới can thiệp ngoại khoa",
+        "C": "Hẹp môn vị thể nặng có thể vừa hồi sức vừa phẫu thuật",
+        "D": "Điều trị ngoại khoa cho tất cả các trường hợp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Phẫu thuật tốt nhất điều trị hẹp môn vị do loét tá tràng là:",
+      "options": {
+        "A": "Cắt thần kinh x toàn bộ và nối vị tràng",
+        "B": "Cắt bán phần dưới dạ dày",
+        "C": "Cắt thần kinh X siêu chọn lọc",
+        "D": "Nối vị tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Hẹp môn vị giai đọan cuối là một cấp cứu nội - ngoại khoa cần can thiệp cấp cứu ngay:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Điều trị phẫu thuật tạm thời trong hẹp môn vị do loét xơ chai hành tá tràng là nối vị tràng:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Điều trị phẫu thuật tốt nhất trong hẹp môn vị do loét xơ chai hành tá tràng là cắt bán phần dưới dạ dày",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Trong thủng ổ loét dạ dày - tá tràng. (I) giai đoạn trung gian còn được gọi là giai đoạn phản ứng phúc mạc, khi đó (II) dấu hiệu bụng cứng như gỗ là một triệu chứng bao giờ cũng có giai đoạn này nhưng ở các mức độ khác nhau và có giá trị bậc nhất trong chẩn đoán:",
+      "options": {
+        "A": "(I) đúng, (II) đúng; (I) và (II) có quan hệ nhân quả",
+        "B": "(I) đúng, (II) đúng; (I) và (II) không có quan hệ nhân quả",
+        "C": "(I) đúng, (II) sai",
+        "D": "(I) sai, (II) đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Một bệnh nhân chiếu x quang dạ dày - tá tràng cản quang ghi nhận hình ảnh tuyết rơi, dạ dày tăng nhu động. Khả năng khám bụng sẽ phát hiện dấu hiệu",
+      "options": {
+        "A": "Bụng gồng cứng như gỗ",
+        "B": "Tuần hoàn bàng hệ",
+        "C": "Dấu Bouveret",
+        "D": "Da gầy sút, suy kiệt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Tiêu chuẩn chẩn đoán thủng ổ loét tá tràng là",
+      "options": {
+        "A": "Đau thượng vị khu trú hố chậu phải",
+        "B": "Đau hông phải lan xuống hạ vị",
+        "C": "Đau dữ dội thượng vị lan khắp bụng",
+        "D": "Đau thượng vị dữ dội lan ra sau lưng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Kháng sinh điều trị ban đầu trong thủng ổ loét dạ dày tá tràng là",
+      "options": {
+        "A": "Quinolon",
+        "B": "Cephalosporin thế hệ 3",
+        "C": "Aminosid",
+        "D": "Cephalasporin thế hệ 1"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Một bệnh nhân có tiền sử loét dạ dày tá tràng đã lâu, điều trị không liên tục. Bệnh nhân thường xuyên nôn ói, suy kiệt. Khám có dấu lắc óc ách, bụng lõm lòng thuyền. Dịch ói của bệnh nhân sẽ phải có màu gì để phù hợp chẩn đoán",
+      "options": {
+        "A": "Màu xanh đen",
+        "B": "Màu đỏ",
+        "C": "Màu trắng",
+        "D": "Màu vàng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "một bệnh nhân 20 có tiền sử loét dạ dày tá tràng đã lâu, điều trị không liên tục. Bệnh nhân bị hoa mắt chóng mặt, mạch 120 lần/ phút, vã mồ hôi. Khám không có tuần hoàn bàng hệ và vàng da. Chẩn đoán có thể",
+      "options": {
+        "A": "Xuất huyết tiêu hoá do loét",
+        "B": "Thủng ổ loét dạ dày tá tràng",
+        "C": "Hội chứng Dumping",
+        "D": "Hẹp môn vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Một bệnh nhân có tiền sử loét dạ dày tá tràng đã lâu, điều trị không liên tục. Hiện tại đau bụng dữ dội khắp bụng, không ói, bụng cứng như gỗ. Bệnh nhân được chỉ định chụp X quang, khả năng cao kết quả Xquang sẽ cho thấy:",
+      "options": {
+        "A": "Hình ảnh hạt cà phê",
+        "B": "Hình ảnh mực nước hơi",
+        "C": "Hình ảnh dây chằng liềm",
+        "D": "Hình ảnh Chilaiditi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Ở bệnh nhân có hội chứng ứ đọng dạ dày, xạ hình dạ dày với thức ăn có trộn Tc 99m được chỉ định trong trường hợp nào sau đây:",
+      "options": {
+        "A": "Nghi ngờ nghẹt môn vị",
+        "B": "Nghi ngờ nghẹt sau môn vị",
+        "C": "Nghi ngờ liệt dạ dày cơ năng",
+        "D": "Câu A, B, C đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Để chẩn đoán sớm hẹp môn vị, việc làm cần thiết là:",
+      "options": {
+        "A": "Hỏi bệnh, thăm khám kỹ.",
+        "B": "Chụp X-quang dạ dày có uống thuốc cản quang.",
+        "C": "Soi dạ dày.",
+        "D": "Tất cả các câu trên đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Tình trạng chảy máu theo phân loại của Forrest, thường gặp nhất loại nào:",
+      "options": {
+        "A": "Chảy thành vòi.",
+        "B": "Không thấy chảy máu.",
+        "C": "Có chấm khác màu.",
+        "D": "Chảy rỉ rả*"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Bệnh nhân có tiền sử loét dạ dày, ói sau ăn, móc họng để ói, bụng lõm lòng thuyền. Nguyên tắc điều trị sẽ là:",
+      "options": {
+        "A": "Điều trị nội khoa bằng thuốc chống co thắt, ức chế tiết",
+        "B": "Vừa hồi sức vừa phẫu thuật",
+        "C": "Chỉ định điều trị ngoại khoa tuyệt đối",
+        "D": "Điều trị ngoại khoa cho tất cả các trường hợp."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Bệnh nhân nam 52 tuổi vào viện vì nôn ra máu. Khai thác bệnh sử ghi nhận đau thượng vị từng đợt trước đó. Thăm trực tràng phân đen. Dấu hiệu nào sau đây phù hợp nhất với chảy máu do loét dạ dày - tá tràng?",
+      "options": {
+        "A": "Nôn ra máu đỏ tươi số lượng nhiều, kèm tụt huyết áp nhanh",
+        "B": "Thăm trực tràng có máu",
+        "C": "Nôn ra máu đỏ sẫm",
+        "D": "Đau thượng vị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Bệnh nhân nam 30 tuổi nhập viện vì bỏng diện rộng. Sau vài ngày, bệnh nhân xuất hiện nôn ra máu và đi tiêu phân đen. Nguyên nhân chảy máu tiêu hóa phù hợp nhất là:",
+      "options": {
+        "A": "Loét Curling",
+        "B": "Loét do tì đè",
+        "C": "Loét Cushing",
+        "D": "Loét do NSAIDs"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Bệnh nhân nam 48 tuổi, nôn ói nhiều, sụt cân. Khi khám, bác sĩ dùng tay gõ nhẹ vùng thượng vị, sau đó quan sát thấy xuất hiện sóng nhu động dạ dày di chuyển qua thành bụng. Dấu hiệu này được gọi là:",
+      "options": {
+        "A": "Dấu Kussmaul",
+        "B": "Dấu Murphy",
+        "C": "Dấu Blumberg",
+        "D": "Dấu Bouveret"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

@@ -1,0 +1,1699 @@
+{
+  "id": "viem-ruot-thua-cap",
+  "title": "Viêm ruột thừa cấp",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/VIÊM_RUỘT_THỪA_CẤP_Ngoại_bệnh_lý_I_141_câu_hỏi.pdf",
+  "totalQuestions": 141,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Nguyên nhân nào khiến viêm ruột thừa ít gặp ở trẻ em:",
+      "options": {
+        "A": "Ruột thừa trẻ em chưa phát triển",
+        "B": "Lòng ruột thừa trẻ em lớn",
+        "C": "Lòng ruột thừa trẻ em có dạng nút cổ chai",
+        "D": "Hệ miễn dịch của trẻ em kém"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Nguy cơ mắc viêm ruột thừa xảy ra cao nhất ở độ tuổi:",
+      "options": {
+        "A": "Dưới 20 tuổi",
+        "B": "20-40 tuổi",
+        "C": "40-60 tuổi",
+        "D": "trên 60 tuổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Đặc điểm nhận biết viêm ruột thừa mưng mủ trên đại thể là:",
+      "options": {
+        "A": "Có nhiều mạch máu cương tụ",
+        "B": "Ruột thừa căng to trắng đục có giả mạc",
+        "C": "Có điểm nâu đen trên thành ruột thừa",
+        "D": "Ruột thừa mất một phần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Yếu tố KHÔNG đóng góp vào sự hoại tử của ruột thừa:",
+      "options": {
+        "A": "Xâm nhập của vi khuẩn vào thành ruột thừa",
+        "B": "Ổ nhồi máu trên thành ruột thừa",
+        "C": "Sự gia tăng ứ mủ",
+        "D": "Uống thuốc kháng viêm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Vi trùng thường gặp nhất khi cấy dịch mủ các trường hợp viêm ruột thừa hoại tử là:",
+      "options": {
+        "A": "Escherichia coli",
+        "B": "Bacteroides",
+        "C": "Fusobacterium",
+        "D": "Staphylococcus"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Vi trùng thường gặp nhất khi cấy dịch mủ các trường hợp viêm ruột thừa chưa vỡ là:",
+      "options": {
+        "A": "Escherichia coli",
+        "B": "Bacteroides",
+        "C": "Fusobacterium",
+        "D": "Staphylococcus"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Đặc điểm của vi khuẩn trong viêm ruột thừa là:",
+      "options": {
+        "A": "Tạp khuẩn",
+        "B": "Các vi khuẩn hiếu khí chiếm đa số",
+        "C": "Là hệ vi khuẩn của ruột thừa bình thường",
+        "D": "Là hệ vi khuẩn của đại tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Tỷ lệ chẩn đoán sai viêm ruột thừa thấp nhất ở đối tượng:",
+      "options": {
+        "A": "Bệnh nhi",
+        "B": "Phụ nữ tuổi sinh đẻ",
+        "C": "Đàn ông trung niên",
+        "D": "Người già"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Viêm ruột thừa khi được chẩn đoán thường đã vào giai đoạn có biến chứng ở đối tượng:",
+      "options": {
+        "A": "Trẻ em và phụ nữ",
+        "B": "Phụ nữ và người già",
+        "C": "Người già và trẻ em",
+        "D": "Phụ nữ và người suy giảm miễn dịch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Người đã mô tả vị trí đau thường gặp nhất trong viêm ruột thừa:",
+      "options": {
+        "A": "Claudius Amyand",
+        "B": "Charles McBurney",
+        "C": "Clado",
+        "D": "Kurt Semm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Người đầu tiên trên thế giới thực hiện cắt ruột thừa qua nội soi:",
+      "options": {
+        "A": "Claudius Amyand",
+        "B": "Charles McBurney",
+        "C": "Roeder",
+        "D": "Kurt Semm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Thời gian ruột thừa bắt đầu hình thành vào thời gian của thai kỳ:",
+      "options": {
+        "A": "Tuần 2",
+        "B": "Tuần 4",
+        "C": "Tuần 6",
+        "D": "Tháng 5"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Trong quá trình hình thành ruột thừa, thành bên của manh tràng phát triển mạnh sẽ dẫn đến kết quả:",
+      "options": {
+        "A": "Gốc ruột thừa lệch về phía trong",
+        "B": "Gốc ruột thừa lệch về phía ngoài",
+        "C": "Gốc ruột thừa lệch xuống tiểu khung",
+        "D": "Gốc ruột thừa lệch xa khỏi gốc hồi manh tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Mốc giải phẫu nào dùng để tìm gốc ruột thừa khi phẫu thuật:",
+      "options": {
+        "A": "Gốc hồi manh tràng",
+        "B": "Dãy cơ dọc manh tràng",
+        "C": "Nơi thấp nhất của manh tràng",
+        "D": "Hội tụ của 3 dãy cơ dọc manh tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "CHỌN CÂU SAI về tính chất giải phẫu của ruột thừa ở người trưởng thành:",
+      "options": {
+        "A": "Dài 6-9cm",
+        "B": "Đường kính ngoài 3-8mm",
+        "C": "Đường kính lòng 1-3mm",
+        "D": "Dạng hình nón"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Trong trường hợp ruột thừa viêm vỡ được khu trú lại sau 3 - 5 ngày, đây được gọi là:",
+      "options": {
+        "A": "Viêm ruột thừa thoái triển",
+        "B": "Viêm phúc mạc do viêm ruột thừa",
+        "C": "Áp xe ruột thừa",
+        "D": "Đám quánh ruột thừa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trong trường hợp ruột thừa viêm không vỡ được khu trú lại sau 3 - 5 ngày, đây được gọi là:",
+      "options": {
+        "A": "Viêm ruột thừa thoái triển",
+        "B": "Viêm phúc mạc do viêm ruột thừa",
+        "C": "Áp xe ruột thừa",
+        "D": "Đám quánh ruột thừa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Trong viêm ruột thừa, sỏi phân được tìm thấy trong 40% những trường hợp…., trong gần 90% các trường hợp ….",
+      "options": {
+        "A": "Chưa hoại tử / hoại tử vỡ",
+        "B": "Hoại tử vỡ/ chưa hoại tử",
+        "C": "Hoại tử vỡ/ hoại tử chưa vỡ",
+        "D": "Hoại tử chưa vỡ/ hoại tử vỡ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Trong viêm ruột thừa, sỏi phân được tìm thấy trong 40% những trường hợp…., trong gần 60% các trường hợp ….",
+      "options": {
+        "A": "chưa hoại tử / hoại tử vỡ",
+        "B": "Hoại tử vỡ/ chưa hoại tử",
+        "C": "Chưa hoại tử/ hoại tử chưa vỡ",
+        "D": "Hoại tử chưa vỡ/ hoại tử vỡ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Trong viêm ruột thừa, sỏi phân được tìm thấy trong 90% những trường hợp…., trong gần 40% các trường hợp ….",
+      "options": {
+        "A": "Chưa hoại tử / hoại tử vỡ",
+        "B": "Hoại tử vỡ/ chưa hoại tử",
+        "C": "Hoại tử vỡ/ hoại tử chưa vỡ",
+        "D": "Hoại tử chưa vỡ/ hoại tử vỡ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đặc điểm đặc biệt nào về mặt mô học khiến ruột thừa dễ bị viêm hơn các vị trí khác của ống tiêu hóa:",
+      "options": {
+        "A": "Có các hạch bạch huyết dưới niêm mạc",
+        "B": "Có mạc treo và động mạch riêng",
+        "C": "Có nhiều lớp hơn",
+        "D": "Có ít lớp hơn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Nguyên nhân nào khiến viêm ruột thừa ít gặp ở người già:",
+      "options": {
+        "A": "Ruột thừa bị thoái hóa",
+        "B": "Chế độ ăn uống ít trái cây",
+        "C": "Miễn dịch không còn",
+        "D": "Ruột thừa bị dãn to"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Yếu tố nào sau đây KHÔNG PHẢI là nguyên nhân gây viêm ruột thừa:",
+      "options": {
+        "A": "Sỏi phân",
+        "B": "Sử dụng thuốc kháng viêm thường xuyên",
+        "C": "Viêm hạch bạch huyết trong lòng ruột thừa",
+        "D": "Hạt trái cây nhỏ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Nguyên nhân thường gặp nhất gây viêm ruột thừa hoại tử là:",
+      "options": {
+        "A": "U nhầy ruột thừa",
+        "B": "Viêm hạch bạch huyết dưới niêm",
+        "C": "Sỏi phân",
+        "D": "Nhiễm Helicobacter pylori"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Nguyên nhân thường gặp nhất gây viêm ruột thừa là:",
+      "options": {
+        "A": "Viêm hạch bạch huyết dưới niêm",
+        "B": "Ăn ít chất xơ",
+        "C": "Hạt trái cây",
+        "D": "Sử dụng thuốc kháng viêm thường xuyên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Ruột thừa có vị trí rỉ dịch mủ là giai đoạn:",
+      "options": {
+        "A": "Sung huyết",
+        "B": "Mưng mủ",
+        "C": "Hoại tử",
+        "D": "Vỡ mủ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Chọn phát biểu SAI về độ t uổi trong bệnh viêm ruột thừa:",
+      "options": {
+        "A": "Hiếm gặp ở trẻ sơ sinh và bào thai",
+        "B": "Gặp nhiều nhất ở độ tuổi thanh xuân",
+        "C": "Tỷ lệ mắc tăng dần theo độ tuổi",
+        "D": "Ít gặp ở người >60 tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "CHỌN CÂU ĐÚNG về tính chất giải phẫu của ruột thừa ở người già trên 60 tuổi:",
+      "options": {
+        "A": "Tăng trưởng về đường kính",
+        "B": "Tăng trưởng về chiều dài",
+        "C": "Thoái triển các nang lympho",
+        "D": "Tăng trưởng mạch máu nuôi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "CHỌN CÂU ĐÚNG về vị trí giải phẫu của ruột thừa:",
+      "options": {
+        "A": "Gốc ruột thừa là nơi hội tụ của 3 dải cơ dọc manh tràng",
+        "B": "Gốc ruột thừa luôn nằm ở bụng dưới phải",
+        "C": "Đầu ruột thừa thường nằm ở sau manh tràng",
+        "D": "Đầu ruột thừa thường nằm ở sau hồi tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Chẩn đoán thể của viêm ruột thừa trong hình:",
+      "options": {
+        "A": "Ruột thừa bình thường",
+        "B": "Viêm ruột thừa sung huyết",
+        "C": "Viêm ruột thừa mưng mủ",
+        "D": "Viêm ruột thừa hoại tử"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Chẩn đoán thể của viêm ruột thừa trong hình:",
+      "options": {
+        "A": "Ruột thừa bình thường",
+        "B": "Viêm ruột thừa sung huyết",
+        "C": "Viêm ruột thừa mưng mủ",
+        "D": "Viêm ruột thừa hoại tử"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Chẩn đoán thể của viêm ruột thừa trong hình:",
+      "options": {
+        "A": "Ruột thừa bình thường",
+        "B": "Viêm ruột thừa sung huyết",
+        "C": "Viêm ruột thừa mưng mủ",
+        "D": "Viêm ruột thừa hoại tử"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Khi trường hợp viêm ruột thừa diễn tiến đến hoại tử thì nguyên nhân gây viêm ruột thừa nhiều khả năng nhất là:",
+      "options": {
+        "A": "U bên ngoài chèn ép",
+        "B": "Viêm hạch bạch huyết dưới niêm",
+        "C": "Dị vật đâm thủng",
+        "D": "Sỏi phân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Mức độ gây tắc nghẽn lòng ruột thừa nặng nhất do nguyên nhân:",
+      "options": {
+        "A": "Sỏi phân",
+        "B": "Hạch bạch huyết phì đại.",
+        "C": "Dịch phân",
+        "D": "U hồi manh tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Yếu tố nguy cơ thường gặp nhất dẫn đến phì đại hạch bạch huyết dưới niêm của ruột thừa là:",
+      "options": {
+        "A": "Nhiễm trùng hầu họng",
+        "B": "Nhiễm trùng tiêu hóa",
+        "C": "Các hạt trái cây nhỏ",
+        "D": "Viêm dạ dày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "CHỌN CÂU ĐÚNG khi phát biểu về viêm ruột thừa:",
+      "options": {
+        "A": "Trẻ em ít bị viêm ruột thừa nên việc chẩn đoán khó khăn",
+        "B": "Người già dễ bị viêm ruột thừa nên việc chẩn đoán khó khăn",
+        "C": "Trẻ em dễ bị viêm ruột thừa nên việc chẩn đoán không khó",
+        "D": "Người già ít bị viêm ruột thừa nên việc chẩn đoán không khó"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Áp xe ruột thừa là do:",
+      "options": {
+        "A": "Ruột non và mạc nối bao quanh ruột thừa vỡ",
+        "B": "Đám quánh ruột thừa thoái triển",
+        "C": "Ruột thừa vỡ có dịch mủ lan tràn",
+        "D": "Đám quánh ruột thừa vỡ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "CHỌN CÂU SAI. Viêm ruột thừa cấp do tắc nghẽn thường khó thoái lui vì:",
+      "options": {
+        "A": "Lòng ruột thừa có đường kính nhỏ",
+        "B": "Ruột thừa là cấu trúc có đầu tận",
+        "C": "Ruột thừa có các hạch lympho dễ phản ứng",
+        "D": "Ruột thừa có ít nguồn máu nuôi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Nguyên nhân thường gặp của bệnh viêm ruột thừa là:",
+      "options": {
+        "A": "Sỏi phân kẹt",
+        "B": "Phì đại nang bạch huyết ruột thừa",
+        "C": "Hạt trái cây rơi vào lòng ruột thừa",
+        "D": "Bướu đè ép"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG về sự phát triển của ruột thừa:",
+      "options": {
+        "A": "Ruột thừa hình thành từ tháng thứ 5 của thai kỳ",
+        "B": "Ruột thừa ở trẻ em có dạng hình nón",
+        "C": "Ruột thừa thoái triển ở tuổi trung niên",
+        "D": "Ruột thừa tăng số lượng nang lympho khi tuổi lớn dần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Khi nói về viêm ruột thừa: (1). Thành trước của manh tràng có xu hướng phát triển mạnh hơn nên gốc ruột thừa thường lệch về phía sau trong.; (2). Khả năng bị bệnh VRT trong cuộc đời là khoảng 8,6% với nam và 6,7% với nữ trên toàn thế giới; (3). Sỏi phân luôn là nguyên nhân dẫn đến viêm ruột thừa hoại tử vỡ.; (4). Tỷ lệ vi khuẩn kỵ khí trong VRT chiếm 60% trong khi ở ruột thừa bình thường chỉ có 25%. CÁC ĐẶC ĐIỂM ĐÚNG:",
+      "options": {
+        "A": "(1), (2) và (3)",
+        "B": "(1), (2) và (4)",
+        "C": "(1), (3) và (4)",
+        "D": "(2), (3) và (4)"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Điểm đau nằm trên đường nối gai chậu trước trên và rốn là:",
+      "options": {
+        "A": "Điểm McBurney",
+        "B": "Điểm Clado",
+        "C": "Điểm Lanz",
+        "D": "Điểm Rockey"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Khoảng thời gian đau thượng vị trước khi khu trú ở hố chậu phải thường gặp trong khoảng thời gian:",
+      "options": {
+        "A": "2-4 giờ",
+        "B": "4-6 giờ",
+        "C": "6-12 giờ",
+        "D": "12-24 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Rối loạn tiêu hóa thường gặp nhất trong bệnh viêm ruột thừa là:",
+      "options": {
+        "A": "Buồn nôn, trướng bụng",
+        "B": "Chán ăn, buồn nôn, nôn",
+        "C": "Trướng bụng, tiêu chảy",
+        "D": "Chán ăn, tiêu chảy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Khoảng thời gian đau thượng vị trước khi khu trú ở hố chậu phải có thể kéo dài tối đa đến:",
+      "options": {
+        "A": "4 giờ",
+        "B": "6 giờ",
+        "C": "12 giờ",
+        "D": "24 giờ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "CHỌN CÂU SAI. Triệu chứng cho thấy viêm ruột thừa đã có biến chứng là:",
+      "options": {
+        "A": "Sốt cao",
+        "B": "Bụng ấn đề kháng hố chậu phải",
+        "C": "Sờ thấy một khối ở hố chậu phải",
+        "D": "Tiêu chảy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Triệu chứng cơ năng quan trọng nhất gợi ý chẩn đoán viêm ruột thừa là:",
+      "options": {
+        "A": "Buồn nôn, nôn",
+        "B": "Đau vùng hố chậu phải",
+        "C": "Tiêu chảy",
+        "D": "Sốt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Tính chất đau bụng trong viêm ruột thừa, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau thượng vị khu trú xuống hố chậu phải",
+        "B": "Đau ngay từ đầu ở hố chậu phải",
+        "C": "Đau đột ngột từ đầu",
+        "D": "Đau âm ỉ tăng dần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Triệu chứng thực thể nào ít gặp nhất ở bệnh nhân bị viêm ruột thừa trong những triệu chứng dưới đây:",
+      "options": {
+        "A": "Ấn đau điểm McBurney",
+        "B": "Đề kháng thành bụng hố chậu phải",
+        "C": "Ấn đau điểm trên mào chậu",
+        "D": "Ấn đau điểm sườn cột sống phải"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Một bệnh nhân đau hố chậu phải 6 giờ, nhiệt độ cơ thể bệnh nhân như thế nào là phù hợp nhất:",
+      "options": {
+        "A": "> 39 độ C",
+        "B": "37,5 - 38 độ C",
+        "C": "37 độ C",
+        "D": "36,5 độ C"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trong thăm khám bệnh nhân viêm ruột thừa, dấu hiệu Dunphy là:",
+      "options": {
+        "A": "Đau hố chậu phải khi bệnh nhân ho",
+        "B": "Đau hố chậu phải khi ấn hố chậu trái",
+        "C": "Đau hố chậu phải khi đi lại",
+        "D": "Đau hố chậu phải khi ấn điểm McBurney"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong thăm khám bệnh nhân viêm ruột thừa, dấu hiệu Rovsing là:",
+      "options": {
+        "A": "Đau hố chậu phải khi bệnh nhân ho",
+        "B": "Đau hố chậu phải khi ấn hố chậu trái",
+        "C": "Đau hố chậu phải khi đi lại",
+        "D": "Đau hố chậu phải khi ấn điểm McBurney"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong thăm khám bệnh nhân viêm ruột thừa, dấu cơ thắt lưng chậu (+) khi bệnh nhân đau nhói ở:",
+      "options": {
+        "A": "Vùng chậu",
+        "B": "Hố thắt lưng",
+        "C": "Hạ vị",
+        "D": "Túi cùng Douglas"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong thăm khám bệnh nhân viêm ruột thừa, dấu cơ bịt (+) khi bệnh nhân đau nhói ở:",
+      "options": {
+        "A": "Cơ bịt",
+        "B": "Hố thắt lưng",
+        "C": "Hạ vị",
+        "D": "Túi cùng Douglas"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Triệu chứng cơ năng thường gặp nhất trong viêm ruột thừa là:",
+      "options": {
+        "A": "Đau từng cơn ở hố chậu phải",
+        "B": "Đau âm ỉ không thành cơn ở hố chậu phải",
+        "C": "Đau dữ dội ở hố chậu phải",
+        "D": "Buồn nôn hoặc nôn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Triệu chứng nào khi xảy ra thì nghi ngờ viêm ruột thừa đã vỡ:",
+      "options": {
+        "A": "Đau tại điểm McBurney",
+        "B": "Cơn đau đột ngột giảm xuống",
+        "C": "Tiêu chảy",
+        "D": "Đau tăng khi ho"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "CHỌN CÂU SAI. Nguyên nhân khiến chẩn đoán viêm ruột thừa ở trẻ em khó khăn là:",
+      "options": {
+        "A": "Trẻ em khai bệnh không rõ ràng",
+        "B": "Khả năng chẩn đoán nhầm với bệnh tiêu hóa khác cao",
+        "C": "Không thực hiện cận lâm sàng được",
+        "D": "Trẻ kém hợp tác khi khám"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trong viêm ruột thừa, khám ấn đau túi cùng Douglas chứng tỏ:",
+      "options": {
+        "A": "Viêm ruột thừa dưới gan",
+        "B": "Viêm ruột thừa sau manh tràng",
+        "C": "Viêm ruột thừa biến chứng viêm phúc mạc",
+        "D": "Viêm ruột thừa vị trí bình thường"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Trong quá trình theo dõi bệnh nhân nghi ngờ viêm ruột thừa, triệu chứng nào cho thấy bệnh nhân cần được phẫu thuật:",
+      "options": {
+        "A": "Sốt cao hơn",
+        "B": "Bụng đề kháng nhiều hơn",
+        "C": "Tiêu chảy nhiều hơn",
+        "D": "Nôn nhiều hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG về chỉ số bạch cầu trong viêm ruột thừa:",
+      "options": {
+        "A": "Hiếm khi bạch cầu tăng trong viêm ruột thừa",
+        "B": "Bạch cầu rất đặc hiệu trong viêm ruột thừa",
+        "C": "Bạch cầu có thể không tăng trong viêm ruột thừa",
+        "D": "Bạch cầu tăng rất sớm trong giờ đầu mắc bệnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Trong bệnh viêm ruột thừa, nhiệt độ cơ thể bệnh nhân trên 39 độ C cho biết điều gì:",
+      "options": {
+        "A": "Đã biến chứng thành đám quánh",
+        "B": "Đã biến chứng vỡ",
+        "C": "Bệnh nhân suy giảm miễn dịch",
+        "D": "Bệnh nhân đã trẻ tuổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Một bệnh nhân viêm ruột thừa đau 12 giờ nhưng không sốt. Nguyên nhân nào dưới đây là thích hợp nhất:",
+      "options": {
+        "A": "Miễn dịch cơ thể mạnh",
+        "B": "Chưa sử dụng thuốc",
+        "C": "Tuổi trẻ",
+        "D": "Chưa có biến chứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Dấu hiệu phản ứng dội Blumberg bắt đầu xuất hiện từ thời điểm nào:",
+      "options": {
+        "A": "Ruột thừa bắt đầu tắc nghẽn",
+        "B": "Phản ứng viêm đến phúc mạc thành",
+        "C": "Viêm phúc mạc toàn thể",
+        "D": "Áp xe ruột thừa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Viêm ruột thừa thể tiểu khung thường khó chẩn đoán vì lý do nào:",
+      "options": {
+        "A": "Không đau rõ vùng hố chậu phải",
+        "B": "Triệu chứng giống viêm bàng quang",
+        "C": "Siêu âm khó phát hiện",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Yếu tố nào sau đây được xem là yếu tố thuận lợi của viêm ruột thừa:",
+      "options": {
+        "A": "Béo phì",
+        "B": "Nữ giới",
+        "C": "Táo bón",
+        "D": "Cao tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Yếu tố nào KHÔNG phải là yếu tố nguy cơ của viêm ruột thừa:",
+      "options": {
+        "A": "Nhiễm trùng đường ruột",
+        "B": "Mang thai",
+        "C": "Nuốt trọn các hạt trái cây, ngũ cốc nhỏ",
+        "D": "Táo bón"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Yếu tố dịch tễ học nào dưới đây của viêm ruột thừa cấp là đúng:",
+      "options": {
+        "A": "Là bệnh lý bụng ngoại khoa thường gặp nhất",
+        "B": "Xảy ra phổ biến ở nam giới",
+        "C": "Tuổi càng nhỏ, tần suất mắc bệnh càng tăng",
+        "D": "Bệnh có liên quan đến yếu tố địa lý"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Thể lâm sàng thường gặp nhất của bệnh lý viêm cấp tính của ruột thừa là:",
+      "options": {
+        "A": "Viêm ruột thừa chưa vỡ mũ",
+        "B": "Viêm phúc mạc toàn thể do viêm ruột thừa vỡ",
+        "C": "Áp-xe ruột thừa",
+        "D": "Đám quánh ruột thừa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Trên một bệnh nhân viêm ruột thừa cấp tính, khi khám ấn đau tại điểm McBurney, những vị trí khác không đau. Chẩn đoán nào dưới đây là KHÔNG ĐÚNG:",
+      "options": {
+        "A": "Viêm ruột thừa sung huyết",
+        "B": "Viêm ruột thừa mưng mủ",
+        "C": "Viêm ruột thừa hoại tử",
+        "D": "Viêm phúc mạc ruột thừa vỡ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Dấu hiệu nào dưới đây KHÔNG phải là dấu hiệu chỉ điểm viêm ruột thừa cấp:",
+      "options": {
+        "A": "Dấu hiệu Dunphy",
+        "B": "Dấu hiệu Rovsing",
+        "C": "Dấu hiệu cơ bịt",
+        "D": "Dấu hiệu Murphy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Ruột thừa ở vị trí nào dễ gây ra viêm phúc mạc toàn bộ hơn so với những vị trí khác:",
+      "options": {
+        "A": "Dưới manh tràng",
+        "B": "Sau manh tràng",
+        "C": "Sau hồi tràng",
+        "D": "Tiểu khung"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Một bệnh nhân nam 24 tuổi, đau bụng âm ỉ quanh rốn 6 giờ sau đó khu trú xuống hố chậu phải thêm 6 giờ. Bụng mềm, ấn đau vùng hố chậu phải. Không sốt. Chẩn đoán lâm sàng thích hợp nhất là gì:",
+      "options": {
+        "A": "Viêm dạ dày ruột",
+        "B": "Viêm ruột thừa cấp",
+        "C": "Viêm phúc mạc khu trú",
+        "D": "Viêm phúc mạc toàn bộ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Một bệnh nhân nữ 68 tuổi vào viện vì đau hố chậu phải 4 ngày kèm theo sốt 39oC. Bụng ấn đề kháng vùng hố chậu phải. Chẩn đoán lâm sàng thích hợp nhất là:",
+      "options": {
+        "A": "Viêm ruột thừa cấp",
+        "B": "Viêm phúc mạc",
+        "C": "Viêm manh tràng",
+        "D": "Viêm dạ dày"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "CHỌN CÂU SAI. Khi khám thấy một bệnh nhân bụng mềm, ấn đau vùng hố chậu phải nhưng siêu âm lại không thấy hình ảnh viêm ruột thừa, hướng xử trí kế tiếp là:",
+      "options": {
+        "A": "Theo dõi tình trạng bụng bằng cách khám lại thường xuyên",
+        "B": "Phẫu thuật cắt ruột thừa",
+        "C": "CT bụng",
+        "D": "siêu âm bụng lại sau 6 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Tham số nào của công thức máu đáng tin cậy hơn trong chẩn đoán bệnh lý viêm ruột thừa",
+      "options": {
+        "A": "Chỉ số tuyệt đối của bạch cầu",
+        "B": "Tỷ lệ Neutrophil",
+        "C": "Tỷ lệ Lympho",
+        "D": "CRP"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Sự khác nhau giữa áp xe ruột thừa và đám quánh ruột thừa là gì:",
+      "options": {
+        "A": "Ranh giới của khối vùng hố chậu phải",
+        "B": "Số ngày mắc bệnh",
+        "C": "Biểu hiện lâm sàng",
+        "D": "Công thức máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Khi nào cần chụp CT trong chẩn đoán viêm ruột thừa:",
+      "options": {
+        "A": "Chụp thường quy",
+        "B": "Khi bệnh nhân có đủ khả năng chi trả",
+        "C": "Khi lâm sàng nghĩ đến viêm ruột thừa nhưng siêu âm lại không thấy hình ảnh viêm ruột thừa",
+        "D": "Khi bệnh nhân đã diễn tiến đến viêm phúc mạc ruột thừa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Một bệnh nhân nữ 28 tuổi vào viện vì đau hố chậu phải 3 ngày được theo dõi viêm ruột thừa. Tiền sử kinh nguyệt lần cuối bị trễ 1 tháng và hiện vẫn đang bị ra huyết âm đạo rỉ rả. Việc làm nào sau đây là CHƯA CẦN THIẾT:",
+      "options": {
+        "A": "Xét nghiệm beta-hCG",
+        "B": "Xét nghiệm công thức máu",
+        "C": "Siêu âm ổ bụng",
+        "D": "Chọc dò ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Việc chẩn đ oán viêm ruột thừa ở phụ nữ có thai khó khăn vì:",
+      "options": {
+        "A": "Ruột thừa bị tử cung che khuất nên khó khám",
+        "B": "Nhiều vấn đề sản khoa cũng khiến bệnh nhân đau bụng",
+        "C": "Xét nghiệm máu ít tin cậy hơn do các biến đổi sinh lý",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Trong bệnh lý viêm ruột thừa bệnh nhân cảm thấy đau ít vùng bụng trước mà đau nhiều hơn ở vùng hông lưng gợi ý thể viêm ruột thừa nào:",
+      "options": {
+        "A": "Viêm ruột thừa dưới gan",
+        "B": "Viêm ruột thừa sau manh tràng",
+        "C": "Viêm ruột thừa tiểu khung",
+        "D": "Viêm ruột thừa thoát vị Amyand"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Trong bệnh lý viêm ruột thừa bệnh nhân cảm thấy đau vùng hạ vị kèm theo tiểu nhiều lần, tiểu buốt gợi ý thể viêm ruột thừa nào:",
+      "options": {
+        "A": "Viêm ruột thừa dưới gan",
+        "B": "Viêm ruột thừa sau hồi tràng",
+        "C": "Viêm ruột thừa tiểu khung",
+        "D": "Viêm ruột thừa thoát vị Amyand"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Áp xe ruột thừa có thể diễn tiến như thế nào:",
+      "options": {
+        "A": "Rò mủ thành bụng",
+        "B": "Viêm phúc mạc",
+        "C": "Rò mủ thành bụng, viêm phúc mạc",
+        "D": "Rò mủ thành bụng, viêm phúc mạc, nhiễm trùng huyết"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Điểm đau nào nằm ở giao điểm của đường nối 2 gai chậu trước trên với bờ ngoài cơ thẳng bụng phải:",
+      "options": {
+        "A": "Mac Burney",
+        "B": "Lanz",
+        "C": "Clado",
+        "D": "Rockey"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Điểm đau nào nằm ở giao điểm của 1/3 ngoài phải và 1/3 giữa trên đường nối 2 gai chậu trước trên:",
+      "options": {
+        "A": "Mac Burney",
+        "B": "Lanz",
+        "C": "Clado",
+        "D": "Rockey"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Mô tả nào là đúng cho vị trí của điểm đau McBurney:",
+      "options": {
+        "A": "Giao điểm của 1/3 ngoài và 1/3 giữa trên đường nối gai chậu trước trên bên phải tới rốn",
+        "B": "Giao điểm của 1/3 trong và 1/3 giữa trên đường nối gai chậu trước trên bên phải tới rốn",
+        "C": "Giao điểm của 1/3 ngoài phải và 1/3 giữa trên đường nối 2 gai chậu trước trên",
+        "D": "Giao điểm của đường nối 2 gai chậu trước trên với bờ ngoài cơ thẳng bụng phải"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Sự tắc nghẽn của lòng ruột thừa trong giai đoạn sớm sẽ gây cảm giác đau như thế nào:",
+      "options": {
+        "A": "Đau âm ỉ quặn từng cơn",
+        "B": "Đau âm ỉ liên tục",
+        "C": "Đau dữ dội quặn từng cơn",
+        "D": "Đau dữ dội liên tục"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Cảm giác đau quặn âm ỉ vùng thượng vị hoặc quanh rốn trong giai đoạn sớm của viêm ruột thừa là do nguyên nhân nào:",
+      "options": {
+        "A": "Kích thích thần kinh tạng ruột thừa",
+        "B": "Kích thích phúc mạc thành thượng vị",
+        "C": "Giảm áp suất trong lòng ruột thừa",
+        "D": "Vi khuẩn xuyên thành ruột thừa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Cảm giác đau liên tục vùng hố chậu phải trong viêm ruột thừa là do nguyên nhân nào:",
+      "options": {
+        "A": "Kích thích thần kinh tạng ruột thừa",
+        "B": "Kích thích phúc mạc thành tại chỗ",
+        "C": "Giảm áp suất trong lòng ruột thừa",
+        "D": "Tăng áp suất trong lòng ruột thừa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "CHỌN PHÁT BIỂU ĐÚNG về tính chất đau trong viêm ruột thừa:",
+      "options": {
+        "A": "Đau thường khởi phát ở hố chậu phải",
+        "B": "Đau thường khởi phát ở vùng thượng vị",
+        "C": "Đau thường khiến bệnh nhân xoay trở",
+        "D": "Đau giảm khi đi nhẹ nhàng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Chọn phát biểu SAI về tính chất đau trong viêm ruột thừa theo thời gian khởi phát:",
+      "options": {
+        "A": "Trước 4 giờ thường đau âm ỉ vùng bụng trên",
+        "B": "Sau 6 giờ thường không còn đau vùng bụng trên",
+        "C": "Trước 24 giờ thường đau nhiều khắp bụng",
+        "D": "Sau 24 giờ có thể đau nhiều khắp bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Vị trí đau điển hình trong viêm ruột thừa cấp nằm ở đâu:",
+      "options": {
+        "A": "1/4 Bụng dưới phải",
+        "B": "Hông và sau lưng phải",
+        "C": "Hạ vị",
+        "D": "Khắp bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Bảng điểm ALVARADO chẩn đoán viêm ruột thừa có tổng điểm tối đa là bao nhiêu:",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Điểm Alvarado ở bệnh nhân nam tối thiểu là bao nhiêu thì tương đương với chụp CT bụng cho kết quả là hình ảnh viêm ruột thừa:",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Khuyết điểm của bảng điểm Alvarado trong chẩn đoán viêm ruột thừa là gì:",
+      "options": {
+        "A": "Không đặc hiệu cho viêm ruột thừa",
+        "B": "Không có chẩn đoán hình ảnh",
+        "C": "Một số yếu tố có thể bị sai lệch do điều trị trước đó",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Khi bệnh nhân nghi ngờ viêm ruột thừa nhập viện, cận lâm sàng làm đầu tiên là:",
+      "options": {
+        "A": "X quang bụng không chuẩn bị",
+        "B": "CT scan bụng",
+        "C": "Siêu âm ổ bụng",
+        "D": "Định lượng CRP"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Hình ảnh trên siêu âm gợi ý chẩn đoán viêm ruột thừa:",
+      "options": {
+        "A": "Cấu trúc ống tiêu hóa, đường kính > 6 mm, thành dày > 3 mm, không có nhu động, không bị đè xẹp",
+        "B": "Cấu trúc ống tiêu hóa có đầu tận, đường kính > 6 mm, thành dày > 3 mm, không có nhu động, không bị đè xẹp",
+        "C": "Cấu trúc ống tiêu hóa có đầu tận, đường kính > 6 mm, thành dày > 3 mm, không có nhu động, đè xẹp",
+        "D": "Cấu trúc ống tiêu hóa, đường kính > 6 mm, thành dày > 3 mm, không có nhu động, đè xẹp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Trong viêm ruột thừa, CT scan được chỉ định trong những trường hợp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh nhân có cơn đau vùng hố chậu phải không rõ ràng",
+        "B": "Bệnh nhân cần chẩn đoán phân biệt giữa áp xe ruột thừa và thai ngoài tử cung",
+        "C": "Bệnh nhân nhập viện có nghi ngờ viêm ruột thừa trên lâm sàng",
+        "D": "Bệnh nhân cần chẩn đoán phân biệt giữa áp xe ruột thừa và đám quánh ruột"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Bệnh nhân nữ 25 tuổi, đau bụng vùng bụng dưới phải 10 giờ, nhiệt độ 38 độ C.Tiền sử thai ngoài tử cung 1 lần.Cận lâm sàng nào sau đây ÍT cần thiết nhất",
+      "options": {
+        "A": "Tổng phân tích tế bào máu ngoại vi",
+        "B": "Siêu âm ổ bụng",
+        "C": "Test nhanh beta-hCG nước tiểu",
+        "D": "CRP"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Bệnh nhân nữ 32 tuổi, đau bụng vùng bụng dưới phải 6 giờ, nhiệt độ 37,5 độ. Tiền sử kinh nguyệt không đều. Cận lâm sàng nào dưới đây là tốt nhất",
+      "options": {
+        "A": "Siêu âm ổ bụng",
+        "B": "CRP máu",
+        "C": "CRP máu + Siêu âm ổ bụng",
+        "D": "Test nhanh beta-hCG nước tiểu + Siêu âm ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Mục đích chính của chụp X quang bụng không chuẩn bị trên bệnh nhân có chẩn đoán lâm sàng viêm ruột thừa là gì:",
+      "options": {
+        "A": "Tìm hơi tự do ổ bụng",
+        "B": "Tìm sỏi phân ruột thừa",
+        "C": "Tìm sỏi thận",
+        "D": "Tìm dịch ổ bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bất lợi của chụp CT bụng trong chẩn đoán bệnh viêm ruột thừa là: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ảnh hưởng của tia xạ",
+        "B": "Khả năng khảo sát kém",
+        "C": "Không sử dụng cho thai phụ",
+        "D": "Cơ động kém"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Ưu điểm của việc chụp CT để chẩn đoán bệnh viêm ruột thừa là gì: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chẩn đoán chính xác thể bệnh",
+        "B": "Loại trừ được ruột thừa không viêm",
+        "C": "Khảo sát được nguyên nhân đau bụng khác",
+        "D": "Chụp được cho mọi đối tượng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Ưu điểm của MRI trong chẩn đoán bệnh nhân viêm ruột thừa là gì:",
+      "options": {
+        "A": "Thời gian khảo sát nhanh",
+        "B": "Khảo sát được cho thai phụ",
+        "C": "Chi phí thấp",
+        "D": "Kết quả dễ đọc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Trong viêm ruột thừa, chụp X quang bụng đứng nhằm:",
+      "options": {
+        "A": "Tìm hơi tự do trong trường hợp viêm ruột thừa vỡ",
+        "B": "Chẩn đoán phân biệt các nguyên nhân đau bụng khác",
+        "C": "Tìm sỏi phân trong lòng ruột thừa",
+        "D": "Chẩn đoán ruột thừa đã vỡ hay chưa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Bệnh nào trong những bệnh dưới đây có thể chẩn đoán nhầm với viêm ruột thừa:",
+      "options": {
+        "A": "Viêm dạ dày ruột cấp",
+        "B": "Viêm manh tràng",
+        "C": "Sỏi niệu quản",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Bệnh nào của phụ nữ trong độ tuổi sinh sản KHÔNG DÙNG chẩn đoán phân biệt với viêm ruột thừa:",
+      "options": {
+        "A": "Vỡ nang buồng trứng",
+        "B": "Xoắn nang buồng trứng",
+        "C": "Viêm vùng chậu",
+        "D": "Rong kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Chẩn đoán phân biệt viêm ruột thừa ở trẻ em là:",
+      "options": {
+        "A": "Viêm hạch mạc treo",
+        "B": "Xoắn buồng trứng",
+        "C": "Viêm túi thừa manh tràng",
+        "D": "Sỏi tiết niệu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Bé nữ, 13 tuổi, vào viện vì đau bụng hố chậu phải 2 ngày, kinh nguyệt không đều, đau ngày càng nhiều, kèm buồn nôn. Khám hiện đau khắp bụng. Chẩn đoán phân biệt ít nghĩ đến:",
+      "options": {
+        "A": "Vỡ nang buồng trứng",
+        "B": "Thai ngoài tử cung",
+        "C": "Viêm ruột thừa cấp",
+        "D": "Viêm túi thừa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Bé nữ, 13 tuổi, vào viện vì đau bụng hố chậu phải 2 ngày, chưa có kinh, đau ngày càng nhiều, kèm buồn nôn. Khám hiện đau nhiều hạ vị. Chẩn đoán phân biệt ít nghĩ đến:",
+      "options": {
+        "A": "Đau bụng giữa chu kỳ kinh",
+        "B": "Viêm ruột thừa cấp",
+        "C": "Thai ngoài tử cung vỡ",
+        "D": "Viêm túi thừa đại tràng xích ma"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Điều trị chủ đạo của viêm ruột thừa là gì:",
+      "options": {
+        "A": "Kháng sinh",
+        "B": "Giảm đau",
+        "C": "Truyền dịch",
+        "D": "Cắt ruột thừa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "CHỌN CÂU ĐÚNG về kháng sinh trong điều trị viêm ruột thừa:",
+      "options": {
+        "A": "Kháng sinh sau mổ viêm ruột thừa chưa có biến chứng là không cần thiết",
+        "B": "Kháng sinh sau mổ viêm ruột thừa có biến chứng là không cần thiết",
+        "C": "Không cần sử dụng kháng sinh trong mọi trường hợp viêm ruột thừa",
+        "D": "Cần sử dụng kháng sinh điều trị trong mọi trường hợp viêm ruột thừa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Phẫu thuật cắt ruột thừa luôn cần phải vùi gốc để đảm bảo không xì rò:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Các bước cơ bản cắt ruột thừa cấp theo trình tự là:",
+      "options": {
+        "A": "Bộc lộ ruột thừa, cột gốc ruột thừa, cắt ruột thừa",
+        "B": "Bộc lộ ruột thừa, cắt ruột thừa, cắt mạc treo",
+        "C": "Bộc lộ ruột thừa, cắt mạc treo, cột gốc ruột thừa, cắt ruột thừa",
+        "D": "Bộc lộ ruột thừa, cắt ruột thừa, cột gốc ruột thừa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "CHỌN CÂU SAI. Phẫu thuật cắt ruột thừa đã có biến chứng thường khó khăn vì:",
+      "options": {
+        "A": "Mô viêm dính khó bóc tách",
+        "B": "Khó nhận định giải phẫu",
+        "C": "Dễ tổn thương mô xung quanh",
+        "D": "Bệnh nhân đau nhiều hơn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Xử trí đối với viêm ruột thừa có biến chứng viêm phúc mạc toàn bộ là:",
+      "options": {
+        "A": "Kháng sinh, cắt ruột thừa, rửa bụng",
+        "B": "Cắt ruột thừa, rửa bụng, dẫn lưu",
+        "C": "Kháng sinh, cắt ruột thừa, rửa bụng, dẫn lưu",
+        "D": "Rửa bụng, dẫn lưu, kháng sinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Dẫn lưu trong phẫu thuật điều trị áp xe ruột thừa được đặt vào vị trí nào:",
+      "options": {
+        "A": "Dưới gan",
+        "B": "Hố chậu phải",
+        "C": "Giữa bụng",
+        "D": "Douglas"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Đối với viêm ruột thừa đến muộn sau vài tuần, hướng xử trí đầu tiên là:",
+      "options": {
+        "A": "Phẫu thuật",
+        "B": "Chụp CT bụng đánh giá",
+        "C": "Cho về hẹn tái khám sau 1 tuần",
+        "D": "Cho thuốc kháng viêm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Phát biểu nào sau đây là SAI:",
+      "options": {
+        "A": "Điều trị nội khoa viêm ruột thừa có tỷ lệ thất bại cao hơn điều trị ngoại khoa",
+        "B": "Điều trị nội khoa viêm ruột thừa bệnh nhân sẽ không bị những biến chứng của phẫu thuật",
+        "C": "Có thể áp dụng điều trị nội khoa cho viêm ruột thừa cấp chưa có biến chứng",
+        "D": "Chỉ nên điều trị nội khoa viêm ruột thừa chưa có biến chứng khi việc phẫu thuật có nguy cơ ảnh hưởng tính mạng cao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Thể lâm sàng nào không cần thiết điều trị ngoại khoa trong viêm ruột thừa:",
+      "options": {
+        "A": "Áp xe ruột thừa",
+        "B": "Viêm phúc mạc ruột thừa",
+        "C": "Đám quánh ruột thừa",
+        "D": "Đám quánh áp xe hóa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "CHỌN CÂU SAI. Phẫu thuật nội soi cắt ruột thừa có ưu điểm gì hơn so với mổ mở:",
+      "options": {
+        "A": "Ít đau hơn",
+        "B": "Ít gây dính ruột hơn",
+        "C": "Ít gây suy hô hấp trong lúc mổ hơn",
+        "D": "Thám sát được ổ bụng mà không cần vết mổ dài"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Trường hợp nào trong bệnh viêm ruột thừa cần phải được dẫn lưu ổ bụng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đám quánh ruột thừa",
+        "B": "Viêm ruột thừa cấp biến chứng viêm phúc mạc toàn bộ",
+        "C": "Viêm ruột thừa cấp biến chứng viêm phúc mạc khu trú",
+        "D": "Áp xe ruột thừa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Biến chứng áp xe tồn lưu trong sau phẫu thuật viêm phúc mạc toàn bộ do viêm ruột thừa có thể xảy ra ở:",
+      "options": {
+        "A": "Hố chậu phải",
+        "B": "Douglas",
+        "C": "Dưới gan",
+        "D": "Bất kỳ vị trí nào"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Để hạn chế dính ruột sau mổ viêm phúc mạc ruột thừa, cần thực hiện:",
+      "options": {
+        "A": "Rửa bụng kỹ trong lúc mổ",
+        "B": "Vận động sớm sau mổ",
+        "C": "Ăn sớm sau mổ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Tỷ lệ xảy ra biến chứng vỡ của những trường hợp viêm ruột thừa cấp là:",
+      "options": {
+        "A": "0,9%",
+        "B": "19%",
+        "C": "49%",
+        "D": "89%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Tỷ lệ tử vong của viêm ruột thừa theo thống kê hiện nay là:",
+      "options": {
+        "A": "0,2-0,8%",
+        "B": "22-28%",
+        "C": "52-58%",
+        "D": "82-88%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Tỷ lệ chẩn đoán sai viêm ruột thừa trên toàn thế giới hiện nay là:",
+      "options": {
+        "A": "0.05",
+        "B": "0.15",
+        "C": "0.45",
+        "D": "0.85"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Tỷ lệ chẩn đoán sai viêm ruột thừa cao ở giới:",
+      "options": {
+        "A": "Nam giới",
+        "B": "Nữ giới",
+        "C": "Hai giới như nhau",
+        "D": "Không có thống kê"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "CHỌN CÂU ĐÚNG về quan điểm cắt ruột thừa ngày nay:",
+      "options": {
+        "A": "Cần cắt ruột thừa trong mọi trường hợp có cơ hội mở bụng",
+        "B": "Cần cắt ruột thừa khi không thể loại trừ được viêm ruột thừa trong lúc mổ",
+        "C": "Cần điều trị nội khoa viêm ruột thừa trước sau đó mới cắt ruột thừa",
+        "D": "Cần cắt ruột thừa trong mọi trường hợp viêm ruột thừa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Điều nào dưới đây là KHÔNG ĐÚNG trong điều trị hậu phẫu cắt ruột thừa:",
+      "options": {
+        "A": "Ăn mềm lỏng sớm",
+        "B": "Cho kháng sinh với viêm ruột thừa có biến chứng",
+        "C": "Lưu ống dẫn lưu đến sát ngày ra viện",
+        "D": "Cho bệnh nhân về khi đau giảm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Vị trí đặt dẫn lưu trong phẫu thuật viêm ruột thừa có viêm phúc mạc toàn bộ là:",
+      "options": {
+        "A": "Dưới gan",
+        "B": "Hố chậu phải",
+        "C": "Giữa bụng",
+        "D": "Douglas"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Người đầu tiên đã phẫu thuật nội soi cắt ruột thừa để điều trị viêm ruột thừa cấp là",
+      "options": {
+        "A": "Claudius Amyand",
+        "B": "Charles McBurney",
+        "C": "Patrick O'Regan",
+        "D": "Kurt Semm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Trong bệnh lý viêm ruột thừa cấp, sỏi phân được tìm thấy gần 90% trong thể",
+      "options": {
+        "A": "Viêm ruột thừa sung huyết",
+        "B": "Viêm ruột thừa hoại tử chưa vỡ",
+        "C": "Viêm ruột thừa hoại tử đã vỡ",
+        "D": "Viêm ruột thừa mưng mủ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Bệnh nhân đau bụng thượng vị khu trú hạ vị, ói và chán ăn. Kèm theo bệnh nhân tiểu 10 lần, đau. Khám sốt nhẹ, môi khô, lưỡi dơ, ấn hố chậu phải không đau, khi thăm trực tràng bệnh nhân thấy đau chói túi cùng Douglas. Chẩn đoán có khả năng nhất là",
+      "options": {
+        "A": "Đám quánh ruột thừa",
+        "B": "Viêm ruột thừa tiểu khung",
+        "C": "Viêm ruột thừa sau hồi tràng",
+        "D": "Cơn đau quặn thận phải"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Biến chứng sau phẫu thuật cắt ruột thừa là",
+      "options": {
+        "A": "U manh tràng",
+        "B": "Xoắn manh tràng",
+        "C": "Rò manh tràng",
+        "D": "Viêm túi thừa manh tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Trong các thể lâm sàng của viêm ruột thừa, thể lâm sàng có thể điều trị nội khoa và chưa cần can thiệp phẫu thuật khẩn cấp:",
+      "options": {
+        "A": "Áp xe ruột thừa",
+        "B": "Đám quánh ruột thừa",
+        "C": "Viêm ruột thừa cơ hội",
+        "D": "Viêm phúc mạc ruột thừa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Khi nghi ngờ viêm ruột thừa thể tiểu khung, thăm khám lâm sàng sẽ có giá trị nếu phát hiện dấu hiệu:",
+      "options": {
+        "A": "Dấu hiệu Rovsing",
+        "B": "Dấu hiệu Blumberg",
+        "C": "Dấu hiệu cơ thắt lưng chậu",
+        "D": "Dấu hiệu cơ bịt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "Dấu hiệu Dunphy, thường được sử dụng trong thăm khám bệnh nhân viêm ruột thừa, là tình trạng đau vùng bố chậu phải xuất hiện khi bệnh nhân:",
+      "options": {
+        "A": "Ho",
+        "B": "Buông tay đột ngột",
+        "C": "Ấn hố chậu trái",
+        "D": "Ấn điểm McBurney"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Một bệnh nhân được chẩn đoán viêm ruột thừa có biến chứng viêm phúc mạc toàn bộ. Hướng xử trí phù hợp nhất trong trường hợp này là:",
+      "options": {
+        "A": "Rửa bụng, dẫn lưu, kháng sinh",
+        "B": "Kháng sinh, cắt ruột thứa, rửa bụng, dẫn lưu",
+        "C": "Cắt ruột thừa, rửa bụng, dẫn lưu",
+        "D": "Kháng sinh, cắt ruột thừa, rửa bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Điền vào khoảng trống: Trong viêm ruột thừa, sỏi phân được tìm thấy trong 60% những trường hợp...., trong gần 90% các trường hợp.....",
+      "options": {
+        "A": "Chưa hoại tử / hoại tử vỡ",
+        "B": "Hoại tử vỡ / chưa hoại tử",
+        "C": "Hoại tử vỡ / hoại tử chưa vỡ",
+        "D": "Hoại tử chưa vỡ / hoại tử vỡ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Trong viêm ruột thừa cấp, xét nghiệm bạch cầu thường thấy:",
+      "options": {
+        "A": "Bạch cầu giảm.",
+        "B": "Bạch cầu tăng.",
+        "C": "Bạch cầu bình thường.",
+        "D": "Cả A và C đều đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "Một bệnh nhân nghi viêm ruột thừa có thân nhiệt đo được là 39,5°C. Dấu hiệu sốt cao này có thể gợi ý biến chứng:",
+      "options": {
+        "A": "Ruột thừa đã vỡ",
+        "B": "Bệnh nhân có miễn dịch tốt",
+        "C": "Đám quánh ruột thừa",
+        "D": "Bệnh nhân suy giảm miễn dịch"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

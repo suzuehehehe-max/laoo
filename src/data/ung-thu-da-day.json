@@ -1,0 +1,1115 @@
+{
+  "id": "ung-thu-da-day",
+  "title": "Ung thư dạ dày",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/UNG_THƯ_DẠ_DÂY_Ngoại_bệnh_lý_I_93c.pdf",
+  "totalQuestions": 93,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tần suất ung thư dạ dày cao nhất ở:",
+      "options": {
+        "A": "Các nước châu Á",
+        "B": "Các nước châu Âu",
+        "C": "Các nước châu Mỹ",
+        "D": "Các nước châu Phi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Ung thư dạ dày là bệnh lý phổ biến:",
+      "options": {
+        "A": "Đứng thứ hai thế giới",
+        "B": "Đứng thứ ba trên thế giới",
+        "C": "Đứng thứ tư trên thế giới",
+        "D": "Đứng thứ năm trên thế giới"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Vị trí thường gặp nhất của ung thư dạ dày là:",
+      "options": {
+        "A": "Hang vị",
+        "B": "Bờ cong nhỏ, phần đứng",
+        "C": "Bờ cong lớn",
+        "D": "Thân dạ dày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Trong các thể K dạ dày thì thể ung thư biểu mô tuyến chiếm tỷ lệ:",
+      "options": {
+        "A": "0.8",
+        "B": "0.85",
+        "C": "0.9",
+        "D": "0.95"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "K biểu mô tuyến dạ dày có tỷ lệ mắc phải cao nhất ở quốc gia nào:",
+      "options": {
+        "A": "Hoa kỳ",
+        "B": "Trung Quốc",
+        "C": "Hàn Quốc",
+        "D": "Nhật Bản"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Ung thư dạ dày thường được chẩn đoán ở độ tuổi:",
+      "options": {
+        "A": "28",
+        "B": "45",
+        "C": "69",
+        "D": "75"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Ung thư dạ dày là nguyên nhân gây tử vong hàng đầu trên thế giới",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Đặc điểm nào sau đây được cho là đúng đối với ung thư dạ dày:",
+      "options": {
+        "A": "Phần lớn BN không có triệu chứng",
+        "B": "Phần lớn BN nhập viện vì các triệu chứng “mơ hồ”",
+        "C": "Phần lớn các triệu chứng mơ hồ là sụt cân và đau bụng âm ỉ",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Theo GLOBOCAN 2020, ung thư dạ dày có tỷ lệ mắc cao hơn ung thư đại trực tràng ở cả 2 giới trên thế giới.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Theo GLOBOCAN 2020, ung thư dạ dày có tỷ lệ mắc cao hơn ung thư đại trực tràng ở cả 2 giới tại Việt Nam.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Ung thư dạ dày xảy ra nhiều nhất ở lứa tuổi:",
+      "options": {
+        "A": "Thanh niên",
+        "B": "Trung niên",
+        "C": "Trung niên và lớn tuổi",
+        "D": "Lớn tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Yếu tố nào dưới đây có nguy cơ cao dẫn đến ung thư dạ dày:",
+      "options": {
+        "A": "Giới",
+        "B": "Chế độ ăn",
+        "C": "Nhiễm trùng",
+        "D": "Tất cả các yếu tố trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Nhóm máu có nguy cơ cao mắc ung thư dạ dày:",
+      "options": {
+        "A": "Nhóm máu A",
+        "B": "Nhóm máu B",
+        "C": "Nhóm máu O",
+        "D": "Nhóm máu AB"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Vi khuẩn nào có mối liên hệ với ung thư dạ dày:",
+      "options": {
+        "A": "Escherichia coli",
+        "B": "Helicobacter pylory",
+        "C": "Staphylococcus aureus",
+        "D": "Salmonella"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Yếu tố nguy cơ quan trọng nhất của ung thư dạ dày là:",
+      "options": {
+        "A": "Thuốc lá",
+        "B": "Polyp tuyến dạ dày",
+        "C": "Nhiễm Helicobacter pylori",
+        "D": "Chế độ ăn uống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Yếu tố nào sau đây KHÔNG được xem là yếu tố nguy cơ dẫn đến ung thư tuyến dạ dày:",
+      "options": {
+        "A": "Rượu",
+        "B": "Polyp tuyến dạ dày",
+        "C": "Viêm dạ dày mãn tính thể teo",
+        "D": "Thiếu máu ác tính"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Dưới đây đều là những yếu tố nguy cơ của ung thư dạ dày, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thịt cá ướp muối hoặc xông khói",
+        "B": "Hút nhiều thuốc lá",
+        "C": "Thiếu máu ác tính",
+        "D": "Uống nước có nhiều Helicobacter pylori"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Các cơ địa sau theo kinh điển rất dể bị mắc ung thư dạ dày, ngoai trừ:",
+      "options": {
+        "A": "Những người đã cắt đoạn dạ dày",
+        "B": "Những người đã cắt thần kinh X",
+        "C": "Những người bị thiếu máu ác tính Biermer",
+        "D": "Bệnh Ménétrier"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Ung thư dạ dày là do di truyền:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Đặc điểm của ung thư dạ dày, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phần lớn BN không có triệu chứng",
+        "B": "Phần lớn BN nhập viện vì các triệu chứng “mơ hồ”",
+        "C": "U vùng phình vị chiếm 2/3 các trường hợp",
+        "D": "Ung thư biểu mô tuyến chiếm 95% các trường hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Triệu chứng cơ năng thường gặp nhất của ung thư dạ dày là:",
+      "options": {
+        "A": "Đau bụng âm ỉ",
+        "B": "Sụt cân",
+        "C": "Chán ăn",
+        "D": "Nôn ói"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Nôn là triệu chứng ung thư dạ dày ở:",
+      "options": {
+        "A": "Tâm vị",
+        "B": "Thân vị",
+        "C": "Bờ cong nhỏ",
+        "D": "Hang môn vị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Nghẹn là triệu chứng ung thư dạ dày ở:",
+      "options": {
+        "A": "Tâm vị",
+        "B": "Thân vị",
+        "C": "Bờ cong nhỏ",
+        "D": "Hang môn vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Ung thư dạ dày vùng hang vị thường dẫn đến biến chứng nào:",
+      "options": {
+        "A": "Hẹp môn vị",
+        "B": "Thủng dạ dày",
+        "C": "Xuất huyết dạ dày",
+        "D": "Xoắn dạ dày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Triệu chứng toàn thân nào hay gặp trong ung thư dạ dày:",
+      "options": {
+        "A": "Sụt cân",
+        "B": "Da xanh",
+        "C": "Phù",
+        "D": "Vàng da"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Biến chứng gặp nhiều nhất trong ung thư dạ dày:",
+      "options": {
+        "A": "Hẹp môn vị",
+        "B": "Thủng",
+        "C": "Xuất huyết tiêu hóa trên",
+        "D": "Hẹp tâm vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Triệu chứng sớm của ung thư dạ dày có thể có:",
+      "options": {
+        "A": "Chán ăn",
+        "B": "Nôn",
+        "C": "Đau",
+        "D": "Nôn máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Khi lâm sàng nghi ngờ ung thư dạ dày, chỉ định nào sau đây nên được thực hiện tiếp theo:",
+      "options": {
+        "A": "Định lượng CEA, AFP, CA 19.9",
+        "B": "Siêu âm",
+        "C": "Nội soi dạ dày và sinh thiết",
+        "D": "Siêu âm qua nội soi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Đối với ung thư dạ dày, CT là phương tiện được chỉ định nhằm mục đích:",
+      "options": {
+        "A": "Chẩn đoán xác định ung thư dạ dày",
+        "B": "Chẩn đoán loại ung thư dạ dày",
+        "C": "Chẩn đoán phân biệt ung thư dạ dày với các bệnh lý khác",
+        "D": "Đánh giá giai đoạn ung thư dạ dày"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Ung thư dạ dày hiếm khi được chẩn đoán sớm là vì:",
+      "options": {
+        "A": "Không có những dấu hiệu và triệu chứng sớm",
+        "B": "Triệu chứng không đặc hiệu và có thể gặp ở những bệnh lý khác",
+        "C": "Tất cả đều sai",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Chẩn đoán sớm Ung thư dạ dày cần dựa vào:",
+      "options": {
+        "A": "Triệu chứng lâm sàng",
+        "B": "Nội soi dạ dày tá tràng",
+        "C": "Siêu âm",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Theo bạn, giới hạn của sự xâm lấn vi thể trong ung thư dạ dày:",
+      "options": {
+        "A": "Không quá 2cm từ giới hạn của khối u",
+        "B": "Không quá 3cm từ giới hạn của khối u",
+        "C": "Không quá 4cm từ giới hạn của khối u",
+        "D": "Không quá 5cm từ giới hạn của khối u"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Để làm tăng độ chính xác, việc sinh thiết ung thư dạ dày qua nội soi cần đạt yêu cầu nào sau đây:",
+      "options": {
+        "A": "Sinh thiết nhiều vị trí",
+        "B": "Sinh thiết nhiều lần trên một vị trí",
+        "C": "Sinh thiết kết hợp chải rửa tế bào học",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Tiên lượng của ung thư dạ dày phụ thuộc vào yếu tố nào sau đây:",
+      "options": {
+        "A": "TNM",
+        "B": "Kiểu đại thể (phân loại Borrmann)",
+        "C": "Kiểu vi thể (bản chất tế bào học)",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Một BN bị ung thư dạ dày được phát hiện có u Krukenberg. Điều này có nghĩa là:",
+      "options": {
+        "A": "BN là nam giới",
+        "B": "Ung thư dạ dày đã xâm lấn trực tiếp",
+        "C": "Tế bào ung thư đã gieo rắc trong xoang phúc mạc",
+        "D": "Tế bào ung thư đã gieo rắc theo đường máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Theo phân loại của Borrmann, ung thư dạ dày dạng chồi xùi thuộc kiểu:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong các biến chứng sau của ung thư dạ dày, biến chứng nào chứng tỏ khối u ở giai đoạn T4:",
+      "options": {
+        "A": "Hẹp tâm vị",
+        "B": "Hẹp môn vị",
+        "C": "Thủng",
+        "D": "Chảy máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Ung thư dạ dày sớm là:",
+      "options": {
+        "A": "Ung thư dạ dày chưa biểu hiện triệu chứng lâm sàng",
+        "B": "Ung thư giai đoạn T1-T2",
+        "C": "Ung thư dạ dày chưa di căn xa",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Theo phân loại về đại thể của ung thư dạ dày qua kết quả nội soi của Borrmann 1926 thì có bao nhiêu loại (type):",
+      "options": {
+        "A": "2 type",
+        "B": "3 type",
+        "C": "4 type",
+        "D": "5 type"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Theo phân loại về đại thể ung thư dạ dày của Bormann thì type I là:",
+      "options": {
+        "A": "Ung thư dạng polype",
+        "B": "Ung thư thâm nhiễm lan toả",
+        "C": "Loét ung thư, bờ ổ loét thâm nhiễm không rõ ràng",
+        "D": "Loét ung thư, bờ ổ loét không thâm nhiễm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Theo phân loại về đại thể ung thư dạ dày của Borrmann thì type II là:",
+      "options": {
+        "A": "Ung thư dạng polype",
+        "B": "Ung thư thâm nhiễm lan toả",
+        "C": "Loét ung thư, bờ ổ loét thâm nhiễm không rõ ràng",
+        "D": "Loét ung thư, bờ ổ loét không thâm nhiễm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Theo phân loại về đại thể ung thư dạ dày của Borrmann thì type III là:",
+      "options": {
+        "A": "Ung thư dạng polyp",
+        "B": "Ung thư thâm nhiễm lan toả",
+        "C": "Loét ung thư, bờ ổ loét thâm nhiễm không rõ ràng",
+        "D": "Loét ung thư, bờ ổ loét không thâm nhiễm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Theo phân loại về đại thể K dạ dày của Borrmann thì type IV là:",
+      "options": {
+        "A": "Ung thư thâm nhiễm lan toả",
+        "B": "Loét ung thư, bờ ổ loét thâm nhiễm không rõ ràng",
+        "C": "Loét ung thư, bờ ổ loét không thâm nhiễm",
+        "D": "Thương tổn ung thư không điển hình"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Theo phân loại về đại thể ung thư dạ dày của Borrmann thì type V là:",
+      "options": {
+        "A": "Ung thư thâm nhiễm lan toả",
+        "B": "Loét ung thư, bờ ổ loét thâm nhiễm không rõ ràng",
+        "C": "Loét ung thư, bờ ổ loét không thâm nhiễm",
+        "D": "Thương tổn ung thư không điển hình"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Khi ung thư dạ dày trong lớp biểu mô, đánh giá u nguyên phát theo TNM ở giai đoạn nào:",
+      "options": {
+        "A": "Tis",
+        "B": "T1",
+        "C": "T2",
+        "D": "T3"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Khi ung thư dạ dày xâm lấn đến lớp dưới niêm, đánh giá u nguyên phát theo TNM ở giai đoạn nào:",
+      "options": {
+        "A": "Tis",
+        "B": "T1",
+        "C": "T2",
+        "D": "T3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Khi ung thư dạ dày xâm lấn đến lớp cơ, đánh giá u nguyên phát theo TNM ở giai đoạn nào:",
+      "options": {
+        "A": "Tis",
+        "B": "T1",
+        "C": "T2",
+        "D": "T3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Khi ung thư dạ dày xâm lấn phúc mạc tạng, đánh giá u nguyên phát theo TNM ở giai đoạn nào:",
+      "options": {
+        "A": "T3",
+        "B": "T4a",
+        "C": "T4b",
+        "D": "Tx"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Khi ung thư dạ dày xâm lấn tạng lân cận, đánh giá u nguyên phát theo TNM ở giai đoạn nào:",
+      "options": {
+        "A": "T3",
+        "B": "T4a",
+        "C": "T4b",
+        "D": "Tx"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Ung thư dạ dày di căn đến cơ quan nào nhiều nhất:",
+      "options": {
+        "A": "Gan",
+        "B": "Xương",
+        "C": "Tụy",
+        "D": "Não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Mô học thường gặp của ung thư dạ dày là:",
+      "options": {
+        "A": "Tế bào lát tầng",
+        "B": "Tế bào gai",
+        "C": "Tế bào biểu mô",
+        "D": "Carcinoid"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Khi nghi ngờ ung thư dạ dày di căn xa, cần thăm khám hạch vùng nào:",
+      "options": {
+        "A": "Hạch bẹn trái",
+        "B": "Hạch thượng đòn trái",
+        "C": "Hạch bẹn phải",
+        "D": "Hạch thượng đòn phải"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Số chặng hạch hạch bạch huyết của dạ dày:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Chặng hạch bạch huyết thứ nhất (N1) gồm những hạch nào:",
+      "options": {
+        "A": "Nhóm 1,3,5 và nhóm 2,4,6",
+        "B": "Nhóm 1,3,5 và nhóm 7,8,9,10",
+        "C": "Nhóm 13,14,15,16",
+        "D": "Nhóm 7,8,9,10,11,12"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Nhóm hạch bạch huyết thứ nhất (N1) nằm ở vị trí nào:",
+      "options": {
+        "A": "Nằm cạnh bờ cong nhỏ và dọc bờ cong lớn",
+        "B": "Nằm dọc động mạch thân tạng và các nhánh của nó",
+        "C": "Nằm quanh tụy",
+        "D": "Nằm cạnh bờ cong nhỏ và hang vị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Chặng hạch bạch huyết thứ hai (N ²) gồm những hạch nào:",
+      "options": {
+        "A": "Nhóm 1,3,5 và nhóm 2,4,6",
+        "B": "Nhóm 1,3,5 và nhóm 7,8,9,10",
+        "C": "Nhóm 13,14,15,16",
+        "D": "Nhóm 7,8,9,10,11,12"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Nhóm hạch bạch huyết thứ hai (N ²) nằm ở vị trí nào:",
+      "options": {
+        "A": "Nằm cạnh bờ cong nhỏ và dọc bờ cong lớn",
+        "B": "Nằm dọc động mạch thân tạng và các nhánh của nó",
+        "C": "Nằm quanh tụy",
+        "D": "Nằm cạnh bờ cong nhỏ và hang vị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Chặng hạch bạch huyết thứ ba (N3) gồm những hạch nào:",
+      "options": {
+        "A": "Nhóm 1,3,5 và nhóm 2,4,6",
+        "B": "Nhóm 1,3,5 và nhóm 7,8,9,10",
+        "C": "Nhóm 13,14,15,16",
+        "D": "Nhóm 7,8,9,10,11,12"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Nhóm hạch bạch huyết thứ ba (N3) nằm ở vị trí nào:",
+      "options": {
+        "A": "Nằm cạnh bờ cong nhỏ và dọc bờ cong lớn",
+        "B": "Nằm dọc động mạch thân tạng và các nhánh của nó",
+        "C": "Nằm quanh tụy",
+        "D": "Nằm cạnh bờ cong nhỏ và hang vị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Trong ung thư dạ dày, phương tiện nào được sử dụng để phát hiện di căn xa và di căn phúc mạc tốt nhất:",
+      "options": {
+        "A": "Chụp CT scan bụng chậu",
+        "B": "Siêu âm qua nội soi",
+        "C": "Chụp PET CT",
+        "D": "Nội soi ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Ung thư dạ dày di căn hạch trên thượng đòn trái tên là:",
+      "options": {
+        "A": "Hạch Troisier",
+        "B": "Hạch Virchow",
+        "C": "Hạch Mary Joseph",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Ung thư dạ dày di căn thâm nhiễm cứng túi cùng Douglas có tên là:",
+      "options": {
+        "A": "Blumer shelf",
+        "B": "Blummer shelf",
+        "C": "Blumerr shelf",
+        "D": "Krugkenberg shelf"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Ung thư dạ dày thâm nhiễm hạch rốn có tên là:",
+      "options": {
+        "A": "Hạch Mary Joseph",
+        "B": "Hạch Culen",
+        "C": "Hạch Krugkenberg",
+        "D": "Hạch Virchow"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Phương tiện chẩn đoán nào có giá trị nhất trong ung thư dạ dày:",
+      "options": {
+        "A": "X quang dạ dày có cản quang",
+        "B": "Nội soi dạ dày tá tràng",
+        "C": "Siêu âm",
+        "D": "Chụp CT scan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Xét nghiệm nào thay đổi nhiều trong ung thư dạ dày:",
+      "options": {
+        "A": "Hồng cầu",
+        "B": "Bạch cầu",
+        "C": "Ure",
+        "D": "Tốc độ lắng máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Khi dạ dày không chiụ sự chi phối của thần kinh X (cắt thần kinh X), hiện tượng nào sau đây sẽ KHÔNG xảy ra:",
+      "options": {
+        "A": "Hang vị không có nhu động tống thức ăn",
+        "B": "Giảm lưu lượng acid căn bản",
+        "C": "Giảm lưu lượng acid tối đa",
+        "D": "Giảm tiết gastrin"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Điều trị ung thư dạ dày bằng cách cắt bỏ một phần dạ dày",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Khi cắt dạ dày để điều trị ung thư dạ dày, thuật ngữ “bờ cắt sạch” có nghĩa là:",
+      "options": {
+        "A": "Bờ cắt không có mẫu mô ung thư",
+        "B": "Bờ cắt không có tế bào ung thư",
+        "C": "Bờ cắt không có mô hoại tử",
+        "D": "Bờ cắt không có vi khuẩn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Tiên lượng sống 5 năm sau mổ ung thư dạ dày chủ yếu phụ thuộc vào:",
+      "options": {
+        "A": "Vị trí thương tổn",
+        "B": "Phương pháp phẫu thuật",
+        "C": "Giai đoạn bệnh",
+        "D": "Tuổi bệnh nhân"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Tỷ lệ sống 5 năm sau mổ ung thư dạ dày giai đoạn sớm là:",
+      "options": {
+        "A": "10-20%",
+        "B": "50-60%",
+        "C": "90-95%",
+        "D": "80-90%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Tỷ lệ sống 5 năm sau mổ ung thư dạ dày là:",
+      "options": {
+        "A": "10-20%",
+        "B": "50-60%",
+        "C": "90-95%",
+        "D": "80-90%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Trong phẫu thuật ung thư dạ dày, diện cắt như thế nào được xem là sạch tế bào ung thư:",
+      "options": {
+        "A": "Diện cắt cách khối u 6cm",
+        "B": "Diện cắt không có tế bào ung thư qua cắt lạnh trong lúc mổ",
+        "C": "Chỉ câu b đúng",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Điều trị giảm nhẹ trong ung thư dạ dày được thực hiện khi:",
+      "options": {
+        "A": "Di căn gan hạ phân thùy 5, 6",
+        "B": "U vùng hang vị lớn >6cm",
+        "C": "U di căn phúc mạc",
+        "D": "Ung thu tâm vị làm hẹp hoàn toàn dạ dày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Yếu tố nào sau đây không dùng để tiên lượng điều trị ung thư dạ dày:",
+      "options": {
+        "A": "Bệnh lý nội khoa kèm theo",
+        "B": "Vị trí thương tổn",
+        "C": "Giai đoạn bệnh",
+        "D": "Tuổi bệnh nhân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Ung thư dạ dày quá chỉ định phẫu thuật khi:",
+      "options": {
+        "A": "Ung thư xâm lấn gần hết tâm vị",
+        "B": "Ung thư di căn xa mà có thể cắt được",
+        "C": "Ung thư dạ dày di căn buồng trứng",
+        "D": "Ung thư dạ dày mà bệnh nhân có nhiều bệnh lý mạn tính nặng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Phẫu thuật điều trị ung thư dạ dày:",
+      "options": {
+        "A": "Lấy toàn bộ mạc nối lớn do có nhiều hạch",
+        "B": "Tùy vị trí khối u mà cắt bán phần trên dưới hoặc cắt toàn bộ khối u",
+        "C": "Nạo vét hạch cần đạt ≥ 15 hạch",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Bệnh nhân đã được chẩn đoán ung thư dạ dày hiện phát hiện u buồng trứng. Điều này có nghĩa là",
+      "options": {
+        "A": "Ung thư sớm có thể cắt triệt căn",
+        "B": "Ung thư đã di căn",
+        "C": "Bệnh nhân còn sống 3 - 6 tháng",
+        "D": "U đồng phát"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Yếu tố nguy cơ gây ung thư dạ dày là",
+      "options": {
+        "A": "Canxi và vitamin D",
+        "B": "Tiền sử viêm ruột",
+        "C": "Nhiễm virus viêm gan B",
+        "D": "Hút thuốc lá"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Trong ung thư dạ dày, phương tiện có ưu điểm trong khảo sát mức độ xâm lấn của khối u vào thành dạ dày là",
+      "options": {
+        "A": "CT scan bụng chậu có cản quang",
+        "B": "Nội soi + sinh thiết",
+        "C": "PET/ CT",
+        "D": "Siêu âm qua nội soi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Theo hiệp hội ung thư dạ dày Nhật Bản, cắt dạ dày và môn vị bảo toàn tâm vị được gọi là",
+      "options": {
+        "A": "Cắt bán phần dưới dạ dày",
+        "B": "Cắt dạ dày cải biên",
+        "C": "Cắt đoạn dạ dày",
+        "D": "Cắt dạ dày không tiêu chuẩn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Một bệnh nhân 40 đau bụng mơ hồ ở vùng thượng vị, ói, cảm giác đầy bụng và mệt mỏi, sụt cân, người xanh xao kéo dài đã 3 tháng nay. Chỉ định nên được thực hiện tiếp theo để chẩn đoán là",
+      "options": {
+        "A": "Định lượng CEA, AFP, CA 19.9",
+        "B": "X quang bụng không chuẩn bị",
+        "C": "Nội soi dạ dày và sinh thiết",
+        "D": "Siêu âm qua nội soi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Một bệnh nhân được chẩn đoán ung thư tâm vị di căn hạch 2 và 5, chưa di căn xa. Theo Hiệp hội ung thư Nhật bản, phẫu thuật nên thực hiện để điều trị triệt căn là:",
+      "options": {
+        "A": "Cắt bán phần trên dạ dày",
+        "B": "Cắt tại chỗ",
+        "C": "Cắt đoạn dạ dày",
+        "D": "Cắt bán phần dưới dạ dày"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Để phòng tránh ung thư dạ dày, người dân nên được khuyến cáo mỗi ngày nên:",
+      "options": {
+        "A": "Sử dụng thuốc ức chế bơm proton",
+        "B": "Ăn trái cây hoặc rau có chứa axit arcobic",
+        "C": "Ăn nhiều thịt xông khói",
+        "D": "Sử dụng thuốc kháng viêm non-steroid"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Các dấu hiệu gợi ý ung thư giai đoạn muộn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sờ được hạch thượng đòn trái.",
+        "B": "Sờ được hạch quanh rốn.",
+        "C": "Thăm trực tràng sờ được mảng chắc.",
+        "D": "Sụt 10% khối lượng trong vòng 6 tháng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Trong một bệnh nhân ung thư dạ dày, hạch Virchow nằm ở vị trí nào:",
+      "options": {
+        "A": "Nách.",
+        "B": "Thượng đòn trái.",
+        "C": "Quanh rốn.",
+        "D": "Bẹn."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "U Krukenberg là gì:",
+      "options": {
+        "A": "Khối u di căn đến tử cung từ đường tiêu hóa",
+        "B": "Khối u di căn đến cổ tử cung từ đường tiêu hóa",
+        "C": "Khối u di căn đến buồng trứng từ đường tiêu hóa",
+        "D": "Khối u di căn đến tai vòi từ đường tiêu hóa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Sau phẫu thuật ung thư dạ dày, kết quả giải phẫu bệnh ghi nhận 5 hạch di căn. Phân loại hạch vùng phù hợp là:",
+      "options": {
+        "A": "N3b",
+        "B": "N3a",
+        "C": "N²",
+        "D": "N1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Bệnh nhân có 8 hạch di căn sau nạo vét hạch phẫu thuật ung thư dạ dày. Phân loại chính xác nhất là:",
+      "options": {
+        "A": "N3b",
+        "B": "N3a",
+        "C": "Nx",
+        "D": "N²"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Bệnh nhân ung thư dạ dày được phẫu thuật cắt dạ dày và nạo vét hạch. Kết quả giải phẫu bệnh cho thấy 14 hạch di căn trong tổng số 25 hạch được lấy. Phân loại hạch vùng (N) phù hợp là:",
+      "options": {
+        "A": "N3b",
+        "B": "Nx",
+        "C": "N²",
+        "D": "N3a"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Bệnh nhân ung thư dạ dày được phẫu thuật cắt dạ dày và nạo vét hạch. Kết quả giải phẫu bệnh ghi nhận có 2 hạch di căn trong tổng số hạch lấy được. Phân loại hạch vùng (N) của bệnh nhân là:",
+      "options": {
+        "A": "N0",
+        "B": "N1",
+        "C": "N²",
+        "D": "N3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Một bệnh nhân sau phẫu thuật ung thư dạ dày có 18 hạch di căn được xác định trên giải phẫu bệnh. Phân loại hạch vùng phù hợp là:",
+      "options": {
+        "A": "N²",
+        "B": "N3b",
+        "C": "N3a",
+        "D": "N3"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Khi lâm sàng nghi ngờ ung thư dạ dày, phương pháp nào được xem là tiêu chuẩn để chẩn đoán xác định?",
+      "options": {
+        "A": "Định lượng các dấu ấn ung thư (CEA, AFP, CA 19.9)",
+        "B": "Siêu âm ổ bụng",
+        "C": "Nội soi dạ dày và sinh thiết",
+        "D": "Chụp X-quang dạ dày có cản quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Trong phẫu thuật điều trị ung thư dạ dày, số lượng hạch nạo vét cần đạt tối thiểu là:",
+      "options": {
+        "A": "≥ 10 hạch",
+        "B": "≥ 12 hạch",
+        "C": "≥ 15 hạch",
+        "D": "≥ 20 hạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

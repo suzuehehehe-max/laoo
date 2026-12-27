@@ -1,0 +1,1181 @@
+{
+  "id": "tac-ruot-co-hoc",
+  "title": "Tắc ruột cơ học",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/TẮC_RUỘT_CƠ_HỌC_Ngoại_bệnh_lý_I_98_câu_hỏi.pdf",
+  "totalQuestions": 98,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tắc ruột quai kín thể điển hình gặp trong trường hợp nào dưới đây:",
+      "options": {
+        "A": "Xoắn ruột non hoặc ruột già",
+        "B": "Thoát vị bẹn hoặc thoát vị đùi nghẹt",
+        "C": "Tắc đại tràng do u mà van hồi manh tràng còn hiệu lực",
+        "D": "Lồng hồi manh đại tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Nguyên nhân gây tắc trong lòng ruột non:",
+      "options": {
+        "A": "U nguyên phát hoặc di căn",
+        "B": "Dị vật, bã thức ăn",
+        "C": "Viêm ruột",
+        "D": "Lao ruột"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Nguyên nhân gây tắc trong lòng ruột non:",
+      "options": {
+        "A": "U nguyên phát hoặc di căn",
+        "B": "Thoát vị bẹn nghẹt",
+        "C": "Búi giun",
+        "D": "Viêm ruột"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Nguyên nhân gây tắc trong lòng ruột non, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dị vật, bã thức ăn",
+        "B": "Sỏi mật",
+        "C": "Búi giun",
+        "D": "Dính ruột"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Tắc ruột non do dính ruột chiếm tỷ lệ:",
+      "options": {
+        "A": "0.4",
+        "B": "0.5",
+        "C": "0.6",
+        "D": "0.7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Nguyên nhân gây bán tắc ruột, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "Thoát vị bẹn nghẹt",
+        "C": "Lao hồi manh tràng",
+        "D": "Ung thư đại tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Nguyên nhân gây tắc ruột non từ ngoài thành ruột là:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "Lồng ruột",
+        "C": "Búi giun",
+        "D": "Do phân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Nguyên nhân thường gặp nhất gây tắc ruột non là:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "Thoát vị",
+        "C": "Ung thư",
+        "D": "Bệnh Crohn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Nguyên nhân gây tắc ruột non từ ngoài thành ruột là:",
+      "options": {
+        "A": "Ung thư di căn",
+        "B": "Sỏi mật",
+        "C": "Búi giun",
+        "D": "Lao ruột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Nguyên nhân gây tắc ruột non từ ngoài thành ruột là:",
+      "options": {
+        "A": "Áp xe trong ổ bụng",
+        "B": "Sỏi mật",
+        "C": "Búi giun",
+        "D": "Viêm ruột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Nguyên nhân gây tắc ruột non từ thành ruột là:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "Lồng ruột",
+        "C": "Búi giun",
+        "D": "Do phân"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Nguyên nhân gây tắc ruột non từ thành ruột là:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "Lao ruột",
+        "C": "Sỏi mật",
+        "D": "Do phân"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Nguyên nhân gây tắc ruột non từ thành ruột là:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "U ruột non",
+        "C": "Búi giun",
+        "D": "Ung thư di căn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Tắc ruột do bít hay tắc ruột đơn thuần là loại:",
+      "options": {
+        "A": "Lòng ruột bị tắc ở một điểm, mạch máu mạc treo ruột bị nghẽn",
+        "B": "Lòng ruột bị tắc ở một điểm, mạch máu mạc treo ruột không bị nghẽn",
+        "C": "Lòng ruột bị tắc ở hai điểm, mạch máu mạc treo ruột không bị nghẽn",
+        "D": "Lòng ruột bị tắc ở hai điểm, mạch máu mạc treo ruột bị nghẽn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Tắc ruột do thắt hay tắc ruột thắt nghẽn là loại:",
+      "options": {
+        "A": "Lòng ruột bị tắc ở một điểm, mạch máu mạc treo ruột bị nghẽn",
+        "B": "Lòng ruột bị tắc ở một điểm, mạch máu mạc treo ruột không bị nghẽn",
+        "C": "Lòng ruột bị tắc ở hai điểm, mạch máu mạc treo ruột không bị nghẽn",
+        "D": "Lòng ruột bị tắc ở hai điểm, mạch máu mạc treo ruột bị nghẽn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Tắc ruột quai kín là loại:",
+      "options": {
+        "A": "Lòng ruột bị tắc ở một điểm, mạch máu mạc treo ruột bị nghẽn",
+        "B": "Lòng ruột bị tắc ở một điểm, mạch máu mạc treo ruột không bị nghẽn",
+        "C": "Lòng ruột bị tắc ở hai điểm, mạch máu mạc treo ruột không bị nghẽn",
+        "D": "Lòng ruột bị tắc ở hai điểm, mạch máu mạc treo ruột bị nghẽn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Nguyên nhân thường gặp gây tắc ruột dạng thắt nghẽn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thoát vị nghẹt",
+        "B": "Lồng ruột",
+        "C": "Xoắn ruột",
+        "D": "Bã thức ăn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Nguyên nhân thường gặp gây tắc ruột dạng thắt nghẽn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thoát vị nghẹt",
+        "B": "Lồng ruột",
+        "C": "Xoắn ruột",
+        "D": "Búi giun"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Nguyên nhân thường gặp gây tắc ruột dạng thắt nghẽn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thoát vị nghẹt",
+        "B": "Tắc ruột do dây dính",
+        "C": "Xoắn ruột",
+        "D": "Bezoar"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Nguyên nhân thường gặp gây tắc ruột cơ học, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ung thư đại tràng",
+        "B": "Bã thức ăn",
+        "C": "Thoát vị nghẹt",
+        "D": "Nhồi máu mạc treo ruột"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Cơ chế tắc ruột do sỏi mật:",
+      "options": {
+        "A": "Sỏi di chuyển từ túi mật qua ống mật chủ xuống tá tràng",
+        "B": "Cặn bùn đường mật đọng lại trong ống tiêu hóa",
+        "C": "Qua chỗ rò túi mật – tá tràng",
+        "D": "Qua chỗ rò túi mật – đại tràng ngang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Tắc ruột do sỏi mật, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi di chuyển từ túi mật qua ống mật chủ xuống tá tràng",
+        "B": "Qua chỗ rò túi mật – tá tràng",
+        "C": "Vị trí tắc thường ở đoạn cuối hồi tràng",
+        "D": "Hình ảnh X quang có thể thấy hơi trong đường mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Tắc ruột do sỏi mật, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Qua chỗ rò túi mật – tá tràng",
+        "B": "Vị trí tắc thường ở đoạn cuối hồi tràng",
+        "C": "Vị trí tắc thường ở đoạn đầu hỗng tràng",
+        "D": "Hình ảnh x quang có thể thấy hơi trong đường mật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Hình ảnh X quang của tắc ruột do sỏi mật, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi cản quang ở hố chậu (P)",
+        "B": "Dấu hiệu hơi trong đường mật",
+        "C": "Hình ảnh tắc ruột non",
+        "D": "Hình ảnh tắc ruột già"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Nguyên nhân gây tắc ruột non thường gặp nhất:",
+      "options": {
+        "A": "Thoát vị: bẹn, đùi, rốn",
+        "B": "Áp – xe trong ổ bụng",
+        "C": "Ung thư lan tràn ổ bụng",
+        "D": "Dính ruột sau mổ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Nguyên nhân gây tắc ruột già thường gặp nhất",
+      "options": {
+        "A": "Viêm túi thừa",
+        "B": "Xoắn ruột",
+        "C": "Ung thư đại – trực tràng",
+        "D": "Hẹp lòng ruột do xạ trị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Hai nguyên nhân gây tắc ruột già thường gặp nhất:",
+      "options": {
+        "A": "Viêm túi thừa và xoắn ruột",
+        "B": "Viêm túi thừa và ung thư đại tràng",
+        "C": "Xoắn ruột và ung thư đại tràng",
+        "D": "Xoắn ruột và hẹp lòng ruột do xạ trị"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Trong các nguyên nhân sau, nguyên nhân nào gây tắc ruột già ít gặp nhất:",
+      "options": {
+        "A": "Lồng ruột",
+        "B": "Ung thư đại trực tràng",
+        "C": "Xoắn ruột",
+        "D": "Viêm túi thừa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Nguyên nhân gây tắc ruột non từ ngoài thành ruột thường gặp nhất:",
+      "options": {
+        "A": "Thoát vị: bẹn, đùi, rốn",
+        "B": "Ung thư di căn",
+        "C": "Dính ruột sau mổ",
+        "D": "Áp xe trong ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Dính ruột sau mổ thường xảy ra sau phẫu thuật nào nhất:",
+      "options": {
+        "A": "Phẫu thuật dạ dày",
+        "B": "Phẫu thuật đường mật",
+        "C": "Mổ lấy thai",
+        "D": "Phẫu thuật đại trực tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Dấu hiệu quan trọng phân biệt tắc ruột cơ học và tắc ruột cơ năng:",
+      "options": {
+        "A": "Dấu quai ruột nổi",
+        "B": "Dấu hiệu rắn bò",
+        "C": "Bí trung đại tiện",
+        "D": "Bụng trướng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Trong thể giả tắc ruột, phát biểu nào sau đây là đúng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Có thể xảy ra ở ruột non hoặc ruột già",
+        "B": "Có thể dưới dạng cấp hoặc mạn tính",
+        "C": "Do hoạt động quá mức của hệ giao cảm so với hệ phó giao cảm",
+        "D": "Do hoạt động quá mức của hệ phó giao cảm so với hệ giao cảm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Nguyên nhân gây tắc ruột cơ năng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm phổi",
+        "B": "Giảm Mg++ máu",
+        "C": "Nhồi máu cơ tim",
+        "D": "Tăng K⁺ máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Cơ chế đóng vai trò chính trong giả tắc đại tràng cấp tính là:",
+      "options": {
+        "A": "Ung thư thâm nhiễm hạch vùng thân tạng",
+        "B": "Hoạt động quá mức của hệ thần kinh phó giao cảm so với hệ giao cảm",
+        "C": "Hoạt động quá mức của hệ thần kinh giao cảm so với hệ phó giao cảm",
+        "D": "Tụ máu sau phúc mạc do chấn thương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Nguyên nhân dẫn đến mất nước và điện giải trong tắc ruột, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Không ăn uống được",
+        "B": "Do nôn ói",
+        "C": "Do tiêu chảy",
+        "D": "Do ứ đọng trong lòng ruột"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Yếu tố nào sau đây làm giảm nguy cơ dính ruột sau mổ, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Kỹ thuật phẫu tích tốt",
+        "B": "Che phủ miệng nối",
+        "C": "Hạn chế tổn thương thanh mạc",
+        "D": "Sử dụng chỉ silk, bột talc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Triệu chứng chính của tắc ruột cơ học là:",
+      "options": {
+        "A": "Đau quặn bụng cơn quanh rốn",
+        "B": "Sụt cân",
+        "C": "Tiền sử phẫu thuật bụng trước đó",
+        "D": "Tiêu máu lẫn nhầy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Triệu chứng chính của tắc ruột cơ học là:",
+      "options": {
+        "A": "Nôn ói",
+        "B": "Thay đổi thói quen đi tiêu",
+        "C": "Tiền sử phẫu thuật bụng trước đó",
+        "D": "Tiêu máu lẫn nhầy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Triệu chứng chính của tắc ruột cơ học là:",
+      "options": {
+        "A": "Trướng bụng",
+        "B": "Thay đổi thói quen đi tiêu",
+        "C": "Tiền sử phẫu thuật bụng trước đó",
+        "D": "Tiêu máu lẫn nhầy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Triệu chứng thường gặp của tắc ruột cơ học, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau bụng",
+        "B": "Nôn ói",
+        "C": "Dấu hiệu rắn bò",
+        "D": "Bí trung đại tiện"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Đặc điểm X quang bụng không sửa soạn trong tắc ruột non:",
+      "options": {
+        "A": "Mức nước hơi chân rộng vòm thấp",
+        "B": "Mức nước hơi nằm giữa bụng",
+        "C": "Câu a và b sai",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Đặc điểm X quang bụng không sửa soạn trong tắc ruột già:",
+      "options": {
+        "A": "Mức nước hơi nằm giữa bụng",
+        "B": "Mức nước hơi chân hẹp vòm cao",
+        "C": "Mức nước hơi chân rộng vòm thấp",
+        "D": "Mực nước hơi xếp hình bậc thang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Đặc điểm X quang bụng không sửa soạn trong tắc ruột non, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mức nước hơi nằm giữa bụng",
+        "B": "Mức nước hơi chân hẹp vòm cao",
+        "C": "Mức nước hơi chân rộng vòm thấp",
+        "D": "Mực nước hơi xếp hình bậc thang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Hình ảnh đặc trưng của xoắn đại tràng xích ma trên phim X quang bụng không chuẩn bị:",
+      "options": {
+        "A": "Hình chữ U ngược",
+        "B": "Hình càng cua",
+        "C": "Hình mỏ chim",
+        "D": "Hình lõi táo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Hình ảnh đặc trưng của xoắn đại tràng xích ma trên phim X quang bụng không chuẩn bị:",
+      "options": {
+        "A": "Hình hạt cà phê",
+        "B": "Hình phôi thai (Embryo sign)",
+        "C": "Hình mỏ chim",
+        "D": "Hình lõi táo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Hình ảnh đặc trưng của xoắn manh tràng trên phim X quang bụng không chuẩn bị:",
+      "options": {
+        "A": "Hình chữ U ngược",
+        "B": "Hình phôi thai (Embryo sign)",
+        "C": "Hình mỏ chim",
+        "D": "Hình lõi táo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Hình ảnh đặc trưng của xoắn đại tràng xích ma trên phim X quang có thuốc cản quang:",
+      "options": {
+        "A": "Hình chữ U ngược",
+        "B": "Hình càng cua",
+        "C": "Hình mỏ chim",
+        "D": "Hình lõi táo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Hình ảnh đặc trưng của xoắn đại tràng xích ma, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hình chữ U ngược",
+        "B": "Hình phôi thai (Embryo sign)",
+        "C": "Hình mỏ chim",
+        "D": "Hình hạt cà phê"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Tắc ruột cao là tắc ở:",
+      "options": {
+        "A": "Phía trên hồi tràng",
+        "B": "Phần đầu hỗng tràng đến hồi tràng",
+        "C": "Ở gần góc tá hỗng tràng",
+        "D": "Phần đầu hồi tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Tắc ruột thấp là tắc ở:",
+      "options": {
+        "A": "Phần đầu hỗng tràng đến hồi tràng",
+        "B": "Đại trực tràng",
+        "C": "Gần góc hồi manh tràng",
+        "D": "Phần đầu hồi tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Phương tiện hình ảnh học nào thường dùng để chẩn đoán tắc ruột:",
+      "options": {
+        "A": "X quang bụng không sửa soạn",
+        "B": "X quang đại tràng cản quang",
+        "C": "Siêu âm bụng",
+        "D": "CT scan bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Dấu hiệu tắc ruột cơ năng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dấu quai ruột nổi",
+        "B": "Bí trung đại tiện",
+        "C": "Bụng chướng",
+        "D": "Dấu hiệu rắn bò"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Dấu hiệu tắc ruột cơ năng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dấu quai ruột nổi",
+        "B": "Dấu hiệu rắn bò",
+        "C": "Bí trung đại tiện",
+        "D": "Đau bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong tắc ruột cơ học, chụp đại tràng bằng bơm chất cản quang, NGOẠI TRỪ:",
+      "options": {
+        "A": "Luôn cần thiết trong chẩn đoán",
+        "B": "Chống chỉ định khi có viêm phúc mạc",
+        "C": "Giúp biết được nguyên nhân, vị trí tắc",
+        "D": "Xoắn đại tràng chậu hông có hình ảnh mỏ chim"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Triệu chứng rất quan trọng và quyết định trong chẩn đoán tắc ruột, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Đau bụng",
+        "B": "Bí trung đại tiện",
+        "C": "Nôn ói",
+        "D": "Bụng chướng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Ung thư ở vị trí nào thường gây tắc ruột già:",
+      "options": {
+        "A": "Đại tràng xích ma",
+        "B": "Đại tràng lên",
+        "C": "Manh tràng",
+        "D": "Trực tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Dấu hiệu gợi ý tắc ruột thắt nghẽn trên lâm sàng: NGOẠI TRỪ",
+      "options": {
+        "A": "Đau bụng từng cơn",
+        "B": "Đau bụng liên tục",
+        "C": "Sốt",
+        "D": "Đề kháng thành bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Dấu hiệu gợi ý tắc ruột thắt nghẽn trên lâm sàng: NGOẠI TRỪ",
+      "options": {
+        "A": "Bí trung đại tiện",
+        "B": "Đau bụng liên tục",
+        "C": "Mạch nhanh",
+        "D": "Đề kháng thành bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Dấu hiệu gợi ý tắc ruột thắt nghẽn trên lâm sàng: NGOẠI TRỪ",
+      "options": {
+        "A": "Sụt cân",
+        "B": "Đau bụng liên tục",
+        "C": "Sốt",
+        "D": "Đề kháng thành bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Dấu hiệu gợi ý tắc ruột thắt nghẽn trên lâm sàng: NGOẠI TRỪ",
+      "options": {
+        "A": "Ói liên tục, chất nôn lẫn dịch mật",
+        "B": "Đau bụng liên tục",
+        "C": "Mạch nhanh",
+        "D": "Đề kháng thành bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Phát biểu nào sau đây đúng về biểu hiện lâm sàng của tắc ruột:",
+      "options": {
+        "A": "Nôn ói xảy ra sớm trong tắc ruột thấp",
+        "B": "Chướng bụng là dấu hiệu ít gặp trong tắc ruột già",
+        "C": "Cơn đau khởi phát từ từ, liên tục, ngày càng tăng",
+        "D": "Trong giai đoạn đầu bệnh còn trung tiện được"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Dấu hiệu tắc ruột trên phim chụp cắt lớp vi tính vùng bụng:",
+      "options": {
+        "A": "Vùng chuyển tiếp giữa các quai ruột",
+        "B": "Dấu máy giặt do dịch di chuyển tới lui trong lòng ruột",
+        "C": "Hơi tự do trong ổ bụng",
+        "D": "Hình ảnh mực nước hơi ngoại vi, chân rộng vòm cao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Trong tắc ruột cơ học, phương tiện hình ảnh nào đánh giá thiếu máu ruột:",
+      "options": {
+        "A": "X quang bụng không chuẩn bị",
+        "B": "X quang đại tràng cản quang",
+        "C": "Siêu âm ổ bụng",
+        "D": "Chụp cắt lớp vi tính ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Trong tắc ruột cơ học, phương tiện hình ảnh có thể chẩn đoán nguyên nhân gây tắc ruột, NGOẠI TRỪ:",
+      "options": {
+        "A": "X quang bụng không chuẩn bị",
+        "B": "X quang đại tràng cản quang",
+        "C": "Siêu âm ổ bụng",
+        "D": "Chụp cắt lớp vi tính ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Bệnh nhân nam 60 tuổi, nghiện rượu, vào viện vì đau quặn bụng, nôn ói, bí trung đại tiện 24 giờ qua. Tiền sử được thực hiện phẫu thuật Miles vì ung thư trực tràng cách nay 18 tháng, có hóa trị và xạ trị sau mổ. Khám lâm sàng thấy bụng chướng to, mềm, gõ vang. Chẩn đoán nào dưới đây là ít phù hợp nhất:",
+      "options": {
+        "A": "Viêm tụy cấp kèm liệt ruột",
+        "B": "Tắc ruột non do dính",
+        "C": "Tắc ruột do u chèn ép từ ngoài vào",
+        "D": "Viêm gan do rượu kèm theo cổ trướng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Bệnh nhân nữ 70 tuổi vào viện vì đau bụng từng cơn và chướng bụng. Bệnh không nôn ói lần nào, không trung tiện và đại tiện khoảng 48h giờ. Tiền sử có mổ cắt tử cung do bị u xơ tử cung cách nay 20 năm. Gần đây bệnh nhân ăn uống không ngon và có sụt vài cân. Thăm khám có khối phồng nhỏ vùng bẹn (P). Bụng mềm, gõ vang. Chẩn đoán nào ít phù hợp nhất trên bệnh nhân này:",
+      "options": {
+        "A": "Dính ruột",
+        "B": "Thoát vị bẹn",
+        "C": "Ung thư đại tràng",
+        "D": "Xơ gan cổ trướng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Bệnh nhân nam 26 tuổi vào viện vì đau dữ dội vùng quanh rốn, không trung tiện được khoảng 20 giờ. Phương tiện hình ảnh học lựa chọn trước tiên là:",
+      "options": {
+        "A": "Siêu âm bụng",
+        "B": "Chụp X – quang phổi thẳng",
+        "C": "Chụp CT scan bụng",
+        "D": "Chụp X – quang bụng đứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Bệnh nhân đau quặn bụng và ói. Chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Xoắn đại tràng xích ma",
+        "B": "Tắc ruột non",
+        "C": "Tắc đại tràng",
+        "D": "Thủng ruột non"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Bệnh nhân đau quặn bụng, ói và táo bón. Chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Xoắn manh tràng",
+        "B": "Xoắn đại tràng xích ma",
+        "C": "Tắc ruột non",
+        "D": "Lồng ruột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Bệnh nhân có tiền sử phẫu thuật 7 năm trước, hiện đau quặn bụng dữ dội khoảng 24 giờ và ói. Chẩn đoán phù hợp nhất là:",
+      "options": {
+        "A": "Tắc ruột non",
+        "B": "Liệt ruột sau mổ",
+        "C": "Xoắn đại tràng xích ma",
+        "D": "X quang bụng bình thường"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Bệnh nhân đau quặn bụng và bí trung đại tiện, Chẩn đoán phù hợp nhát là:",
+      "options": {
+        "A": "Xoắn manh tràng",
+        "B": "Xoắn đại tràng xích ma",
+        "C": "Tắc đại tràng",
+        "D": "Tắc ruột non"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Bệnh nhân nữ, 42 tuổi, vào viện vì đau quặn bụng và nôn đã 4 ngày, hiện bụng trướng nhiều. Bệnh nhân có tiền sử phẫu thuật ung thư buồng trứng 2 năm trước và đang hóa trị. Chẩn đoán thích hợp là:",
+      "options": {
+        "A": "Giả tắc ruột",
+        "B": "Tắc ruột do dính+",
+        "C": "Tắc ruột do ung thư tái phát",
+        "D": "Tắc ruột do tắc phân"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Bệnh nhân nam, 30 tuổi có tiền sử nhiều lần đau quặn bụng và ói, bí trung tiện. Bệnh nhân đã nhập viện 4 lần với những triệu chứng tương tự sau khi mổ mở viêm phúc mạc ruột thừa khoảng 5 năm trước. Chẩn đoán phù hợp là:",
+      "options": {
+        "A": "Giả tắc ruột",
+        "B": "Tắc ruột do dính",
+        "C": "Tắc ruột do xoắn đại tràng xích ma",
+        "D": "Tắc ruột do tắc phân"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Bệnh nhân nữ 90 tuổi có tâm thần không ổn định được đưa vào viện, người chăm sóc cho hay bệnh nhân cảm thấy khó chịu ở bụng, tiêu lỏng và xón phân. Khám có nhiều khối u cục ở bụng, lòng trực tràng đầy phân mềm. Chẩn đoán phù hợp:",
+      "options": {
+        "A": "Giả tắc ruột",
+        "B": "Tắc ruột do dính",
+        "C": "Tắc ruột do xoắn đại tràng xích ma",
+        "D": "Tắc ruột do tắc phân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Thời gian tối ưu để hồi sức nội khoa bệnh nhân tắc ruột cơ học là:",
+      "options": {
+        "A": "Không quá 6 giờ",
+        "B": "Không quá 12 giờ",
+        "C": "Không quá 24 giờ",
+        "D": "Không quá 36 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Mục đích đặt sonde dạ dày trong tắc ruột cơ học:",
+      "options": {
+        "A": "Theo dõi lượng dịch giúp tái lập cân bằng nội môi",
+        "B": "Giúp bụng bớt trướng",
+        "C": "Đường truyền kháng sinh trước mổ khi bệnh nhân không uống được",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Mục đích đặt sonde dạ dày trong tắc ruột cơ học:",
+      "options": {
+        "A": "Theo dõi lượng dịch giúp tái lập cân bằng nội môi",
+        "B": "Tránh trào ngược dịch dạ dày vào xoang bụng lúc gây mê",
+        "C": "Đường truyền kháng sinh trước mổ khi bệnh nhân không uống được",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Trong hồi sức trước mổ bệnh nhân tắc ruột cơ học, phương tiện nào giúp theo dõi bồi hoàn dịch chính xác nhất:",
+      "options": {
+        "A": "Dịch qua sonde dạ dày",
+        "B": "Lượng nước tiểu mỗi giờ",
+        "C": "Áp lực tĩnh mạch trung tâm",
+        "D": "Dấu hiệu sinh tồn, nhất là nhiệt độ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Điều nào sau đây ĐÚNG điều trị bệnh nhân tắc ruột non hoàn toàn:",
+      "options": {
+        "A": "Phẫu thuật ngay lập tức sau khi có chẩn đoán nhân",
+        "B": "Đặt sonde dạ dày giải áp trong 24 giờ giúp bệnh thoái lui trong hầu hết bệnh",
+        "C": "Cần phẫu thuật sớm khi có các dấu hiệu sốt, mạch nhanh, đề kháng thành bụng, bạch cầu tăng",
+        "D": "Tất cả bệnh nhân tắc ruột hoàn toàn cần phải truyền máu và huyết tương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Mục tiêu phẫu thuật trong điều trị tắc ruột cơ học là:",
+      "options": {
+        "A": "Phục hồi lưu thông đường tiêu hóa",
+        "B": "Điều chỉnh các rối loạn toàn thân",
+        "C": "Giảm nguy cơ tắc ruột tái phát",
+        "D": "Rút ngắn thời gian nằm viện của bệnh nhân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Nguyên tắc điều trị tắc ruột cơ học là điều trị ngoại khoa nhằm phục hồi nhanh chóng lưu thông ruột non",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Nguyên tắc điều trị tắc ruột cơ học là nội khoa kết hợp với ngoại khoa, ngoại khoa được tiến hành sau khi hồi sức nội khoa là tốt nhất",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Đối tượng phù hợp cho phẫu thuật nội soi ổ bụng điều trị tắc ruột do dính: NGOẠI TRỪ",
+      "options": {
+        "A": "Tắc ruột đến sớm",
+        "B": "Tắc ruột cao",
+        "C": "Tắc ruột thấp",
+        "D": "Bụng chướng vừa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Mục tiêu quan trọng nhất trong điều trị tắc ruột cơ học là:",
+      "options": {
+        "A": "Phục hồi lưu thông đường tiêu hóa",
+        "B": "Điều chỉnh các rối loạn toàn thân",
+        "C": "Xác định và lấy đi chỗ tắc",
+        "D": "Rút ngắn thời gian nằm viện của bệnh nhân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Bệnh nhân nam 60 tuổi, tiền sử có bệnh tăng huyết áp, vào viện vì đau âm ỉ quanh rốn, thỉnh thoảng có đau quặn trên nền đau âm ỉ. Bệnh thường đi tiêu phân lỏng khoảng 2 tháng nay. 2 ngày nay bệnh nhân có bí trung đại tiện. Khám lâm sàng thấy thể trạng gầy, chướng khắp bụng, bụng mềm, gõ vang. Thăm trực tràng bóng trực tràng rỗng. X quang bụng có hình ảnh mức nước hơi. Bệnh nhân được chẩn đoán: tắc ruột do u đại tràng. Bệnh nhân được mổ cấp cứu, trong lúc mổ phát hiện u manh tràng (nghi ung thư) gây tắc ruột hoàn toàn. Đánh giá u giai đoạn T4N1Mx. Phương pháp phẫu thuật thường được lựa chọn là:",
+      "options": {
+        "A": "Mở hồi tràng ra da",
+        "B": "Cắt đại tràng (P), nối tận – tận",
+        "C": "Nối hồi tràng – đại tràng ngang+",
+        "D": "Cắt đại tràng (P), đưa hai đầu ra da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Bệnh nhân nam 40 tuổi, được chẩn đoán tắc ruột do u đại tràng sigma, được chỉ định mổ cấp cứu, trong lúc mổ đánh giá u giai đoạn T4N1Mx, phương pháp phẫu thuật thường được lựa chọn hiện nay là:",
+      "options": {
+        "A": "Cắt đoạn đại tràng sigma, đóng đầu dưới, đưa đầu trên ra da",
+        "B": "Cắt đoạn đại tràng sigma, nối tận – tận",
+        "C": "Cắt đoạn đại tràng sigma, rữa đại tràng lúc mổ, nối tận – tận",
+        "D": "Làm hậu môn nhân tạo trên dòng."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Bệnh nhân nam 80 tuổi, được chẩn đoán tắc ruột do u chỗ nối đại tràng sigma – trực tràng, u xâm lấn dính vào thành bụng sau, có di căn hạch, túi cùng Douglas. Phương pháp phẫu thuật được lựa chọn ưu tiên trên bệnh nhân này:",
+      "options": {
+        "A": "Cắt đoạn đại tràng sigma – trực tràng, đóng đầu dưới, đưa đầu trên ra da",
+        "B": "Cắt đoạn đại tràng sigma – trực tràng, nối tận – tận",
+        "C": "Cắt đoạn đại tràng sigma – trực tràng, rửa đại tràng lúc mổ, nối tận – tận",
+        "D": "Làm hậu môn nhân tạo trên dòng+"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Bệnh nhân nam, 75 tuổi vào phòng cấp cứu với triệu chứng đau quặn bụng cơn, ói và khối bẹn phải. Khám thấy mạch 110 lần/phút, nhiệt độ 380C, khối bẹn phải đỏ, ấn đau, bụng trướng. Phim X quang bụng ghi nhận. Chẩn đoán thích hợp nhất trong trường hợp này:",
+      "options": {
+        "A": "Tắc ruột non",
+        "B": "Thoát vị bẹn phải",
+        "C": "Liệt ruột cơ năng",
+        "D": "Tắc đại tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Bệnh nhân nam, 75 tuổi vào phòng cấp cứu với triệu chứng đau quặn bụng cơn, ói và khối bẹn phải. Khám thấy mạch 110 lần/phút, nhiệt độ 380C, khối bẹn phải đỏ, ấn đau, bụng trướng. Phim X quang bụng ghi nhận. Xử trí thích hợp trong trường hợp này:",
+      "options": {
+        "A": "Đẩy khối thoát vị vào trong ổ bụng",
+        "B": "Cho thuốc hạ sốt, giảm đau và xuất viện",
+        "C": "Nhịn ăn, đặt ống thông dạ dày và truyền dịch",
+        "D": "Lên lịch phẫu thuật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Nguyên tắc điều trị tắc ruột cơ học là (I) nội khoa kết hợp với ngoại khoa, ngoại khoa được tiến hành sau khi hồi sức nội khoa là tốt nhất, và (II) điều trị ngoại khoa nhằm phục hồi nhanh chóng lưu thông ruột non:",
+      "options": {
+        "A": "(I) đúng, (II) đúng, (I) và (II) có quan hệ nhân quả",
+        "B": "(I) đúng, (II) đúng, (I) và (II) không có quan hệ nhân quả",
+        "C": "(I) đúng, (II) sai",
+        "D": "(I) sai, (II) đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Bệnh nhân nghi ngờ tắc ruột do xoắn đại tràng chậu hông sẽ có hình ảnh đặc trưng trên X quang là",
+      "options": {
+        "A": "Hơi trong đường mật",
+        "B": "Hình hạt cà phê",
+        "C": "Hơi tự do ổ bụng",
+        "D": "Hình phôi thai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Dấu hiệu trên phim CT scan bụng bệnh nhân tắc ruột là quai ruột... nằm cạnh quai ruột... và dấu hiệu chuỗi hạt. Trong dấu \"...\" là",
+      "options": {
+        "A": "Giãn/ xẹp",
+        "B": "Giãn/ chuyển tiếp",
+        "C": "Xẹp/ chuyển tiếp",
+        "D": "Chuyển tiếp/ giãn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Bệnh nhân nam 46 tuổi vào viện vì đau dữ dội từng cơn vùng quanh rốn, ói, không trung tiện được khoảng 20 giờ, x quang có hình ảnh chuỗi tràng hạt, mục tiêu hàng đầu khi phẫu thuật sẽ là:",
+      "options": {
+        "A": "Điều chỉnh các rối loạn toàn thân",
+        "B": "Giảm nguy cơ tắc ruột tái phát",
+        "C": "Rút ngắn thời gian nằm viện của bệnh nhân",
+        "D": "Xác định và lấy đi chỗ tắc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Tính chất đau bụng thường gặp nhất trong tắc ruột cơ học giai đoạn đầu là",
+      "options": {
+        "A": "Đau dữ dội liên tục",
+        "B": "Đau từng cơn",
+        "C": "Đau âm ỉ liên tục",
+        "D": "Đau quặn trên nền đau âm ỉ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Nguyên nhân nào sau đây gây tắc trong lòng ruột non:",
+      "options": {
+        "A": "Sỏi mật.",
+        "B": "U nguyên phát hoặc di căn.",
+        "C": "Viêm ruột.",
+        "D": "Dính ruột."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Triệu chứng lâm sàng điển hình của tắc ruột cơ học:",
+      "options": {
+        "A": "Đau bụng, buồn nôn.",
+        "B": "Sốt, đau bụng, đại tiện ra máu.",
+        "C": "Đau bụng, nôn, bí trung đại tiện.",
+        "D": "Táo bón, tiêu chảy."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Nguyên nhân của tắc ruột cơ học:",
+      "options": {
+        "A": "Do thức ăn không tiêu.",
+        "B": "Do bã thức ăn.",
+        "C": "Cả A và B đều sai.",
+        "D": "Cả A và B đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Bệnh nhân nam 26 tuổi vào viện vì đau dữ dội từng cơn vùng quanh rốn, ói, không trung tiện được khoảng 20 giờ. Bệnh nhân được chụp X quang bụng không chuẩn bị. Với biểu hiện lâm sàng trên, X quang sẽ cho hình ảnh:",
+      "options": {
+        "A": "Liềm hơi dưới hoành",
+        "B": "Dấu Rigler",
+        "C": "Mực nước hơi",
+        "D": "Dau Laurell"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

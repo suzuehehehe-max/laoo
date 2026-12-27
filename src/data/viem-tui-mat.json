@@ -1,0 +1,1221 @@
+{
+  "id": "viem-tui-mat",
+  "title": "Viêm túi mật",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/VIÊM_TÚI_MẬT_Ngoại_bệnh_lý_I_101c.pdf",
+  "totalQuestions": 101,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Các giai đoạn hình thành sỏi cholesterol trong sỏi túi mật:",
+      "options": {
+        "A": "Trung hòa quá mức cholesterol, tạo nhân bằng tinh thể cholesterol, và sự lớn lên của viên sỏi",
+        "B": "Trung hòa quá mức cholesterol trong dịch mật, sự tạo nhân của viên sỏi và sự lớn lên của tinh thể cholesterol",
+        "C": "Tạo nhân bằng tinh thể cholesterol, và sự lớn lên của viên sỏi và gia tăng trung hòa quá mức cholesterol",
+        "D": "Tạo nhân bằng tinh thể cholesterol, trung hòa quá mức cholesterol và sự lớn lên của viên sỏi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Hai thành phần chính của sỏi túi mật:",
+      "options": {
+        "A": "Cholesterol và muối mật",
+        "B": "Calcium và phospholipid",
+        "C": "Cholesterol và calcium",
+        "D": "Cholesterol và phospholipid"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Thành phần chính của sỏi túi mật:",
+      "options": {
+        "A": "Bilirrubin",
+        "B": "Calcium",
+        "C": "Cholesterol",
+        "D": "Oxalat"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Sỏi túi mật bao gồm:",
+      "options": {
+        "A": "Sỏi sắc tố",
+        "B": "Sỏi cholesterol",
+        "C": "Sỏi hỗn hợp",
+        "D": "Cả ba đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Cơ chế hình thành sỏi sắc tố trong sỏi túi mật là:",
+      "options": {
+        "A": "Do sự phân hủy hemoglobin",
+        "B": "Do sự phân hủy cholessterol",
+        "C": "Do sự phân hủy muối mật",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong bệnh lý sỏi túi mật, sỏi cholesterol được hình thành qua:",
+      "options": {
+        "A": "2 giai đoạn",
+        "B": "3 giai đoạn",
+        "C": "4 giai đoạn",
+        "D": "5 giai đoạn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong bệnh lý sỏi túi mật, giai đoạn hình thành sỏi cholesterol là:",
+      "options": {
+        "A": "Sự trung hòa quá mức cholesterol trong dịch mật",
+        "B": "Sự kết tủa tinh thể cholesterol",
+        "C": "Sự rối loạn hòa tan của cholesterol trong muối mật",
+        "D": "Sự kết dính muối mật và cholesterol"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Trong bệnh lý sỏi túi mật, giai đoạn hình thành sỏi cholesterol là:",
+      "options": {
+        "A": "Sự tạo nhân bằng tinh thể cholesterol",
+        "B": "Sự kết tủa tinh thể cholesterol",
+        "C": "Sự rối loạn hòa tan của cholesterol trong muối mật",
+        "D": "Sự kết dính muối mật và cholesterol"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Sự gia tăng hình thành sỏi túi mật có thể gặp trong:",
+      "options": {
+        "A": "Ăn nhiều dầu mỡ",
+        "B": "Nhịn đói kéo dài",
+        "C": "Thừa cân",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Sự gia tăng hình thành sỏi túi mật có thể gặp trong:",
+      "options": {
+        "A": "Ăn nhiều dầu mỡ",
+        "B": "Dinh dưỡng đường tĩnh mạch hoàn toàn",
+        "C": "Ăn chay",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Sự gia tăng hình thành sỏi túi mật có thể gặp trong:",
+      "options": {
+        "A": "Dinh dưỡng đường tĩnh mạch hoàn toàn",
+        "B": "Nhịn đói kéo dài",
+        "C": "Cắt thần kinh X",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Điều kiện giúp dễ hình thành sỏi cholesterol trong sỏi túi mật:",
+      "options": {
+        "A": "Sinh nhiều con",
+        "B": "Uống trà yerba",
+        "C": "Hút thuốc lá",
+        "D": "Trào ngược dạ dày thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Điều kiện giúp dễ hình thành sỏi cholesterol trong sỏi túi mật:",
+      "options": {
+        "A": "Tiền sử gia đình",
+        "B": "Ăn nhiều thịt đỏ",
+        "C": "Hút thuốc lá",
+        "D": "Trào ngược dạ dày thực quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Sỏi túi mật thường xảy ra ở độ tuổi:",
+      "options": {
+        "A": "Trên 30 tuổi",
+        "B": "Trên 40 tuổi",
+        "C": "Trên 50 tuổi",
+        "D": "Trên 60 tuổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Bệnh sinh của sỏi túi mật:",
+      "options": {
+        "A": "Sự bão hòa dịch mật được tiết ra, sự cô đặc dịch mật, nhân kết tủa và sự co thắt bất thường của túi mật",
+        "B": "Sự bão hòa cholesterol được tiết ra, sự cô đặc dịch mật, nhân kết tủa và sự co thắt bất thường của túi mật",
+        "C": "Sự bão hòa phospholipid được tiết ra, sự cô đặc dịch mật, cholesterol kết tủa và sự co thắt bất thường của túi mật",
+        "D": "Sự bão hòa dịch mật được tiết ra, sự cô đặc dịch mật, calcium kết tủa và sự co thắt bất thường của túi mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Bệnh sinh của sỏi túi mật:",
+      "options": {
+        "A": "Sự bão hòa cholesterol và lipid được tiết ra, sự cô đặc dịch mật, cholesterol kết tủa và sự co thắt bất thường của túi mật",
+        "B": "Sự bão hòa cholesterol được tiết ra, sự cô đặc dịch mật, calcium kết tủa và sự co thắt bất thường của túi mật",
+        "C": "Sự bão hòa phospholipid được tiết ra, sự cô đặc dịch mật, cholesterol kết tủa và sự co thắt bất thường của túi mật",
+        "D": "Sự bão hòa bilirubin được tiết ra, sự cô đặc dịch mật, calcium kết tủa và sự co thắt bất thường của túi mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Bệnh sinh sỏi túi mật:",
+      "options": {
+        "A": "Do bất thường nồng độ cholesterol, muối mật và lecithin",
+        "B": "Do bất thường nồng độ cholesterol, lecithin và phospholipid",
+        "C": "Do bất thường nồng độ cholesterol, muối mật và glycoprotein",
+        "D": "Do bất thường nồng độ cholesterol, glycoprotein và lecithin"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Nguyên nhân của viêm túi mật cấp không do sỏi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sự hình thành sắc tố mật do ứ trệ",
+        "B": "Ứ trệ mật do thiếu Cholecystokinin kích thích co bóp",
+        "C": "Sự giảm tưới máu cho biểu mô túi mật trong chấn thương nặng hoặc trong phẫu thuật",
+        "D": "Do nhiều yếu tố phối hợp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Nguyên nhân của viêm túi mật cấp không do sỏi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sự hình thành bùn mật do ứ trệ",
+        "B": "Ứ trệ mật do thiếu Somatostatin kích thích co bóp",
+        "C": "Sự giảm tưới máu cho biểu mô túi mật trong chấn thương nặng hoặc trong phẫu thuật",
+        "D": "Do nhiều yếu tố phối hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Nguyên nhân của viêm túi mật cấp không do sỏi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sự hình thành bùn mật do ứ trệ",
+        "B": "Ứ trệ mật do thiếu CCK kích thích co bóp",
+        "C": "Không tưới máu cho biểu mô túi mật trong chấn thương nặng hoặc trong phẫu thuật",
+        "D": "Do nhiều yếu tố phối hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Cơ chế bệnh sinh của viêm túi mật cấp:",
+      "options": {
+        "A": "Do sỏi trong lòng túi mật gây phù nề, loét và viêm",
+        "B": "Liên quan đến các chất trung gian gây viêm do thiếu máu, nhiễm trùng, hoặc ứ mật",
+        "C": "Do sỏi gây tắc ở ống túi mật hoặc ở cổ túi mật",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Bệnh nguyên của viêm túi mật cấp do sỏi:",
+      "options": {
+        "A": "Do sỏi gây tắc nghẽn ống túi mật",
+        "B": "Do sỏi gây tắc nghẽn ống mật chủ",
+        "C": "Do sỏi gây tắc nghẽn cơ vòng oddi",
+        "D": "Do sỏi gây tắc nghẽn lòng túi mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Bệnh nguyên của viêm túi mật cấp:",
+      "options": {
+        "A": "Do sỏi trong lòng túi mật gây phù nề, loét và viêm",
+        "B": "Do sỏi kẹt cổ túi mật",
+        "C": "Do sỏi kẹt túi Hartmann",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Bệnh lý viêm túi mật:",
+      "options": {
+        "A": "Là cấp cứu bụng ngoại khoa thường gặp nhất",
+        "B": "Hầu hết là viêm túi mật cấp do sỏi",
+        "C": "Gồm viêm túi mật cấp do sỏi, viêm túi mật cấp không do sỏi và viêm túi mật mạn",
+        "D": "Điều trị ngoại khoa là lựa chọn cho tất cả các trường hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Khi nói về viêm túi mật cấp do sỏi:",
+      "options": {
+        "A": "Chiếm 95% trên lâm sàng",
+        "B": "Tiên lượng nặng hơn viêm túi mật cấp không do sỏi",
+        "C": "Gặp ở nam nhiều hơn nữ",
+        "D": "Là cấp cứu bụng ngoại khoa thường gặp nhất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Khi nói về viêm túi mật cấp do sỏi:",
+      "options": {
+        "A": "Chiếm 20% trên lâm sàng",
+        "B": "Tiên lượng nặng hơn viêm túi mật cấp không do sỏi",
+        "C": "Gặp ở nữ nhiều hơn nam",
+        "D": "Là cấp cứu bụng ngoại khoa thường gặp nhất"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Khi nói về viêm túi mật cấp do sỏi:",
+      "options": {
+        "A": "Chiếm 5% trên lâm sàng",
+        "B": "Tiên lượng tốt hơn viêm túi mật cấp không do sỏi",
+        "C": "Gặp ở nam nhiều hơn nữ",
+        "D": "Là cấp cứu bụng ngoại khoa thường gặp nhất"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Chiếm 4 - 8% viêm túi mật cấp",
+        "B": "Tỷ lệ của hoại tử và thủng thấp hơn so với viêm túi mật do sỏi",
+        "C": "Thường dễ chẩn đoán",
+        "D": "Tỷ lệ tử vong thấp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Chiếm 95% viêm túi mật cấp",
+        "B": "Yếu tố nguy cơ: phẫu thuật lớn, bỏng, nhiễm trùng, chấn thương, sốc, suy giảm miễn dịch",
+        "C": "Thường dễ chẩn đoán",
+        "D": "Tỷ lệ tử vong thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Chiếm 20% viêm túi mật cấp",
+        "B": "Tỷ lệ của hoại tử và thủng thấp hơn so với viêm túi mật do sỏi",
+        "C": "Thường chẩn đoán trễ",
+        "D": "Tỷ lệ tử vong thấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Hình ảnh học là một túi mật phình to với thành dày, có hoặc không dịch quanh túi mật",
+        "B": "Tỷ lệ của hoại tử và thủng thấp hơn so với viêm túi mật do sỏi",
+        "C": "Thường dễ chẩn đoán",
+        "D": "Tỷ lệ tử vong cao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Tìm thấy ở những bệnh nhân được nuôi dưỡng bằng ống thông dạ dày ít hơn 3 tháng",
+        "B": "Tỷ lệ của hoại tử và thủng cao hơn so với viêm túi mật do sỏi",
+        "C": "Thường được chẩn đoán sớm",
+        "D": "Tỷ lệ tử vong thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Hình ảnh học là một túi mật phình to với thành dày, có hoặc thường không dịch quanh túi mật, không sỏi",
+        "B": "Tỷ lệ của hoại tử và thủng thấp hơn so với viêm túi mật do sỏi",
+        "C": "Thường dễ chẩn đoán",
+        "D": "Tìm thấy ở những bệnh nhân được nuôi dưỡng bằng ống thông dạ dày ít hơn 3 tháng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Hình ảnh học là một túi mật phình to với thành dày, có hoặc không dịch quanh túi mật",
+        "B": "Tỷ lệ của hoại tử và thủng thấp hơn so với viêm túi mật do sỏi",
+        "C": "Thường dễ chẩn đoán",
+        "D": "Tìm thấy ở những bệnh nhân được nuôi dưỡng bằng ống thông dạ dày hơn 3 tháng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Bệnh sinh của viêm túi mật cấp do sỏi:",
+      "options": {
+        "A": "Sỏi kẹt ở ống túi mật làm túi mật căng to, phù nề, thiếu máu và hoại tử gây viêm phúc mạc mật",
+        "B": "Sỏi kẹt ở ống túi mật làm túi mật căng to, phù nề, thiếu máu và hoại tử, có thể diến tiến thành áp - xe quanh túi mật",
+        "C": "Sỏi tắc nghẽn làm túi mật căng to, phù nề, thiếu máu và hoại tử, có thể thủng vào tá tràng hoặc ruột gây dò túi mật - tiêu hóa",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Cơ chế gây rò túi mật – tiêu hóa:",
+      "options": {
+        "A": "Sỏi tắc nghẽn làm túi mật căng to, phù nề, thiếu máu và hoại tử, thủng vào ruột",
+        "B": "Sỏi trong lòng túi mật gây phù nề, loét, viêm niêm mạc và gây thủng vào ruột",
+        "C": "Sự xói mòn niêm mạc của túi mật do sỏi",
+        "D": "B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Biến chứng của viêm túi mật:",
+      "options": {
+        "A": "Viêm mủ túi mật, thủng túi mật, áp xe túi mật, rò túi mật – tá tràng",
+        "B": "Áp xe túi mật, viêm phúc mạc mật, tắc ruột",
+        "C": "Viêm phúc mạc mật, áp xe quanh túi mật, rò túi mật – đại tràng",
+        "D": "Viêm mủ túi mật, rò túi mật – hồi tràng, tắc ruột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Biến chứng của viêm túi mật thương gặp:",
+      "options": {
+        "A": "Viêm mủ túi mật, thủng túi mật, áp xe túi mật, rò túi mật – tá tràng",
+        "B": "Áp xe túi mật, viêm phúc mạc mật, tắc ruột",
+        "C": "Thủng mạc mật, áp xe quanh túi mật, rò túi mật – tá tràng",
+        "D": "Viêm mủ túi mật, rò túi mật – hồi tràng, tắc ruột"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Triệu chứng cơ năng của viêm túi mật:",
+      "options": {
+        "A": "Đau bụng, buồn nôn và nôn",
+        "B": "Đau bụng, sốt, nôn ói",
+        "C": "Đau bụng, sốt, vàng da",
+        "D": "Buồn nôn, nôn ói, sốt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Triệu chứng cơ năng của viêm túi mật:",
+      "options": {
+        "A": "Đau bụng, buồn nôn, sốt",
+        "B": "Đau bụng, nôn ói, chán ăn",
+        "C": "Đau bụng, sốt, vàng da",
+        "D": "Buồn nôn, nôn ói, sốt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Triệu chứng cơ năng của viêm túi mật:",
+      "options": {
+        "A": "Đau bụng, buồn nôn, nôn ói",
+        "B": "Cơn đau quặn mật, buồn nôn, nôn ói",
+        "C": "Đau bụng, sốt, vàng da",
+        "D": "Cơn đau quặn mật, nôn ói, chán ăn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Đau trong viêm túi mật:",
+      "options": {
+        "A": "Xảy ra sau khi ăn",
+        "B": "Do túi mật căng to trong giai đoạn sớm",
+        "C": "Mức độ đau giảm dần ở giai đoạn muộn",
+        "D": "Đau quặn từng cơn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Đau trong viêm túi mật:",
+      "options": {
+        "A": "Xảy ra bất kỳ lúc nào trong ngày",
+        "B": "Do túi mật căng to trong giai đoạn đầu",
+        "C": "Đau mơ hồ ở hạ sườn phải hoặc thượng vị hoặc cả hai",
+        "D": "Đau liên tục"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Đau trong viêm túi mật:",
+      "options": {
+        "A": "Xảy ra bất kỳ lúc nào trong ngày",
+        "B": "Đau lan lên vai phải, lan ra sau lưng",
+        "C": "Đau chỉ khu trú ở hạ sườn phải",
+        "D": "Đau không liên tục"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Đau do sỏi túi mật, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Có thể xảy ra bất kỳ lúc nào trong ngày",
+        "B": "Đau chủ yếu về đêm do khi nằm phễu và cổ túi mật thấp nhất nên sỏi dễ bị kẹt",
+        "C": "Có thể hết đau khi thay đổi tư thế từ nằm sang ngồi",
+        "D": "Đau quặn từng cơn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Triệu chứng thực thể của viêm túi mật:",
+      "options": {
+        "A": "Sốt, ấn đau hạ sườn phải, buồn nôn",
+        "B": "Khối ở hạ sườn phải, ấn đau thượng vị, nôn ói",
+        "C": "Murphy (+), chán ăn, không sốt",
+        "D": "Có thể sốt hoặc không, ấn đau thượng vị và hạ sườn phải, vàng da ít gặp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Triệu chứng thực thể của viêm túi mật:",
+      "options": {
+        "A": "Sốt, ấn đau hạ sườn phải, có thể mất nhu động ruột",
+        "B": "Khối ở hạ sườn phải, ấn đau thượng vị, tiểu vàng sậm",
+        "C": "Murphy (+), túi mật to, sốt",
+        "D": "Đau hạ sườn phải, sốt, gan to"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Khi bệnh nhân viêm túi mật có vàng da:",
+      "options": {
+        "A": "Có thể có sỏi đường mật chính đi kèm",
+        "B": "Do sỏi tắc nghẽn gây tăng bilirubin gián tiếp",
+        "C": "Áp xe túi mật",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Hội chứng Mirizzi:",
+      "options": {
+        "A": "Biến chứng của sỏi túi mật",
+        "B": "Xảy ra khi có sự tắc nghẽn của ống mật chủ bởi sỏi kẹt ở ống túi mật hoặc ở túi Hartmann*",
+        "C": "Do ống túi mật dài và tiếp tuyến với đường mật",
+        "D": "Hiếm khi bệnh nhân có vàng da"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Hội chứng Mirizzi:",
+      "options": {
+        "A": "Sỏi ăn mòn gây rò vào ống gan chung và ống mật chủ",
+        "B": "Hiếm khi bệnh nhân có vàng da",
+        "C": "Xảy ra khi có sự tắc nghẽn của ống mật chủ bởi sỏi kẹt ở ống túi mật hoặc ở túi Hartmann",
+        "D": "Do ống túi mật dài và tiếp tuyến với đường mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Hội chứng Mirizzi:",
+      "options": {
+        "A": "Chẩn đoán hầu hết được thực hiện trước mổ",
+        "B": "Hiếm khi bệnh nhân có vàng da",
+        "C": "Xảy ra khi có sự tắc nghẽn của ống mật chủ bởi sỏi kẹt ở ống túi mật hoặc ở túi Hartmann",
+        "D": "Do ống túi mật dài và song song với đường mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Hội chứng Mirizzi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Vàng da tắc mật là đặc trưng và thường kèm theo sốt và đau",
+        "B": "Chẩn đoán hầu hết được thực hiện trước mổ",
+        "C": "Xảy ra khi có sự tắc nghẽn của ống gan chung bởi sỏi kẹt ở ống túi mật hoặc ở túi Hartmann",
+        "D": "Bệnh nhân cũng có thể kèm theo viêm túi mật và viêm tụy."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Xét nghiệm bạch cầu trong viêm túi mật:",
+      "options": {
+        "A": "Thường tăng cao trong trường hợp bệnh nhân sử dụng kháng viêm trước đó",
+        "B": "Không tăng trong trường hợp bệnh nhân lớn tuổi, trẻ em, suy giảm miễn dịch",
+        "C": "Tăng cao ≥ 20.000/mm³ gợi ý có biến chứng",
+        "D": "Tăng trong tất cả các trường hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Giá trị của siêu âm trong bệnh lý viêm túi mật cấp:",
+      "options": {
+        "A": "Xâm lấn, rẻ tiền",
+        "B": "Đánh giá sỏi, dịch mật và tình trạng giãn đường mật kèm theo với độ chính xác gần 100%",
+        "C": "Phát hiện được cả sỏi nhỏ",
+        "D": "Không phụ thuộc vào người siêu âm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Vai trò của xquang bụng trong bệnh lý viêm túi mật:",
+      "options": {
+        "A": "Thường phát hiện sỏi túi mật trên phim chụp",
+        "B": "Chủ yếu dùng để chẩn đoán phân biệt với các bệnh lý khác",
+        "C": "Có giá trị chẩn đoán cao",
+        "D": "Được chỉ định trong tất cả các trường hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Hình ảnh viêm túi mật trên siêu âm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dày thành túi mật",
+        "B": "Dịch quanh túi mật",
+        "C": "Cấu trúc hồi âm dày có bóng lưng thay đổi theo tư thế",
+        "D": "Dấu hiệu Murphy siêu âm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Biến chứng thường gặp nhất của viêm túi mật cấp:",
+      "options": {
+        "A": "Thủng túi mật",
+        "B": "Áp xe túi mật",
+        "C": "Rò vào các tạng lân cận",
+        "D": "Tắc ruột do sỏi mật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Triệu chứng đau trong viêm túi mật:",
+      "options": {
+        "A": "Đau âm ỉ thượng vị và hạ sườn phải, lan lên vai phải và ra sau lưng",
+        "B": "Đau liên tục hạ sườn phải, lan lên vai phải và xuống ngón tay út",
+        "C": "Đau kéo dài vài giờ, không giảm đau sau nôn",
+        "D": "Hầu như không có những lần đau trước đó"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Triệu chứng đau trong viêm túi mật:",
+      "options": {
+        "A": "Đau quặn vùng thượng vị và hạ sườn phải, lan lên vai phải và ra sau lưng",
+        "B": "Đau liên tục hạ sườn phải, lan lên vai phải và xuống ngón tay út",
+        "C": "Đau kéo dài vài giờ đến vài ngày, giảm đau sau nôn",
+        "D": "Hầu như không có những lần đau trước đó"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Triệu chứng đau trong viêm túi mật:",
+      "options": {
+        "A": "Đau quặn vùng thượng vị và hạ sườn phải, lan lên vai phải và ra sau lưng",
+        "B": "Đau liên tục hạ sườn phải, lan lên vai phải và xuống thắt lưng",
+        "C": "Đau kéo dài vài giờ đến vài ngày, không giảm đau sau nôn",
+        "D": "Hầu như đã có những lần đau trước đó"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Cách thực hiện nghiệm pháp Murphy:",
+      "options": {
+        "A": "Các ngón tay đặt dưới vùng bờ sườn phải, ấn sâu khi bệnh nhân thở ra, bệnh nhân ngưng thở vì đau lúc hít vào",
+        "B": "Các ngón tay đặt dưới vùng bờ sườn phải, ấn sâu khi bệnh nhân hít vào,bệnh nhân ngưng thở vì đau lúc hít vào",
+        "C": "Các ngón tay đặt dưới vùng bờ sườn phải, ấn sâu khi bệnh nhân hít vào,bệnh nhân ngưng thở vì đau lúc thở ra",
+        "D": "Các ngón tay đặt dưới vùng bờ sườn phải, ấn sâu khi bệnh nhân thở ra,bệnh nhân ngưng thở vì đau lúc thở ra"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Triệu chứng của viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Đau bụng hạ sườn phải lói ra sau lưng",
+        "B": "Nôn ói, sốt",
+        "C": "Ấn đau hạ sườn phải, bí trung tiện",
+        "D": "Vàng da"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Triệu chứng của viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Đau bụng hạ sườn phải, thượng vị hoặc cả hai",
+        "B": "Nôn ói, chướng bụng,",
+        "C": "Ấn đau hạ sườn phải, bí trung tiện",
+        "D": "Phụ thuộc vào bệnh lý nền của bệnh nhân"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Biểu hiện của viêm túi mật cấp độ II, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bạch cầu > 16.000 tb/mm³",
+        "B": "Sờ được một khối ở vùng hạ sườn phải",
+        "C": "Thời gian biểu hiện triệu chứng > 72 giờ",
+        "D": "Có các dấu hiệu viêm tại chỗ bao gồm: viêm phúc mạc mật, áp xe túi cạnh túi mật, áp xe gan, viêm túi mật hoại tử, viêm mủ túi mật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Biểu hiện của viêm túi mật cấp độ II, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bạch cầu > 18,000 tb/mm³",
+        "B": "Sờ được một khối ở vùng hạ sườn phải",
+        "C": "Thời gian biểu hiện triệu chứng > 72 giờ",
+        "D": "Bilirubin TP > 3 mg%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Biểu hiện của viêm túi mật cấp độ II, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bạch cầu > 18,000 tb/mm³",
+        "B": "Sờ được một khối ở vùng hạ sườn phải",
+        "C": "Thời gian biểu hiện triệu chứng < 72 giờ",
+        "D": "Có các dấu hiệu tại chỗ (viêm phúc mạc mật, áp xe túi cạnh túi mật, áp xe gan, viêm túi mật hoại tử, viêm mủ túi mật)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Khi bệnh nhân viêm túi mật có vàng da, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Do co thắt cơ vòng Oddi",
+        "B": "Do co thắt cơ vòng đường mật",
+        "C": "Sắc tố mật đi vào tuần hoàn do niêm mạc bị tổn thương",
+        "D": "Sắc tố mật đi vào ổ bụng do thủng túi mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Giá trị của siêu âm trong bệnh lý viêm túi mật cấp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Không xâm lấn, rẻ tiền, là chỉ định đầu tay",
+        "B": "Xác định vị trí, số lượng và kích thước sỏi mật",
+        "C": "Thực hiện được nhiều lần và có thể thực hiện tại giường",
+        "D": "Độ chính xác 100%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Giá trị của siêu âm trong bệnh lý viêm túi mật cấp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Không xâm lấn, khó thực hiện nhiều lần",
+        "B": "Đánh giá sỏi, dịch mật và tình trạng giãn đường mật",
+        "C": "Khó phát hiện sỏi nhỏ, đường tiêu hóa chứa nhiều hơi",
+        "D": "Phụ thuộc vào người siêu âm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Hình ảnh trên gợi ý bệnh lý nào:",
+      "options": {
+        "A": "Viêm túi mật mủ",
+        "B": "Áp xe túi mật",
+        "C": "Áp xe gan",
+        "D": "Thủng tá tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Hình ảnh trên gợi ý bệnh lý nào:",
+      "options": {
+        "A": "Tắc ruột do sỏi mật",
+        "B": "Tắc ruột do bã thức ăn",
+        "C": "U ruột non",
+        "D": "Tắc ruột do dị vật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Điều trị đối với viêm túi mật cấp:",
+      "options": {
+        "A": "Phẫu thuật cắt túi mật là ưu tiên",
+        "B": "Có thể điều trị nội khoa",
+        "C": "Kết hợp điều trị nội khoa và ngoại khoa cùng lúc",
+        "D": "A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Cắt túi mật được thực hiện trong trường hợp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi túi mật có triệu chứng",
+        "B": "Sỏi túi mật có biến chứng",
+        "C": "Phát hiện sỏi túi mật khi thực hiện phẫu thuật ổ bụng khác",
+        "D": "Sỏi túi mật ở người lớn tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp:",
+      "options": {
+        "A": "Túi mật sứ",
+        "B": "Bệnh nhân lớn tuổi",
+        "C": "Túi mật có nhiều sỏi",
+        "D": "Bệnh nhân mắc bệnh tăng huyết áp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp:",
+      "options": {
+        "A": "Trẻ em",
+        "B": "Bệnh nhân lớn tuổi",
+        "C": "Túi mật có nhiều sỏi",
+        "D": "Bệnh nhân mắc bệnh tăng huyết áp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp:",
+      "options": {
+        "A": "Bệnh nhân có bệnh lý tán huyết",
+        "B": "Bệnh nhân lớn tuổi",
+        "C": "Túi mật có nhiều sỏi",
+        "D": "Bệnh nhân mắc bệnh tăng huyết áp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi > 2,5 cm",
+        "B": "Trẻ em",
+        "C": "Kênh chung mật tụy dài",
+        "D": "Túi mật nước"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Túi mật sứ",
+        "B": "Kênh chung mật tụy ngắn",
+        "C": "Bệnh nhân ghép tạng đặc",
+        "D": "Bệnh nhân không được chăm sóc y tế tốt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp:",
+      "options": {
+        "A": "Túi mật nước",
+        "B": "Bệnh nhân lớn tuổi",
+        "C": "Túi mật có nhiều sỏi > 2,5 cm",
+        "D": "Bệnh nhân mắc bệnh đái tháo đường"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Cắt túi mật dự phòng được chỉ định trong trường hợp:",
+      "options": {
+        "A": "Kênh chung mật tụy dài",
+        "B": "Bệnh nhân lớn tuổi",
+        "C": "Túi mật có nhiều sỏi",
+        "D": "Bệnh nhân mắc các bệnh tự miễn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Chỉ định cắt túi mật, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nhiều sỏi túi mật ở bệnh nhân lớn tuổi",
+        "B": "Cơn đau quặn mật tái đi tái lại",
+        "C": "Viêm túi mật do sỏi kẹt cổ túi mật",
+        "D": "Sỏi túi mật ở bệnh nhân chấn thương tủy sống"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Hình ảnh trên mô tả kỹ thuật gì:",
+      "options": {
+        "A": "Chụp đường mật xuyên gan qua da",
+        "B": "Dẫn lưu túi mật ra da",
+        "C": "Dẫn lưu đường mật xuyên gan qua da",
+        "D": "Dẫn lưu túi mật xuyên gan qua da"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Điều trị viêm túi mật cấp không do sỏi:",
+      "options": {
+        "A": "Mở túi mật ra da hay dẫn lưu túi mật dưới hướng dẫn siêu âm với bệnh nhân nguy cơ cao",
+        "B": "Kháng sinh, nhịn ăn và điều trị bệnh nội khoa hiện mắc sau đó cắt túi mật",
+        "C": "Kháng sinh, nhịn ăn và điều trị bệnh nội khoa hiện mắc sau đó cắt túi ở bệnh nhân nguy cơ cao",
+        "D": "Cắt túi mật cấp cứu với tất cả các trường hợp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Kháng sinh điều trị viêm túi mật cấp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Có tác dụng lên cả vi khuẩn gram âm và gram dương",
+        "B": "Có tác dụng lên cả vi khuấn hiếu khí và kị khí",
+        "C": "Có tác dụng lên cả vi khuẩn hiếu khí và yếm khí",
+        "D": "Thường sử dụng nhất là Cephalosporin thế hệ 3"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Biến chứng ngay sau phẫu thuật cắt túi mật:",
+      "options": {
+        "A": "Chảy máu, nhiễm trùng, rối loạn chức năng cơ vòng Oddi",
+        "B": "Chảy máu, nhiễm trùng, đau",
+        "C": "Chảy máu, viêm phúc mạc mật, tái phát sỏi",
+        "D": "Chảy máu, nhiễm trùng, áp xe dưới hoành"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Biến chứng xa sau phẫu thuật cắt túi mật:",
+      "options": {
+        "A": "Hẹp đường mật, rối loạn chức năng cơ vòng Oddi",
+        "B": "Hẹp đường mật, đau sau cắt túi mật",
+        "C": "Áp xe tồn lưu, hội chứng sau cắt túi mật",
+        "D": "Rối loạn chức năng cơ vòng Oddi, hội chứng sau cắt túi mật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Vai trò của siêu âm trong chẩn đoán viêm túi mật cấp không do sỏi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Độ đặc hiệu cao",
+        "B": "Cho hình ảnh túi mật căng to, thành dày",
+        "C": "Cần phân biệt với các bệnh cảnh khác có thể gây dày thành túi mật",
+        "D": "Có thể thực hiện tại giường cho bệnh nhân nặng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Dày đều thành túi mật dày trên siêu âm có thể gặp trong các bệnh lý:",
+      "options": {
+        "A": "Viêm túi mật cấp, xơ gan, suy tim ứu huyết, giảm protein máu",
+        "B": "Báng bụng, viêm gan cấp, giảm albumin máu, viêm túi mật cấp",
+        "C": "U túi mật, suy tim xung huyết, xơ gan, giảm albumin máu",
+        "D": "Túi mật sứ, viêm túi mật mạn, viêm tụy, giảm protein máu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Một bệnh nhân nam 70 tuổi nhập viện vì đau thượng vị, được chẩn đoán viêm túi mật cấp độ III theo Tokyo guidelines 2018, xử trí thích hợp là:",
+      "options": {
+        "A": "Phẫu thuật nội soi cắt túi mật",
+        "B": "Dẫn lưu túi mật ra da hoặc dẫn lưu dưới hướng dẫn siêu âm",
+        "C": "Điều trị nội khoa bằng kháng sinh",
+        "D": "Mổ mở cắt túi mật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Một phụ nữ mang thai tuần thứ 24 xuất hiện triệu chứng của cơn đau quặn mật, xử trí thích hợp:",
+      "options": {
+        "A": "Thay đổi chế độ ăn",
+        "B": "Phẫu thuật nội soi cắt túi mật",
+        "C": "Sử dụng thuốc chống co thắt",
+        "D": "Theo dõi không xử trí gì"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Bệnh nhân nam 54 tuổi được chẩn đoán viêm túi mật cấp do sỏi đã đau bụng 28 giờ, xử trí thích hợp:",
+      "options": {
+        "A": "Phẫu thuật nội soi cắt túi mật trong vòng 72h.",
+        "B": "Điều trị nội khoa và cắt túi mật trì hoãn sau 6 tuần",
+        "C": "Điều trị kháng sinh, giảm đau và cắt túi mật sau khi hết triệu chứng",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Hình ảnh trên mô tả kỹ thuật:",
+      "options": {
+        "A": "Chụp túi mật qua da",
+        "B": "Mở thông túi mật ra da",
+        "C": "Dẫn lưu túi mật xuyên gan ra da",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Một bệnh nhân nam có sỏi túi mật 10 năm, chưa ghi nhận tiền sử phẫu thuật, vào viện vì đau bụng cơn, ói và bí trung tiện. Bệnh nhân không sốt, bụng trướng, có dấu hiệu rắn bò. X quang có hình mực nước hơi. Trong trường hợp này, sỏi túi mật đã gây ra biến chứng",
+      "options": {
+        "A": "Viêm túi mật cấp",
+        "B": "Thủng túi mật",
+        "C": "Áp xe túi mật",
+        "D": "Rò túi mật - ruột"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Dấu hiệu khiến bệnh nhân được phân độ III theo Tokyo Guideline sau khi được chẩn đoán viêm túi mật cấp do sỏi là",
+      "options": {
+        "A": "Thời gian đau > 72 giờ",
+        "B": "Bệnh nhân lớn tuổi",
+        "C": "Nhiệt độ cơ thể 39,5°C",
+        "D": "Huyết áp 85/ 55 mmHg C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Bệnh nhân vào viện vì đau bụng hạ sườn phải lan ra sau lưng. Vài giờ sau bệnh nhân sốt cao và lạnh run, không sụt cân. Bệnh nhân không ngứa. Dấu hiệu còn thiếu trên bệnh nhân để hoàn chỉnh tam chứng Charcot\" là:",
+      "options": {
+        "A": "Tụt huyết áp",
+        "B": "Tiêu phân đen",
+        "C": "Tiêu phân bạt màu",
+        "D": "Vàng da"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Một bệnh nhân nam 70 tuổi có sỏi túi mật hiện lơ mơ, tăng men gan, giảm chức năng thận. Theo Tokyo guidelines 2018, xử trí thích hợp là",
+      "options": {
+        "A": "Phẫu thuật nội soi cắt tủi mật",
+        "B": "Điều trị nội khoa bằng kháng sinh",
+        "C": "Dẫn lưu túi mật ra da hoặc dẫn lưu dưới hướng dẫn siêu âm",
+        "D": "Mổ mở cắt túi thật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Một bệnh nhân vào viện vì đau bụng sau khi ăn cơm 30 phút, đau ở vùng thượng vị, kèm ói 1 lần ra thức ăn. Khám không vàng da. Dấu hiệu trên bệnh nhân gợi ý bệnh lý đường mật",
+      "options": {
+        "A": "Không vàng da",
+        "B": "Đau bụng sau ăn 30 phút",
+        "C": "Đau thượng vị",
+        "D": "Có ói"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Một bệnh nhân vào viện vì đau bụng hạ sườn phải sau ăn 30 phút, có tiền sử sỏi túi mật chưa phẫu thuật. Khám dấu Murphy (+), sốt. Để góp phần chẩn đoán viêm túi mật do sỏi, kết quả siêu âm mong đợi là:",
+      "options": {
+        "A": "Túi mặt căng to",
+        "B": "Dịch dưới gan",
+        "C": "Thành túi mật dày",
+        "D": "Túi mật thành mỏng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Yếu tố nào sau đây không phải là yếu tố nguy cơ của sỏi cholesterol?",
+      "options": {
+        "A": "Tuổi từ 40 trở lên.",
+        "B": "Thể trạng mập.",
+        "C": "Giới nữ.",
+        "D": "Nhiễm trùng đường mật."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Bệnh nhân nam 60 tuổi nhập viện vì đau thượng vị, sốt 39°C. Khám ghi nhận huyết áp 85/60 mmHg, mạch 120 lần/phút, lơ mơ, tiểu ít. Xét nghiệm: bạch cầu tăng cao, creatinin tăng. Siêu âm bụng: túi mật căng, thành dày, có sỏi. Xử trí thích hợp nhất là:",
+      "options": {
+        "A": "Phẫu thuật nội soi cắt túi mật",
+        "B": "Dẫn lưu túi mật qua da dưới hướng dẫn siêu âm",
+        "C": "Điều trị nội khoa bằng kháng sinh đơn thuần",
+        "D": "Mổ mở cắt túi mật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Viêm túi mật cấp do sỏi chiếm tỷ lệ bao nhiêu trong các trường hợp viêm túi mật cấp trên lâm sàng?",
+      "options": {
+        "A": "0.95",
+        "B": "0.2",
+        "C": "0.05",
+        "D": "0.5"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

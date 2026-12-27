@@ -1,0 +1,979 @@
+{
+  "id": "chan-thuong-va-vet-thuong-bung",
+  "title": "Chấn thương & Vết thương bụng",
+  "category": "Ngoại bệnh lý I",
+  "source": "raw_pdfs/CHẤN_THƯƠNG_&_VẾT_THƯƠNG_BỤNG_Ngoại_bệnh_lý_I_81_câu_hỏi.pdf",
+  "totalQuestions": 81,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Trong vết thương thấu bụng, tạng nào bị thủng thường gặp nhất:",
+      "options": {
+        "A": "Gan",
+        "B": "Lách",
+        "C": "Ruột non",
+        "D": "Ruột già"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Ở BN bị chấn thương bụng kín, tạng thường bị tổn thương nhất là:",
+      "options": {
+        "A": "Gan",
+        "B": "Lách",
+        "C": "Thận",
+        "D": "Ruột"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Ở BN có vết thương thấu bụng, tạng thường bị tổn thương nhất là:",
+      "options": {
+        "A": "Gan",
+        "B": "Lách",
+        "C": "Thận",
+        "D": "Ruột non"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Tổn thương nào sau đây trong chấn thương bụng kín là hậu quả của lực do đè nén gây ra:",
+      "options": {
+        "A": "Tổn thương động mạch thận",
+        "B": "Rách mạc treo ruột non",
+        "C": "Dập xoắn cuống thận",
+        "D": "Vỡ cơ hoành"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Chấn thương bụng kín là:",
+      "options": {
+        "A": "Vết thương bụng và vết thương tạng",
+        "B": "Dao đâm vào thành ngực",
+        "C": "Đánh trực tiếp từ một vật cùn",
+        "D": "Té ghế"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Tổn thương tạng đặc thường gặp nhất trong chấn thương bụng kín theo thứ tự lần lượt là",
+      "options": {
+        "A": "Lách > gan > thận > tụy",
+        "B": "Gan > lách > tụy > thận",
+        "C": "Lách > thận > tụy > gan",
+        "D": "Lách > tụy > gan > thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Tổn thương tạng rỗng thường gặp nhất trong chấn thương bụng kín là:",
+      "options": {
+        "A": "Ruột non và đại tràng",
+        "B": "Ruột non và bàng quang",
+        "C": "Ruột non và dạ dày",
+        "D": "Ruột non và túi mật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Phần ruột non hay bị tổn thương nhất trong chấn thương bụng kín là:",
+      "options": {
+        "A": "Hỗng tràng đoạn đầu và hồi tràng đoạn đầu",
+        "B": "Hỗng tràng đoạn đầu và hồi tràng đoạn cuối",
+        "C": "Hỗng tràng đoạn cuối và hồi tràng đoạn đầu",
+        "D": "Hỗng tràng đoạn cuối và hồi tràng đoạn cuối"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Phát biểu nào sau đây là ĐÚNG khi nói về chấn thương bụng:",
+      "options": {
+        "A": "Nguyên nhân của chấn thương bụng kín thường là do tai nạn giao thông",
+        "B": "Bệnh nhân có biểu hiện lâm sàng là xuất huyết nội do các mạch máu lớn thường bị tổn thương",
+        "C": "Bệnh nhân cần được phẫu thuật ngay lập tức để thám sát và cầm máu",
+        "D": "Cả a, b và c đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Bệnh nhân bị chấn thương bụng có thể biểu hiện bằng các hội chứng lâm sàng sau đây, TRỪ:",
+      "options": {
+        "A": "Hội chứng viêm phúc mạc",
+        "B": "Hội chứng xuất huyết nội",
+        "C": "Hội chứng xuất huyết tiêu hoá",
+        "D": "Hội chứng tắc ruột"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Ở BN bị chấn thương bụng kín, CT được chỉ định trong các trường hợp sau đây, TRỪ:",
+      "options": {
+        "A": "Bệnh nhân bị đa chấn thương",
+        "B": "Bệnh nhân có sinh hiệu không ổn định",
+        "C": "Nghi có tổn thương tạng đặc",
+        "D": "Tổn thương trong xoang bụng được nghĩ là nghiêng về hướng điều trị bảo tồn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Chọc rửa xoang phúc mạc chẩn đoán (DPL: diagnostic peritoneal lavage) trong chấn thương và vết thương bụng KHÔNG có vai trò trong:",
+      "options": {
+        "A": "Xác định có vỡ tạng rỗng",
+        "B": "Xác định có vỡ tạng đặc",
+        "C": "Xác định có xuất huyết nội, ngay cả lượng rất ít",
+        "D": "Xác định một vết thương có thấu bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Trong chấn thương bụng, chọc rửa xoang phúc mạc chẩn đoán (DPL: diagnostic peritoneal lavage) được chỉ định khi:",
+      "options": {
+        "A": "Đã khẳng định bụng ngoại khoa nhưng chưa xác định được tổn thương",
+        "B": "Nghi ngờ bụng ngoại khoa",
+        "C": "Cần loại trừ bụng ngoại khoa trước khi tiến hành phẫu thuật ngoài bụng",
+        "D": "Câu b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Siêu âm có các vai trò sau trong chấn thương bụng kín, TRỪ:",
+      "options": {
+        "A": "Xác định hơi tự do trong xoang bụng",
+        "B": "Xác định dịch tự do trong xoang bụng",
+        "C": "Xác định tổn thương tạng đặc",
+        "D": "Đánh giá mức độ tổn thương tạng đặc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Khối máu tụ trong lách hay quanh lách trong chấn thương vỡ lách có đặc điểm nào sau đây:",
+      "options": {
+        "A": "Phản âm kém hơn phản âm của chủ mô lách",
+        "B": "Phản âm bằng phản âm của chủ mô lách",
+        "C": "Phản âm dày hơn phản âm của chủ mô lách",
+        "D": "Câu a và b đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Để đánh giá chính xác mức độ tổn thương các tạng đặc (gan, lách) ở một BN bị chấn thương bụng kín, biện pháp được chọn lựa trước tiên là:",
+      "options": {
+        "A": "Siêu âm bụng",
+        "B": "CT bụng có cản quang",
+        "C": "CT bụng không cản quang",
+        "D": "Chụp chọn lọc động mạch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Tiểu máu đại thể và đau trên xương mu thường sau chấn thương khung chậu thường là do tổn thương cơ quan nào:",
+      "options": {
+        "A": "Niệu quản",
+        "B": "Niệu đạo",
+        "C": "Bàng quang",
+        "D": "Thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Trong chấn thương bụng kín, phát biểu về Gan dưới đây đúng nhất là:",
+      "options": {
+        "A": "Gan là một tạng ít mạch máu và ít nguy cơ tổn thương trong chấn thương bụng kín",
+        "B": "Gan là tạng rỗng lớn nhất trong ổ bụng và có trách nhiệm sản xuất và lưu trữ mật",
+        "C": "Gan nằm dưới hạ sườn trái và có chức năng lọc vi khuẩn từ máu",
+        "D": "Gan nằm dưới hạ sườn phải và có nhiệm vụ giải độc máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Dấu hiệu Kehr gợi ý bệnh nhân tổn thương cơ quan:",
+      "options": {
+        "A": "Cơ hoành",
+        "B": "Lách",
+        "C": "Gan",
+        "D": "Thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Vai trò của chụp cắt lớp điện toán ổ bụng trong chấn thương bụng kín, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Giúp đánh giá mức độ tổn thương tạng đặc.",
+        "B": "Được chỉ định chủ yếu ở bệnh nhân huyết động ổn định",
+        "C": "Được chỉ định chủ yếu ở bệnh nhân có chỉ định phẫu thuật",
+        "D": "Chỉ định khi có nghi ngờ khi thăm khám bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Chẩn đoán bệnh nhân chấn thương bụng kín, điều nào sau đây là đúng:",
+      "options": {
+        "A": "Chỉ định mổ tuyệt đối khi không xác định được cơ chế chấn thương",
+        "B": "Xác định tạng chấn thương và mức độ trầm trọng của chấn thương",
+        "C": "Hồi sức cấp cứu các dấu hiệu sinh tồn ngay khi tiếp cận bệnh nhân",
+        "D": "Câu B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Siêu âm bụng cấp cứu trong chấn thương bụng (FAST) được viết tắt từ những từ nào:",
+      "options": {
+        "A": "Focused assessment with sonography in trauma",
+        "B": "Focused abdominal with sonography in trauma",
+        "C": "Focused assistant with sonography in trauma",
+        "D": "Focused abdominal with sonography for trauma"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Khi thực hiện FAST, người siêu âm sẽ khảo sát bao nhiêu khoang:",
+      "options": {
+        "A": "3 khoang",
+        "B": "4 khoang",
+        "C": "5 khoang",
+        "D": "6 khoang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Biện pháp đầu tay để chẩn đoán chảy máu trong ổ bụng sau CTB là:",
+      "options": {
+        "A": "Chọc dò ổ bụng",
+        "B": "Siêu âm bụng",
+        "C": "Chụp CT scan",
+        "D": "Chụp X quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Chụp CT-scan có ít dịch trong ổ bụng, thương tổn nghi ngờ nhiều nhất là:",
+      "options": {
+        "A": "Vỡ gan",
+        "B": "Vỡ lách",
+        "C": "Vỡ ruột",
+        "D": "Tất cả đều có thể"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Dấu hiệu nào sau đây chứng tỏ máu đang chảy trong ổ bụng:",
+      "options": {
+        "A": "Huyết áp tụt dần trong quá trình theo dõi",
+        "B": "Huyết áp dao động",
+        "C": "Tụt huyết áp khi thay đổi tư thế",
+        "D": "Cả 3 câu trên đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Nghi ngờ có tổn thương tạng rỗng trong chấn thương bụng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chọc rửa ổ bụng, hút ra máu đỏ loãng",
+        "B": "Dịch ổ bụng lượng ít trên CT scan nhưng không có tổn thương tạng đặc",
+        "C": "Hơi tự do trong ổ bụng",
+        "D": "Cảm ứng phúc mạc khắp bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Các biện pháp chẩn đoán hình ảnh ít có giá trị trong chẩn đoán vỡ tạng rỗng sau CTBK, nguyên nhân:",
+      "options": {
+        "A": "Hơi tự do ít nên khó phát hiện trên phim X quang",
+        "B": "Siêu âm chỉ có thể chẩn đoán được vỡ tạng đặc",
+        "C": "Dịch ổ bụng và hơi tự do thường nhầm lẫn là quai ruột trên CT scan",
+        "D": "Câu A, B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Dấu hiệu nào chẩn đoán chắc chắn vết thương thấu bụng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Lòi ruột và mạc nối ra vết thương",
+        "B": "Vết thương do đạn bắn vào vùng bụng",
+        "C": "Đau xung quanh vết thương khi ấn",
+        "D": "Thăm trực tràng có máu dính găng tay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Bệnh nhân chấn thương gan, trên siêu âm thấy vết thương sâu 2cm và tụ máu dưới bao <50% thể tích bề mặt gan. Bệnh nhân được phân loại như thế nào:",
+      "options": {
+        "A": "Vỡ gan độ I",
+        "B": "Vỡ gan độ II",
+        "C": "Vỡ gan độ III",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Bệnh nhân chấn thương gan, trên CT scan thấy vết thương sâu 2cm và tụ máu dưới bao <50% thể tích bề mặt gan. Bệnh nhân được phân loại như thế nào:",
+      "options": {
+        "A": "Vỡ gan độ I",
+        "B": "Vỡ gan độ II",
+        "C": "Vỡ gan độ III",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Để phát hiện sớm nhất vết thủng nhỏ của đại tràng hoặc tá tràng trong chấn thương bụng kín, người ta sẽ dựa vào:",
+      "options": {
+        "A": "Theo dõi lâm sàng",
+        "B": "Chụp CT Scan ổ bụng",
+        "C": "Nội soi phúc mạc",
+        "D": "Chụp ruột có bơm thuốc cản quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Phát hiện nhạy nhất thương tổn trong chấn thương bụng trước đây là:",
+      "options": {
+        "A": "Khám và theo dõi lâm sàng",
+        "B": "Chụp CT Scan",
+        "C": "X Quang hoặc siêu âm bụng",
+        "D": "Chọc rửa ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong chấn thương bụng kín có chọc rửa ổ phúc mạc thì dấu hiệu nào sau đây được cho là dương tính:",
+      "options": {
+        "A": "Hút dễ dàng máu tự do qua catether 10ml",
+        "B": "Hồng cầu trong dịch rửa ổ bụng trên 100.000/mm³",
+        "C": "Có hiện diện của mật, nước tiểu hoặc dịch ruột",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Xét nghiệm nào sau đây của dịch rửa ổ bụng khi theo dõi chấn thương bụng kín được xem là không có giá trị chẩn đoán thương tổn trong phúc mạc:",
+      "options": {
+        "A": "Hồng cầu",
+        "B": "Bạch cầu",
+        "C": "Ure",
+        "D": "Bilirubin"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Chẩn đoán vỡ tạng rỗng trong CTBK, phát biểu nào là SAI:",
+      "options": {
+        "A": "Các biện pháp chẩn đoán hình ảnh rất có giá trị trong chẩn đoán vỡ tạng rỗng",
+        "B": "Đau bụng kéo dài, vị trí đau cố định",
+        "C": "Đề kháng thành bụng ngày càng rõ dần",
+        "D": "Trong trường hợp nghi ngờ có thể thực hiện chọc rửa ổ bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Vết thương bụng do bạch khí, chỉ định mở bụng thăm dò khi: CHỌN CÂU SAI",
+      "options": {
+        "A": "Phản ứng phúc mạc",
+        "B": "Lòi ruột hay mạc nối qua vết thương",
+        "C": "Sonde dạ dày ra dịch mật",
+        "D": "Tình trạng bụng không thể theo dõi được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Chỉ định mở bụng trong chấn thương, vết thương bụng: CHỌN CÂU SAI",
+      "options": {
+        "A": "Hơi tự do trong ổ bụng",
+        "B": "Lòi ruột, mạc nối hoặc dịch tiêu hóa qua vết thương",
+        "C": "Vỡ gan với huyết động học ổn định",
+        "D": "Vỡ hoặc thủng cơ hoành"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Trong trường hợp nào sau đây, một BN bị chấn thương bụng kín có chỉ định phẫu thuật:",
+      "options": {
+        "A": "Viêm phúc mạc toàn diện",
+        "B": "Huyết áp 80/50 mmHg",
+        "C": "Bụng trướng",
+        "D": "Câu a, b và c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trong trường hợp nào sau đây, một BN bị vết thương bụng có chỉ định phẫu thuật:",
+      "options": {
+        "A": "Huyết áp khi nhập viện 100/65 mmHg",
+        "B": "Thông dạ dày có ít máu lẫn trong dịch vị",
+        "C": "Thăm trực tràng có máu",
+        "D": "Bụng ấn đau vùng quanh vết thương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong trường hợp nào sau đây, tổn thương tạng đặc ở một BN bị chấn thương bụng kín có chỉ định can thiệp phẫu thuật tuyệt đối:",
+      "options": {
+        "A": "Tổn thương độ IV trở lên",
+        "B": "Sinh hiệu không ổn định",
+        "C": "Có tổn thương tạng rỗng phối hợp",
+        "D": "Không có điều kiện theo dõi sát tình trạng BN"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Yếu tố nào sau đây đóng vai trò quan trọng nhất để có chỉ định điều trị bảo tồn (không phẫu thuật) tổn thương tạng đặc ở một BN bị chấn thương bụng kín, nếu như BN không có tổn thương tạng rỗng phối hợp:",
+      "options": {
+        "A": "Sinh hiệu",
+        "B": "Mức độ tổn thương (trên CT có cản quang)",
+        "C": "Khám bụng",
+        "D": "Lượng dịch trong xoang bụng trên siêu âm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Nguyên tắc điều trị bảo tồn một trường hợp vỡ tạng đặc KHÔNG bao gồm:",
+      "options": {
+        "A": "Nghĩ ngơi",
+        "B": "Ăn nhẹ",
+        "C": "Theo dõi sinh hiệu BN mỗi giờ cho đến khi sinh hiệu trở về bình thường",
+        "D": "Xét nghiệm Hct mỗi 6 giờ trong 24 đến 48 giờ đầu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Phẫu thuật bảo tồn lách (khâu lách, cắt lách bán phần) được chỉ định khi có những điều kiện sau, TRỪ:",
+      "options": {
+        "A": "Bệnh nhân trẻ tuổi",
+        "B": "Được CT đánh giá mức độ tổn thương trước mổ",
+        "C": "Tổn thương lách đơn giản (độ 1-2)",
+        "D": "Không có tổn thương phối hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Biến chứng đáng ngại nhất của phẫu thuật cắt lách ở BN bị chấn thương bụng kín là:",
+      "options": {
+        "A": "Nhiễm trùng huyết tối cấp",
+        "B": "Tụ dịch dưới hoành",
+        "C": "Hoại tử bờ cong lớn dạ dày",
+        "D": "Viêm tuỵ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Khi cho BN bị cắt lách do chấn thương bụng kín vỡ lách xuất viện, cần dặn dò BN điều gì sau đây:",
+      "options": {
+        "A": "Chủng ngừa pneumococcus, haemophilus, meningococcus",
+        "B": "Không lao động nặng trong 6 tháng",
+        "C": "Sử dụng kháng sinh dự phòng suốt đời",
+        "D": "Chủng ngừa Pseudomonas, Streptococcus"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Xử trí khi gặp một trường hợp vết thương thấu bụng:",
+      "options": {
+        "A": "Che phủ tạng phòi ra ngoài bằng băng ướt, sạch",
+        "B": "Di chuyển bệnh nhân tư thế nằm ngửa hai chân co",
+        "C": "Che phủ vết thương bằng khăn giấy khô",
+        "D": "Không chạm vào và để vết thương hở"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Xử trí khi gặp vết thương bụng do dao đâm là rút dao ra khỏi thành bụng, băng ép và chuyển ngay đến cơ sở y tế gần nhất.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Đa số vỡ lách được xử trí bằng cách:",
+      "options": {
+        "A": "Khâu lách",
+        "B": "Cắt bán phần lách",
+        "C": "Cắt toàn phần lách",
+        "D": "Bảo tồn không mổ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Chỉ định mở bụng trong chấn thương, vết thương bụng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm phúc mạc",
+        "B": "Lòi ruột, mạc nối",
+        "C": "Vết thương đâm hạ sườn (P)",
+        "D": "Hơi tự do ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Thám sát vết thương khi nghi ngờ vết thương thấu bụng là một biện pháp rất tốt để xác định tính chất thấu bụng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thực hiện tại phòng mổ",
+        "B": "Có thể thực hiện bằng cách gây tê tại chỗ",
+        "C": "Thực hiện tại phòng cấp cứu nhằm nhanh chóng xác định tính chất thấu bụng của vết thương",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Điều kiện điều trị bảo tồn trong chấn thương gan lách là:",
+      "options": {
+        "A": "Huyết động học không ổn định",
+        "B": "Thương tổn trên CT scan là nhẹ và vừa",
+        "C": "Đặt sonde tiểu có máu đại thể",
+        "D": "Bệnh nhân truyền >1 đơn vị máu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Dấu hiệu có chỉ định mở bụng kiểm tra trong chấn thương bụng kín là:",
+      "options": {
+        "A": "Bệnh đau bụng nhiều",
+        "B": "Bệnh có nôn mửa nhiều",
+        "C": "Bệnh có gõ đục vùng thấp nhiều",
+        "D": "Bệnh có bụng cứng hoặc chướng nhiều"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Việc làm cần thiết nhất trước một chấn thương bụng kín là:",
+      "options": {
+        "A": "Cho chụp phim bụng đứng nhiều lần",
+        "B": "Cho siêu âm bụng nhiều lần",
+        "C": "Cho thử hồng cầu nhiều lần",
+        "D": "Cho khám và theo dõi bụng nhiều lần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Đối với loại tổn thương bụng nào sau đây là có chỉ định mở bụng ngay:",
+      "options": {
+        "A": "Vết thương bụng do dao đâm",
+        "B": "Chấn thương bụng do trâu húc",
+        "C": "Vết thương bụng do bom mìn",
+        "D": "Chấn thương bụng do bị đá"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Thái độ xử trí nào sau đây là thích hợp trước một vết thương đâm thấu bụng:",
+      "options": {
+        "A": "Chỉ định mở bụng ngay",
+        "B": "Chỉ băng ép,làm vệ sinh và lưu theo dõi tình trạng bụng",
+        "C": "Gây tê, cắt lọc tại chổ và băng ép theo dõi",
+        "D": "Mở cắt lọc tối thiểu và xử lý tuỳ kết quả kiểm tra đáy vết thương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Vai trò của soi ổ bụng trong thám sát và điều trị vết thương bụng do bạch khí: CHỌN CÂU SAI",
+      "options": {
+        "A": "Xác định tính chất thấu bụng của vết thương",
+        "B": "Chỉ định ở bệnh nhân huyết động không ổn định",
+        "C": "Xác định tốt các tổn thương tạng, đặc biệt: gan, lách, cơ hoành",
+        "D": "Tránh được các mở bụng “không có ích”"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Một nạn nhân bị tai nạn giao thông do càng xe đánh vào mạn sườn trái, sau đó nhập viện. Dấu hiệu chắc chắn nhất để chẩn đoán hội chứng chảy máu trong là:",
+      "options": {
+        "A": "Chọc dò bụng ra máu không đông",
+        "B": "Siêu âm có dịch trong ổ bụng",
+        "C": "CT scan thấy mạch máu đang chảy",
+        "D": "Hematocrit tăng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Chuẩn bị trước mổ bệnh nhân chấn thương bụng và vết thương bụng:",
+      "options": {
+        "A": "Đặt đường truyền tĩnh mạch với kim hay ống thông luồn khẩu kính lớn",
+        "B": "Kháng sinh dự phòng với liều cao trước mổ và được tiếp tục cho đến khi chấm dứt phẫu thuật",
+        "C": "Chụp ít nhất một phim X quang bụng và ngực",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Một bệnh nhân nam 22 tuổi vào viện vì có vết thương do đạn bắn vùng hông phải. Khi thăm khám bụng thì huyết động học vẫn bình thường. Chụp cắt lớp vi tính nghi ngờ tổn thương trực tràng đoạn ngoài phúc mạc. Soi trực tràng thấy có máu trong lòng trực tràng, nhưng không nhận biết được vị trí của thương tổn. Khi mở bụng, không tìm thấy bất kỳ tổn thương nào khác trong ổ bụng. Bước tiếp theo tốt nhất nên làm gì:",
+      "options": {
+        "A": "Mở hậu môn nhân tạo kiểu đầu tận, bơm rửa đầu xa trực tràng và đặt dẫn lưu trước xương cùng",
+        "B": "Mở hậu môn nhân tạo kiểu đầu tận",
+        "C": "Di động đoạn dưới của trực tràng, tìm và khâu vết thương",
+        "D": "Không làm gì cả và đóng bụng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Bệnh nhân nữ, 14 tuổi, chạy xe đạp rơi xuống rãnh nước bị tay lái đập vào bụng. Lúc nhập viện, bệnh nhân than buồn nôn, nôn, và đau bụng lan ra giữa lưng. Bệnh nhân có huyết động ổn định và chỉ than đau vùng thượng vị. Chụp cắt lớp vi tính cho thấy khối máu tụ tá tràng khoảng 3cm, gần như gây tắc lòng D1 tá tràng. Bước tiếp theo tốt nhất nên làm gì:",
+      "options": {
+        "A": "Mở bụng thám sát và dẫn lưu khối máu tụ",
+        "B": "Phẫu thuật Whipple (phẫu thuật cắt khối tá tụy)",
+        "C": "Đặt ống thông dạ dày và TPN",
+        "D": "Triệt môn vị và nối vị tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Bệnh nhân chấn thương lách có chỉ định điều trị phẫu thuật khi",
+      "options": {
+        "A": "Bệnh nhân trên 55 tuổi",
+        "B": "CT scan có hơi tự do",
+        "C": "Siêu âm bụng có dịch lượng nhiều",
+        "D": "Sinh hiệu ổn định"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Bệnh nhân nam bị tai nạn xe máy té đập phần bụng xuống đường, đau nhiều hạ sườn trái, khi hít sâu đau lan lên vai trái, huyết áp 100/ 60 mmHg. Chụp CT scan thấy tụ máu dưới bao khoảng 40%, kèm nhu mô rách 2 cm, không có hơi tự do, máu ổ bụng lượng trung bình. Xử trí trong tình huống này là",
+      "options": {
+        "A": "Mở bụng thám sát",
+        "B": "Can thiệp gây tắc mạch",
+        "C": "Thực hiện FAST",
+        "D": "Điều trị không phẫu thuật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Bệnh nhi 12 tuổi chạy xe đạp xuống dốc bị ghi đông đạp vào vùng thượng vị khoảng 5 giờ. Đau nhiều kèm ói, sốt cao. Khám bé môi khô, lưỡi dơ, có dấu bầm thượng vị, bụng trướng, bụng gồng cứng. Tạng bị tổn thương cao nhất trong trường hợp này là",
+      "options": {
+        "A": "Dạ dày",
+        "B": "Tá tràng",
+        "C": "Tụy",
+        "D": "Gan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Bệnh nhân vào viện do ghi đông xe đạp đập vào vùng thượng vị sơ sụp ở gà. Khám ghi nhận mạch 110 lần/ phút, nhiệt độ 37,5, huyết áp 110/60mmHg, bụng có vết bầm hình tròn ở thượng vị, ấn đau khắp bụng. Siêu âm ghi nhận dịch ổ bụng. X quang có hình ảnh rigler. Xử trí tiếp theo là",
+      "options": {
+        "A": "Mổ thám sát ở bụng ngay",
+        "B": "Theo dõi sát và truyền dịch",
+        "C": "Chụp CT bụng có cản quang",
+        "D": "Chọc hút dịch ổ bụng làm xét nghiệm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Bệnh nhân nam bị tai nạn ô tô, đập vùng hạ sườn phải. Vào viện mạch 100 lần/phút, HA 100/60 mm Hg. Được truyền dịch qua 2 đường truyền kim lớn. Sau 30 phút, bệnh nhân hốt hoảng, mạch 110 lần/phút, HA 90/60 mmHg. Vấn đề của bệnh nhân phù hợp nhất là:",
+      "options": {
+        "A": "Phản vệ do truyền dịch",
+        "B": "Sốc thần kinh",
+        "C": "Lo lắng làm tăng thông khí",
+        "D": "Chảy máu ổ bụng tiến triển"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Bệnh nhân nam vào viện sau tai nạn ô tô. Khám ban đầu ghi nhận mạch 120 lần/phút, có dấu hiệu sealbelt trên bụng. Bác sĩ tiến hành siêu âm FAST và đã khảo sát màng ngoài tim, hố gan, hố lách và hố thượng thận. Vị trí cần đặt đầu dò tiếp theo nhằm mục đích khảo sát",
+      "options": {
+        "A": "Khoang màng phổi",
+        "B": "Đại tràng xích ma",
+        "C": "Bàng quang",
+        "D": "Túi cùng Douglas"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Nam bệnh nhân bị chấn thương bụng do tay lái xe đạp đập vào vùng thượng vị. Hình ảnh X- quang cho thấy liềm hơi dưới cơ hoành. Khám lâm sàng ghi nhận đau bụng toàn bộ, siêu âm có dịch ổ bụng. Những dấu hiệu này gợi ý tổn thương nào?",
+      "options": {
+        "A": "Tắc ruột cơ học",
+        "B": "Chảy máu trong ổ bụng tiến triển",
+        "C": "Vỡ tạng rỗng",
+        "D": "Thủng ổ loét dạ dày tá tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Để chẩn đoán sớm nhất và chắc chắn vỡ tạng rỗng ở bệnh nhân sau chấn thương bụng kín (CTBK), người ta thường dựa vào:",
+      "options": {
+        "A": "Siêu âm và X-quang bụng.",
+        "B": "Chọc rửa phúc mạc.",
+        "C": "Dịch ổ bụng và hơi tự do trên CT scan.",
+        "D": "Nội soi phúc mạc."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Trong trường hợp nào sau đây, một bệnh nhân bị vết thương bụng có chỉ định phẫu thuật:",
+      "options": {
+        "A": "Huyết áp khi nhập viện 100/65 mmHg.",
+        "B": "Thông dạ dày có ít máu lẫn trong dịch vị.",
+        "C": "Bụng ấn đau vùng quanh vết thương.",
+        "D": "Thăm trực tràng có máu."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Các yếu tố nào có thể gây ảnh hưởng đến kết quả thăm khám lâm sàng trong chấn thương bụng kín?",
+      "options": {
+        "A": "Dùng thuốc giảm đau.",
+        "B": "Chấn thương tủy sống hoặc sọ não kết hợp.",
+        "C": "Uống rượu bia.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Chẩn đoán vỡ tạng rỗng trong chấn thương bụng kín, phát biểu nào là SAI:",
+      "options": {
+        "A": "Đề kháng thành bụng ngày càng rõ dần.",
+        "B": "Dịch ổ bụng lượng nhiều nên dễ phát hiện trên siêu âm.",
+        "C": "<20% các trường hợp có hơi trong ổ bụng phát hiện được.",
+        "D": "Có vết tụ máu, trầy xát trên thành bụng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Bệnh nhân nam 27 tuổi bị chấn thương bụng kín sau tai nạn giao thông. Bệnh nhân tỉnh, huyết động ổn định. Siêu âm ổ bụng ghi nhận vùng tụ dịch dạng echo kém nằm dưới bao gan, chiếm khoảng 30% diện tích bề mặt thùy phải gan, kèm theo một đường rách nhu mô gan sâu khoảng 2 cm. Theo phân loại tổn thương gan của American Association for the Surgery of Trauma, mức độ tổn thương gan phù hợp nhất là:",
+      "options": {
+        "A": "Không xếp loại được theo phân loại này",
+        "B": "Độ III",
+        "C": "Độ I",
+        "D": "Độ II"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Bệnh nhân nam 27 tuổi nhập viện sau tai nạn giao thông gây chấn thương bụng kín. Bệnh nhân tỉnh, huyết áp 120/75 mmHg, mạch 90 lần/phút, bụng đau nhẹ vùng hạ sườn trái, không có phản ứng thành bụng. CT scan bụng có cản quang ghi nhận: đường rách nhu mô lách sâu khoảng 6 cm, lan đến rốn lách, tụ máu dưới bao lách chiếm khoảng 50% diện tích bề mặt lách, dịch tự do ổ bụng lượng ít, không thấy thoát thuốc cản quang. Xử trí phù hợp nhất trong trường hợp này là:",
+      "options": {
+        "A": "Phẫu thuật khâu bảo tồn lách",
+        "B": "Can thiệp mạch cầm máu",
+        "C": "Điều trị bảo tồn và theo dõi sát",
+        "D": "Phẫu thuật cắt lách"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Bệnh nhân nam 28 tuổi nhập viện sau chấn thương bụng kín do tai nạn giao thông. Bệnh nhân đau bụng tăng dần, mạch 110 lần/phút, huyết áp 95/60 mmHg. Khám bụng chướng nhẹ, ấn đau lan tỏa. Bác sĩ nghi ngờ chảy máu trong ổ bụng và cần một phương pháp nhanh, ít xâm lấn và có thể thực hiện ngay tại giường để đánh giá ban đầu. Biện pháp phù hợp nhất để thăm dò ban đầu trong trường hợp này là:",
+      "options": {
+        "A": "Chụp X-quang bụng",
+        "B": "Siêu âm bụng",
+        "C": "Chọc dò ổ bụng",
+        "D": "Chụp CT scan bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Bệnh nhân nam 32 tuổi bị chấn thương bụng kín do tai nạn giao thông. Bệnh nhân đau bụng tăng dần, khám có phản ứng thành bụng. Tuy nhiên, các phương tiện chẩn đoán hình ảnh ban đầu chưa ghi nhận dấu hiệu rõ ràng của tổn thương tạng rỗng. Nguyên nhân nào sau đây giải thích hợp lý nhất vì sao ban đầu có thể bỏ sót vỡ tạng rỗng trong chấn thương bụng kín?",
+      "options": {
+        "A": "Hình ảnh hơi và dịch ổ bụng không thể phân biệt với các quai ruột trên CT",
+        "B": "Lượng hơi tự do trong ổ bụng thường rất ít ở giai đoạn sớm",
+        "C": "Siêu âm ổ bụng chỉ phát hiện dịch trong tổn thương tạng đặc",
+        "D": "Tổn thương tạng rỗng chỉ xuất hiện trên CT sau 24 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Bệnh nhân nam 30 tuổi bị chấn thương vùng bụng do tai nạn giao thông. Khi nhập viện: mạch 100 lần/phút, huyết áp 110/70 mmHg. Sau 1 giờ theo dõi: mạch 120 lần/phút, huyết áp 90/60 mmHg dù chưa ghi nhận mất dịch ra ngoài. Khám bụng đau tăng dần. Dấu hiệu nào sau đây gợi ý nhất tình trạng chảy máu đang tiếp diễn trong ổ bụng?",
+      "options": {
+        "A": "Huyết áp dao động từng thời điểm",
+        "B": "Tụt huyết áp khi thay đổi tư thế",
+        "C": "Huyết áp tụt dần trong quá trình theo dõi",
+        "D": "Nhịp tim chậm dần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Bệnh nhân nam 34 tuổi nhập viện sau tai nạn giao thông gây chấn thương bụng kín. Bệnh nhân tỉnh, huyết động ổn định, đau bụng tăng dần, có phản ứng thành bụng. CT scan bụng có cản quang ghi nhận một đường rách nhu mô gan sâu khoảng 4 cm ở thùy phải gan, kèm tụ máu dưới bao gan chiếm khoảng 30% diện tích bề mặt gan, hơi tự do trong ổ bụng và dày thành một số quai ruột, dịch ổ bụng lượng vừa. Xử trí phù hợp nhất trong trường hợp này là:",
+      "options": {
+        "A": "Phẫu thuật thăm dò ổ bụng",
+        "B": "Can thiệp mạch cầm máu",
+        "C": "Siêu âm bụng lại sau 24 giờ",
+        "D": "Điều trị bảo tồn và theo dõi sát"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Bệnh nhân nam 35 tuổi nhập viện do chấn thương vùng bụng sau tai nạn giao thông. Khám thấy bệnh nhân đau bụng tăng dần, bụng trướng, có phản ứng thành bụng lan tỏa, huyết áp 80/50 mmHg, mạch 120 lần/phút, thở 24 lần/phút. Siêu âm FAST ghi nhận dịch tự do ổ bụng lượng nhiều. Xử trí phù hợp nhất trong trường hợp này là:",
+      "options": {
+        "A": "Chọc dò ổ bụng chẩn đoán",
+        "B": "Chụp CT scan bụng có cản quang",
+        "C": "Theo dõi lâm sàng và làm lại siêu âm sau 6 giờ",
+        "D": "Mở bụng thăm dò cấp cứu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Bệnh nhân nam 29 tuổi nhập viện vì vết thương bụng do dao đâm. Bác sĩ cân nhắc chỉ định mở bụng thăm dò cấp cứu. Trong các dấu hiệu sau, dấu hiệu nào không phải là chỉ định mở bụng thăm dò ngay?",
+      "options": {
+        "A": "Sonde dạ dày hút ra dịch mật",
+        "B": "Ruột hoặc mạc nối lòi ra qua vết thương thành bụng",
+        "C": "Bệnh nhân có phản ứng phúc mạc rõ",
+        "D": "Không thể theo dõi tình trạng bụng trên lâm sàng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Thái độ xử trí nào sau đây là thích hợp trước một vết thương đâm vào thành bụng:",
+      "options": {
+        "A": "Chỉ định mở bụng.",
+        "B": "Băng ép, làm vệ sinh và lưu theo dõi tình trạng bụng.",
+        "C": "Gây tê, cắt lọc tại chỗ và băng ép theo dõi. thương",
+        "D": "Mở cắt lọc tối thiểu và xử lý tuỳ theo đáy vết"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}
