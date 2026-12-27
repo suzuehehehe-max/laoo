@@ -1,7 +1,19 @@
 export const STORAGE_PREFIX = 'medquiz_progress_v1_';
 export const THEME_KEY = 'medquiz_theme';
+export const ACCENT_KEY = 'medquiz_accent';
 export const FONT_SCALE_KEY = 'medquiz_font_scale';
 export const AUTO_NEXT_KEY = 'medquiz_auto_next';
+
+export const VALID_THEMES = ['light', 'dark', 'sepia'];
+export const VALID_ACCENTS = ['teal', 'blue', 'lavender', 'peach', 'amber', 'mono'];
+
+export function sanitizeTheme(value) {
+  return VALID_THEMES.includes(value) ? value : 'light';
+}
+
+export function sanitizeAccent(value) {
+  return VALID_ACCENTS.includes(value) ? value : 'teal';
+}
 
 /**
  * Load saved progress (answers, bookmarks, notes) for a given quizId from localStorage.
@@ -71,7 +83,7 @@ export function getQuizSummaryStats(quiz, liveOverride = null) {
 }
 
 /**
- * Build a portable JSON backup object containing all saved quiz progress + UI preferences.
+ * Build a portable JSON backup object containing all saved quiz progress + study preferences.
  */
 export function buildBackupPayload(quizSets) {
   const quizzes = {};
@@ -95,7 +107,6 @@ export function buildBackupPayload(quizSets) {
     version: 1,
     exportedAt: new Date().toISOString(),
     preferences: {
-      theme: localStorage.getItem(THEME_KEY) || 'light',
       fontScale: parseFloat(localStorage.getItem(FONT_SCALE_KEY) || '1') || 1,
       autoNext: localStorage.getItem(AUTO_NEXT_KEY) === 'true',
     },
@@ -105,7 +116,7 @@ export function buildBackupPayload(quizSets) {
 
 /**
  * Validate and restore a backup JSON object into localStorage.
- * Returns summary counts of restored items.
+ * Theme & accent stay local to each device and are not overwritten.
  */
 export function restoreBackupPayload(payload) {
   if (!payload || typeof payload !== 'object' || !payload.quizzes || typeof payload.quizzes !== 'object') {
@@ -138,15 +149,13 @@ export function restoreBackupPayload(payload) {
 
   let restoredPrefs = null;
   if (payload.preferences && typeof payload.preferences === 'object') {
-    const nextTheme = payload.preferences.theme === 'dark' ? 'dark' : 'light';
     const scaleNum = Number(payload.preferences.fontScale);
     const nextFontScale =
       Number.isFinite(scaleNum) && scaleNum >= 0.85 && scaleNum <= 1.3 ? scaleNum : 1;
     const nextAutoNext = Boolean(payload.preferences.autoNext);
-    localStorage.setItem(THEME_KEY, nextTheme);
     localStorage.setItem(FONT_SCALE_KEY, String(nextFontScale));
     localStorage.setItem(AUTO_NEXT_KEY, String(nextAutoNext));
-    restoredPrefs = { theme: nextTheme, fontScale: nextFontScale, autoNext: nextAutoNext };
+    restoredPrefs = { fontScale: nextFontScale, autoNext: nextAutoNext };
   }
 
   return { quizCount, answerCount, bookmarkCount, noteCount, restoredPrefs };

@@ -15,11 +15,14 @@
   --border-subtle: #e2e7e5;
   --border-strong: #c8d2ce;
 
+  /* Default accent: Teal (Xanh ngọc) */
   --accent: #0d7a6f;
   --accent-hover: #0a635a;
   --accent-soft: #e6f4f2;
   --accent-text: #095951;
+  --accent-on-solid: #ffffff;
 
+  /* Invariant semantic feedback colors: Green (Correct), Red (Wrong), Amber (Bookmark) */
   --correct: #15803d;
   --correct-bg: #eefaf2;
   --correct-border: #86efac;
@@ -47,6 +50,39 @@
   --q-font-scale: 1;
 }
 
+/* Warm Reading Paper (Vàng giấy dịu mắt) */
+[data-theme='sepia'] {
+  --bg-page: #f3ecdc;
+  --bg-surface: #fbf7ec;
+  --bg-subtle: #e9dfc8;
+  --bg-hover: #efe6d2;
+
+  --text-primary: #2b2318;
+  --text-secondary: #574a38;
+  --text-muted: #786a56;
+
+  --border-subtle: #ddd1b8;
+  --border-strong: #c5b596;
+
+  /* Keep Green / Red / Amber unmistakably distinct on warm paper */
+  --correct: #157338;
+  --correct-bg: #e7f4e9;
+  --correct-border: #7fd49c;
+
+  --wrong: #b91c1c;
+  --wrong-bg: #fae9e7;
+  --wrong-border: #eba09a;
+
+  --bookmark: #9a4a09;
+  --bookmark-bg: #f8ebd2;
+  --bookmark-border: #e5b869;
+
+  --shadow-sm: 0 1px 2px rgba(43, 35, 24, 0.05);
+  --shadow-card: 0 2px 8px rgba(43, 35, 24, 0.06), 0 1px 2px rgba(43, 35, 24, 0.04);
+  --shadow-elevated: 0 12px 32px rgba(43, 35, 24, 0.14);
+}
+
+/* Calm Dark Mode (Tối) */
 [data-theme='dark'] {
   --bg-page: #111619;
   --bg-surface: #182024;
@@ -64,6 +100,7 @@
   --accent-hover: #2cb8aa;
   --accent-soft: #133330;
   --accent-text: #6de0d4;
+  --accent-on-solid: #07201d;
 
   --correct: #34d399;
   --correct-bg: #0f2c22;
@@ -80,6 +117,129 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
   --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.28);
   --shadow-elevated: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ==========================================================================
+   6 Contrast-Verified Accent Palettes (Light / Sepia / Dark)
+   Only UI accents change; semantic Green/Red/Amber remain invariant.
+   ========================================================================== */
+
+/* 1. Teal — Xanh ngọc (Default) */
+[data-accent='teal'] {
+  --accent: #0d7a6f;
+  --accent-hover: #0a635a;
+  --accent-soft: #e6f4f2;
+  --accent-text: #095951;
+  --accent-on-solid: #ffffff;
+}
+[data-theme='sepia'][data-accent='teal'] {
+  --accent-soft: #e0efe8;
+}
+[data-theme='dark'][data-accent='teal'] {
+  --accent: #22a396;
+  --accent-hover: #2cb8aa;
+  --accent-soft: #133330;
+  --accent-text: #6de0d4;
+  --accent-on-solid: #07201d;
+}
+
+/* 2. Blue — Xanh dương */
+[data-accent='blue'] {
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #e8f0fe;
+  --accent-text: #1e40af;
+  --accent-on-solid: #ffffff;
+}
+[data-theme='sepia'][data-accent='blue'] {
+  --accent-soft: #e2eaf6;
+}
+[data-theme='dark'][data-accent='blue'] {
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-soft: #172846;
+  --accent-text: #93c5fd;
+  --accent-on-solid: #0b1930;
+}
+
+/* 3. Lavender — Tím pastel */
+[data-accent='lavender'] {
+  --accent: #7c5cbf;
+  --accent-hover: #6747ab;
+  --accent-soft: #f2edfb;
+  --accent-text: #563896;
+  --accent-on-solid: #ffffff;
+}
+[data-theme='sepia'][data-accent='lavender'] {
+  --accent-soft: #ebe4f2;
+}
+[data-theme='dark'][data-accent='lavender'] {
+  --accent: #b79ced;
+  --accent-hover: #c9b5f3;
+  --accent-soft: #271f3b;
+  --accent-text: #d5c5f7;
+  --accent-on-solid: #1a112b;
+}
+
+/* 4. Peach — Hồng đào */
+[data-accent='peach'] {
+  --accent: #d45265;
+  --accent-hover: #b83d4f;
+  --accent-soft: #fdeef0;
+  --accent-text: #99293b;
+  --accent-on-solid: #ffffff;
+}
+[data-theme='sepia'][data-accent='peach'] {
+  --accent-soft: #f7e4e2;
+}
+[data-theme='dark'][data-accent='peach'] {
+  --accent: #f48c9a;
+  --accent-hover: #f8a4b0;
+  --accent-soft: #381d23;
+  --accent-text: #fbb6c0;
+  --accent-on-solid: #2b0d13;
+}
+
+/* 5. Warm Amber — Cam ấm */
+[data-accent='amber'] {
+  --accent: #c95b16;
+  --accent-hover: #aa490d;
+  --accent-soft: #fdf1e6;
+  --accent-text: #8f3c0a;
+  --accent-on-solid: #ffffff;
+}
+[data-theme='sepia'][data-accent='amber'] {
+  --accent-soft: #f6e7d3;
+}
+[data-theme='dark'][data-accent='amber'] {
+  --accent: #f59449;
+  --accent-hover: #f8a96b;
+  --accent-soft: #372213;
+  --accent-text: #fbc08e;
+  --accent-on-solid: #261407;
+}
+
+/* 6. Monochrome — Đen tối giản */
+[data-accent='mono'] {
+  --accent: #1e242b;
+  --accent-hover: #0f1317;
+  --accent-soft: #eaecef;
+  --accent-text: #111827;
+  --accent-on-solid: #ffffff;
+}
+[data-theme='sepia'][data-accent='mono'] {
+  --accent: #2b2318;
+  --accent-hover: #19140d;
+  --accent-soft: #e6dcc8;
+  --accent-text: #1f1911;
+  --accent-on-solid: #fbf7ec;
+}
+[data-theme='dark'][data-accent='mono'] {
+  --accent: #e5e7eb;
+  --accent-hover: #ffffff;
+  --accent-soft: #283138;
+  --accent-text: #f3f4f6;
+  --accent-on-solid: #111619;
 }
 
 *,
@@ -152,7 +312,7 @@ button {
   height: 36px;
   border-radius: 10px;
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--accent-on-solid);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -394,7 +554,7 @@ button {
 
 .btn-primary {
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--accent-on-solid);
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -559,7 +719,7 @@ button {
 .option-item.selected .option-key {
   background-color: var(--accent);
   border-color: var(--accent);
-  color: #ffffff;
+  color: var(--accent-on-solid);
 }
 
 .option-item.is-correct .option-key {
@@ -1421,12 +1581,12 @@ button {
 .note-mini-btn.primary {
   background-color: var(--accent);
   border-color: var(--accent);
-  color: #ffffff;
+  color: var(--accent-on-solid);
 }
 
 .note-mini-btn.primary:hover {
   background-color: var(--accent-hover);
-  color: #ffffff;
+  color: var(--accent-on-solid);
 }
 
 .note-mini-btn.danger:hover {
@@ -1720,7 +1880,7 @@ button {
 
 .auth-avatar-fallback {
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--accent-on-solid);
   font-size: 0.74rem;
   font-weight: 700;
 }
@@ -2165,4 +2325,145 @@ button {
   width: 100%;
   padding: 0.56rem 0.9rem;
   font-size: 0.83rem;
+}
+
+
+/* ==========================================================================
+   Per-Device Theme & Accent Color Picker Popover
+   ========================================================================== */
+
+.theme-picker-wrap {
+  position: relative;
+}
+
+.theme-picker-trigger {
+  gap: 0.3rem;
+  padding: 0 0.45rem;
+}
+
+.theme-trigger-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.theme-popover {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 280px;
+  max-width: calc(100vw - 2rem);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-elevated);
+  z-index: 75;
+  overflow: hidden;
+}
+
+.theme-section {
+  padding: 0.78rem 0.9rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.theme-section-label {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 0.52rem;
+}
+
+.theme-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+
+.theme-mode-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.5rem 0.35rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  background-color: var(--bg-page);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.theme-mode-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.theme-mode-btn.active {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.accent-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.42rem;
+}
+
+.accent-swatch-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.46rem 0.58rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.79rem;
+  font-weight: 600;
+  text-align: left;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.accent-swatch-btn:hover {
+  border-color: var(--border-strong);
+  background-color: var(--bg-hover);
+}
+
+.accent-swatch-btn.active {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.accent-swatch-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.accent-swatch-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.theme-popover-footer {
+  padding: 0.58rem 0.9rem;
+  background-color: var(--bg-page);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--text-muted);
 }

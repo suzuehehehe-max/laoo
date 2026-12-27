@@ -4,8 +4,6 @@ import {
   BookOpen,
   Timer,
   ListChecks,
-  Moon,
-  Sun,
   RotateCcw,
   RefreshCw,
   Shuffle,
@@ -21,8 +19,11 @@ import {
 import { QUIZ_SETS, getQuizById } from './data';
 import {
   THEME_KEY,
+  ACCENT_KEY,
   FONT_SCALE_KEY,
   AUTO_NEXT_KEY,
+  sanitizeTheme,
+  sanitizeAccent,
   loadQuizProgress,
   saveQuizProgress,
   buildBackupPayload,
@@ -44,6 +45,7 @@ import QuestionPalette from './components/QuestionPalette';
 import ReviewView from './components/ReviewView';
 import LessonMenu from './components/LessonMenu';
 import AuthButton from './components/AuthButton';
+import ThemePicker from './components/ThemePicker';
 
 const NUMBER_TO_LETTER = ['A', 'B', 'C', 'D'];
 
@@ -81,7 +83,6 @@ function serializeQuizEntry(entry) {
 
 function serializePrefs(prefs) {
   return JSON.stringify({
-    theme: prefs.theme === 'dark' ? 'dark' : 'light',
     fontScale: Number(prefs.fontScale) || 1,
     autoNext: Boolean(prefs.autoNext),
   });
@@ -92,7 +93,8 @@ export default function App() {
   const quiz = useMemo(() => getQuizById(activeQuizId), [activeQuizId]);
 
   const [mode, setMode] = useState('practice'); // 'practice' | 'exam' | 'review'
-  const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || 'light');
+  const [theme, setTheme] = useState(() => sanitizeTheme(localStorage.getItem(THEME_KEY)));
+  const [accent, setAccent] = useState(() => sanitizeAccent(localStorage.getItem(ACCENT_KEY)));
   const [fontScale, setFontScale] = useState(() => {
     const saved = parseFloat(localStorage.getItem(FONT_SCALE_KEY));
     return Number.isFinite(saved) ? saved : 1;
@@ -132,7 +134,7 @@ export default function App() {
   const lastSyncedPrefsJsonRef = useRef('');
   const quizPushTimerRef = useRef(null);
   const prefsPushTimerRef = useRef(null);
-  const latestPrefsRef = useRef({ theme, fontScale, autoNext });
+  const latestPrefsRef = useRef({ fontScale, autoNext });
 
   // Auto-next timer & live position refs
   const autoNextTimerRef = useRef(null);
@@ -168,8 +170,8 @@ export default function App() {
   }, [activeQuizId]);
 
   useEffect(() => {
-    latestPrefsRef.current = { theme, fontScale, autoNext };
-  }, [theme, fontScale, autoNext]);
+    latestPrefsRef.current = { fontScale, autoNext };
+  }, [fontScale, autoNext]);
 
   useEffect(() => {
     currentQIdRef.current = currentQId;
@@ -179,11 +181,16 @@ export default function App() {
     examIndexRef.current = examState?.currentIndex ?? 0;
   }, [examState?.currentIndex]);
 
-  // Apply theme, font scale, and autoNext preference to localStorage
+  // Apply per-device theme & accent strictly to localStorage (never synced to cloud)
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem(THEME_KEY, theme);
   }, [theme]);
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-accent', accent);
+    localStorage.setItem(ACCENT_KEY, accent);
+  }, [accent]);
 
   useEffect(() => {
     document.documentElement.style.setProperty('--q-font-scale', String(fontScale));
@@ -251,7 +258,6 @@ export default function App() {
         }
 
         lastSyncedPrefsJsonRef.current = serializePrefs(resolvedPrefs);
-        setTheme(resolvedPrefs.theme);
         setFontScale(resolvedPrefs.fontScale);
         setAutoNext(resolvedPrefs.autoNext);
         setBackupVersion((v) => v + 1);
@@ -290,7 +296,6 @@ export default function App() {
             const serialized = serializePrefs(remotePrefs);
             if (lastSyncedPrefsJsonRef.current !== serialized) {
               lastSyncedPrefsJsonRef.current = serialized;
-              setTheme(remotePrefs.theme);
               setFontScale(remotePrefs.fontScale);
               setAutoNext(remotePrefs.autoNext);
             }
@@ -373,10 +378,10 @@ export default function App() {
     }, 450);
   }, [quiz, hydratedQuizId, answers, bookmarks, notes, user]);
 
-  // Debounced push of UI preferences to Firestore when signed in
+  // Debounced push of study preferences (fontScale, autoNext) to Firestore — theme/accent stay local
   useEffect(() => {
     if (!user || !cloudReadyRef.current) return;
-    const prefs = { theme, fontScale, autoNext };
+    const prefs = { fontScale, autoNext };
     const serialized = serializePrefs(prefs);
     if (lastSyncedPrefsJsonRef.current === serialized) return;
 
@@ -393,7 +398,7 @@ export default function App() {
         if (msg) setSyncError(msg);
       }
     }, 500);
-  }, [theme, fontScale, autoNext, user]);
+  }, [fontScale, autoNext, user]);
 
   const handleSignedIn = useCallback(
     (signedInUser) => {
@@ -423,7 +428,7 @@ export default function App() {
     setSyncError('');
     try {
       const entry = { answers, bookmarks, notes };
-      const prefs = { theme, fontScale, autoNext };
+      const prefs = { fontScale, autoNext };
       lastSyncedQuizJsonRef.current[quiz.id] = serializeQuizEntry(entry);
       lastSyncedPrefsJsonRef.current = serializePrefs(prefs);
       await Promise.all([
@@ -726,7 +731,6 @@ export default function App() {
         const parsed = JSON.parse(String(reader.result || ''));
         const summary = restoreBackupPayload(parsed);
         if (summary.restoredPrefs) {
-          setTheme(summary.restoredPrefs.theme);
           setFontScale(summary.restoredPrefs.fontScale);
           if (typeof summary.restoredPrefs.autoNext === 'boolean') {
             setAutoNext(summary.restoredPrefs.autoNext);
@@ -1049,15 +1053,12 @@ export default function App() {
             >
               A+
             </button>
-            <button
-              type="button"
-              id="btn-toggle-theme"
-              className="icon-btn"
-              onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
-              title={theme === 'light' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng'}
-            >
-              {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
-            </button>
+            <ThemePicker
+              theme={theme}
+              accent={accent}
+              onChangeTheme={setTheme}
+              onChangeAccent={setAccent}
+            />
 
             <span className="toolbar-divider" aria-hidden="true" />
 

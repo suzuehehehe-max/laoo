@@ -217,14 +217,14 @@ export async function saveQuizToCloud(uid, quizId, entry) {
 }
 
 /**
- * Write user UI preferences (theme, fontScale, autoNext) to Firestore.
+ * Write study preferences (fontScale, autoNext) to Firestore.
+ * Note: themeMode and accentColor are intentionally kept local per device.
  */
 export async function savePreferencesToCloud(uid, prefs) {
   const ref = doc(db, 'users', uid, 'meta', 'preferences');
   await setDoc(
     ref,
     {
-      theme: prefs.theme === 'dark' ? 'dark' : 'light',
       fontScale: Number(prefs.fontScale) || 1,
       autoNext: Boolean(prefs.autoNext),
       updatedAt: serverTimestamp(),
@@ -273,11 +273,13 @@ export async function syncInitialCloudState(uid, localQuizMap, localPrefs) {
     }
   }
 
-  let resolvedPrefs = localPrefs;
+  let resolvedPrefs = {
+    fontScale: localPrefs.fontScale,
+    autoNext: localPrefs.autoNext,
+  };
   if (prefsSnap.exists()) {
     const data = prefsSnap.data();
     resolvedPrefs = {
-      theme: data.theme === 'dark' ? 'dark' : 'light',
       fontScale:
         Number.isFinite(Number(data.fontScale)) &&
         Number(data.fontScale) >= 0.85 &&
@@ -288,7 +290,7 @@ export async function syncInitialCloudState(uid, localQuizMap, localPrefs) {
         typeof data.autoNext === 'boolean' ? data.autoNext : localPrefs.autoNext,
     };
   } else {
-    writes.push(savePreferencesToCloud(uid, localPrefs));
+    writes.push(savePreferencesToCloud(uid, resolvedPrefs));
   }
 
   if (writes.length > 0) {
@@ -299,7 +301,7 @@ export async function syncInitialCloudState(uid, localQuizMap, localPrefs) {
 }
 
 /**
- * Subscribe in real time to all quizzes and preferences for `uid`.
+ * Subscribe in real time to all quizzes and study preferences for `uid`.
  */
 export function subscribeToCloudData(uid, { onQuizzesChange, onPrefsChange, onError }) {
   const quizzesCol = collection(db, 'users', uid, 'quizzes');
@@ -326,7 +328,6 @@ export function subscribeToCloudData(uid, { onQuizzesChange, onPrefsChange, onEr
       if (docSnap.metadata.hasPendingWrites || !docSnap.exists()) return;
       const data = docSnap.data();
       onPrefsChange({
-        theme: data.theme === 'dark' ? 'dark' : 'light',
         fontScale:
           Number.isFinite(Number(data.fontScale)) &&
           Number(data.fontScale) >= 0.85 &&
