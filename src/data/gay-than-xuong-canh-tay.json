@@ -1,0 +1,813 @@
+{
+  "id": "gay-than-xuong-canh-tay",
+  "title": "Gãy thân xương cánh tay",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_THÂN_XƯƠNG_CÁNH_TAY_Ngoại_bệnh_lý_II_67_câu_hỏi.pdf",
+  "totalQuestions": 67,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Đặc điểm của phẫu thuật kết hợp thân xương cánh tay bằng nẹp vít:",
+      "options": {
+        "A": "Ít sử dụng hơn đinh nội tủy",
+        "B": "Nắn chỉnh di lệch dễ dàng",
+        "C": "Bảo vệ hệ thống máu nuôi xương tối đa",
+        "D": "Kỹ thuật khó"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Điều trị phẫu thuật gãy thân xương cánh tay: CHỌN CÂU SAI:.",
+      "options": {
+        "A": "Điều trị bảo tồn thất bại",
+        "B": "Xương còn đi lệch nhiều",
+        "C": "Liệt thần kinh quay",
+        "D": "Gãy đoạn 1/3 giữa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Đặc điểm của gãy thân xương cánh tay",
+      "options": {
+        "A": "Phần lớn gãy không hoàn toàn",
+        "B": "Có thể gặp gãy cành tươi ở trẻ em",
+        "C": "Các dấu hiệu nghèo nàn",
+        "D": "Đa số gãy ít di lệch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Đặc điểm của gãy thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thường tổn thương thần kinh giữa kèm theo",
+        "B": "Có thể gặp gãy cành tươi ở trẻ em",
+        "C": "Triệu chứng lâm sàng nhiều",
+        "D": "Phần lớn gãy hoàn toàn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Đặc điểm của gãy thân xương cánh tay:",
+      "options": {
+        "A": "Sự di lệch của các đoạn gãy trong gãy thân xương cánh tay có liên quan với các cơ bám vào xương",
+        "B": "Gãy đoạn 1/3 trên xương cánh tay hay gặp tổn thương thần kinh quay kèm theo",
+        "C": "Cơ chế chấn thương của gãy thân xương cánh tay hầu hết là gián tiếp",
+        "D": "Cơ chế chấn thương của gãy thân xương cánh tay hầu hết là trực tiếp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong điều trị gãy thân xương cánh tay, bột treo:",
+      "options": {
+        "A": "Bột dưới chỗ gãy 2cm",
+        "B": "Dùng sức nặng của bột để trì kéo cánh tay cho thẳng trục",
+        "C": "Bệnh nhân rất dễ chịu khi áp dụng",
+        "D": "Dạng được áp dụng rộng rãi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Nguyên nhân dẫn đến can lệch trong điều trị gãy thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nắn chỉnh không hết di lệch",
+        "B": "Bất động ổ gãy không đủ vững",
+        "C": "Di lệch thứ phát",
+        "D": "Tập vận động quá muộn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Trong gãy thân xương cánh tay, ổ gãy trên cơ ngực lớn, đoạn gãy cần di lệch chủ yếu do:",
+      "options": {
+        "A": "Cơ trên gai",
+        "B": "Co dưới vai",
+        "C": "Cơ tròn bé",
+        "D": "Cơ dưới gai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Thân xương cánh tay được giới hạn từ:",
+      "options": {
+        "A": "Dưới chỗ bám cơ ngực lớn đến trên lồi cầu xương cánh tay",
+        "B": "Dưới chỗ bám cơ ngực lớn đến lồi cầu xương cánh tay",
+        "C": "Trên chỗ bám cơ ngực lớn đến trên lồi cầu xương cánh tay",
+        "D": "Trên chỗ bám cơ ngực lớn đến lồi cầu xương cánh tay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Các loại bột có thể áp dụng cho bệnh nhân gãy thân xương cánh tay:",
+      "options": {
+        "A": "Bột U cải tiến, bột Desault, bột cánh bàn tay ôm vai, bột treo",
+        "B": "Bột Desault, Bột U cải tiến, bột ngực vai cánh tay dạng, bột treo",
+        "C": "Bột Desault, bột ngực vai cánh tay dạng, bột cánh bàn tay ôm vai, bột treo",
+        "D": "Bột U cải tiến, bột ngực vai cánh tay dạng, bột cánh bàn tay ôm vai, bột treo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Biến chứng liệt thần kinh quay hay gặp trong gãy thân xương cánh tay ở vị trí",
+      "options": {
+        "A": "1/3 trên",
+        "B": "1/3 giữa",
+        "C": "1/3 dưới",
+        "D": "1/4 dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Trong điều trị gãy thân xương cánh tay, bó bột ngực cánh tay dạng vai là:",
+      "options": {
+        "A": "Phương pháp điều trị bảo tồn tốt nhất",
+        "B": "Áp dụng thường quy cho gãy đoạn cao",
+        "C": "Áp dụng gãy 1/3 đoạn thấp",
+        "D": "Ngày nay ít được sử dụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Di lệch chấp nhận được trong điều trị bảo tồn gãy thân xương cánh tay",
+      "options": {
+        "A": "Chồng ngắn < 4cm, gập góc trước sau < 30°, gập góc trong ngoài < 20°",
+        "B": "Chồng ngắn < 4cm, gập góc trước sau < 20°, gập góc trong ngoài < 30°",
+        "C": "Chồng ngắn < 3cm, gập góc trước sau < 20°, gập góc trong ngoài < 30°",
+        "D": "Chồng ngắn < 2cm, gập góc trước sau < 30°, gập góc trong ngoài < 20°"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong điều trị gãy thân xương cánh tay, nẹp chức năng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tỷ lệ liền xương cao",
+        "B": "Thường dẫn đến cứng khớp.",
+        "C": "Không bất động tuyệt đối khớp vai và khớp khuỷu",
+        "D": "Bệnh nhân được tập vận động rất sớm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Mục tiêu điều trị của gãy thân xương cánh tay:",
+      "options": {
+        "A": "Nắn chỉnh hết di lệch và liền xương",
+        "B": "Liền xương, chấp nhận một ít di lệch",
+        "C": "Nắn chỉnh hết di lệch, liền xương và phục hồi chức năng",
+        "D": "Liền xương, chấp nhận một ít di lệch và phục hồi chức năng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Các dụng cụ để kết hợp xương cánh tay. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nẹp AO",
+        "B": "Đinh nội tủy",
+        "C": "Đinh Kirschner",
+        "D": "Đinh Rush"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trong gãy thân xương cánh tay, gãy dưới điểm bám cơ delta, đoạn gãy xa di lệch do:",
+      "options": {
+        "A": "Cơ nhị đầu và cơ cánh tay quay",
+        "B": "Cơ tam đầu và cơ quạ cánh tay",
+        "C": "Cơ cánh tay quay và cơ khuỷu",
+        "D": "Cơ tam đầu cánh tay và cơ cánh tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Đặc điểm của phẫu thuật kết hợp xương gãy thân xương cánh tay bằng nẹp vít:",
+      "options": {
+        "A": "Tỷ lệ liền xương kém",
+        "B": "Là phương pháp phẫu thuật phổ biến nhất",
+        "C": "Không vững chắc",
+        "D": "Nhiều biến chứng khớp vai, khớp khuỷu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Trong gãy thân xương cánh tay, ổ gãy dưới cơ delta, đoạn gãy xa di lệch điển hình là:",
+      "options": {
+        "A": "Di lệch lên trên và vào trong",
+        "B": "Di lệch lên trên và ra ngoài",
+        "C": "Di lệch xuống dưới và vào trong",
+        "D": "Di lệch xuống dưới và ra ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Các tổn thương đưa đến liệt thần kinh quay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đầu xương gãy đè gây bầm dập",
+        "B": "Do cắt nhầm trong phẫu thuật vùng cánh tay",
+        "C": "Do bóc tách mạnh bạo gây tổn thương",
+        "D": "Do tăng áp lực nội khoang trong chèn ép"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Trong gãy thân xương cánh tay, ổ gãy dưới điểm bám cơ delta, đoạn gãy gần di lệch chủ yếu do:",
+      "options": {
+        "A": "Cơ dưới gai và cơ trên gai",
+        "B": "Cơ delta và cơ ngực lớn",
+        "C": "Cơ ngực lớn và cơ dưới vai",
+        "D": "Cơ dưới vai và cơ tròn bé"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Trong gãy thân xương cánh tay, nếu gãy không di lệch cần tìm:",
+      "options": {
+        "A": "Dấu lạo xạo xương",
+        "B": "Dấu hiệu cử động bất thường",
+        "C": "Ấn đau chói.",
+        "D": "Dấu dồn gõ từ xa đau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Biến chứng sớm của gãy trật xương cánh tay",
+      "options": {
+        "A": "Rối loạn dinh dưỡng",
+        "B": "Tổn thương động mạch cánh tay",
+        "C": "Can lệch",
+        "D": "Hội chứng Volkmann"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Điều trị gãy thân xương cánh tay:",
+      "options": {
+        "A": "Đa số điều trị bảo tồn",
+        "B": "Bắt buộc nắn chỉnh chính xác giải phẫu",
+        "C": "Không chấp nhận di lệch chồng ngắn",
+        "D": "Không chấp nhận di lệch gập góc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Gãy thân xương cánh tay cao 1/3 trên được giới hạn:",
+      "options": {
+        "A": "Dưới chỗ bám cơ ngực lớn",
+        "B": "Dưới chỗ bám cơ delta",
+        "C": "Trên chỗ bám cơ delta",
+        "D": "Trên chỗ bám cơ ngực lớn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Các phương pháp điều trị bảo tồn gãy thân xương cánh tay:",
+      "options": {
+        "A": "Bột treo, bột Desault, bột chữ U",
+        "B": "Bột Botte, bột treo, bột Desault",
+        "C": "Bột treo, bột Botte, bột Desault",
+        "D": "Bột chữ U, bột Desault, bột Botte"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Trong gãy thân xương cánh tay, CT scan có giá trị trong trường hợp:",
+      "options": {
+        "A": "Gãy hở",
+        "B": "Biến chứng tổn thương mạch máu",
+        "C": "Biến chứng chèn ép khoang",
+        "D": "Biến chứng tổn thương thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Mục tiêu điều trị của gãy thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Phục hồi chức năng",
+        "B": "Liền xương",
+        "C": "Nắn chỉnh hoàn hảo",
+        "D": "Nắn chỉnh di lệch, chấp nhận một phần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Trong gãy thân xương cánh tay không di lệch, chẩn đoán chủ yếu dựa vào:",
+      "options": {
+        "A": "Cử động bất thường",
+        "B": "Dấu ngắn chi",
+        "C": "Nghiệm pháp gõ dồn",
+        "D": "Lệch trục xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Đặc điểm biến chứng liệt thần kinh quay trong gãy thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Có thể phát hiện dễ dàng khi thăm khám lâm sàng",
+        "B": "Cần phẫu thuật cấp cứu khi gặp biến chứng này",
+        "C": "Đa số do đầu xương gãy đè gây bầm dập hoặc bị kẹt vào khe gãy, ít khi bị đứt",
+        "D": "Là biến chứng sớm thường gặp nhất"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Đi lệch chấp nhận được để điều trị bảo tồn trong gãy thân xương cánh tay:",
+      "options": {
+        "A": "Gập góc vào trong 20°",
+        "B": "Gập góc ra sau 30°",
+        "C": "Bất kỳ di lệch nào",
+        "D": "Chồng ngắn 4cm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Trong gãy thân xương cánh tay dạng gãy cài:",
+      "options": {
+        "A": "Cử động bất thường rõ",
+        "B": "Dấu hiệu chắc chắn rõ rệt",
+        "C": "Chẩn đoán dựa vào triệu chứng không chắc chắn",
+        "D": "Triệu chứng điển hình"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Nguyên nhân khớp giả trong điều trị bảo tồn gãy thân xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Di lệch xa",
+        "B": "Cơ chèn vào ổ gãy",
+        "C": "Bất động không vững chắc",
+        "D": "Cử động sớm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Triệu chứng không chắc chắn gãy thân xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau chói",
+        "B": "Mất liên tục xương",
+        "C": "Sưng, bầm tím",
+        "D": "Hạn chế vận động"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Các di lệch không chấp nhận trong gãy thân xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Di lệch xa",
+        "B": "Di lệch sang bên trên thân xương",
+        "C": "Di lệch gập góc ra trước trên 30°",
+        "D": "Di lệch chồng ngắn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Điều trị gãy thân xương cánh tay",
+      "options": {
+        "A": "Không chấp nhận di lệch gập góc",
+        "B": "Không chấp nhận một di lệch chồng ngắn",
+        "C": "Cần nắn chỉnh thật chính xác",
+        "D": "Đa số điều trị bảo tồn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Đặc điểm của phẫu thuật kết hợp thân xương cánh tay bằng nẹp vít, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ít sử dụng hơn đinh nội tủy",
+        "B": "Tỷ lệ liền xương kém",
+        "C": "Nhiều biến chứng khớp vai, khớp khuỷu",
+        "D": "Không vững chắc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Gãy thân xương cánh tay trung bình được giới hạn:",
+      "options": {
+        "A": "Dưới chỗ bám cơ ngực lớn và cơ delta",
+        "B": "Dưới chỗ bám cơ delta và cơ ngực lớn",
+        "C": "Trên chỗ bám cơ delta và cơ ngực lớn",
+        "D": "Giữa cơ ngực lớn và cơ delta"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Đặc điểm thần kinh quay ở cánh tay:",
+      "options": {
+        "A": "Thần kinh đi trong cơ, gãy xương ít bị ảnh hưởng",
+        "B": "Thần kinh đi sát xương, nằm trong ống hẹp nên dễ bị tổn thương khi gãy xương",
+        "C": "Thần kinh nằm trong ống rộng, khó tổn thương",
+        "D": "Thần kinh gần như không bị tổn thương khi gãy xương cánh tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Các triệu chứng đặc hiệu trong gãy thân xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Biến dạng",
+        "B": "Cử động bất thường",
+        "C": "Lạo xạo xương",
+        "D": "Dấu nhát rìu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Gãy thân xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phần lớn gãy hoàn toàn",
+        "B": "Thường di lệch xa",
+        "C": "Đa số gãy di lệch nhiều",
+        "D": "Các dấu hiệu rõ rệt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Biến chứng liệt thần quay trong gãy thân xương cánh tay: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là biến chứng sớm thường gặp nhất",
+        "B": "Đa số do đầu xương gãy đè gây bầm dập hoặc bị kẹt vào khe gãy, ít khi bị đứt",
+        "C": "Cần tìm biến chứng này ngay khi khám bệnh nhân lần đầu",
+        "D": "Hầu hết tự hồi phục, không cần phẫu thuật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Trong gãy thân xương cánh tay, gãy trên cơ ngực lớn là:",
+      "options": {
+        "A": "Gãy cực trên",
+        "B": "Gãy cao",
+        "C": "Gãy thấp",
+        "D": "Gãy trung bình"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Trong gãy thân xương cánh tay, gãy dưới cơ delta là:",
+      "options": {
+        "A": "Gãy thấp",
+        "B": "Gãy trung bình",
+        "C": "Gãy cao",
+        "D": "Gãy cực trên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Nguyên nhân thường gặp của khớp giả thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy nhiều mảnh",
+        "B": "Di lệch xa",
+        "C": "Mô mềm chèn vào ổ gãy",
+        "D": "Điều trị bảo tồn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Chỉ định phẫu thuật gãy thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy xương cánh tay có đường gãy phạm khớp",
+        "B": "Gãy xương có biến chứng mạch máu",
+        "C": "Gãy xương hở",
+        "D": "Gãy chéo xoắn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Trong gãy thân xương cánh tay, ổ gãy trên điểm bám cơ ngực lớn, đoạn gãy gần di lệch điển hình là tư thế:",
+      "options": {
+        "A": "Khép",
+        "B": "Dạng",
+        "C": "Duỗi",
+        "D": "Gấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong gãy thân xương cánh tay, ổ gãy dưới điểm bám cơ delta, đoạn gãy gần di lệch điển hình là:",
+      "options": {
+        "A": "Tư thế dạng và ra sau",
+        "B": "Tư thế khép và ra trước",
+        "C": "Tư thế khép và ra sau",
+        "D": "Tư thế dạng và ra trước"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Chỉ định phẫu thuật gãy thân xương cánh tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy xương biến chứng mạch máu",
+        "B": "Gãy xương di lệch xoay",
+        "C": "Gãy xương bệnh lý",
+        "D": "Gãy xương cánh tay có đường gãy phạm khớp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Điều trị bảo tồn nắn chỉnh và bó bột cánh tay dạng vai cho vị trí gãy:",
+      "options": {
+        "A": "Gãy cao",
+        "B": "Gãy trung bình",
+        "C": "Gãy thấp",
+        "D": "Gãy thân xương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Bột Desault có thời gian giữ bột tối đa",
+      "options": {
+        "A": "2 tuần",
+        "B": "3 tuần",
+        "C": "4 tuần",
+        "D": "5 tuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Nguyên nhân thường gặp của khớp giả thân xương cánh tay:",
+      "options": {
+        "A": "Di lệch gập góc",
+        "B": "Gãy chéo xoắn",
+        "C": "Tổn thương thần kinh quay kèm theo",
+        "D": "Mô mềm chèn vào ổ gãy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong gãy thân xương cánh tay, gãy trung bình có kiểu di lệch:",
+      "options": {
+        "A": "Đoạn gãy gần ở tư thế dạng, đoạn gãy xa di lệch vào trong",
+        "B": "Đoạn gãy gần di lệch vào trong, đoạn gãy xa bật ra tạo nên gập góc mở ra ngoài",
+        "C": "Đoạn gân dạng và kéo ra trước, đoạn gãy xa vào trong và lên trên gây nên chồng ngăn nhiều",
+        "D": "Hai đoạn gãy di lệch xa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong gãy thân xương cánh tay, gãy thấp có kiểu di lệch",
+      "options": {
+        "A": "Đoạn gãy gần tư thế dạng, đoạn gãy xa di lệch vào trong",
+        "B": "Đoạn gãy gần di lệch vào trong, đoạn gãy xa bật ra tạo nên gập góc mở ra ngoài",
+        "C": "Đoạn gần dạng và kéo ra trước, đoạn gãy xa vào trong và lên trên gây nên chồng ngắn nhiều",
+        "D": "Hai đoạn gãy di lệch xa nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong gãy thân xương cánh tay có di lệch, khám lâm sàng sẽ có dấu hiệu:",
+      "options": {
+        "A": "Thay đổi chiều dài tuyệt đối, lệch trục chi",
+        "B": "Không thay đổi chiều dài tuyệt đối, lệch trục chi",
+        "C": "Không thay đổi chiều dài tương đối, không lệch trục chi",
+        "D": "Thay đổi chiều dài tương đối, không lệch trục chi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong gãy thân xương cánh tay X quang giúp xác định, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Vị trí gãy",
+        "B": "Đường gãy",
+        "C": "Di lệch",
+        "D": "Gãy kín hay gãy hở"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Khám lâm sàng để xác định có tổn thương thần kinh quay hay không",
+      "options": {
+        "A": "Gấp các ngón",
+        "B": "Duỗi các ngón",
+        "C": "Khép các ngón",
+        "D": "Dạng các ngón"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Đặc điểm điều trị gãy thân xương cánh tay biến chứng liệt thần kinh quay:",
+      "options": {
+        "A": "Phẫu thuật kết hợp xương cánh tay và thám sát thần kinh trong trường hợp đến sớm",
+        "B": "Phẫu thuật kết hợp xương cánh tay và chuyển gân",
+        "C": "Đến muộn khi xương đã lành, thám sát, khâu nối thần kinh",
+        "D": "Phẫu thuật kết hợp xương cánh tay, không thám sát thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Trong gãy thân xương cánh tay, gãy cao có kiểu di lệch:",
+      "options": {
+        "A": "Đoạn gãy gần ở tư thế dạng, đoạn gãy xa di lệch vào trong",
+        "B": "Đoạn gãy gần di lệch vào trong, đoạn gãy xa bật ra tạo nên gập góc mở ra ngoài",
+        "C": "Đoạn gần dạng và kéo ra trước, đoạn gãy xa vào trong và lên trên gây nên chồng ngắn nhiều",
+        "D": "Hai đoạn gãy di lệch xa nhau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Trong gãy thân xương cánh tay, ổ gãy giữa điểm bám cơ ngực lớn và cơ delta, đoạn gãy gần di lệch chủ yếu do:",
+      "options": {
+        "A": "Cơ dưới gai",
+        "B": "Cơ ngực lớn",
+        "C": "Cơ dưới vai",
+        "D": "Cơ tròn bé"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Đặc điểm thần kinh quay đi qua cánh tay:",
+      "options": {
+        "A": "1/3 trên ở phía sau, 1/3 giữa ở phía ngoài, 1/3 dưới ở phía trước",
+        "B": "1/3 trên ở phía trên, 1/3 giữa ở phía trong, 1/3 dưới ở phía sau",
+        "C": "1/3 trên ở phía ngoài, 1/3 giữa ở phía trước, 1/3 dưới ở phía trong",
+        "D": "1/3 trên ở phía sau, 1/3 giữa ở phía trong, 1/3 dưới ở phía trước"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Trong điều trị bảo tồn gãy xương cánh tay, phương pháp hiện đại nhất là:",
+      "options": {
+        "A": "Bột chữ U",
+        "B": "Bột cánh bàn tay dạng vai",
+        "C": "Nẹp chức năng",
+        "D": "Bột treo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Trong gãy thân xương cánh tay có di lệch chồng ngắn:",
+      "options": {
+        "A": "Chiều dài tương đối và tuyệt đối không thay đổi",
+        "B": "Chiều dài tương đối và tuyệt đối thay đổi",
+        "C": "Chiều dài tương đổi thay đổi, chiều dài tuyệt đối không thay đổi",
+        "D": "Chiều dài tương đối không thay đổi, chiều dài tuyệt đối thay đổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Lý do điều trị bảo tồn gãy thân xương cánh tay thất bại, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bệnh nhân không tuân thủ điều trị",
+        "B": "Di lệch thứ phát",
+        "C": "Sai chỉ định",
+        "D": "Gãy không di lệch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Biến chứng muộn gãy thân xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Rối loạn dinh dưỡng",
+        "B": "Can lệch",
+        "C": "Khớp giả",
+        "D": "Cựa xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Trong điều trị bảo tồn gãy xương cánh tay, nẹp chức năng có đặc điểm:",
+      "options": {
+        "A": "Tỷ lệ liền xương thấp",
+        "B": "Ít được các chuyên gia khuyên dùng",
+        "C": "Bất động cứng nhắc ổ gãy",
+        "D": "Tập vận động sớm, hạn chế biến chứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Trong gãy thân xương cánh tay, gãy thấp là gãy:",
+      "options": {
+        "A": "Trên chỗ bám cơ ngực lớn",
+        "B": "Dưới chỗ bám của cơ delta",
+        "C": "Dưới chỗ bám cơ ngực lớn",
+        "D": "Trên chỗ bám của cơ delta"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

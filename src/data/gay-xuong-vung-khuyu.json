@@ -1,0 +1,741 @@
+{
+  "id": "gay-xuong-vung-khuyu",
+  "title": "Gãy xương vùng khuỷu",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_XƯƠNG_VÙNG_KHUỶU_Ngoại_bệnh_lý_II_61_câu_hỏi.pdf",
+  "totalQuestions": 61,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Gãy mỏm trên lồi cầu trong, bó bột",
+      "options": {
+        "A": "Cánh cẳng bàn tay, cẳng tay ngửa",
+        "B": "Cánh cẳng bàn tay, cẳng tay sấp",
+        "C": "Cánh cẳng bàn tay, cẳng tay trung tính",
+        "D": "Cánh cẳng bàn tay, ôm vai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Thần kinh hay bị tổn thương trong gãy trên lồi cầu xương cánh tay",
+      "options": {
+        "A": "Thần kinh quay",
+        "B": "Thần kinh giữa",
+        "C": "Thần kinh trụ",
+        "D": "Tỷ lệ như nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Tư thế khi bất động khớp khuỷu ra sau khi nắn:",
+      "options": {
+        "A": "Khuỷu duỗi, cẳng tay ngửa",
+        "B": "Khuỷu gấp 90o, cẳng tay ngửa",
+        "C": "Khuỷu duỗi, cẳng tay trung tính",
+        "D": "Khuỷu gấp 90o, cẳng tay trung tính"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Tổn thương động mạch cánh tay thường kèm theo chấn thương gãy xương nào sau đây:",
+      "options": {
+        "A": "Gãy xương cánh tay",
+        "B": "Trật khớp khuỷu",
+        "C": "Gãy trên lồi cầu xương cánh tay",
+        "D": "Câu A, B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Bệnh nhân bị chém vào khuỷu tay cách nhập viện 2 giờ, bệnh nhân được băng ép kiểu garo ngay vết thương tại bệnh viện X, sau đó chuyển vào Bệnh viện Đa Khoa Trung Ương Cần Thơ với tay bên tổn thương phù, màu tím đậm, tê, đau, rên la. Xử trí tình huống này như thế nào:",
+      "options": {
+        "A": "Tháo garo và đánh giá tình trạng thiếu máu của tay",
+        "B": "Giải thích gia đình cắt cụt",
+        "C": "Cho thuốc giảm đau, chờ kết quả xét nghiệm",
+        "D": "Tháo garô và đặt lại garo ở vị trí cao hơn."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Hình thái gãy xương trong gãy mỏm khuỷu do cơ chế trực tiếp:",
+      "options": {
+        "A": "Gãy ngang",
+        "B": "Gãy nát",
+        "C": "Gãy xoắn",
+        "D": "Gãy chéo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "CHỌN CÂU ĐÚNG, dây chằng nào giữ khớp quay trụ dưới:",
+      "options": {
+        "A": "Dây chằng bao khớp khuỷu bên trong và bên ngoài",
+        "B": "Dây chằng vòng",
+        "C": "Dây chằng tam giác",
+        "D": "Màng liên cốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Theo phân loại gãy trên lồi cầu cánh tay, gãy toàn bộ thành xương nhưng không di lệch là:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Các loại gãy không phạm khớp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy trên lồi cầu",
+        "B": "Gãy mỏm trên lồi cầu",
+        "C": "Gãy mỏm trên ròng rọc",
+        "D": "Gãy liên lồi cầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Thần kinh dễ bị tổn thương trong gãy lồi cầu trong xương cánh tay:",
+      "options": {
+        "A": "Thần kinh giữa",
+        "B": "Thần kinh gian cốt sau",
+        "C": "Thần kinh quay",
+        "D": "Thần kinh trụ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Đặc điểm điều trị gãy đầu dưới xương cánh tay:",
+      "options": {
+        "A": "Điều trị bảo tồn cho những trường hợp gãy không di lệch",
+        "B": "Đinh nội tủy là phương pháp được áp dụng nhiều",
+        "C": "Nẹp vít ít được sử dụng",
+        "D": "Thay khớp khuỷu được xem xét cho các trường hợp không thể phục hồi cấu trúc giải phẫu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Các loại gãy xương phạm khớp vùng khuỷu: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy trên lồi cầu",
+        "B": "Gãy liên lồi cầu",
+        "C": "Gãy lồi cầu trong",
+        "D": "Gãy lồi cầu ngoài"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Biến chứng muộn trong gãy trên lồi cầu cánh tay:",
+      "options": {
+        "A": "Hội chứng chèn ép khoang",
+        "B": "Tổn thương thần kinh quay",
+        "C": "Tổn thương thần kinh trụ",
+        "D": "Cứng khớp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong gãy liên lồi cầu cánh tay, gãy duỗi:",
+      "options": {
+        "A": "Cơ chế té chống tay, khuỷu duỗi",
+        "B": "Chiếm 25% trường hợp",
+        "C": "Gặp chủ yếu ở người lớn",
+        "D": "Đầu trên xương quay đẩy đoạn gãy ra trước"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Các loại gãy xương ngoài khớp vùng khuỷu: CHỌN CÂU SAI:.",
+      "options": {
+        "A": "Gãy trên lồi cầu",
+        "B": "Gãy liên lồi cầu",
+        "C": "Gãy mỏm trên lồi cầu",
+        "D": "Gãy mỏm trên ròng rọc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Đặc điểm gãy liên lồi cầu cánh tay: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hay gặp ở người lớn",
+        "B": "Là loại gãy thấu khớp",
+        "C": "Dễ có di lệch mặt khớp",
+        "D": "Hầu hết điều trị bảo tồn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Theo phân loại Mayo, gãy mỏm khuỷu đơn giản, không di lệch thuộc loại nào:",
+      "options": {
+        "A": "Loại IA",
+        "B": "Loại IB",
+        "C": "Loại IIA",
+        "D": "Loại IIB"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Trong gãy liên lồi cầu cánh tay, dạng gãy gập có di lệch:",
+      "options": {
+        "A": "Đoạn dưới di lệch ra sau, lên trên và vào trong",
+        "B": "Đoạn gần ra trước",
+        "C": "Tất cả đều sai",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Theo phân loại Mayo, gãy mỏm khuỷu nhiều mảnh, di lệch, không mất vững khớp cánh tay–trụ thuộc loại nào:",
+      "options": {
+        "A": "Loại IIA",
+        "B": "Loại IIB",
+        "C": "Loại IIIA",
+        "D": "Loại IIIB"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Đặc điểm khớp khuỷu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là một khớp chặt",
+        "B": "Gồm 3 khớp",
+        "C": "Dễ bị ảnh hưởng của chấn thương gãy cứng khớp và hạn chế vận động",
+        "D": "Gồm 2 khớp thành phần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Tư thế nào để đánh giá đường thẳng Hueter:",
+      "options": {
+        "A": "Khuỷu duỗi hoàn toàn",
+        "B": "Khuỷu gấp 45°",
+        "C": "Khuỷu gấp 90°",
+        "D": "Khuỷu gấp tối đa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Gãy mỏm khuỷu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Là loại gãy ngoài khớp",
+        "B": "Là loại gãy thấu khớp",
+        "C": "Không duỗi được khuỷu",
+        "D": "Không gấp được khuỷu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Gãy liên lồi cầu xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hay gặp ở trẻ em",
+        "B": "Hay gặp ở người lớn",
+        "C": "Chủ yếu điều trị phẫu thuật",
+        "D": "Là loại gãy thấu khớp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Gãy xương vùng khuỷu nào phạm khớp?",
+      "options": {
+        "A": "Gãy mỏm trên ròng rọc",
+        "B": "Gãy mỏm lồi cầu trong",
+        "C": "Gãy mỏm trên lồi cầu",
+        "D": "Gãy trên lồi cầu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Biến chứng sớm của gãy trên lồi cầu cánh tay:",
+      "options": {
+        "A": "Rối loạn dinh dưỡng",
+        "B": "Tổn thương động mạch cánh tay",
+        "C": "Can lệch",
+        "D": "Hội chứng Volkmann"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Phân loại gãy trên lồi cầu cánh tay :",
+      "options": {
+        "A": "Dựa vào số lượng mảnh gãy",
+        "B": "Dựa vào lứa tuổi",
+        "C": "Dựa vào tổn thương phần mềm",
+        "D": "Dựa vào di lệch của đoạn gãy xa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Tổn thương kiểu Essex - Lopresti là tổn thương như thế nào:",
+      "options": {
+        "A": "Gãy trật chỏm quay – Rách màng gian cốt – Tổn thương khớp quay trụ dưới",
+        "B": "Gãy trật chỏm quay – Rách màng gian cốt – Tổn thương khớp quay trụ trên",
+        "C": "Gãy trật chỏm quay – Tổn thương khớp quay trụ trên và dưới",
+        "D": "Gãy trật chỏm quay – Tổn thương khớp cánh tay trụ – Tổn thương khớp quay trụ dưới"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Đặc điểm gãy trên lồi cầu xương cánh tay: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hay gặp ở trẻ em",
+        "B": "Dưới chỗ bám cơ cánh tay quay",
+        "C": "Trên nếp khuỷu 3 khoát ngón tay",
+        "D": "Kiểu gãy hay gặp nhất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Khi gãy chỏm quay thì thần kinh nào dễ bị tổn thương?",
+      "options": {
+        "A": "Thần kinh gian cốt trước",
+        "B": "Thần kinh trụ",
+        "C": "Thần kinh giữa",
+        "D": "Thần kinh gian cốt sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Bệnh nhân đang leo cầu thang khoảng 1 mét, trượt chân té, chống tay phải xuống đất, biến dạng vùng khuỷu, bệnh nhân than đau, tê, lạnh căng bàn tay phải. Khám gì là quan trọng nhất:",
+      "options": {
+        "A": "Bắt mạch quay",
+        "B": "Khám phân biệt gãy hay trật khớp",
+        "C": "Khám xem có tổn thương thần kinh",
+        "D": "Khám xem có gãy xương quay, trụ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Phân loại gãy trên lồi cầu cánh tay:",
+      "options": {
+        "A": "Dựa vào di lệch của đoạn gãy xa",
+        "B": "Dựa vào số lượng mảnh gãy",
+        "C": "Dựa vào tổn thương phần mềm",
+        "D": "Dựa vào lứa tuổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Đỉnh của tam giác Hueter, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mỏm trên ròng rọc",
+        "B": "Mỏm trên lồi cầu",
+        "C": "Mỏm vẹt",
+        "D": "Mỏm khuỷu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Các loại gãy xương ngoài khớp vùng khuỷu. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy mỏm khuỷu",
+        "B": "Gãy mỏm trâm trụ",
+        "C": "Gãy mỏm vẹt",
+        "D": "Gãy chỏm xương quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong gãy liên lồi cầu cánh tay, dạng gãy gập: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cơ chế té chống tay, khuỷu gập",
+        "B": "Chiếm 5% trường hợp",
+        "C": "Gặp chủ yếu ở người lớn",
+        "D": "Mỏm khuỷu đẩy đoạn gãy xa di lệch ra sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Chỉ định điều trị bảo tồn cho gãy mỏm khuỷu loại nào:",
+      "options": {
+        "A": "Mayo loại IIB",
+        "B": "Mayo loại III",
+        "C": "Mayo loại IIA",
+        "D": "Mayo loại I"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Theo phân loại gãy trên lồi cầu cánh tay, gãy nứt một bên thành xương là:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Phát biểu nào sau đây là đúng khi nói về điều trị gãy mỏm khuỷu?",
+      "options": {
+        "A": "Gãy mỏm khuỷu nhiều mảnh là chỉ định phẫu thuật với chi thép néo ép",
+        "B": "Khớp khuỷu khó cứng dù bất động lâu dài",
+        "C": "Gãy mỏm khuỷu đường gãy chéo nên điều trị với nẹp vít",
+        "D": "Gãy hở mỏm khuỷu nên được điều trị với cố định ngoài"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Thần kinh nào dễ bị tổn thương trong gãy chỏm quay:",
+      "options": {
+        "A": "Thần kinh trụ",
+        "B": "Thần kinh quay",
+        "C": "Thần kinh giữa",
+        "D": "Thần kinh gian cốt trước"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Đặc điểm giải phẫu nào sau đây là đúng trong mô tả mỏm khuỷu:",
+      "options": {
+        "A": "Điểm bám của gân cơ nhị đầu",
+        "B": "Không có màng xương bao phủ",
+        "C": "Thực hiện động tác sấp ngửa",
+        "D": "Tạo thêm độ vững cho khớp khuỷu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Phân loại gãy chỏm quay Mason II có tổn thương như thế nào:",
+      "options": {
+        "A": "Gây không di lệch hoặc di lệch < 5mm và < 50% mặt khớp",
+        "B": "Gãy không di lệch hoặc di lệch < 2mm và < 30% mặt khớp.",
+        "C": "Gãy di lệch > 2mm và > 30% mặt khớp",
+        "D": "Gãy di lệch > 5mm và > 50% mặt khớp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong gãy mỏm khuỷu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gây hạn chế gấp duỗi khuỷu",
+        "B": "Xương gãy bị di lệch xa",
+        "C": "Dễ liệt thần kinh trụ",
+        "D": "Đa số gãy ngoài khớp nơi bám của gân cơ tam đầu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Hình thái gãy xương trong gãy mỏm khuỷu do cơ chế gián tiếp:",
+      "options": {
+        "A": "Gãy xoắn",
+        "B": "Gãy nát",
+        "C": "Gãy 2 tầng",
+        "D": "Gãy ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Di lệch đặc trưng của gãy mỏm khuỷu là gì:",
+      "options": {
+        "A": "Di lệch chồng ngắn",
+        "B": "Di lệch xa",
+        "C": "Di lệch xoay",
+        "D": "Di lệch gập góc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Khám lâm sàng để xác định có tổn thương thần kinh trụ hay không:",
+      "options": {
+        "A": "Duỗi các ngón",
+        "B": "Gấp các ngón",
+        "C": "Duỗi cổ tay",
+        "D": "Dạng khép các ngón"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Khớp cánh tay – xương trụ thuộc loại khớp nào?",
+      "options": {
+        "A": "Khớp lồi cầu",
+        "B": "Khớp xoay tròn",
+        "C": "Khớp ròng rọc",
+        "D": "Khớp hỗn hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Khớp cánh tay xương quay đảm bảo động tác:",
+      "options": {
+        "A": "Gấp duỗi",
+        "B": "Sấp ngửa",
+        "C": "Dạng khép",
+        "D": "Xoay tròn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Khi tổn thương thần kinh trụ trong gãy xương vùng khuỷu, bệnh nhân không thực hiện được động tác nào:",
+      "options": {
+        "A": "Duỗi cổ tay",
+        "B": "Dạng các ngón tay",
+        "C": "Duỗi các ngón tay",
+        "D": "Gấp các ngón tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong gãy mỏm khuỷu: CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường gặp do té chống khuỷu, mảnh gãy bị cơ tam đầu kéo gây di lệch xa",
+        "B": "Đa số gãy thấu khớp",
+        "C": "Không duỗi chủ động khuỷu được khi gãy có di lệch",
+        "D": "Đa số bó bột đạt yêu cầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Chỉ định điều trị kết hợp xương bằng chỉ thép số 8 chủ yếu cho kiểu gãy mỏm khuỷu nào:",
+      "options": {
+        "A": "Gãy xoắn",
+        "B": "Gãy nát",
+        "C": "Gãy có mảnh thứ 3",
+        "D": "Gãy ngang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Phát biểu nào sau đây là sai khi nói về gãy mỏm khuỷu:",
+      "options": {
+        "A": "Khớp khuỷu nên chỉ bất động bằng bột trong 5-7 ngày khi được chỉ định điều trị bảo tồn",
+        "B": "Trong điều trị gãy mỏm khuỷu, tập trung nhất là nắn chỉnh mặt khớp, các di lệch xoay và trục chỉ là phụ",
+        "C": "Điều trị bảo tồn nên được chỉ định nếu vận động duỗi khuỷu chủ động có thể thực hiện được",
+        "D": "Tập vật lý trị liệu nên bắt đầu sau 1 tuần điều trị bảo tồn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Gãy xương nào không thuộc gãy xương vùng khuỷu:",
+      "options": {
+        "A": "Gãy mỏm khuỷu",
+        "B": "Gãy chỏm xương quay",
+        "C": "Gãy mỏm vẹt",
+        "D": "Gãy mỏm trâm trụ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Đặc điểm gãy trên lồi cầu cánh tay:",
+      "options": {
+        "A": "Hiếm gặp",
+        "B": "Thường gặp ở trẻ em",
+        "C": "Trên nếp gấp khuỷu 1 khoát ngón tay",
+        "D": "Vị trí gãy trên chỗ bám cơ cánh tay quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Các thể lâm sàng thường gặp của gãy trật khớp khuỷu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy chỏm quay",
+        "B": "Gãy mỏm vẹt",
+        "C": "Gãy mỏm trên lồi cầu trong",
+        "D": "Gãy mỏm khuỷu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Điều trị gãy liên lồi cầu xương cánh tay:",
+      "options": {
+        "A": "Đa số điều trị phẫu thuật",
+        "B": "Quan trọng kết hợp xương vững chắc, mặt khớp là thứ yếu",
+        "C": "Nắn di lệch dễ dàng trong điều trị bảo tồn",
+        "D": "Bó bột Desault có hiệu quả tốt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Các biến chứng có thể gặp trong gãy trên lồi cầu xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khuỷu vẹo trong",
+        "B": "Khuỷu vẹo ngoài",
+        "C": "Viêm cơ cốt hóa",
+        "D": "Rối loạn dinh dưỡng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Loại gãy xương vùng khuỷu nào không phạm khớp:",
+      "options": {
+        "A": "Gãy lồi cầu ngoài",
+        "B": "Gãy liên lồi cầu",
+        "C": "Gãy trên lồi cầu",
+        "D": "Gãy lồi cầu trong"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trật khớp khuỷu ra sau thường do:",
+      "options": {
+        "A": "Lực trực tiếp tác động vào vùng khuỷu",
+        "B": "Lực gián tiếp khi khuỷu duỗi",
+        "C": "Lực kéo giật mạnh từ cổ tay",
+        "D": "Lực gián tiếp khi khuỷu gấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Các loại gãy phạm khớp, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy liên lồi cầu",
+        "B": "Gãy lồi cầu trong",
+        "C": "Gãy mỏm trên lồi cầu ngoài",
+        "D": "Gãy lồi cầu ngoài"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Khớp nào sau đây KHÔNG thuộc khớp khuỷu:",
+      "options": {
+        "A": "Cánh tay − xương trụ",
+        "B": "Quay – trụ dưới",
+        "C": "Cánh tay − xương quay",
+        "D": "Quay – trụ trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Các loại gãy xương vùng khuỷu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy mỏm khuỷu",
+        "B": "Gãy mỏm trâm trụ",
+        "C": "Gãy mỏm vẹt",
+        "D": "Gãy chỏm xương quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Đặc điểm gãy mỏm khuỷu:",
+      "options": {
+        "A": "Gây hạn chế gấp duỗi khuỷu",
+        "B": "Xương gãy bị di lệch xa",
+        "C": "Dễ liệt thần kinh trụ",
+        "D": "Đa số gãy ngoài khớp nơi bám của gân cơ tam đầu"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

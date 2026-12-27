@@ -1,0 +1,885 @@
+{
+  "id": "gay-xuong-vung-cang-tay",
+  "title": "Gãy xương vùng cẳng tay",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_XƯƠNG_VÙNG_CẲNG_TAY_Ngoại_bệnh_lý_II_73_câu_hỏi.pdf",
+  "totalQuestions": 73,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Biến chứng can lệch trong gãy thân hai xương cẳng tay thường do:",
+      "options": {
+        "A": "Bó bột",
+        "B": "Bó thuốc nam",
+        "C": "Không nắn chỉnh tốt",
+        "D": "Phẫu thuật kết hợp xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Dấu hiệu cử động bất thường trong gãy thân xương cẳng tay có đặc điểm:",
+      "options": {
+        "A": "Cẳng tay có thể cong, gồ lên",
+        "B": "Đường thẳng nối từ điểm giữa nếp gấp khuỷu tới điểm giữa nếp gấp cổ tay không đi qua ngón 3",
+        "C": "Bệnh nhân khai thấy cẳng tay có dấu hiệu “lặt lìa”",
+        "D": "Chiều dài chi tổn thương thường dài hơn bên lành"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "CHỌN CÂU SAI:. Cần chú ý khi nắn bó bột gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Nắn di lệch xoay trước vì chức năng sấp – ngửa là quan trọng nhất",
+        "B": "Đặt tư thế thích hợp theo vị trí gãy",
+        "C": "Đánh giá di lệch chồng ngắn bằng đo chiều dài chi",
+        "D": "Bóp vào giữa cẳng tay để tránh bị co kéo chụm đầu hai xương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Biến chứng có thể gặp khi phẫu thuật kết hợp xương gãy 1/3 dưới thân xương quay :",
+      "options": {
+        "A": "Liệt thần kinh trụ",
+        "B": "Tổn thương động mạch quay",
+        "C": "Tổn thương động mạch trụ",
+        "D": "Liệt thần kinh quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Điều trị bảo tồn trong gãy Galeazzi:",
+      "options": {
+        "A": "Hầu hết chỉ được áp dụng trong trường hợp bệnh nhân không thể phẫu thuật",
+        "B": "Dễ gây biến chứng chèn ép bột",
+        "C": "Dễ gây biến chứng loạn dưỡng sau điều trị",
+        "D": "Sử dụng phương pháp nắn bó bột cẳng bàn tay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Kiểu di lệch trong gãy thân xương cẳng tay làm hạn chế vận động sấp ngửa",
+      "options": {
+        "A": "Sang bên",
+        "B": "Gập góc",
+        "C": "Xoay",
+        "D": "Chồng ngắn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Gãy Monteggia là loại gãy",
+      "options": {
+        "A": "Gãy 1/3 trên xương trụ kèm trật khớp quay trụ dưới",
+        "B": "Gãy 1/3 trên xương trụ kèm trật khớp quay trụ trên",
+        "C": "Gãy 1/3 dưới xương quay kèm trật khớp quay trụ trên",
+        "D": "Gãy 1/3 dưới xương quay kèm trật khớp quay trụ dưới"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Tổn thương giải phẫu nào gặp trong gãy trật Galeazzi:",
+      "options": {
+        "A": "Gãy mỏm trâm quay",
+        "B": "Gãy đầu dưới xương quay",
+        "C": "Tổn thương phức hợp dây chằng vòng",
+        "D": "Tổn thương phức hợp dây chằng sụn sợi tam giác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "CHỌN CÂU ĐÚNG: Cơ chế chấn thương trực tiếp thường gây ra gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Gãy ngang, ở cùng một vị trí",
+        "B": "Gãy chéo xoắn, bậc thang, ở hai vị trí khác nhau, xương trụ gãy cao, xương quay gãy thấp",
+        "C": "Gãy chéo xoắn, bậc thang, ở hai vị trí khác nhau, xương trụ gãy thấp, xương quay gãy cao",
+        "D": "Gãy phức tạp, hai tầng, có mảnh thứ ba"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "CHỌN CÂU ĐÚNG. Trục cử động ngửa cẳng tay là đường nối:",
+      "options": {
+        "A": "Trục xương trụ",
+        "B": "Trục xương quay",
+        "C": "Tâm đài quay và mỏm trâm",
+        "D": "Tâm mỏm khuỷu và mỏm trâm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Tổn thương trên X quang có thể gặp ở bệnh nhân gãy Galeazzi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mỏm trâm quay cao hơn mỏm trâm trụ",
+        "B": "Gãy mỏm trâm trụ",
+        "C": "Dãn rộng khớp quay trụ dưới",
+        "D": "Gãy thân xương trụ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Dấu hiệu trật chỏm quay trong gãy Monteggia:",
+      "options": {
+        "A": "Các dấu chấm chữ i trên X quang",
+        "B": "Mất đường thẳng Hueter",
+        "C": "Lệch trục chi tổn thương",
+        "D": "Mất tam giác Hutter."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Cơ chế gián tiếp làm gãy thân hai xương cẳng tay thường",
+      "options": {
+        "A": "Xương trụ gãy cao",
+        "B": "Xương quay gãy thấp",
+        "C": "Đường gãy chéo, xoắn",
+        "D": "Vị trí gãy hai xương đồng mức"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Khi gãy thân xương cẳng tay, bên xương quay thường gặp kiểu di lệch:",
+      "options": {
+        "A": "Sang bên",
+        "B": "Xoay",
+        "C": "Chồng ngắn",
+        "D": "Gập góc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Dấu hiệu lâm sàng HIẾM gặp trong gãy thân hai xương cẳng tay:",
+      "options": {
+        "A": "Cẳng tay như một ống tròn không còn nếp lằn cơ",
+        "B": "Dấu hiệu lạo xạo xương",
+        "C": "Cẳng tay cong gồ lên",
+        "D": "Dấu hiệu nhát rìu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Mất khe khớp cánh tay quay trên X - quang là dấu hiệu trong:",
+      "options": {
+        "A": "Gãy Colles",
+        "B": "Gãy Galeazzi",
+        "C": "Trật chỏm quay",
+        "D": "Gãy Bennett"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trên Xquang bệnh nhân gãy Galeazzi có thể thấy hình ảnh:",
+      "options": {
+        "A": "Gãy đầu dưới xương quay",
+        "B": "Gãy mỏm trâm trụ",
+        "C": "Gãy thân xương trụ",
+        "D": "Mỏm trâm quay thấp hơn mỏm trâm trụ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Biến chứng muộn của gãy Monteggia, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Can lệch",
+        "B": "Khớp giả xương trụ",
+        "C": "Trật chỏm quay",
+        "D": "Cứng khớp khuỷu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Theo phân loại của AO/OTA năm 2018, gãy thân xương cẳng tay được ký hiệu là:",
+      "options": {
+        "A": "2R3/2U3",
+        "B": "1R2/1U2",
+        "C": "2R1/2U1",
+        "D": "2R2/2U2"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Gãy Monteggia thể gấp, có di lệch, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chỏm quay trật ra trước",
+        "B": "Chỏm quay trật ra sau",
+        "C": "Xương trụ gãy mở góc ra trước",
+        "D": "Ít gặp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Bệnh nam trẻ tuổi, gãy cũ Galeazzi trên 4 tháng không điều trị gì, khám thấy khớp giả xương quay và trật khớp quay trụ dưới. Hướng điều trị trên bệnh nhân này, NGOẠI TRỪ:",
+      "options": {
+        "A": "Có thể phải ghép xương",
+        "B": "Xuyên đinh Kirschner cố định khớp quay trụ dưới",
+        "C": "Có thể phải cắt bỏ đầu dưới xương trụ",
+        "D": "Phẫu thuật đặt nẹp vít xương quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Sau phẫu thuật kết hợp xương gãy thân hai xương cẳng tay KHÔNG nên",
+      "options": {
+        "A": "Nẹp bột tăng cường",
+        "B": "Kê cao tay",
+        "C": "Sử dụng corticoid",
+        "D": "Bó bột tăng cường"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Sau phẫu thuật kết hợp xương gãy thân hai xương cẳng tay nên:",
+      "options": {
+        "A": "Bó bột tăng cường",
+        "B": "Chườm nóng để giảm đau",
+        "C": "Kê cao tay",
+        "D": "Sưởi đèn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Thời gian giữ bột điều trị gãy 2 xương cẳng tay người lớn:",
+      "options": {
+        "A": "8 - 10 tuần",
+        "B": "8 - 12 tuần",
+        "C": "6 - 12 tuần",
+        "D": "4 - 6 tuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Di lệch chữ \"X\" hoặc \"K\" trong gãy thân hai xương cẳng tay là do sự kết hợp của di lệch nào:",
+      "options": {
+        "A": "Ra xa và gập góc",
+        "B": "Chồng ngắn và gập góc",
+        "C": "Sang bên và gập góc",
+        "D": "Xoay và gập góc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Đặc điểm điều trị gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Điều trị bảo tồn hầu hết áp dụng khi chỉ gãy một xương quay hoặc trụ",
+        "B": "Hầu hết phải phẫu thuật kết hợp xương",
+        "C": "Các bệnh nhân trẻ tuổi nên ưu tiên phẫu thuật kết hợp xương",
+        "D": "Mục tiêu điều trị quan trọng nhất là liền xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Biến chứng thường gặp khi phẫu thuật kết hợp xương gãy thân hai xương cẳng tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Liệt thần kinh quay khi kết hợp xương gãy 1/3 dưới thân xương quay",
+        "B": "Tổn thương động mạch quay khi kết hợp xương gãy 1/3 dưới thân xương quay",
+        "C": "Tổn thương động mạch trụ khi kết hợp xương gãy 1/3 dưới thân xương trụ",
+        "D": "Liệt thần kinh trụ khi phẫu thuật kết hợp xương gãy 1/3 dưới thân xương trụ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Gãy Galeazzi là:",
+      "options": {
+        "A": "Gãy thân xương trụ kèm trật khớp quay trụ trên",
+        "B": "Gãy thân xương trụ kèm trật khớp quay trụ dưới",
+        "C": "Gãy thân xương quay kèm trật khớp quay trụ dưới",
+        "D": "Gãy thân xương quay kèm trật khớp quay trụ trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Động tác ngửa của cẳng tay được thực hiện bởi các cơ:",
+      "options": {
+        "A": "Sấp tròn và sấp vuông",
+        "B": "Ngửa ngắn và nhị đầu",
+        "C": "Gấp cổ tay quay và gấp cổ tay trụ",
+        "D": "Cánh tay quay và gan tay dài"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Gãy 1/3 trên 2 xương cẳng tay là loại gãy ở vị trí",
+      "options": {
+        "A": "Gãy trên chỗ bám cơ sấp tròn",
+        "B": "Gãy dưới chỗ bám cơ sấp tròn",
+        "C": "Gãy trên chỗ bám cơ sấp vuông",
+        "D": "Gãy dưới chỗ bám cơ sấp vuông"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Cơ chế gián tiếp làm gãy thân hai xương cẳng tay thường do:",
+      "options": {
+        "A": "Ngã chống tay",
+        "B": "Cổ tay nghiêng ngoài",
+        "C": "Khuỷu gấp",
+        "D": "Cổ tay nghiêng trong"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Đặc điểm X quang khi chụp xương cẳng tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thường chụp 2 bình diện là thẳng và nghiêng",
+        "B": "Phim thẳng cẳng tay ở tư thế ngửa",
+        "C": "Phim nghiêng cẳng tay nửa sấp ngửa và xoay trong",
+        "D": "Phải lấy qua được 2 đầu khớp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Trong gãy 2 xương cẳng tay có chỉ định phẫu thuật, số lượng và đặc điểm đường mổ thường được phẫu thuật viên sử dụng:",
+      "options": {
+        "A": "2 đường mổ: xương quay ở mặt sau và xương trụ mặt trước",
+        "B": "1 đường mổ chung cho xương quay và xương trụ ở mặt trước",
+        "C": "2 đường mổ: xương quay ở mặt trước và xương trụ mặt sau",
+        "D": "1 đường mổ chung cho xương quay và xương trụ ở mặt sau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Cơ chế dùng tay đỡ đòn làm gãy xương:",
+      "options": {
+        "A": "Gãy Monteggia",
+        "B": "Gãy Galeazzi",
+        "C": "Pouteau Colls",
+        "D": "Bartone"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Trong điều trị gãy Monteggia nếu sau khi phẫu thuật nẹp vít xương trụ nhưng chỏm quay không ổn định dễ trật lại cần:",
+      "options": {
+        "A": "Nẹp bột tăng cường sau mổ",
+        "B": "Xuyên kim Kirschner cố định",
+        "C": "Khâu tái tạo dây chằng vòng",
+        "D": "Cắt bỏ chỏm quay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Điều trị bảo tồn gãy 1/3 trên thân xương cẳng tay, bó bột:",
+      "options": {
+        "A": "Cánh cẳng bàn tay, khuỷu gấp 90 độ, cẳng tay sấp",
+        "B": "Cánh cẳng bàn tay, khuỷu gấp 90 độ, cẳng tay trung tính",
+        "C": "Cánh cẳng bàn tay, khuỷu gấp 90 độ, cẳng tay ngửa hoàn toàn",
+        "D": "Cả A, B, C sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Dây chằng nào giữ khớp quay trụ dưới:",
+      "options": {
+        "A": "Dây chằng bao khớp khuỷu bên trong và bên ngoài",
+        "B": "Dây chằng vòng",
+        "C": "Dây chằng tam giác",
+        "D": "Màng liên cốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "CHỌN CÂU ĐÚNG: Cơ chế chấn thương gián tiếp thường gây ra gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Gãy ngang, ở cùng một vị trí",
+        "B": "Gãy chéo xoắn, bậc thang, ở hai vị trí khác nhau, xương trụ gãy cao, xương quay gãy thấp",
+        "C": "Gãy chéo xoắn, bậc thang, ở hai vị trí khác nhau, xương trụ gãy thấp, xương quay gãy cao",
+        "D": "Gãy phức tạp, hai tầng, có mảnh thứ ba"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Khi có biến chứng can lệch trong gãy hai xương cẳng tay thì chức năng nào của cẳng tay bị hạn chế:",
+      "options": {
+        "A": "Xoay trong – xoay ngoài",
+        "B": "Nghiêng quay – nghiêng trụ",
+        "C": "Gấp – duỗi",
+        "D": "Sấp – ngửa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Đặc điểm điều trị gãy hai xương cẳng tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mục tiêu điều trị là liền xương và phục hồi chức năng",
+        "B": "Các bệnh nhân lớn tuổi nên ưu tiên bó bột",
+        "C": "Điều trị bảo tồn hầu hết áp dụng khi bệnh nhân có chống chỉ định phẫu thuật",
+        "D": "Hầu hết phải phẫu thuật kết hợp xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Gãy 2 xương cẳng tay ở trẻ em thường gặp kiểu gãy, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy tạo hình",
+        "B": "Gãy cành tươi",
+        "C": "Gãy 1 bên vỏ xương",
+        "D": "Gãy chữ X"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "CHỌN CÂU ĐÚNG. Khi nói về điều trị gãy cao (1/3 trên) hai xương cẳng tay:",
+      "options": {
+        "A": "Di lệch nhiều nhất nhưng dễ nắn chỉnh nên bảo tồn",
+        "B": "Di lệch ít nên điều trị bảo tồn",
+        "C": "Di lệch nhiều nên phẫu thuật",
+        "D": "Di lệch ít, khó nắn chỉnh nên phẫu thuật"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Nguyên tắc nắn xương cẳng tay:",
+      "options": {
+        "A": "Nắn di lệch gập góc trước",
+        "B": "Nắn đoạn gần theo đoạn xa",
+        "C": "Nắn di lệch chồng ngắn trước",
+        "D": "Tùy vào kinh nghiệm của người nắn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Đặc điểm hội chứng rối loạn dinh dưỡng trong gãy hai xương cẳng tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thường do bất động lâu ngày",
+        "B": "Thường do ăn uống không đầy đủ chất dinh dưỡng",
+        "C": "Có thể dẫn đến cứng khớp",
+        "D": "Có thể dẫn đến teo cơ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Chức năng chính của cẳng tay là:",
+      "options": {
+        "A": "Sấp, ngửa cẳng tay",
+        "B": "Gấp, duỗi cẳng tay",
+        "C": "Xoay ngoài cẳng tay",
+        "D": "Xoay trong cẳng tay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Chức năng quan trọng nhất của cẳng tay:",
+      "options": {
+        "A": "Nghiêng trụ - nghiêng quay",
+        "B": "Xoay trong – xoay ngoài",
+        "C": "Sấp – ngửa",
+        "D": "Gấp – duỗi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Chỉ định điều trị phẫu thuật kết hợp xương gãy thân hai xương cẳng tay khi :",
+      "options": {
+        "A": "Gãy xương trẻ em",
+        "B": "Gãy ít di lệch",
+        "C": "Gãy không hoàn toàn ở người lớn",
+        "D": "Gãy có di lệch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "CHỌN CÂU SAI:. Gãy thấp trong gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Dưới chỗ bám cơ sấp tròn",
+        "B": "Đoạn gần di lệch ít do trung hòa lực kéo sấp và ngửa",
+        "C": "Đoạn xa di lệch ít do cơ sấp vuông kéo sấp yếu",
+        "D": "Di lệch nhiều hơn so với kiểu gãy cao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trong gãy Monteggia, gãy cả xương trụ và xương quay là phân loại Bado:",
+      "options": {
+        "A": "III",
+        "B": "II",
+        "C": "I",
+        "D": "IV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "CHỌN CÂU ĐÚNG. Di lệch xoay trong gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Thường ít quan trọng vì không ảnh hưởng đến chiều dài chi",
+        "B": "Xoay quanh trục xương quay ít quan trọng",
+        "C": "Xoay quanh trục xương trụ là chủ yếu",
+        "D": "Phụ thuộc nhiều vào vị trí gãy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Phương pháp nào dưới đây được sử dụng để điều trị tổn thương trật khớp quay trụ dưới sau khi kết hợp xương quay trong gãy Galeazzi đến muộn:",
+      "options": {
+        "A": "Cắt bỏ đầu dưới xương trụ",
+        "B": "Bắt vít vỏ cố định",
+        "C": "Nẹp bột tăng cường sau mổ",
+        "D": "Xuyên kim Kirschner"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong gãy trật Galeazzi sẽ có tổn thương dây chằng:",
+      "options": {
+        "A": "Bên quay",
+        "B": "Bên trụ",
+        "C": "Vòng",
+        "D": "Tam giác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Di lệch gập góc trong gãy thân xương cẳng tay do sự co kéo của cơ:",
+      "options": {
+        "A": "Nhị đầu cánh tay",
+        "B": "Gấp các ngón tay",
+        "C": "Tam đầu cánh tay",
+        "D": "Cánh tay quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Nguyên nhân gây di lệch trong gãy thân hai xương cẳng tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Lực chấn thương",
+        "B": "Sự co kéo cơ",
+        "C": "Sự rách của bao khớp ở 2 đầu xương",
+        "D": "Sự rách của màng gian cốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Di lệch nào HIẾM gặp trong gãy thân xương cẳng tay:",
+      "options": {
+        "A": "Chồng ngắn",
+        "B": "Gập góc ra ngoài",
+        "C": "Gập góc vào trong",
+        "D": "Ra xa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Tổn thương giải phẫu trong gãy trật Galeazzi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổn thương phức hợp dây chằng vòng",
+        "B": "Rách màng gian cốt",
+        "C": "Gãy thân xương quay",
+        "D": "Gãy mỏm trâm trụ."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Đặc điểm của gãy thân xương cẳng tay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nguyên nhân do tai nạn giao thông chiếm tỉ lệ cao nhất",
+        "B": "Nam gặp nhiều hơn nữ",
+        "C": "Chiếm 1/4 gãy xương chi trên",
+        "D": "Hiếm khi gãy đơn thuần xương quay hoặc xương trụ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trên lâm sàng, ngoài các dấu hiệu gãy xương cần khám thêm dấu hiệu gì để chẩn đoán gãy Galeazzi:",
+      "options": {
+        "A": "Nghiệm pháp Frontier (+)",
+        "B": "Nghiệm pháp Phalen (+)",
+        "C": "Nghiệm pháp Tinel (+)",
+        "D": "Khớp quay trụ dưới lỏng lẻo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Đặc điểm bó bột gãy hai xương cẳng tay:",
+      "options": {
+        "A": "Có thể nắn trực tiếp bằng tay hoặc treo trên khung nắn",
+        "B": "Nên ưu tiên bó bột chức năng giải phóng khớp khuỷu (bột cẳng bàn tay)",
+        "C": "Thời gian giữ bột trung bình 4 - 6 tuần",
+        "D": "Nên ưu tiên bó bột ở các bệnh nhân trên 60 tuổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Gãy 1/3 dưới xương quay kèm trật khớp quay trụ dưới là:",
+      "options": {
+        "A": "Gãy Pouteau – Colles",
+        "B": "Gãy Galeazzi",
+        "C": "Gãy Monteggia",
+        "D": "Gãy Dupuytren"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Biến dạng điển hình trong gãy Galeazzi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cẳng tay gập góc mở ra ngoài",
+        "B": "Cổ tay lật sấp về phía xương quay",
+        "C": "Mỏm trâm quay lên ngang bằng mỏm trâm trụ",
+        "D": "Mỏm trâm quay lên cao hơn mỏm trâm trụ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Phương pháp nào sau đây được sử dụng để điều trị tổn thương trật khớp quay trụ dưới không vững sau khi kết hợp xương quay trong gãy Galeazzi đến sớm:",
+      "options": {
+        "A": "Xuyên kim Kirschner",
+        "B": "Tái tạo dây chằng tam giác",
+        "C": "Cắt bỏ đầu dưới xương trụ",
+        "D": "Nẹp bột tăng cường sau mổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "CHỌN CÂU ĐÚNG, BN không sấp được cẳng tay khi tổn thương thần kinh nào:",
+      "options": {
+        "A": "Thần kinh trụ",
+        "B": "Thần kinh quay",
+        "C": "Thần kinh giữa",
+        "D": "Thần kinh cơ bì"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Gãy Monteggia, có tổn thương dây chằng:",
+      "options": {
+        "A": "Tổn thương dây chằng thừng",
+        "B": "Tổn thương dây chằng dạng cân",
+        "C": "Tổn thương dây chằng vòng",
+        "D": "Tổn thương dây chằng tròn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Sau khi đã nắn bó bột gãy thân hai xương cẳng tay xong cần phải:",
+      "options": {
+        "A": "Chụp X quang sau nắn",
+        "B": "Cho nhập viện theo dõi",
+        "C": "Cho bệnh nhân xuất viện",
+        "D": "Rạch dọc bột tránh chèn ép"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Cơ chế trực tiếp làm gãy thân hai xương cẳng tay thường do:",
+      "options": {
+        "A": "Cổ tay duỗi",
+        "B": "Giơ tay đỡ đòn",
+        "C": "Khuỷu gấp",
+        "D": "Ngã chống tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Phương pháp phẫu thuật kết hợp xương trong điều trị gãy thân hai xương cẳng tay thường được sử dụng nhất:",
+      "options": {
+        "A": "Xuyên kim Kirschner cả hai xương quay và trụ",
+        "B": "Nẹp vít cả xương quay và xương trụ",
+        "C": "Xương quay: nẹp vít; xương trụ: kim Kirschner",
+        "D": "Xương quay: kim Kirschner; xương trụ: nẹp vít"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Gãy Monteggia thể ưỡn, có di lệch, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chỏm quay trật ra trước",
+        "B": "Chỏm quay trật ra sau",
+        "C": "Xương trụ gãy mở góc ra sau",
+        "D": "Hạn chế sấp ngửa cẳng tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Biến chứng sớm của gãy thân hai xương cẳng tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hội chứng Volkmann",
+        "B": "Gãy hở",
+        "C": "Chèn ép khoang",
+        "D": "Chèn ép thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Kiểu can lệch thường gặp trong gây thân hai xương cẳng tay:",
+      "options": {
+        "A": "Chữ H",
+        "B": "Chữ K",
+        "C": "Chữ Y",
+        "D": "Chữ V"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Dấu hiệu gãy Monteggia, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chỏm xương quay không ở vị trí bình thường",
+        "B": "Hạn chế sấp ngửa cẳng tay",
+        "C": "Biến dạng cẳng tay thường ở vị trí 1/3 trên",
+        "D": "Khám khớp quay trụ dưới đau, lỏng lẽo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Gãy Galeazzi có các tổn thương giải phẫu bệnh như sau:",
+      "options": {
+        "A": "Gãy 1/3 dưới xương trụ, trật khớp quay trụ dưới, tổn thương dây chằng vòng",
+        "B": "Gãy 1/3 dưới xương trụ, trật khớp quay trụ trên, tổn thương dây chằng tam giác",
+        "C": "Gãy 1/3 dưới xương quay, trật khớp quay trụ trên, tổn thương dây chằng vòng",
+        "D": "Gãy 1/3 dưới xương quay, trật khớp quay trụ dưới, tổn thương dây chằng tam giác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Trong gãy trật Monteggia sẽ có tổn thương dây chằng:",
+      "options": {
+        "A": "Tam giác",
+        "B": "Vòng",
+        "C": "Bên trụ",
+        "D": "Bên quay"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

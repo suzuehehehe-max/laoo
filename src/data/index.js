@@ -3,6 +3,10 @@ import laoSoNhiem from './lao-so-nhiem.json';
 import laoPhoiChung from './lao-phoi-chung.json';
 import dieuTriLao from './dieu-tri-lao.json';
 
+import gayThanXuongCanhTay from './gay-than-xuong-canh-tay.json';
+import gayXuongVungKhuyu from './gay-xuong-vung-khuyu.json';
+import gayXuongVungCangTay from './gay-xuong-vung-cang-tay.json';
+
 import daiCuongUTuy from './dai-cuong-u-tuy.json';
 import thoatViDiaDem from './thoat-vi-dia-dem.json';
 import vetThuongSoNao from './vet-thuong-so-nao.json';
@@ -20,6 +24,11 @@ export const QUIZ_SETS = [
   laoSoNhiem,
   laoPhoiChung,
   dieuTriLao,
+
+  // Môn: Ngoại bệnh lý II
+  gayThanXuongCanhTay,
+  gayXuongVungKhuyu,
+  gayXuongVungCangTay,
 
   // Môn: Ngoại bệnh lý III
   daiCuongUTuy,
