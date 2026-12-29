@@ -1,0 +1,2673 @@
+{
+  "id": "chan-thuong-so-nao",
+  "title": "Chấn thương sọ não",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/CHẤN_THƯƠNG_SỌ_NÃO_Ngoại_bệnh_lý_III_222_câu_hỏi.pdf",
+  "totalQuestions": 222,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Câu nào sau đây ĐÚNG về CTSN:",
+      "options": {
+        "A": "CTSN vẫn là nguyên nhân hàng đầu gây tử vong và để lại di chứng nặng nề ở những người trên 18 tuổi",
+        "B": "Ở Việt Nam, tử vong do TNGT hằng năm khoảng 11,000, đứng thứ 3 ở khu vực Châu Á - Thái Bình Dương",
+        "C": "CTSN chủ yếu xảy ra ở các nước phát triển và có xu hướng giảm ở các nước phát triển",
+        "D": "Ở Mỹ, hằng năm có tới 1,7 triệu người bị CTSN, và có tới 275,000 người tử vong, nhập viện cấp cứu là 520,000 người"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Chấn thương sọ não vẫn là nguyên nhân hàng đầu gây tử vong và để lại di chứng nặng nề cho người có độ tuổi bao nhiêu trên thế giới:",
+      "options": {
+        "A": "< 20",
+        "B": "< 30",
+        "C": "< 40",
+        "D": "< 45"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Định nghĩa của Chấn thương sọ não theo hiện nay:",
+      "options": {
+        "A": "Tổn thương hộp sọ và nhu mô não theo lực tác động bên ngoài",
+        "B": "Được hiểu là “ Chấn thương đầu”",
+        "C": "Tổn thương hộp sọ nhu mô não làm thông thương với môi trường bên ngoài",
+        "D": "Tổn thương nhu mô não bên trong"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Chấn thương sọ não đang có xu hướng tăng ở các nước trên thế giới, NGOẠI TRỪ:",
+      "options": {
+        "A": "Trung Quốc",
+        "B": "Ấn Độ",
+        "C": "Brazil",
+        "D": "Nhật Bản"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Tỷ lệ tử vong do tai nạn giao thông của Việt Nam đứng thứ mấy trong khu vực Châu Á - Thái Bình Dương:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Tỷ lệ tử vong đối với chấn thương sọ não trung bình là:",
+      "options": {
+        "A": "2 - 4 %",
+        "B": "4 - 8 %",
+        "C": "0.4",
+        "D": "0.5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Ở Mỹ Chấn thương sọ não thường gặp nhất do:",
+      "options": {
+        "A": "Tai nạn giao thông",
+        "B": "Vết thương hỏa khí",
+        "C": "Té ngã",
+        "D": "Vết thương bạch khí"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Ở Việt Nam tỷ lệ tử vong hàng năm do tai nạn giao thông là:",
+      "options": {
+        "A": "11.000 người",
+        "B": "110.000 người",
+        "C": "22.000 người",
+        "D": "220.000 người"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Câu nào sau đây ĐÚNG về Chấn thương sọ não:",
+      "options": {
+        "A": "CTSN vẫn là nguyên nhân hàng đầu gây tử vong và để lại di chứng nặng nề ở những người trên 18 tuổi",
+        "B": "Tần suất của CTSN thay đổi từ 317 đến 670/100.000 dân",
+        "C": "CTSN chủ yếu xảy ra ở các nước đang phát triển và có xu hướng giảm ở các nước phát triển",
+        "D": "Ở Mỹ, hằng năm có tới 1,4 triệu người bị CTSN, và có tới 275,000 người tử vong, nhập viện cấp cứu là 52,000 người"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Có bao nhiêu phân loại CTSN hiện nay:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Phân loại nào của CTSN được ứng dụng nhiều trên Lâm sàng:",
+      "options": {
+        "A": "Phân loại theo giải phẫu bệnh học",
+        "B": "Phân loại theo độ nặng",
+        "C": "Phân loại theo ICD10",
+        "D": "Phân loại theo sinh lí bệnh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Một thí dụ của chấn thương sọ não do lực giảm tốc:",
+      "options": {
+        "A": "Đầu bị đập bởi quả cầu",
+        "B": "Đầu bị vặn xoay",
+        "C": "Vết thương đầu do dao đâm",
+        "D": "Đầu bị đập bởi kính chắn gió"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Phân loại theo độ nặng GCS bao nhiêu là CTSN nặng:",
+      "options": {
+        "A": "GCS 0 - 3 điểm",
+        "B": "GCS 3 - 8 điểm",
+        "C": "GCS 9 - 12 điểm",
+        "D": "GCS 13 - 15 điểm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Thang điểm Glasgow đánh giá dựa vào các yếu tố, NGOẠI TRỪ:",
+      "options": {
+        "A": "Mở mắt",
+        "B": "Trả lời",
+        "C": "Vận động",
+        "D": "Phản xạ thân não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Viết tắt của từ GCS:",
+      "options": {
+        "A": "Glasgow Come Score",
+        "B": "Glasgow Come Scort",
+        "C": "Glasgow Coma Scort",
+        "D": "Glasgow Coma Score"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Phân loại theo giải phẫu bệnh học thì lan tỏa loại 3 thì hình ảnh trên CT - Scan là:",
+      "options": {
+        "A": "Bể còn, đường giữa lệch < 5mm hay không có tổn thương khối > 25 ml. Có thể có xương vỡ và dị vật",
+        "B": "Bể bị ép hoặc mất, đương giữa lệch từ 0 - 5 mm, không tổn thương > 25ml",
+        "C": "Đường giữa lệch > 5 mm, không có tổn thương khối > 25ml",
+        "D": "Bất kì tổn thương được mổ lấy ra"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Tác giả của thang điểm Glasgow:",
+      "options": {
+        "A": "Glasgow",
+        "B": "Teasdale và Cushing",
+        "C": "Teasdale và Jennett",
+        "D": "Jennett và Cushing"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Thang điểm Glasgow được mô tả lần đầu vào năm nào:",
+      "options": {
+        "A": "1947",
+        "B": "1974",
+        "C": "1991",
+        "D": "2000"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Marshall đã đưa ra hệ thống phân loại theo CT Scan sọ não dựa vào:",
+      "options": {
+        "A": "Bể quanh trung não",
+        "B": "Đường giữa",
+        "C": "Các khối máu tụ",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Phân loại theo Sinh lý bệnh chấn thương sọ não được chia thành:",
+      "options": {
+        "A": "2 nhóm",
+        "B": "3 nhóm",
+        "C": "4 nhóm",
+        "D": "Không có phân loại chấn thương sọ não theo Sinh lý bệnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Phân loại theo Cơ chế bệnh chấn thương sọ não được chia thành:",
+      "options": {
+        "A": "2 nhóm",
+        "B": "3 nhóm",
+        "C": "4 nhóm",
+        "D": "Không có phân loại chấn thương sọ não theo Cơ chế bệnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Phân loại theo mã ICD 10, ký hiệu chấn thương sọ não bắt đầu bằng chữ cái:",
+      "options": {
+        "A": "C",
+        "B": "T",
+        "C": "S",
+        "D": "N"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Các tổn thương não do lực không tiếp xúc bao gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chấn động não",
+        "B": "Nứt sọ",
+        "C": "Máu tụ dưới màng cứng",
+        "D": "Tổn thương sợi trục lan tỏa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Một bệnh nhân nam 25 tuổi bị chấn thương sọ não do tai nạn giao thông Khám khi vào viện, bệnh nhân mở mắt khi bị làm đau, rút tay lên khi kích thích đau, bệnh nhân trả lời bằng các từ vô nghĩa. Điểm Glasgow của bệnh nhân này là:",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "12",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Một bệnh nhân nữ 38 tuổi bị chấn thương sọ não do tai nạn giao thông Khám khi vào viện ghi nhận, bệnh nhân mở mắt khi gọi, rút tay khi bị kích thích đau, bệnh nhân trả lời chậm câu hỏi của bác sĩ. Điểm Glasgow của bệnh nhân này là:",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Một bệnh nhân nam 60 tuổi vào viện vì đập đầu xuống nền gạch do trượt té Qua thăm khám bệnh ghi nhận: bệnh nhân Mở mắt khi bị làm đau, trả lời những câu hỏi của bác sĩ không chính xác bằng những từ ngữ không có y nghĩa, kích thích đau đáp ứng không chính xác. Điểm glasgow của bệnh nhân này là:",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Một bệnh nhân được đặt nội khí quản, lời nói được mô tả như thế nào:",
+      "options": {
+        "A": "V4",
+        "B": "V2",
+        "C": "V3",
+        "D": "VT"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Mô tả lâm sàng duỗi cứng mất não:",
+      "options": {
+        "A": "Bệnh nhân tứ chi duỗi thẳng khi kích thích đau",
+        "B": "Bệnh nhân hôn mê sâu không đáp ứng với kích thích đau",
+        "C": "Bệnh nhân gồng cứng 2 tay, 2 chân duỗi khi kích thích đau",
+        "D": "Bệnh nhân bị tâm thần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Bệnh nhân nữ, 36t nhập viện vì chấn thương vào đầu sau tai nạn giao thông Khám thấy: bệnh nhân kích thích đau mở mắt, gạc tay đúng, nói chuyện lẫn lộn Phân độ nặng của chấn thương sọ não theo điểm hôn mê Glasgow ở bệnh nhân này là:",
+      "options": {
+        "A": "Mức độ nhẹ",
+        "B": "Mức độ trung bình",
+        "C": "Mức độ nặng",
+        "D": "Không có nguy cơ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Bệnh nhân nam 24t nhập viện vì chấn thương sọ não sau khi bị đánh vào đầu Khám thấy: khi kích thích đau bệnh nhân duỗi tay và chân bên phải, không cử động nửa người trái, không mở mắt, không phát ra âm thanh gì. Phân độ nặng của chấn thương sọ não theo điểm hôn mê Glasgow ở bệnh nhân này là:",
+      "options": {
+        "A": "Mức độ nhẹ",
+        "B": "Mức độ trung bình",
+        "C": "Mức độ nặng",
+        "D": "Không có nguy cơ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Các tổn thương nguyên phát gồm:",
+      "options": {
+        "A": "Phù não do chấn thương",
+        "B": "Thiếu máu cục bộ",
+        "C": "Tăng áp lực nội sọ",
+        "D": "Dập não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Các tổn thương thứ phát gồm:",
+      "options": {
+        "A": "Tăng áp lực nội sọ",
+        "B": "Dập não",
+        "C": "Tổn thương sợi trục lan tỏa",
+        "D": "Máu tụ dưới màng cứng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Trong tổn thương sợi trục lan tỏa, DAI độ II có đặc điểm:",
+      "options": {
+        "A": "Hôn mê từ 6 - 12 giờ",
+        "B": "Hôn mê từ 12 - 24 giờ",
+        "C": "Hôn mê trên 24 giờ không kèm theo tình trạng duỗi cứng mất não",
+        "D": "Hôn mê trên 24 giờ kèm theo tình trạng duỗi cứng mất não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Máu tụ dưới màng cứng bán cấp:",
+      "options": {
+        "A": "Trong vòng 72h đầu sau chấn thương",
+        "B": "Trong vòng 72h đến 3 tuần sau chấn thương",
+        "C": "Trong vòng 3 tuần đến 3 tháng sau chấn thương",
+        "D": "Trong vòng 3 tháng đến 6 tháng sau chấn thương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Đặc điểm của máu tụ dưới màng cứng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tổn thương thường gặp nhất với 24% CTSN nặng",
+        "B": "Khối máu tụ nằm giữa màng cứng và màng nhện",
+        "C": "Nguyên nhân thường do đứt động mạch màng não giữa",
+        "D": "Chia làm 3 giai đoạn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Máu tụ DMC là máu tụ nằm giữa:",
+      "options": {
+        "A": "Xương sọ và màng cứng",
+        "B": "Màng cứng và màng nuôi",
+        "C": "Màng nhện và màng nuôi",
+        "D": "Màng cứng và màng nhện"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Máu tụ ngoài màng cứng là máu tụ nằm giữa:",
+      "options": {
+        "A": "Màng cứng và màng nhện",
+        "B": "Màng cứng và màng nuôi",
+        "C": "Xương sọ và cân cơ",
+        "D": "Màng cứng và xương sọ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Thiếu máu não cục bộ khi áp lực tưới máu não:",
+      "options": {
+        "A": "< 20 mmHg",
+        "B": "< 30 mmHg",
+        "C": "< 50 mmHg",
+        "D": "< 100 mmHg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Yếu tố quan trọng gây thiếu máu não cục bộ là tụt huyết áp. Định nghĩa tụt huyết áp khi:",
+      "options": {
+        "A": "Huyết áp tâm thu < 70 mmHg",
+        "B": "Huyết áp tâm thu < 80 mmHg",
+        "C": "Huyết áp tâm thu < 90 mmHg",
+        "D": "Huyết áp tâm thu < 100 mmHg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Tổn thương sợi trục lan tỏa được chẩn đoán xác định dựa trên:",
+      "options": {
+        "A": "Lâm sàng",
+        "B": "Hình ảnh MRI",
+        "C": "Hình ảnh CT Scan sọ não",
+        "D": "Giải phẫu bệnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Nguyên nhân của máu tụ dưới màng cứng cấp thường là:",
+      "options": {
+        "A": "Tổn thương động mạch màng não giữa",
+        "B": "Tổn thương động mạch não giữa",
+        "C": "Tổn thương xoang tĩnh mạch",
+        "D": "Tổn thương tĩnh mạch cầu nối"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Hình ảnh dập não trên phim CT Scan:",
+      "options": {
+        "A": "Hình ảnh tăng đậm độ trong nhu mô não",
+        "B": "Hình ảnh đậm độ hỗn hợp, hình ảnh “muối tiêu”",
+        "C": "Hình ảnh tăng đậm độ trong nhu mô não",
+        "D": "Hình ảnh tăng đậm độ, thấu kính lồi 2 mặt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "2 cơ chế chính của phù não do chấn thương:",
+      "options": {
+        "A": "Vận mạch và độc tế bào",
+        "B": "Thiếu oxy và hạ huyết áp",
+        "C": "Vận mạch và thiếu oxy",
+        "D": "Hạ huyết áp và độc tế bào"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Tăng áp lực nội sọ nặng cần phải can thiệp, khi áp lực nội sọ:",
+      "options": {
+        "A": "> 20 mmHg",
+        "B": "> 10 mmHg",
+        "C": "> 15 mmHg",
+        "D": "> 30 mmHg"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Tổn thương nào sau đây là tổn thương nguyên phát gây ra bởi một lực chấn thương vào vùng thái dương bên trái:",
+      "options": {
+        "A": "Nứt sọ thái dương bên trái",
+        "B": "Nứt sọ đỉnh phải",
+        "C": "Phù não thái dương trái",
+        "D": "Máu tụ trong não thái dương trái"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Tổn thương nào sau đây không phải là tổn thương nguyên phát gây ra bởi lúc chấn thương vào vùng trán bên phải:",
+      "options": {
+        "A": "Nứt sọ trán phải",
+        "B": "Dập não trán phải do lún sọ",
+        "C": "Rách màng cứng trán phải",
+        "D": "Phù não bán cầu phải"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Tổn thương nào sau đây là tổn thương thứ phát sau một chấn thương vào vùng sàn sọ trước:",
+      "options": {
+        "A": "Vỡ sàn sọ trước",
+        "B": "Tổn thương dây thần kinh khứu giác",
+        "C": "Nhồi máu động mạch não trước do chấn thương",
+        "D": "Rách màng cứng sàn sọ trước"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong chấn thương sọ não, tổn thương nguyên phát là:",
+      "options": {
+        "A": "Tổn thương sợi trục lan tỏa",
+        "B": "Máu tụ trong sọ",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Câu A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trong chấn thương sọ não, tổn thương nguyên phát là:",
+      "options": {
+        "A": "Tổn thương sợi trục lan tỏa",
+        "B": "Tăng áp lực nội sọ",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Trong chấn thương sọ não, tổn thương nguyên phát là:",
+      "options": {
+        "A": "Tăng áp lực nội sọ",
+        "B": "Máu tụ trong sọ",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trong chấn thương sọ não, tổn thương nguyên phát là:",
+      "options": {
+        "A": "Tăng áp lực nội sọ",
+        "B": "Phù não chấn thương",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong chấn thương sọ não, tổn thương thứ phát là:",
+      "options": {
+        "A": "Tăng áp lực nội sọ",
+        "B": "Phù não chấn thương",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong chấn thương sọ não, tổn thương thứ phát là:",
+      "options": {
+        "A": "Tổn thương sợi trục lan tỏa",
+        "B": "Tăng áp lực nội sọ",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Câu b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong chấn thương sọ não, tổn thương thứ phát là:",
+      "options": {
+        "A": "Tổn thương sợi trục lan tỏa",
+        "B": "Máu tụ trong sọ",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong chấn thương sọ não, tổn thương thứ phát là:",
+      "options": {
+        "A": "Tổn thương sợi trục lan tỏa",
+        "B": "Tăng áp lực nội sọ",
+        "C": "Máu tụ trong sọ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong chấn thương sọ não, tổn thương thứ phát là:",
+      "options": {
+        "A": "Phù não chấn thương",
+        "B": "Tổn thương sợi trục lan tỏa",
+        "C": "Máu tụ trong sọ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Tiếp cận một bệnh nhân tai nạn giao thông cần khám: 1. Tri giác; 2. Đồng tử; 3. Tuần hoàn; 4. Cột sống cổ; 5. Đường thở; 6. Hô hấp; 7. Phản xạ thân não. Thứ tự thăm tiếp cận:",
+      "options": {
+        "A": "1 - 2 - 3 - 4 - 5 - 6 - 7",
+        "B": "1 - 5 - 2 - 6 - 3 - 7 - 4",
+        "C": "5 - 6 - 3 - 4 - 1 - 2 - 7",
+        "D": "1 - 2 - 5 - 6 - 3 - 7 - 4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Tiếp cận một bệnh nhân CTSN cần khám: 1. Đồng tử; 2. Tri giác; 3. Cử động bất thường của mắt; 4. Vận động; 5. Thần kinh; 6. Dấu hiệu sinh tồn",
+      "options": {
+        "A": "1 - 2 - 6 - 3 - 4 - 5",
+        "B": "6 - 1 - 2 - 3 - 4 - 5",
+        "C": "2 - 1 - 3 - 4 - 5 - 6",
+        "D": "2 - 1 - 6 - 3 - 4 - 5"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Tam chứng Cushing bao gồm:",
+      "options": {
+        "A": "Mạch nhanh, huyết áp tăng, rối loạn nhịp thở",
+        "B": "Mạch chậm, huyết áp tụt Rối loạn nhịp thở",
+        "C": "Mạch nhanh, huyết áp tụt, rối loạn nhịp thở",
+        "D": "Mạch chậm, huyết áp tăng, rối loạn nhịp thở"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Một bệnh nhân khám thấy đồng tử giãn và mất pxas bên phải nếu có chỉ định mổ mổ bên nào:",
+      "options": {
+        "A": "Mổ bên bán cầu đại não trái",
+        "B": "Mổ bên bán cầu đại não phải",
+        "C": "Cần xem thêm phim CT scan",
+        "D": "Cần xem thêm phim CT scan và lâm sàng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Bệnh nhân có dãn đồng tử là do tổn thương chèn ép dây thần kinh:",
+      "options": {
+        "A": "Dây II",
+        "B": "Dây III",
+        "C": "Dây IV",
+        "D": "Dây VI"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Hiện tượng Kernohan là:",
+      "options": {
+        "A": "Liệt đối bên với bên não tổn thương",
+        "B": "Liệt cùng bên với bên não tổn thương",
+        "C": "Dãn đồng tử cùng bên với bên não tổn thương",
+        "D": "Dãn đồng tử đối bên với bên não tổn thương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Bệnh nhân có vỡ nền sọ thường tổn thương dây thần kinh, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dây I",
+        "B": "Dây II",
+        "C": "Dây V",
+        "D": "Dây VI"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Bệnh nhân chấn thương sọ não, sau té tỉnh táo không đau đầu nhiều, liệt tứ chi, mất cảm giác tứ chi, thở co kéo, chẩn đoán được nghĩ đến nhiều nhất:",
+      "options": {
+        "A": "Chấn thương sọ não",
+        "B": "Chấn thương cột sống cổ cao",
+        "C": "Chấn thương cột sống ngực cao",
+        "D": "Chấn thương cột sống ngực thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Nguyên nhân gây hiện tượng Kernohan là:",
+      "options": {
+        "A": "Thoát vị não qua hồi móc",
+        "B": "Tăng áp lực nội sọ quá mức",
+        "C": "Chấn thương tủy sống kèm theo",
+        "D": "Cả 3 câu trên đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Bệnh nhân nam 24 tuổi bị tai nạn giao thông Bệnh sử ghi nhận bệnh nhân sau va chạm bất tỉnh khoảng 10 phút hiện tại tỉnh, sưng nề nhiều vùng thái dương bên trái, không dấu thần kinh, không hội chứng tăng áp lực nội sọ Bệnh nhân được xếp loại nguy cơ tổn thương nội sọ ở mức nào:",
+      "options": {
+        "A": "Thấp",
+        "B": "Trung bình",
+        "C": "Cao",
+        "D": "Không có nguy cơ tổn thương nội sọ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Bệnh nhân nam 35 tuổi bị đánh bằng vật cứng vào đầu Khám thấy bệnh nhân tỉnh, tụ máu cân Galea vùng đỉnh đầu, yếu chân bên trái, không hội chứng tăng áp lực nội sọ Bệnh nhân được xếp loại nguy cơ tổn thương nội sọ ở mức độ nào:",
+      "options": {
+        "A": "Thấp",
+        "B": "Trung bình",
+        "C": "Cao",
+        "D": "Không có nguy cơ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Bệnh nhân được chuyển đến phòng cấp cứu sau tai nạn lao động Khám thấy: bệnh mê GCS 7đ, gãy Lefort II, liệt nửa người phải, gãy xương đùi bên trái thở nhanh nông, mạch nhanh, huyết áp thấp Nguy cơ tổn thương nội sọ của bệnh nhân này ở mức độ nào:",
+      "options": {
+        "A": "Thấp",
+        "B": "Trung bình",
+        "C": "Cao",
+        "D": "Không có nguy cơ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Bệnh nhân nam 36 tuổi té cao 4m va chạm mông xuống đất sau đó ngã ra phía sau Khám thấy: bệnh nhân tỉnh, sưng nề vùng chẩm ít, than tê 2 chân, sức cơ 2 chân 3/5, sinh hiệu ổn Nguy cơ tổn thương nội sọ của bệnh nhân này ở mức:",
+      "options": {
+        "A": "Thấp",
+        "B": "Trung bình",
+        "C": "Cao",
+        "D": "Không có nguy cơ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Bệnh nhân nhập viện vì chấn thương sọ não được khám lâm sàng ghi nhận: bệnh nhân: bệnh nhân tỉnh, yếu chân bên trái, không có hội chứng tăng áp lực nội sọ Theo bạn tổn thương nào sau đây có khả năng gây yếu chân ở bệnh nhân này là:",
+      "options": {
+        "A": "Lún sọ đỉnh phải",
+        "B": "Vỡ xương thái dương phải",
+        "C": "Máu tụ dưới màng cứng bán cầu trái",
+        "D": "Nứt sọ đỉnh trái."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Bệnh nhân nhập viện vì chấn thương sọ não, khám thấy bệnh nhân lơ mơ GCS 12 điểm, liệt dây VII ngoại biên mặt bên trái, yếu nửa người trái Theo bạn tổn thương nào sau đây gây ra hai triệu chứng trên:",
+      "options": {
+        "A": "Vỡ sàn sọ giữa bên trái, máu tụ dưới màng cứng bán cầu trái",
+        "B": "Vỡ sàn sọ giữa bên trái, máu tụ dưới màng cứng bán cầu phải",
+        "C": "Vỡ sàn sọ giữa bên phải, máu tụ dưới màng cứng bán cầu trái",
+        "D": "Vỡ sàn sọ giữa bên phải, máu tụ dưới màng cứng bán cầu phải"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Bệnh nhân nam 55t hôn mê GCS 7đ, đang được hồi sức vì chấn thương sọ não nặng Bác sĩ lâm sàng ghi nhận bệnh nhân có phản xạ nắm Theo bạn tổn thương nào sau đây gây ra triệu chứng trên:",
+      "options": {
+        "A": "Dập não thái dương trái",
+        "B": "Xuất huyết dưới nhện bán cầu trái",
+        "C": "Máu tụ trong tiểu não phải",
+        "D": "Dập não trán hai bên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Bệnh nhân hôn mê do tai nạn giao thông được chuyển đến, khám lâm sàng ghi nhận: bệnh nhân mê GCS 7đ, đồng tử mắt trái 4mm, đồng tử mắt phải 3mm, phản xạ ánh sáng mắt trái (-), phản xạ ánh sáng mắt phải (+). Nhận định nào sau đây đúng khi dựa vào biểu hiện đồng tử của bệnh nhân:",
+      "options": {
+        "A": "Khả năng bị thoát vị qua lều tiểu não bên trái, chưa mất phản xạ thân não",
+        "B": "Khả năng bị thoát vị qua lều tiểu não bên phải, chưa mất phản xạ thân não",
+        "C": "Khả năng bị thoát vị qua lều tiểu não bên trái, mất phản xạ thân não",
+        "D": "Khả năng bị thoát vị qua lều tiểu não bên phải, mất phản xạ thân não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Bệnh nhân nữ 42 tuổi được chẩn đoán máu tụ ngoài màng cứng thái dương bên trái lượng ít và máu tụ dưới màng cứng bán cầu phải ở tuyến trước Trước khi đến bệnh viện 10 phút bệnh nhân co giật rồi hôn mê GCS 7đ, dãn đồng tử mắt trái, phản xạ ánh sáng âm tính, liệt nửa người phải, hội chứng tăng áp lực nội sọ Tình trạng trước chuyển viện bệnh nhân lơ mơ GCS 13đ, không dấu thần kinh Bác sĩ Ngoại thần kinh quyết định khoan sọ hút máu tụ giải áp tại cấp cứu để chuyển mổ sau đó. Theo bạn nên khoan sọ bán cầu bên nào:",
+      "options": {
+        "A": "Bên trái",
+        "B": "Bên phải",
+        "C": "Hai bên",
+        "D": "Phải đợi kết quả chụp cắt lớp vi tính sọ não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Bệnh nhân nam 45 tuổi đa chấn thương nhập viện hôn mê GCS 6đ, sưng nề nhiều vùng đầu, chấn thương bụng kín, không rõ yếu chi, mạch 115 lần/phút, huyết áp 60/35 mmHg, đồng tử 2 bên đều Dung dịch nào sau đây được ưu tiên dùng để nâng thể tích tuần hoàn ở bệnh nhân khi chưa có máu truyền:",
+      "options": {
+        "A": "Glucose 5%",
+        "B": "Sodium Clorid 0. 9%",
+        "C": "Lactate Ringer",
+        "D": "Mannitol 20%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Điều này sau đây nói đúng về X quang trong CTSN, NGOẠI TRỪ:",
+      "options": {
+        "A": "Chụp được cả hai tư thế thẳng nghiêng",
+        "B": "Towne trong nhóm bệnh nhân CTSN nhẹ tìm nứt sọ, lõm sọ",
+        "C": "Đường nứt sọ trên phim X quang làm tăng nguy cơ máu tụ trong sọ lên 200 lần",
+        "D": "Chụp X quang cột sống cổ, ngực nếu bệnh nhân bị CTSN nặng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Điều nào chính xác khi nói về CT scan, NGOẠI TRỪ:",
+      "options": {
+        "A": "Là phương tiện chẩn đoán hiện đại có giá trị nhất hiện nay để chẩn đoán CTSN cấp",
+        "B": "Cho thấy hình ảnh gián tiếp và trực tiếp của xương sọ và mô não",
+        "C": "Hình ảnh của máu tụ ngoài màng cứng trên CT scan là khối tăng đậm độ hình thấu kính lồi hai mặt",
+        "D": "Hình ảnh của máu tụ dưới màng cứng cấp trên CT scan là khối tăng đậm độ hình liềm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Điều nào dưới đây đúng về CT scan, NGOẠI TRỪ:",
+      "options": {
+        "A": "Là phương tiện chẩn đoán hiện đại có giá trị nhất hiện nay để chẩn đoán CTSN cấp",
+        "B": "Cho thấy hình ảnh trực tiếp của xương sọ và mô não",
+        "C": "Hình ảnh của máu tụ ngoài màng cứng trên CT scan là khối tăng đậm độ hình thấu kính lồi hai mặt",
+        "D": "Hình ảnh của máu tụ dưới màng cứng mạn trên CT scan là khối tăng đậm độ hình liềm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Điều nào dưới đây đúng về CT scan, NGOẠI TRỪ:",
+      "options": {
+        "A": "Là phương tiện chẩn đoán hiện đại có giá trị nhất hiện nay để chẩn đoán CTSN cấp",
+        "B": "Cho thấy hình ảnh trực tiếp của xương sọ và mô não",
+        "C": "Hình ảnh của máu tụ ngoài màng cứng trên CT scan là khối giảm đậm độ hình thấu kính lồi hai mặt",
+        "D": "Hình ảnh của máu tụ dưới màng cứng cấp trên CT scan là khối tăng đậm độ hình liềm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Điều nào sau đây chính xác khi nói về MRI, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hạn chế trong giai đoạn cấp vì bệnh nhân mang các dụng cụ hồi sức có ảnh hưởng từ",
+        "B": "Có giá trị trong giai đoạn bán cấp và mạn tính hơn CT scan",
+        "C": "Khảo sát được không gian 3 chiều",
+        "D": "Ứng dụng nhất là khảo sát tổn thương về chất xám"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Điều này sau đâu chính xác về MRI, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hạn chế trong giai đoạn cấp vì bệnh nhân mang các dụng cụ hồi sức có ảnh hưởng từ",
+        "B": "Có giá trị trong giai đoạn bán cấp và mạn tính hơn CT scan",
+        "C": "Khảo sát được không gian 4 chiều",
+        "D": "Ứng dụng nhất là khảo sát tổn thương về chất trắng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Chẩn đoán xác định CTSN dựa vào lâm sàng nào là yếu tố quan trọng nhất:",
+      "options": {
+        "A": "Tri giác",
+        "B": "Đồng tử",
+        "C": "GCS",
+        "D": "Dấu thần kinh khu trú"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Chẩn đoán xác định CTSN dựa vào cận lâm sàng nào là yếu tố quan trọng:",
+      "options": {
+        "A": "X - quang sọ",
+        "B": "CT scan đầu",
+        "C": "MRI",
+        "D": "Mạch não đồ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Chẩn đoán phân biệt CTSN với các bệnh sau:",
+      "options": {
+        "A": "Động kinh",
+        "B": "Đột quỵ não cấp",
+        "C": "Ngộ độc rượu",
+        "D": "Cả 3 ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Một bệnh nhân nam 25 tuổi bị chấn thương sọ não do tai nạn giao thông Khám khi vào viện, bệnh nhân mở mắt khi bị làm đau, rút tay lên khi kích thích đau, bệnh nhân trả lời bằng các từ vô nghĩa. Điểm Glasgow của bệnh nhân này là:",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "12",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Một bệnh nhân nam 25 tuổi bị chấn thương sọ não do tai nạn giao thông Khám khi vào viện, bệnh nhân mở mắt khi bị làm đau, rút tay lên khi kích thích đau, bệnh nhân trả lời bằng các từ vô nghĩa. Điểm Glasgow của bệnh nhân này là.Thái độ xử trí đối với bệnh nhân này:",
+      "options": {
+        "A": "Chụp X quang sọ",
+        "B": "Chụp mạch não đồ",
+        "C": "Tiếp tục theo dõi lâm sàng",
+        "D": "Chụp CT scan đầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Một bệnh nhân nữ 38 tuổi bị chấn thương sọ não do tai nạn giao thông Khám khi vào viện ghi nhận, bệnh nhân mở mắt khi gọi, rút tay khi bị kích thích đau, bệnh nhân trả lời chậm, đúng câu hỏi của bác sĩ. Điểm Glasgow của bệnh nhân này là:",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Một bệnh nhân nam 60 tuổi vào viện vì đập đầu xuống nền gạch do trượt té Qua thăm khám bệnh ghi nhận: bệnh nhân Mở mắt khi bị làm đau, trả lời những câu hỏi của bác sĩ không chính xác bằng những từ ngữ không có ý nghĩa, kích thích đau đáp ứng không chính xác. Điểm Glasgow của bệnh nhân này là:",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Khi bệnh nhân nghi ngờ có tổn thương mạch máu não cần thực hiện cận lâm sàng gì tiếp theo:",
+      "options": {
+        "A": "DSA",
+        "B": "MRI",
+        "C": "CTA",
+        "D": "Mạch não đồ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Xuất huyết dưới nhện ở những vị trí cần phải tầm soát vỡ túi phình, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bể trên yên",
+        "B": "Bể quanh thân não",
+        "C": "Rãnh Sylvius",
+        "D": "Rãnh vỏ não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Bệnh nhân Chấn thương sọ não cần chụp CT Scan Sọ não trong các trường hợp sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Lơ mơ sau chấn thương",
+        "B": "Nôn ói",
+        "C": "Đau đầu",
+        "D": "Rối loạn trí nhớ sau chấn thương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Bệnh nhân Chấn thương sọ não cần chụp CT Scan Sọ não trong các trường hợp sau:",
+      "options": {
+        "A": "Vết thương xây xát ở đầu",
+        "B": "Rối loạn trí nhớ sau chấn thương",
+        "C": "Đau đầu",
+        "D": "Chấn thương cột sống ngực"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Cận lâm sàng cần làm để chẩn đoán khi bệnh nhân vào viện với triệu chứng hôn mê:",
+      "options": {
+        "A": "Điện giải đồ",
+        "B": "MRI Sọ não",
+        "C": "Glucose mao mạch",
+        "D": "Siêu âm ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Cận lâm sàng cần làm để hỗ trợ chẩn đoán và điều trị khi bệnh nhân vào viện với triệu chứng hôn mê, NGOẠI TRỪ:",
+      "options": {
+        "A": "X Quang cột sống cổ",
+        "B": "CT Scan sọ não không bơm thuốc cản quang",
+        "C": "APTT, PT, Điện giải đồ",
+        "D": "Bilirubin toàn phần, trực tiếp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Khi chẩn đoán phân biệt giữa hôn mê do chấn thương sọ não và ngộ độc rượu, dựa vào, NGOẠI TRỪ:",
+      "options": {
+        "A": "Điện giải đồ",
+        "B": "AST, ALT",
+        "C": "MRI sọ não không bơm thuốc cản từ",
+        "D": "Siêu âm ổ bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Bệnh nhân nam 3 tuổi vào viện vì đau đầu/ tai nạn giao thông, lúc té bé ngất khoảng 5 phút thì tỉnh lai, khám hiện tại tỉnh, không quấy khóc, không yếu chi, nôn ói ít X quang xương sọ thẳng/ nghiêng tuyến dưới không thấy tổn thương Hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Cho bé thuốc điều trị ngoại trú",
+        "B": "Chụp lại phim CT Scan Sọ não kiểm tra lại",
+        "C": "Cho nhập viện theo dõi",
+        "D": "Chụp lại phim X quang sọ tư thế Towne"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Bệnh nhân có tiền sử dị ứng thuốc cản quang khi cần khảo sát mạch máu não thì:",
+      "options": {
+        "A": "Chụp phim MRI",
+        "B": "Chuẩn bị xử lý theo phác đồ trong sốc phản vệ, vẫn cho bệnh nhân chụp",
+        "C": "Chẩn đoán khi đã loại trừ các nguyên nhân bệnh khác, không cần chụp phim",
+        "D": "Chỉ điều trị triệu chứng, không tìm nguyên nhân tiếp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Hình ảnh máu tụ ngoài màng cứng cấp:",
+      "options": {
+        "A": "Thấu kính lồi 2 mặt + tăng đậm độ",
+        "B": "Thấu kính lồi 2 mặt + giảm đậm độ",
+        "C": "Hình liềm giảm đậm độ",
+        "D": "Hình liềm tăng đậm độ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Hình ảnh máu tụ dưới màng cứng bán cấp:",
+      "options": {
+        "A": "Thấu kính lồi 2 mặt + tăng đậm độ",
+        "B": "Thấu kính lồi 2 mặt + giảm đậm độ",
+        "C": "Hình liềm giảm đậm độ/ đồng đậm độ",
+        "D": "Hình liềm tăng đậm độ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "CT Scan sọ não cắt dọc được dùng để chụp khi theo dõi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Máu tụ vùng đỉnh",
+        "B": "Máu tụ vùng hố thái dương",
+        "C": "Máu tụ vùng chẩm",
+        "D": "Máu tụ vùng trán"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Tổn thương nào sau đây là nguyên nhân gây tụ khí nội sọ:",
+      "options": {
+        "A": "Lún sọ đỉnh kín",
+        "B": "Vỡ sàn sọ trước",
+        "C": "Nứt xương thái dương",
+        "D": "Dập não trán"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Hình ảnh nào sau đây trên phim chụp cắt lớp vi tính sọ não cho thấy khả năng chấn thương vỡ sàn sọ trước có rách màng cứng:",
+      "options": {
+        "A": "Tụ khí trong nhu mô não",
+        "B": "Dập não trán",
+        "C": "Dập não thái dương",
+        "D": "Máu tụ ngoài màng cứng trán"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Hình ảnh nào sau đây trên phim chụp cắt lớp vi tính sọ não cho thấy chấn thương gây vỡ sàn sọ trước:",
+      "options": {
+        "A": "Vỡ thành sau xương trán",
+        "B": "Tụ dịch xoang hàm trên",
+        "C": "Tụ dịch xoang sàng",
+        "D": "Lún sọ trán"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Hình ảnh nào sau đây trên phim chụp cắt lớp vi tính sọ não cho thấy chấn thương gây vỡ sàn sọ giữa:",
+      "options": {
+        "A": "Nứt sọ thái dương",
+        "B": "Dập não thái dương",
+        "C": "Tụ dịch khí bào chũm",
+        "D": "Tụ dịch xoang trán"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Hình ảnh trên phim CT Scan, máu tụ ngoài màng cứng trán trái sẽ không thể qua được cấu trúc nào sau đây:",
+      "options": {
+        "A": "Đường giữa phía trán",
+        "B": "Khớp trán - thái dương",
+        "C": "Vùng trán bên phải",
+        "D": "Đường vỡ xương trán trái"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Hình ảnh trên phim CT Scan, máu tụ dưới màng cứng bán cầu trái không thể vượt qua cấu trúc nào sau đây:",
+      "options": {
+        "A": "Đường khớp trán - thái dương bên trái",
+        "B": "Rãnh Sylvius",
+        "C": "Liềm não",
+        "D": "Không phải cấu trúc nào bên trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Hình ảnh trên phim CT Scan, máu tụ trong não thất sẽ có hình dạng là:",
+      "options": {
+        "A": "Thấu kính lồi hai mặt",
+        "B": "Hình liềm",
+        "C": "Hình tròn",
+        "D": "Hình dạng bất kỳ tuỳ theo não thất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Đặc điểm quan trọng nhất đến chỉ định phẫu thuật của máu tụ ngoài màng cứng trên phim chụp cắt lớp vi tính sọ não là:",
+      "options": {
+        "A": "Vị trí",
+        "B": "Đậm độ",
+        "C": "Thể tích",
+        "D": "Đường nứt xương sọ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Đặc điểm quan trọng nhất đến chỉ định phẫu thuật của máu tụ dưới màng cứng trên phim chụp cắt lớp vi tính sọ não là:",
+      "options": {
+        "A": "Bề dày",
+        "B": "Đậm độ",
+        "C": "Thể tích",
+        "D": "Vị trí"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Ở một bệnh nhân có đồng thời nhiều tổn thương máu tụ nội sọ, yếu tố nào sau đây cho phép phẫu thuật viên đánh giá nguy cơ thoát vị não:",
+      "options": {
+        "A": "Có máu tụ trong não",
+        "B": "Mức độ chèn ép não thất bên",
+        "C": "Mức độ đẩy lệch đường giữa",
+        "D": "Có phù não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Cấu trúc giải phẫu nào sau đây được dùng để đánh giá mức độ lệch đường giữa khi đọc phim chụp cắt lớp vi tính sọ não ở bệnh nhân có máu tụ nội sọ:",
+      "options": {
+        "A": "Vách trong suốt",
+        "B": "Não thất bên",
+        "C": "Đồi thị",
+        "D": "Tiểu não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Cấu trúc giải phẫu nào sau đây được dùng để đánh giá mức độ lệch đường giữa khi đọc phim chụp cắt lớp vi tính sọ não ở bệnh nhân có máu tụ nội sọ:",
+      "options": {
+        "A": "Thuỳ trán",
+        "B": "Thuỳ thái dương",
+        "C": "Liềm não",
+        "D": "Lều tiểu não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, máu tụ trong não có hình dạng như thế nào:",
+      "options": {
+        "A": "Hình tròn",
+        "B": "Hình bầu dục",
+        "C": "Hình thấu kinh lồi",
+        "D": "Hình dạng bất kỳ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, chiều cao của khối máu tụ ngoài màng cứng trong không gian ba chiều phụ thuộc vào:",
+      "options": {
+        "A": "Số lát cắt có chứa máu tụ",
+        "B": "Khoảng cách giữa các lát cắt",
+        "C": "Kích thước của khối máu tụ ở mỗi lát cắt so với khối máu tụ lớn nhất",
+        "D": "Tất cả các yếu tố trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, bể dịch não tuỷ nào thường được dùng để đánh giá nguy cơ thoát vị não qua lều tiểu não:",
+      "options": {
+        "A": "Bể quanh củ não sinh tư",
+        "B": "Bể trên yên",
+        "C": "Bể cảnh thị",
+        "D": "Bể lớn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ ngoài màng cứng cấp:",
+      "options": {
+        "A": "Chảy vào trong não thất",
+        "B": "Có hình tròn",
+        "C": "Qua được liềm não",
+        "D": "Đồng đậm độ với xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ dưới màng cứng cấp:",
+      "options": {
+        "A": "Qua được lều tiểu não",
+        "B": "Co hình thấu kính lồi",
+        "C": "Tăng đậm độ so với nhu mô não",
+        "D": "Nằm trong các rãnh não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ dưới màng cứng cấp:",
+      "options": {
+        "A": "Có hình liềm",
+        "B": "Có hình thấu kính lồi",
+        "C": "Có hình bầu dục",
+        "D": "Có hình bất kỳ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ ngoài màng cứng cấp:",
+      "options": {
+        "A": "Có hình liềm",
+        "B": "Có hình thấu kính lồi",
+        "C": "Có hình bầu dục",
+        "D": "Có hình bất kỳ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ dưới màng cứng bán cấp:",
+      "options": {
+        "A": "Có hình liềm, đồng đậm độ với xương",
+        "B": "Có hình liềm, đồng đậm độ với mô não",
+        "C": "Có hình bầu dục, đồng đậm độ với dịch não tuỷ",
+        "D": "Có hình bầu dục, đồng đậm độ xoang hơi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ dưới màng cứng bán cấp:",
+      "options": {
+        "A": "Đồng đậm độ với xương, qua được liềm não",
+        "B": "Đồng đậm độ với dịch não tuỷ, qua được lều tiểu não",
+        "C": "Đồng đậm độ với mô não, qua được đường khớp sọ",
+        "D": "Đồng đậm độ với xoang hơi, qua được xoang tĩnh mạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Trên phim chụp cắt lớp vi tính sọ não, đặc điểm nào sau đây đặc trưng cho máu tụ dưới màng cứng mãn tính:",
+      "options": {
+        "A": "Giảm đậm độ hơn so với xương",
+        "B": "Giảm đậm độ hơn so với mô não",
+        "C": "Giảm đậm độ hơn so với dịch não tuỷ",
+        "D": "Giảm đậm độ so với khí"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Bệnh nhân nam 50 tuổi vào viện vì đau đầu sau tai nạn giao thông được chẩn đoán Máu tụ ngoài màng cứng trán (P) ít sau đó chuyển lên khoa, sau khi nhập viện 2 ngày bệnh nhân đang trên khoa đột ngột co giật, yếu ½ người (P). Cần thực hiện cận lâm sàng nào sau đây khẩn:",
+      "options": {
+        "A": "CT Scan sọ não không cản quang",
+        "B": "CT Scan sọ não có bơm thuốc cản quang",
+        "C": "MRI Sọ não có bơm thuốc",
+        "D": "MRI Sọ não không bơm thuốc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Bệnh nhân được chụp phim CT Scan sọ não kiểm tra lại sau phim chụp CT lần đầu khi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bệnh nhân giảm GCS 2đ sau nhập viện",
+        "B": "Bệnh nhân giảm 1đ vận động trong thang điểm GCS",
+        "C": "Bệnh nhân xuất hiện triệu chứng thần kinh mới",
+        "D": "Chụp kiểm tra thường qui trước khi xuất viện"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ ngoài màng cứng:",
+      "options": {
+        "A": "Thể tích > 30cm3",
+        "B": "Bề dày ≥ 15mm",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ ngoài màng cứng:",
+      "options": {
+        "A": "Thể tích > 20cm3",
+        "B": "Bề dày < 10mm",
+        "C": "Đường giữa lệch < 10mm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ ngoài màng cứng:",
+      "options": {
+        "A": "Thể tích > 30cm3",
+        "B": "Bề dày ≥ 15mm",
+        "C": "Đường giữa lệch < 10mm",
+        "D": "Câu A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ ngoài màng cứng:",
+      "options": {
+        "A": "Thể tích > 20cm3",
+        "B": "Bề dày ≥ 15mm",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Câu b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ dưới màng cứng:",
+      "options": {
+        "A": "Thể tích > 30cm3",
+        "B": "Bề dày ≥ 10mm",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Câu b, c đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ dưới màng cứng:",
+      "options": {
+        "A": "Thể tích > 30cm3",
+        "B": "Bề dày ≥ 5mm",
+        "C": "Đường giữa lệch < 5mm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ dưới màng cứng:",
+      "options": {
+        "A": "Thể tích > 30cm3",
+        "B": "Bề dày ≥ 10mm",
+        "C": "Đường giữa lệch < 5mm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ dưới màng cứng:",
+      "options": {
+        "A": "Thể tích > 30cm3",
+        "B": "Bề dày ≥ 5mm",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Trong chấn thương sọ não, chỉ định mổ dập não khi thể tích khối máu tụ:",
+      "options": {
+        "A": "≥ 40 cm³",
+        "B": "≥ 50 cm³",
+        "C": "≥ 60 cm³",
+        "D": "≥ 70 cm³"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Trong chấn thương sọ não, chỉ định mổ dập não:",
+      "options": {
+        "A": "GCS 6 – 8 đ",
+        "B": "Thể tích ≥ 20 cm³",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ hố sau:",
+      "options": {
+        "A": "Đè ép não thất tư",
+        "B": "Tràn dịch não thất",
+        "C": "Dấu thần kinh tiến triển",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ hố sau:",
+      "options": {
+        "A": "Đè ép não thất tư",
+        "B": "GCS 6 – 8 đ",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Thể tích > 30 cm³"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ hố sau:",
+      "options": {
+        "A": "GCS 6 – 8 đ",
+        "B": "Tràn dịch não thất",
+        "C": "Đường giữa lệch ≥ 5mm",
+        "D": "Thể tích > 30 cm³"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ hố sau:",
+      "options": {
+        "A": "GCS 6 – 8 đ",
+        "B": "Đường giữa lệch ≥ 5mm",
+        "C": "Dấu thần kinh tiến triển",
+        "D": "Thể tích > 30 cm³"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Trong chấn thương sọ não, chỉ định mổ lún sọ:",
+      "options": {
+        "A": "Lún sọ hở bề dày trên một bản sọ",
+        "B": "Máu tụ trong sọ nhiều",
+        "C": "Ảnh hưởng thẩm mỹ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Trong chấn thương sọ não, chỉ định mổ lún sọ:",
+      "options": {
+        "A": "Lún sọ kín",
+        "B": "Bề dày > 0. 5cm",
+        "C": "Tụ khí nội sọ",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "Dịch truyền sử dụng khi bệnh nhân chấn thương sọ não:",
+      "options": {
+        "A": "Glucose 20%",
+        "B": "Glucose 5%",
+        "C": "Natri clorid 0, 9%",
+        "D": "Lactat Ringer"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "question": "Thuốc điều trị tăng áp lực nội sọ:",
+      "options": {
+        "A": "Glucose 20%",
+        "B": "Glucose 5%",
+        "C": "Natri clorid 0, 9%",
+        "D": "Natri clorid 3%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "question": "Thuốc điều trị tăng áp lực nội sọ do phù vận mạch, thường dùng trong máu tụ dưới màng cứng mạn:",
+      "options": {
+        "A": "Lactat Ringer",
+        "B": "Furosemide 20mg",
+        "C": "Dexamethason 4mg",
+        "D": "Natri clorid 3%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "question": "Cố định cột sống cổ khi GCS là:",
+      "options": {
+        "A": "GCS 3 - 7 điểm",
+        "B": "GCS 3 - 8 điểm",
+        "C": "GCS 5 - 7 điểm",
+        "D": "GCS 5 - 8 điểm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 145,
+      "question": "Ưu tiên hàng đầu trong sơ cứu CTSN, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tránh thiếu oxy máu",
+        "B": "Phòng hạ huyết áp",
+        "C": "Phòng tăng áp lực nội sọ",
+        "D": "Cố định cột sống cổ khi GCS 3 - 8 điểm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 146,
+      "question": "Xử trí tại tuyến chuyên khoa ngoại thần kinh, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ổn định hô hấp",
+        "B": "Ổn định huyết áp",
+        "C": "Ổn định tuần hoàn",
+        "D": "Ổn định cột sống cổ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "question": "Xử trí tại tuyến chuyên khoa ngoại thần kinh, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ổn định hô hấp",
+        "B": "Ổn định huyết áp",
+        "C": "Ổn định tuần hoàn",
+        "D": "Chụp CT scan càng sớm càng tốt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 148,
+      "question": "Ưu tiên hàng đầu trong sơ cứu bệnh nhân CTSN, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tránh thiếu oxy máu",
+        "B": "Phòng hạ đường huyết",
+        "C": "Phòng hạ huyết áp",
+        "D": "Cố định cột sống cổ khi GCS 3 - 8 điểm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 149,
+      "question": "Ưu tiên hàng đầu trong hồi sức bệnh nhân CTSN:",
+      "options": {
+        "A": "Tăng thông khí",
+        "B": "Hạn chế truyền dịch",
+        "C": "Dự phòng hạ huyết áp và oxi máu",
+        "D": "Điều trị nứt sọ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 150,
+      "question": "Chỉ định phẫu thuật của máu tụ DMC:",
+      "options": {
+        "A": "Thể tích > 50 cm³, bất kể GCS",
+        "B": "Bề dày > = 15 mm hoặc đường giữa lệch > 5mm",
+        "C": "Dày < 10 mm và đường giữa lệch < 5mm với GCS < 9 điểm và giảm GCS trên 2 điểm, giãn đồng tử",
+        "D": "Gây dấu hiệu thần kinh tiến triển"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 151,
+      "question": "Chỉ định phẫu thuật của máu tụ NMC:",
+      "options": {
+        "A": "Thể tích > 30 cm³, bất kể GCS",
+        "B": "Bề dày > = 10mm hoặc đường giữa lệch > 5mm, bất kể GCS",
+        "C": "Dày < 10 mm và đường giữa lệch < 5mm với GCS < 9 điểm và giảm GCS trên 2 điểm, giãn đồng tử",
+        "D": "Gây dấu hiệu thần kinh tiến triển"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 152,
+      "question": "Chỉ định phẫu thuật của máu tụ trong não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thể tích > 30 cm³, bất kể GCS",
+        "B": "Bề dày > = 10mm hoặc đường giữa lệch > 5mm, bất kể GCS",
+        "C": "Dày < 10 mm và đường giữa lệch < 5mm với GCS < 9 điểm và giảm GCS trên 2 điểm, giãn đồng tử",
+        "D": "Tăng ALNS không đáp ứng với điều trị nội khoa, gây hiệu ứng choán chỗ trên CT scan hay thể tích khối máu tụ > 50 cm³"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 153,
+      "question": "Chỉ định phẫu thuật của máu tụ hố sau:",
+      "options": {
+        "A": "Thể tích > 30 cm³, bất kể GCS",
+        "B": "Bề dày > = 10mm hoặc đường giữa lệch > 5mm, bất kể GCS",
+        "C": "Dày < 10 mm và đường giữa lệch < 5mm với GCS < 9 điểm và giảm GCS trên 2 điểm, giãn đồng tử",
+        "D": "Gây hiệu ứng choán chỗ trên CT scan (đè ép/ biến dạng não thất tư/ xóa bể đáy / tràn dịch não thất)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 154,
+      "question": "Chỉ định phẫu thuật của bể lún sọ, NGOẠI TRỪ:",
+      "options": {
+        "A": "Lún sọ bề dày trên một bản sọ",
+        "B": "Máu tụ trong não",
+        "C": "Nghi ngờ rách màng cứng trên CT scan",
+        "D": "Ảnh hưởng thẩm mỹ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 155,
+      "question": "Dấu nghi ngờ rách màng cứng trên CT Scan:",
+      "options": {
+        "A": "Tụ khí nội sọ",
+        "B": "Mức độ lún xương sọ",
+        "C": "A, B đều sai",
+        "D": "A, B đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 156,
+      "question": "Thuốc được sử dụng hỗ trợ điều trị trong chấn thương sọ não cấp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Acid Tranexamic 500mg",
+        "B": "Dexamethason 4mg",
+        "C": "Tramadol 0, 1g",
+        "D": "Mannitol 20% 250ml"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 157,
+      "question": "Nguồn chảy máu quan trọng phải kiểm soát trong phẫu thuật máu tụ ngoài màng cứng thái dương bên trái:",
+      "options": {
+        "A": "Nứt xương chẩm trái",
+        "B": "Nứt sọ thái dương phải",
+        "C": "Động mạch màng não giữa trái",
+        "D": "Tĩnh mạch liên lạc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 158,
+      "question": "Nguồn chảy thường gặp của máu tụ ngoài màng cứng đỉnh hai bên là:",
+      "options": {
+        "A": "Nứt sọ đính",
+        "B": "Xoang tĩnh mạch dọc giữa",
+        "C": "A và B",
+        "D": "Động mạch màng não giữa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 159,
+      "question": "Mục đích phẫu thuật của vết thương sọ não là:",
+      "options": {
+        "A": "Kiểm soát chảy máu",
+        "B": "Làm sạch vết thương",
+        "C": "Vá kín màng cứng",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 160,
+      "question": "Vá kín chùng màng cứng trong phẫu thuật mở sọ giảm áp là:",
+      "options": {
+        "A": "Dùng cân trên sọ vá nối vào màng cứng của bệnh nhân sau khi mở ra",
+        "B": "Vá màng cứng vào cơ thái dương",
+        "C": "Vá màng cứng vào mô dưới da",
+        "D": "Vá màng cứng vào màng nhện"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 161,
+      "question": "Dẫn lưu dùng trong phẫu thuật máu tụ dưới màng cứng mãn tính có tính chất là:",
+      "options": {
+        "A": "Dẫn lưu áp lực dương",
+        "B": "Dẫn lưu áp lực âm",
+        "C": "Dẫn lưu theo chiều trọng lực",
+        "D": "Dẫn lưu hút liên tục"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 162,
+      "question": "Khoảng cách tối ưu để đặt túi đựng dịch trong dẫn lưu máu tụ dưới màng cứng mãn tính là:",
+      "options": {
+        "A": "Cao hơn đầu bệnh nhân 60cm",
+        "B": "Thấp hơn đầu bệnh nhân 60cm",
+        "C": "Ngang đầu bệnh nhân",
+        "D": "Bất kể vị trí"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 163,
+      "question": "Vị trí đầu dẫn lưu trong phẫu thuật máu tụ ngoài màng cứng là:",
+      "options": {
+        "A": "Dưới da ngoài xương sọ",
+        "B": "Dưới xương sọ ngoài màng cứng",
+        "C": "Dưới màng cứng ngoài mô não",
+        "D": "Trong não thất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 164,
+      "question": "Vị trí đầu dẫn lưu trong phẫu thuật có mở sọ giảm áp là:",
+      "options": {
+        "A": "Dưới da ngoài xương sọ",
+        "B": "Dưới da ngoài màng cứng",
+        "C": "Dưới màng cứng ngoài mô não",
+        "D": "Trong não thất"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 165,
+      "question": "Bệnh nhân có máu tụ ngoài màng cứng cấp vùng trán nào sau đây CHƯA có chỉ định phẫu thuật:",
+      "options": {
+        "A": "Bệnh nhân say rượu, GCS 13đ, ba kích thước của khối máu tụ lần lượt là: 2cm, 5cm và 6cm",
+        "B": "Bệnh nhân tỉnh, GCS 15đ, ba kích thước của khối máu tụ lần lượt là: 4cm, 5cm và 5cm",
+        "C": "Bệnh nhân say rượu, GCS 12đ, ba kích thước của khối máu tụ lần lượt là: 2cm, 6cm và 4cm",
+        "D": "Bệnh nhân tỉnh, GCS 15đ, ba kích thước của khối máu tụ lần lượt là: 3cm, 5cm và 4cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 166,
+      "question": "Bệnh nhân có máu tụ trong não nào sau đây CÓ chỉ định phẫu thuật:",
+      "options": {
+        "A": "GCS 13đ, máu tụ trong não đỉnh, ba kích thước của khối máu tụ lần lượt là: 2cm, 5cm và 6cm, đường giữa lệch 4mm",
+        "B": "GCS 13đ, máu tụ trong não trán, ba kích thước của khối máu tụ lần lượt là: 2cm, 5cm và 3 cm, đường giữa lệch 3mm",
+        "C": "GCS 8đ, máu tụ trong não thái dương, ba kích thước của khối máu tụ lần lượt là: 2cm, 5cm và 4 cm, đường giữa lệch 5mm",
+        "D": "GCS 8đ, máu tụ trong não trán, ba kích thước của khối máu tụ lần lượt là: 2cm, 5cm và 3 cm, đường giữa lệch 3mm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 167,
+      "question": "Bệnh nhân có máu tụ dưới màng cứng mãn tính nào sau đây CÓ chỉ định phẫu thuật:",
+      "options": {
+        "A": "Có bề dày 15mm",
+        "B": "Giảm đậm độ so với nhu mô não",
+        "C": "Có hình liềm",
+        "D": "Đường giữa lệch 2mm"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 168,
+      "question": "Bệnh nhân có máu tụ dưới màng cứng cấp nào sau đây CÓ chỉ định phẫu thuật:",
+      "options": {
+        "A": "GCS 15đ, bề dày 15mm",
+        "B": "GCS 15, đậm độ hỗn hợp",
+        "C": "GSC 15, đau đầu liên tục",
+        "D": "GCS 15, có kèm phù não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 169,
+      "question": "Bệnh nhân có máu tụ trong não nào sau đây CÓ chỉ định phẫu thuật:",
+      "options": {
+        "A": "GCS 15đ, máu tụ trong não thái dương có thể tích 25cm3, đường giữa không lệch",
+        "B": "GCS 13đ, máu tụ trong não trán có thể tích 30cm3, đường giữa lệch 3mm",
+        "C": "GCS 15đ, máu tụ trong não đỉnh có thể tích 50cm3, đường giữa lệch 4mm",
+        "D": "GCS 13đ, máu tụ trong não chẩm có thể tích 30cm3, đường giữa lệch 2mm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 170,
+      "question": "Bệnh nhân có máu tụ ngoài màng cứng cấp nào sau đây KHÔNG có chỉ định phẫu thuật:",
+      "options": {
+        "A": "GCS 15đ, máu tụ hố thái dương thể tích 30cm3, bề dày 3cm",
+        "B": "GCS 13đ, máu tụ trán 2 bên thể tích 50cm3, bề dày 3. 5cm",
+        "C": "GCS 15, máu tụ vùng đỉnh thể tích 20cm3, bề dày 3cm",
+        "D": "GCS 15đ, máu tụ chẩm thể tích 30cm3, bề dày 2cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 171,
+      "question": "Bệnh nhân có máu tụ trong sọ nào sau đây cần được phẫu thuật:",
+      "options": {
+        "A": "Máu tụ ngoài màng cứng thái dương trái thể tích 10cm3 và máu tụ dưới màng cứng bán cầu phải bề dày 5mm, đường giữa không lệch",
+        "B": "Máu tụ ngoài màng cứng thái dương phải thể tích 10cm3 và máu tụ dướng màng cứng bán cầu phải bề dày 5mm, đường giữa lệch trái 2mm",
+        "C": "Máu tụ ngoài màng cứng thái dương trái thể tích 20cm3 và máu tụ dưới màng cứng bán cầu phải bề dày 8mm, đường giữa lệch trái 3 mm",
+        "D": "Máu tụ ngoài màng cứng hố thái dương trái 20 cm³ và máu tụ dưới màng cứng bán cầu trái 8mm, đường giữa lệch phải 6mm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 172,
+      "question": "Bệnh nhân nam 20 tuổi vào viện vì lơ mơ, khám 12đ, không yếu chi, đồng tử 2 bên 2mm, pxas (+). Chụp CT Scan có Dập não trán 2 bên ít, máu tụ dưới màng cứng bán cầu (P) ít. Khoảng 3 tiếng sau khi chụp phim CT lần đầu, bệnh nhân co giật hôn mê, GCS 5 điểm, đồng tử bên (P) 4mm, PXAS (-), bên (T) 3mm, pxas (yếu). Xử lý tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu tối khẩn",
+        "B": "Chụp phim CT kiểm tra lại khẩn",
+        "C": "Giải thích gia đình bệnh nặng, điều trị hồi sức nội khoa",
+        "D": "Đặt nội khí quản cấp cứu sau đó xử lý tiếp theo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 173,
+      "question": "Bệnh nhân nam 20 tuổi vào viện vì lơ mơ, khám 12 điểm, không yếu chi, đồng tử 2 bên 2mm, pxas (+). Chụp CT Scan có Dập não trán 2 bên ít, máu tụ dưới màng cứng bán cầu (P) ít. Khoảng 3 tiếng sau khi chụp phim CT lần đầu, bệnh nhân co giật hôn mê, GCS 5đ, đồng tử bên (P) 4mm, pxas (-), bên (T) 3mm, pxas (yếu). Kết quả CT Scan của bệnh nhân trên sau khi chụp lại máu tụ không tăng thêm, các bể não rõ, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu tối khẩn",
+        "B": "Chuyển lên khoa theo dõi",
+        "C": "Xem xét chuyển ICU thở máy theo dõi",
+        "D": "Chụp phim MRI để khảo sát"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 174,
+      "question": "Sau khi bệnh nhân bị chấn thương sọ não, khi về cần lưu ý dặn bệnh nhân, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hạn chế chạy xe trong 6 tháng đầu",
+        "B": "Hạn chế làm việc trên cao trong 6 tháng đầu",
+        "C": "Tái khám khi có các dấu hiệu nguy hiểm",
+        "D": "Thay đổi chế độ ăn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 175,
+      "question": "Các chỉ định phẫu thuật sọ não dựa trên mức chứng cứ:",
+      "options": {
+        "A": "I",
+        "B": "IIA",
+        "C": "IIB",
+        "D": "III"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 176,
+      "question": "Bệnh nhân vào viện vì hôn mê sau tai nạn giao thông khám ghi nhận, bệnh mê GCS 7đ, không yếu chi, CT Scan sọ não: Máu tụ ngoài màng cứng thái dương (P) bề dày 10mm, thể tích 15ml, máu tụ dưới màng cứng bán cầu (T) bề dày 10 mm, đường giữa không lệch, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu bên (T)",
+        "B": "Mổ cấp cứu bên (P)",
+        "C": "Mổ cấp cứu 2 bên",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 177,
+      "question": "Bệnh nhân vào viện vì lơ mơ sau tai nạn giao thông khám ghi nhận, bệnh lơ mơ GCS 12đ, không yếu chi, CT Scan sọ não: Máu tụ ngoài màng cứng thái dương (P) bề dày 20mm, thể tích 50 ml, máu tụ dưới màng cứng bán cầu (T) bề dày 5 mm, đường giữa không lệch, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu bên (T)",
+        "B": "Mổ cấp cứu bên (P)",
+        "C": "Mổ cấp cứu 2 bên",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 178,
+      "question": "Bệnh nhân vào viện vì hôn mê sau tai nạn giao thông khám ghi nhận, bệnh mê GCS 6đ, không yếu chi, CT Scan sọ não: Máu tụ ngoài màng cứng thái dương (P) bề dày 20mm, thể tích 50 ml, máu tụ dưới màng cứng bán cầu (T) bề dày 10 mm, đường giữa không lệch (T) # 10mm, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu bên (T)",
+        "B": "Mổ cấp cứu bên (P)",
+        "C": "Mổ cấp cứu 2 bên (bên (P) trước bên (T) sau)",
+        "D": "Mổ cấp cứu 2 bên (bên (T) trước bên (P) sau)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 179,
+      "question": "Bệnh nhân nữ 20 tuổi vào viện vì đau đầu sau tai nạn giao thông khám ghi nhận, bệnh tỉnh GCS 15đ, đau đầu, không yếu chi, sưng nề trán, sờ vào thấy hõm 1 phần trán, CT Scan sọ não: Lún sọ trán < 1 bản sọ, không máu tụ nội sọ, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Phẫu thuật chương trình",
+        "B": "Phẫu thuật cấp cứu",
+        "C": "Điều trị nội khoa tại bệnh viện",
+        "D": "Cho bệnh nhân xuất viện hẹn tái khám"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 180,
+      "question": "Bệnh nhân vào viện vì mê sau tai nạn giao thông khám ghi nhận, bệnh mê GCS 7đ, không yếu chi, CT Scan sọ não: Máu tụ trong não (P), thể tích 30 ml, máu tụ ngoài màng cứng thái dương (T) thể tích 15ml, bề dày 5mm, đường giữa không lệch, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu bên (T)",
+        "B": "Mổ cấp cứu bên (P)",
+        "C": "Mổ cấp cứu 2 bên",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 181,
+      "question": "Bệnh nhân vào viện vì mê sau tai nạn giao thông khám ghi nhận, bệnh mê GCS 3đ, phản xạ thân não (-), mạch nhanh nhỏ khó bắt, huyết áp 80/50mm Hg, CT Scan sọ não: Máu tụ trong não (P), thể tích 50 ml, máu tụ ngoài màng cứng thái dương (T) thể tích 40ml, các bể não mờ, hướng xử trí tiếp theo:",
+      "options": {
+        "A": "Mổ cấp cứu bên (T)",
+        "B": "Mổ cấp cứu bên (P)",
+        "C": "Hồi sức nội khoa",
+        "D": "Mổ 2 bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 182,
+      "question": "Bệnh nhân nam 30 tuổi nhập viện sau tai nạn giao thông Khám thấy: GCS 15đ, đau đầu liên tục, không dấu thần kinh, sinh hiệu ổn Hình ảnh chụp cắt lớp vi tính ghi nhận: máu tụ ngoài màng cứng hố thái dương phải 30cm3, dập não thái dương trái ít kèm máu tụ dưới màng cứng bán cầu trái bề dày 4mm, đường giữa lệch trái nhẹ. Bệnh nhân được phẫu thuật theo phương pháp:",
+      "options": {
+        "A": "Mở sọ lấy máu tụ dưới màng cứng bán cầu trái",
+        "B": "Mở sọ lấy máu tụ dưới màng cứng và dập não bán cầu trái kèm giải áp",
+        "C": "Mở sọ lấy máu tụ ngoài màng cứng thái dương bên phải",
+        "D": "Mở lọ lấy máu tụ ngoài màng cứng và mở sọ giải áp bán cầu phải"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 183,
+      "question": "Bệnh nhân nữ 60 tuổi nhập viện vì yếu nửa người trái Khám: bệnh nhân tỉnh, GCS 14đ, đau đầu nhiều vùng trán, yếu nửa người trái Hình ảnh cắt lớp vi tính ghi nhận: máu tụ dưới màng cứng mãn tính bán cầu phải bề dày 1. 5cm, đường giữa lệch trái 4mm Phương pháp điều trị cho bệnh nhân này:",
+      "options": {
+        "A": "Mở sọ lấy máu tụ dưới màng cứng",
+        "B": "Mở sọ lấy máu tụ dưới màng cứng giải áp",
+        "C": "Khoan gặm sọ, bơm rửa dẫn lưu máu tụ",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 184,
+      "question": "Bệnh nhân nam 26 tuổi, nhập viện sau té cao Khám: bệnh nhân mê, GCS 8đ, hội chứng tăng áp lực nội sọ, liệt nửa người trái, dãn đồng tử mắt phải Hình ảnh chụp cắt lớp ghi nhận: dập não trán và thái dương bên phải, phù não lan rộng, đường giữa lệch trái 8mm Phương pháp điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "Mở sọ lấy máu trong não và giải áp",
+        "B": "Mở sọ lấy máu tụ trong não và đặt lại sọ",
+        "C": "Mổ đặt dẫn lưu não thất ra ngoài",
+        "D": "Hồi sức nội khoa tích cực"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 185,
+      "question": "Bệnh nhân nam 56 tuổi, nhập viện sau tai nạn giao thông Khám: bệnh nhân say rượu, GCS 13đ, không dấu thần kinh, sinh hiệu ổn Hình ảnh chụp cắt lớp ghi nhận: máu tụ trong não trán - thái dương trái ít, đường giữa lệch phải 2mm Phương pháp điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "Mở sọ lấy máu tụ",
+        "B": "Mở sọ lấy máu tụ và giải áp",
+        "C": "Điều trị nội khoa (theo dõi, chống phù não)",
+        "D": "Đặt máy theo dõi áp lực nội sọ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 186,
+      "question": "Bệnh nhân nam 36 tuổi, nhập viện sau té cao Khám: bệnh nhân tỉnh, GCS 15đ, đau đầu trán trái ít, sinh hiệu ổn, không dấu thần kinh Hình ảnh chụp cắt lớp ghi nhận: máu tụ ngoài màng cứng trán thể tích 20cm3, bề dày 1. 5cm, đường giữa không lệch Phương pháp điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "Mở sọ lấy máu tụ",
+        "B": "Mở sọ giải áp",
+        "C": "Điều trị nội, theo dõi",
+        "D": "Chuyển khoa hồi sức"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 187,
+      "question": "Bệnh nhân nam 85 tuổi khám sức khỏe ghi nhận: bệnh nhân tỉnh, không dấu thần kinh, sinh hiệu ổn Chụp cộng hưởng từ ghi nhận: máu tụ dưới màng cứng bán cầu trái giai đoạn bán cấp muộn bề dày 5mm, đường giữa không lệch, không chèn ép não Phương pháp điều trị cho bệnh nhân này:",
+      "options": {
+        "A": "Mổ khoan gặm sọ, bơm rửa, dẫn lưu máu tụ",
+        "B": "Mở sọ lấy máu tụ và đặt lại sọ",
+        "C": "Khoan gặm sọ, bơm rửa máu tụ, không đặt dẫn lưu",
+        "D": "Hướng dẫn theo dõi, chụp hình ảnh học theo dõi định kỳ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 188,
+      "question": "Bệnh nhân nam 45 tuổi, suy thận mãn được lọc máu định kỳ, đau đầu kéo dài đến khám, ghi nhận: bệnh nhân tỉnh, yếu kín đáo nửa người phải Hình ảnh chụp cắt lớp vi tính: Máu tụ dưới màng cứng bán cấp bán cầu trái dày 2cm, đường giữa lệch phải nhẹ. Phương pháp điều trị cho bệnh nhân này là:",
+      "options": {
+        "A": "Mổ khoan gặm sọ, bơm rửa, dẫn lưu máu tụ",
+        "B": "Mở sọ lấy máu tụ và đặt lại sọ",
+        "C": "Khoan gặm sọ, bơm rửa máu tụ, không đặt dẫn lưu",
+        "D": "Hướng dẫn theo dõi, chụp hình ảnh học theo dõi định kỳ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 189,
+      "question": "Bệnh nhân nữ 54 tuổi, đến khám sau khi bị đánh vào đầu cách nhập viện 10 ngày Khám thấy: bệnh nhân tỉnh, không dấu thần kinh, sinh hiệu ổn Hình ảnh chụp cắt lớp vi tính sọ não: dập não trán trái ít, không phù não, đường giữa không lệch Phương pháp điều trị cho bệnh nhân này:",
+      "options": {
+        "A": "Mở sọ lấy máu tụ",
+        "B": "Mở sọ giải áp trán",
+        "C": "Khoan gặm sọ lấy máu tụ",
+        "D": "Điều trị triệu chứng, tái khám theo dõi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 190,
+      "question": "Bệnh nhân nam 30 tuổi nhập viện sau tai nạn giao thông Khám thấy: bệnh mê GCS6đ, thở oxy qua nội khí quản, không rõ yếu liệt, đồng tử 2 bên 2mm cố định, rối loạn kiểu thở, sinh hiệu còn ổn Kết quả chup cắt lớp vi tính: hình ảnh tổn thương sợi trục lan tỏa, máu tụ trong não thất ở não thất ba và não thất tư, dãn não thất trên lều. Hướng điều trị cho bệnh nhân:",
+      "options": {
+        "A": "Mở sọ giải áp sau đó hồi sức nội khoa",
+        "B": "Mổ đặt dẫn lưu não thất ổ bụng rồi hồi sức nội khoa",
+        "C": "Mổ đặt dẫn lưu não thất ra ngoài rồi hồi sức nội khoa",
+        "D": "Mổ lấy máu tụ trong não thất rồi hồi sức nội khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 191,
+      "question": "Bệnh nhân nữ 55 tuổi, nhập viện sau té cao 3m va chạm vào vùng phía sau đầu Khám thấy: bệnh nhân lơ mơ GCS 12đ, sưng nề nhiều vùng chẩm, không dấu thần kinh, sinh hiệu ổn Kết quả chụp cắt lớp vi tính: nứt sọ chẩm trái, máu tụ ngoài màng cứng hố sau thể tích 20 cm³ ép tiểu não và biến dạng não thất tư, dãn nhẹ não thất trên lều Phương pháp điều trị cho bệnh nhân là:",
+      "options": {
+        "A": "Theo dõi sát, chụp cắt lớp vi tính sọ não mỗi ngày",
+        "B": "Đặt dẫn lưu não thất ra ngoài vào não thất bên",
+        "C": "Mở sọ hố sau lấy máu tụ",
+        "D": "Chống phù não tích cực"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 192,
+      "question": "Bệnh nhân nam 45 tuổi đau đầu kèm nhìn mở nhập viện Khám thấy bệnh nhân tỉnh, không dấu thần kinh, sinh hiệu ổn Tiền sử chấn thương đầu cách 3 tháng Kết quả chụp cắt lớp vi tính: không tổn thương khối nội sọ, dãn toàn bộ não thất trên lều kèm dấu xuyên thành Phương pháp điều trị ở bệnh nhân này:",
+      "options": {
+        "A": "Không phải bệnh lý cần can thiệp ngoại thần kinh",
+        "B": "Chọc dẫn lưu thắt lưng hút dịch não tuỷ",
+        "C": "Chọc xuyên thóp hút dịch não tuỷ",
+        "D": "Mổ dẫn lưu não thất ổ bụng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 193,
+      "question": "Bạn đang điều trị theo dõi bệnh nhân bị xuất huyết dưới nhện ngày thứ hai Khám thấy bệnh nhân đột ngột giảm điểm GCS, liệt nửa người trái Vấn đề cần nghĩ đến ở bệnh nhân này là:",
+      "options": {
+        "A": "Nhồi máu não do huyết khối tĩnh mạch sâu",
+        "B": "Xuất huyết não do tăng huyết áp",
+        "C": "Hôn mê tăng áp lực thẩm thấu do thuốc chống phù não",
+        "D": "Nhồi máu não do co thắt mạch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 194,
+      "question": "Bệnh nhân nam 24 tuổi sau mổ lấy máu tụ ngoài màng cứng vùng thái dương đỉnh trái tỉnh, không dấu thần kinh Ngày thứ hai sau mổ, người nhà báo bệnh nhân giảm tri giác và yếu nửa người phải Biến chứng sau mổ nào bạn nên nghĩ đến:",
+      "options": {
+        "A": "Tổn thương động mạch màng não giữa khi phẫu thuật",
+        "B": "Máu tụ tái phát do cầm máu không tốt",
+        "C": "Phù não sau phẫu thuật",
+        "D": "Nhiễm trùng vết mổ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 195,
+      "question": "Biến chứng liên quan đến phẫu thuật máu tụ dưới màng cứng mãn tính:",
+      "options": {
+        "A": "Máu tụ dưới màng cứng cấp cùng bên",
+        "B": "Máu tụ ngoài màng cứng đối bên",
+        "C": "Dập não cạnh đường giữa",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 196,
+      "question": "Phân loại theo giải phẫu bệnh học của chấn thương sọ não, hình ảnh trên cắt lớp vi tính là bể bị ép hoặc mất, đường giữa lệch 0-5mm, không tổn thương trên 25mL thì được xếp vào loại:",
+      "options": {
+        "A": "Lan tỏa loại I",
+        "B": "Lan tỏa loại II",
+        "C": "Lan tỏa loại III",
+        "D": "Lan tỏa loại IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 197,
+      "question": "Trong chấn thương sọ não, tổn thương nguyên phát là:",
+      "options": {
+        "A": "Tổn thương sợi trục lan tỏa",
+        "B": "Phù não",
+        "C": "Thiếu máu não cục bộ",
+        "D": "Tăng áp lực nội sọ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 198,
+      "question": "Hình ảnh máu tụ ngoài màng cứng trên phim CT Scan:",
+      "options": {
+        "A": "Hình ảnh tăng đậm độ trong nhu mô não",
+        "B": "Hình ảnh đậm độ hỗn hợp, hình ảnh “muối tiêu”",
+        "C": "Hình ảnh tăng đậm độ trong nhu mô não",
+        "D": "Hình ảnh tăng đậm độ, thấu kính lồi 2 mặt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 199,
+      "question": "Trong chấn thương sọ não, chỉ định mổ máu tụ dưới màng cứng là:",
+      "options": {
+        "A": "GCS 12 điểm",
+        "B": "Đường giữa lệch ≥ 5mm",
+        "C": "Dấu thần kinh tiến triển",
+        "D": "Thể tích > 30 cm³"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 200,
+      "question": "Nếu vết thương sọ não do hỏa khí có lỗ vào và lỗ ra thì:",
+      "options": {
+        "A": "Lỗ vào lớn, lỗ ra nhỏ",
+        "B": "Lỗ vào nhỏ, lỗ ra lớn",
+        "C": "Lỗ vào hình sao, lỗ ra lớn",
+        "D": "Lỗ vào nhỏ, lỗ ra hình sao"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 201,
+      "question": "Trên phim CT sọ não, một bệnh nhân chấn thương sọ não có khối máu tụ ngoài màng cứng với các thông số đo được: Chiều dài (A): 6 cm, Chiều rộng (B): 4 cm, Độ dày trung bình (C): 1,5 cm. Khối máu tụ này có được chỉ định phẫu thuật cấp cứu không",
+      "options": {
+        "A": "Không, vì thể tích < 20 cm³",
+        "B": "Có, vì thể tích > 25 cm³",
+        "C": "Có, vì thể tích > 30 cm³",
+        "D": "Không, vì thể tích < 30 cm³"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 202,
+      "question": "Trong phẫu thuật chấn thương sọ do hỏa khí, mục tiêu cơ bản và quan trọng nhất là",
+      "options": {
+        "A": "Vá kín màng cứng bằng vật liệu nhân tạo",
+        "B": "Cắt lọc mô hoại tử",
+        "C": "Lấy hết toàn bộ dị vật và đầu đạn",
+        "D": "Mở rộng xoang trán để kiểm tra dị vật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 203,
+      "question": "Đối với tổn thương vật sắc nhọn mức độ thấp, bệnh nhân giảm tri giác hoặc hôn mê sau chấn thương sọ não thường do",
+      "options": {
+        "A": "Đứt các sợi trục thần kinh ở mái thân não",
+        "B": "Máu tụ dưới màng nhện vùng chẩm",
+        "C": "Tụ máu ngoài màng cứng",
+        "D": "Vỡ lún xương sọ đỉnh gây phù não khu trú"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 204,
+      "question": "Trong các yếu tố sau, yếu tố được xem là quan trọng nhất để chỉ định phẫu thuật lấy máu tụ trong não là",
+      "options": {
+        "A": "Đường giữa lệch 4 mm",
+        "B": "Bề dày khối máu tụ 14 mm",
+        "C": "Vị trí máu tụ ở thùy trán bên không ưu thế",
+        "D": "Tăng áp lực nội sọ không đáp ứng điều trị nội khoa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 205,
+      "question": "Ưu điểm hàng đầu trong hồi sức bệnh nhân chấn thương sọ não",
+      "options": {
+        "A": "Hạn chế truyền dịch",
+        "B": "Điều trị nứt sọ",
+        "C": "Tăng thông khí",
+        "D": "Dự phòng hạ huyết áp và oxy máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 206,
+      "question": "Bệnh nhân chấn thương sọ não nặng, một trong những cận lâm sàng cần ưu tiên thực hiện là",
+      "options": {
+        "A": "X quang xương sọ thẳng/ nghiêng",
+        "B": "Glucose máu tĩnh mạch",
+        "C": "X quang cột sống cổ thẳng/ nghiêng",
+        "D": "X quang xương sọ tư thế Towne"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 207,
+      "question": "Trong chấn thương sọ do hỏa khí, nguyên nhân lỗ ra thường lớn hơn lỗ vào là",
+      "options": {
+        "A": "Đạn nở rộng trong sọ",
+        "B": "Sọ yếu ở vùng thoát đạn",
+        "C": "Lực đạn giảm dần",
+        "D": "Mô bị phá vỡ và đẩy ra"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 208,
+      "question": "Tỷ lệ tử vong đối với chấn thương sọ não nặng là:",
+      "options": {
+        "A": "2–4%",
+        "B": "4–8%",
+        "C": "0.5",
+        "D": "0.75"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 209,
+      "question": "Bệnh nhân nam 60 tuổi đập đầu xuống nền gạch do trượt té. Qua thăm khám bệnh ghi nhận: bệnh nhân mở mắt tự nhiên, trả lời những câu hỏi của bác sĩ chính xác, thực hiện đúng y lệnh nửa người (P), liệt cũ 1/2 người (T). Điểm Glasgow của bệnh nhân là:",
+      "options": {
+        "A": "GCS 15 điểm (E4V5M6)",
+        "B": "GCS 10 điểm (E4V5M1)",
+        "C": "GCS 13 điểm (E3V4M6)",
+        "D": "GCS 15 điểm (E3V4M1)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 210,
+      "question": "Một bệnh nhân bị đứt cuống tuyến yên do cơ chế giảm tốc. Bệnh nhân sẽ có những biến chứng sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Suy tuyến yên",
+        "B": "Đái tháo nhạt",
+        "C": "Đái tháo đường",
+        "D": "Suy thượng thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 211,
+      "question": "Trong chấn thương sọ não, có chỉ định theo dõi sát hoặc can thiệp nếu hạ huyết áp khi:",
+      "options": {
+        "A": "Huyết áp tâm thu < 70 mmHg",
+        "B": "Huyết áp tâm thu < 80 mmHg",
+        "C": "Huyết áp tâm thu < 90 mmHg",
+        "D": "Huyết áp tâm thu < 100 mmHg"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 212,
+      "question": "Trong phẫu thuật lấy máu tụ trong nhu mô não, khi có chảy máu lan tỏa trong mô não, phương pháp cầm máu nào nên được ưu tiên?",
+      "options": {
+        "A": "Thắt động mạch não trước để giảm áp lực tưới máu",
+        "B": "Ép nhẹ bằng Surgicel và sử dụng keo sinh học",
+        "C": "Đốt điện mạnh lên vùng chảy máu",
+        "D": "Nhét Gelfoam cầm máu sâu vào nhu mô não"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 213,
+      "question": "Một bệnh nhân nam 55 tuổi bị tai nạn giao thông, cắt lớp vi tính sọ não lúc đầu bình thường. 6 giờ sau, bệnh nhân lơ mơ, yếu nửa người trái. cắt lớp vi tính sọ não lặp lại phát hiện tụ máu dưới màng cứng cấp tính vùng thái dương-trán phải, dày 10mm, hiệu ứng khổi rõ. Phân tích cơ chế chậm xuất hiện của khối máu tụ này?",
+      "options": {
+        "A": "Xuất huyết dưới nhện tiền triên thành tụ máu dưới màng cứng",
+        "B": "Tổn thương tĩnh mạch cầu nối gây chảy máu muộn",
+        "C": "Chấn thương động mạch não trước gây tụ máu muộn",
+        "D": "Hạ huyết áp kéo dài làm chậm phát hiện tổn thương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 214,
+      "question": "Bệnh nhân nữ 60 tuổi, tiền sử tăng huyết áp, nhập viện sau hôn mê đột ngột. cắt lớp vi tính sọ não? xuất huyết thân não 25 ml, lan vào não thất, Glasgow 5 điểm. Hướng xử trí nào phù hợp nhất?",
+      "options": {
+        "A": "Chỉ dùng thuốc hạ áp và an thần.",
+        "B": "Mở sọ lấy máu tụ thân não.",
+        "C": "Đặt dẫn lưu não thất ngoài kết hợp kiểm soát áp lực nội sọ.",
+        "D": "Điều trị nội khoa tích cực."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 215,
+      "question": "Khi nào cần chỉ định mổ cấp cứu ngay lập tức trong máu tụ dưới màng cứng cấp tính?",
+      "options": {
+        "A": "Độ dày > 10mm hoặc đường giữa bị đè đẩy >5mm",
+        "B": "Độ dày tụ máu >5mm nhưng bệnh nhân tỉnh táo",
+        "C": "Chỉ khi có dấu hiệu tụt não",
+        "D": "Bệnh nhân có Glasgow ≥ 12 và không có đồng tử giãn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 216,
+      "question": "Một bệnh nhân bị chấn thương sọ não, cắt lớp vi tính sọ não phát hiện tụ máu ngoài màng cứng vùng trán phải, hình thấu kính, hiệu ứng khối đáng kể. Vì sao tụ máu ngoài màng cứng thường có hình dạng này?",
+      "options": {
+        "A": "Do máu tụ dưới màng cứng lan tỏa khắp bề mặt não",
+        "B": "Do áp lực nội sọ cao làm biến dạng hình dạng máu tụ",
+        "C": "Do sự hấp thu nhanh chóng của máu tụ ngoài màng cứng",
+        "D": "Tụ máu ngoài màng cứng bị giới hạn bởi các đường khớp sọ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 217,
+      "question": "Một bệnh nhân 60 tuổi bị ngã đập đầu xuống sàn cứng, tỉnh táo lúc đầu, nhưng sau đó dần lơ mơ trong vòng 48 giờ. cắt lớp vi tính não phát hiện tụ máu dưới màng cứng bán cấp vùng thái dương-trán trái, độ dày 8mm, hiệu ứng khối nhẹ. Bệnh nhân có tiền sử rung nhĩ đang dùng warfarin. Đánh giá nào là hợp lý nhất về diễn tiến lâm sàng?",
+      "options": {
+        "A": "Khối máu tụ sẽ tự tái hấp thu mà không cần can thiệp",
+        "B": "Tăng dần kích thước khối máu tụ do rối loạn đông máu",
+        "C": "Nguy cơ nhồi máu não cao hơn do rối loạn huyết động trong chấn thương",
+        "D": "Triệu chứng thần kinh ít tiến triển do máu tụ dưới màng cứng bán cấp có áp lực thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 218,
+      "question": "Khi khoan sọ dẫn lưu máu tụ dưới màng cứng mạn tính, việc lựa chọn một lỗ khoan hay hai lỗ khoan phụ thuộc vào yếu tố nào?",
+      "options": {
+        "A": "Máu tụ có vách ngăn và tạo khoang",
+        "B": "Độ lan rộng của máu tụ trên phim cắt lớp vi tính",
+        "C": "Mức độ tăng áp lực nội sọ",
+        "D": "Thời gian xuất hiện triệu chứng trước đó"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 219,
+      "question": "Khi mở sọ lấy máu tụ dưới màng cứng cấp tính, biến chứng nào cần theo dõi sát nhất ngay sau mổ?",
+      "options": {
+        "A": "Co giật tái phát sớm",
+        "B": "Hạ huyết áp nội sọ gây chảy máu thứ phát",
+        "C": "Huyết khối tĩnh mạch sâu",
+        "D": "Phù não do mất dịch não tủy"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 220,
+      "question": "Khi nào cần mổ cấp cứu trong chấn thương sọ não có máu tụ trong nhu mô não?",
+      "options": {
+        "A": "Khi máu tụ có phù nề xung quanh trên cắt lớp vi tính",
+        "B": "Khi máu tụ có đường kính > 20mm",
+        "C": "Khi có hiệu ứng khối, đè đẩy đường giữa >5mm hoặc có dấu hiệu thần kinh xấu đi",
+        "D": "Khi bệnh nhân có Glasgow <9 nhưng không có tụt não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 221,
+      "question": "Một bệnh nhân nam 50 tuổi bị chấn thương sọ não do tai nạn giao thông, nhập viện với Glasgow 7 điểm, đồng tử 2 bên co nhỏ, tăng trương lực cơ, cắt lớp vi tính não phát hiện xuất huyết cầu não kèm tổn thương lan tỏa chất trắng dưới vỏ. Dự báo tiên lượng nào là chính xác nhất?",
+      "options": {
+        "A": "Bệnh nhân có khả năng hồi phục hoàn toàn sau điều trị hồi sức.",
+        "B": "Mất chức năng vỏ não nhưng vẫn duy trì được chức năng thân não.",
+        "C": "Tiên lượng hồi phục tốt nếu kiểm soát áp lực nội sọ hiệu quả.",
+        "D": "Tỷ lệ tử vong rất cao, khả năng sống sót thấp ngay cả khi can thiệp tích cực."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 222,
+      "question": "Bệnh nhân nam 52 tuổi, sau mô lấy máu tụ ngoài màng cứng, cắt lớp vi tính kiểm tra thấy có phù não lan tỏa, bể đáy bị xóa hoàn toàn, Glasgow sau mổ giảm còn 7 điểm. Xử trí nào là tối ưu?",
+      "options": {
+        "A": "Mở sọ giải áp ngay",
+        "B": "Chỉ tiếp tục điều trị nội khoa và theo dõi áp lực nội sọ",
+        "C": "Chọc dò tủy sống giải áp",
+        "D": "Đặt dẫn lưu não thất ngoài đơn thuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

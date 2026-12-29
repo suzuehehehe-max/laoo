@@ -1,0 +1,1221 @@
+{
+  "id": "u-than",
+  "title": "U thận",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/U_THẬN_Ngoại_bệnh_lý_III_101c.pdf",
+  "totalQuestions": 101,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Có mấy loại u thận:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "U nào sau đây là u ác tính:",
+      "options": {
+        "A": "Sarcoma",
+        "B": "Nang thận",
+        "C": "U mạch – cơ – mỡ",
+        "D": "Oncocytoma"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Ung thư thận thường gặp ở người lớn:",
+      "options": {
+        "A": "Ung thư niệu mạc",
+        "B": "Ung thư tế bào thận",
+        "C": "U Wilms",
+        "D": "Sarcoma"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "U thận dạng nang:",
+      "options": {
+        "A": "Nephroblastoma (U wims)",
+        "B": "Nang đơn độc",
+        "C": "Fibroma",
+        "D": "U di căn thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "U nào sau đây là u lành tính ở thận:",
+      "options": {
+        "A": "Ung thư tế bào thận (RCC)",
+        "B": "Sarcoma",
+        "C": "Oncocytoma",
+        "D": "U Wilms"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "U nào sau đây là u ác tính:",
+      "options": {
+        "A": "Adenocarcinom",
+        "B": "Nang thận",
+        "C": "U mạch – cơ – mỡ",
+        "D": "Oncocytoma"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Yếu tố nguy cơ cho sự phát triển của nang:",
+      "options": {
+        "A": "Nữ",
+        "B": "Nam giới",
+        "C": "Béo phì",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Tỉ lệ ung thư tế bào thận ở nam: nữ:",
+      "options": {
+        "A": "1:1",
+        "B": "1:2",
+        "C": "2:3",
+        "D": "3:2"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Ung thư tế bào thận chiếm tỉ lệ cao:",
+      "options": {
+        "A": "50 và 70 tuổi",
+        "B": "60 tuổi",
+        "C": "40 tuổi",
+        "D": "35 tuổi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Yếu tố nguy cơ ung thư tế bào thận:",
+      "options": {
+        "A": "Béo phì",
+        "B": "Hút thuốc lá",
+        "C": "Tăng huyết áp",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Lựa chọn đầu tiên để chẩn đoán nang đơn thận:",
+      "options": {
+        "A": "X - Quang",
+        "B": "CT - scan",
+        "C": "Siêu âm",
+        "D": "MRI"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Chụp CLVT phát hiện nang khi khối giảm đậm độ:",
+      "options": {
+        "A": "< 30HU",
+        "B": "> 30HU",
+        "C": "> 20HU",
+        "D": "< 20HU"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Theo phân loại Bosniak có mấy loại:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Điều trị nang kích thước < 40mm, phân độ I, II, IIF:",
+      "options": {
+        "A": "Theo dõi",
+        "B": "Điều trị nội khoa",
+        "C": "Điều trị ngoại khoa",
+        "D": "Chọc hút dưới siêu âm qua da"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Giải phẫu bệnh ung thư tế bào thận mấy loại:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Giải phẫu bệnh ung thư tế bào thận chiếm nhiều nhất:",
+      "options": {
+        "A": "Tế bào sáng",
+        "B": "Tế bào nhú",
+        "C": "Tế bào ưa chrôm",
+        "D": "Tế bào gai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "CHỌN CÂU SAI, Triệu chứng ung thư tế bào thận:",
+      "options": {
+        "A": "Thường không gây triệu chứng",
+        "B": "Dấu hiệu chạm thận (-)",
+        "C": "Tiểu máu",
+        "D": "Đau cột sống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Tam chứng cổ điển trong ung thư tế bào thận:",
+      "options": {
+        "A": "Đau hông lưng, đái máu, chạm thận (-)",
+        "B": "Đau cột sống, đái máu, chạm thận (-)",
+        "C": "Đau hông lưng, đái máu, chạm thận (+)",
+        "D": "Đau thắt lưng, đái máu, chạm thận (+)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "CHỌN CÂU SAI về triệu chứng ung thư tế bào thận:",
+      "options": {
+        "A": "Tiểu máu",
+        "B": "Dấu chạm thận (-)",
+        "C": "Đau hông lưng",
+        "D": "Thường gây triệu chứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "CHỌN CÂU SAI về triệu chứng ung thư tế bào thận:",
+      "options": {
+        "A": "Hội chứng Staucer",
+        "B": "Hội chứng cận ung thư",
+        "C": "Giảm calci máu",
+        "D": "Đa hồng cầu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Cơ quan ung thư tế bào thận di căn:",
+      "options": {
+        "A": "Phổi",
+        "B": "Não",
+        "C": "Tụy",
+        "D": "Lách"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Cơ quan ung thư tế bào thận di căn:",
+      "options": {
+        "A": "Tim",
+        "B": "Xương",
+        "C": "Tụy",
+        "D": "Lách"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "U tế bào thận di căn phổi chiếm:",
+      "options": {
+        "A": "0.5",
+        "B": "0.6",
+        "C": "0.44",
+        "D": "0.55"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "CHỌN CÂU SAI, Các phương tiện chẩn đoán u tế bào thận:",
+      "options": {
+        "A": "UIV",
+        "B": "Sinh thiết",
+        "C": "X quang",
+        "D": "Siêu âm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Phân loại u tế bào thận theo Robson mấy giai đoạn:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Phân loại u tế bào thận theo Robson dựa vào:",
+      "options": {
+        "A": "Giải phẫu bệnh",
+        "B": "Sinh thiết",
+        "C": "Triệu chứng lâm sàng và cận lâm sàng",
+        "D": "Triệu chứng lâm sàng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Phân loại của Robson khối u được giới hạn tại nhu mô, chưa tới lớp vỏ là:",
+      "options": {
+        "A": "Giai đoạn I",
+        "B": "Giai đoạn II",
+        "C": "Giai đoạn III",
+        "D": "Giai đoạn IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Phân loại của Robson xâm lấn qua lớp vỏ và tới lớp mỡ quanh thận lan tới hố thận là:",
+      "options": {
+        "A": "Giai đoạn I",
+        "B": "Giai đoạn II",
+        "C": "Giai đoạn III",
+        "D": "Giai đoạn IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Phân loại của Robson di căn tới cơ quan xa là:",
+      "options": {
+        "A": "Giai đoạn I",
+        "B": "Giai đoạn II",
+        "C": "Giai đoạn III",
+        "D": "Giai đoạn IV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Phân loại ung thư thận theo TNM T1 là:",
+      "options": {
+        "A": "Không có bằng chứng u",
+        "B": "U có kích thước < 7cm, khu trú trong thận",
+        "C": "U có kích thước > 7cm, khu trú trong thận",
+        "D": "U lan ra tĩnh mạch lớn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Theo phân loại TMN của u tế bào thận, T1N0M0 là giai đoạn:",
+      "options": {
+        "A": "Giai đoạn I",
+        "B": "Giai đoạn II",
+        "C": "Giai đoạn III",
+        "D": "Giai đoạn IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Theo phân loại TMN của u tế bào thận, T2N0M0 là giai đoạn:",
+      "options": {
+        "A": "Giai đoạn I",
+        "B": "Giai đoạn II",
+        "C": "Giai đoạn III",
+        "D": "Giai đoạn IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "CHỌN CÂU SAI, Theo phân loại TMN của u tế bào thận, giai đoạn III:",
+      "options": {
+        "A": "T3N0M0",
+        "B": "T1N1M0",
+        "C": "T2N1M0",
+        "D": "T2N0M0"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "CHỌN CÂU SAI, Theo phân loại TMN của u tế bào thận, giai đoạn IV:",
+      "options": {
+        "A": "T4N0M0",
+        "B": "T4N1M0",
+        "C": "T3N1M0",
+        "D": "T1N2M0"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Phương pháp điều trị ung thư khu trú tại thận giai đoạn sớm:",
+      "options": {
+        "A": "Phẫu thuật cắt bán phần thận",
+        "B": "Phẫu thuật cắt toàn phần thận",
+        "C": "Theo dõi",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Chỉ định tuyệt đối phẫu thuật cắt bán phần thận trong ung thư khu trú tại thận:",
+      "options": {
+        "A": "Khối u khu trú tại thận tiến triển",
+        "B": "Thận đơn độc về chức năng và giải phẫu",
+        "C": "Cắt bán phần không khả thi",
+        "D": "Khối u tiến triển cơ quan khác"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Phát biểu SAI bệnh U Wilms:",
+      "options": {
+        "A": "Thường gặp ở trẻ em",
+        "B": "Thường gặp ở người lớn",
+        "C": "Thường gặp ở trẻ nam> trẻ nữ",
+        "D": "Ung thư thận trẻ dưới 5 tuổi chiếm 75%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Giải phẫu bệnh u Wilms:",
+      "options": {
+        "A": "Khối u nhỏ",
+        "B": "Chiếm phần lớn ở bụng",
+        "C": "Khi cắt có vùng tối",
+        "D": "Màu vàng nhạt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Lâm sàng bệnh U Wilms:",
+      "options": {
+        "A": "Không sụt cân",
+        "B": "Không sốt",
+        "C": "Rối loạn tiêu hóa",
+        "D": "Tiểu ít"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "CHỌN CÂU SAI, Việc kết hợp chẩn đoán bệnh u Wilms:",
+      "options": {
+        "A": "UIR",
+        "B": "UIV",
+        "C": "Siêu âm",
+        "D": "CT - scan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Chọn phát biểu đúng về nang thận:",
+      "options": {
+        "A": "Là tổn thương thận lành tính",
+        "B": "Chiếm 70% ở thận không triệu chứng",
+        "C": "Có thể đơn độc hay nhiều nang, 1 bên hoặc 2 bên thận",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Biến chứng nang thận có dấu hiệu:",
+      "options": {
+        "A": "Sốt",
+        "B": "Đau cột sống",
+        "C": "Khó thở",
+        "D": "Vô niệu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Tiêu chuẩn chẩn đoán nang thận đơn trong siêu âm:",
+      "options": {
+        "A": "Khối trống âm không thuần nhất",
+        "B": "Hình nang dài",
+        "C": "Thành nang nhẵn, mỏng, bờ đều rõ",
+        "D": "Sóng âm xuyên qua không tốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Phân loại Bosniak, điều trị ở giai đoạn IIF:",
+      "options": {
+        "A": "Không điều trị, theo dõi",
+        "B": "Chụp lại để theo dõi kích thước",
+        "C": "Cắt bỏ",
+        "D": "Điều trị nội"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn I:",
+      "options": {
+        "A": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách",
+        "B": "Nang đơn giản, vách mỏng không vôi hóa",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày",
+        "D": "Thành và vách nang dày không đều, khó xác định"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn II:",
+      "options": {
+        "A": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách",
+        "B": "Nang đơn giản, vách mỏng không vôi hóa",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày",
+        "D": "Thành và vách nang dày không đều, khó xác định"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn IIF:",
+      "options": {
+        "A": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách",
+        "B": "Nang đơn giản, vách mỏng không vôi hóa",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày",
+        "D": "Thành và vách nang dày không đều, khó xác định"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn III:",
+      "options": {
+        "A": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách",
+        "B": "Nang đơn giản, vách mỏng không vôi hóa",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày",
+        "D": "Thành và vách nang dày không đều, khó xác định"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Chọn phát biểu sai Phân loại Bosniak, hình ảnh học của giai đoạn IIF:",
+      "options": {
+        "A": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày",
+        "B": "Bắt thuốc cản quang, bờ giới hạn rõ",
+        "C": "Tổn thương ≥ 3 cm",
+        "D": "Tổn thương đồng dạng < 3cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Chọn phát biểu đúng Phân loại Bosniak, hình ảnh học của giai đoạn II:",
+      "options": {
+        "A": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày",
+        "B": "Không bắt thuốc cản quang, bờ giới hạn rõ",
+        "C": "Tổn thương ≥ 3 cm",
+        "D": "Tổn thương đồng dạng < 3cm, giới hạn rõ và bắt thuốc cản quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "CHỌN CÂU SAI, Phát biểu về các u mạch – cơ – mỡ:",
+      "options": {
+        "A": "Là các u ác tính thường gặp",
+        "B": "Gồm những tế bào thượng bì ngoại vi mạch",
+        "C": "Bệnh lý có tính di truyền và gia đình",
+        "D": "Biệt hóa tốt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "CHỌN CÂU SAI, Phát biểu về ung thư tế bào thận:",
+      "options": {
+        "A": "Bệnh lý ác tính thường gặp của đường tiết niệu",
+        "B": "Tỉ lệ nam: nữ là 3:2",
+        "C": "Chiếm tỉ lệ cao xuất hiện giữa 50 và 70 tuổi",
+        "D": "Chiếm khoảng 70% của tất cả các khối u ác tính thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "CHỌN CÂU SAI, Phát biểu về ung thư tế bào thận:",
+      "options": {
+        "A": "Bệnh lý ác tính thường gặp của đường tiết niệu",
+        "B": "Tỉ lệ nam: nữ là 2:3",
+        "C": "Chiếm tỉ lệ cao xuất hiện giữa 50 và 70 tuổi",
+        "D": "Chiếm khoảng 90% của tất cả các khối u ác tính thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "CHỌN CÂU SAI, Phát biểu về ung thư tế bào thận:",
+      "options": {
+        "A": "Bệnh lý ác tính thường gặp của đường tiết niệu",
+        "B": "Tỉ lệ nam: nữ là 3:2",
+        "C": "Chiếm tỉ lệ cao xuất hiện giữa 30 và 40 tuổi",
+        "D": "Chiếm khoảng 90% của tất cả các khối u ác tính thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Giải phẫu bệnh đại thể ung thư tế bào thận tế bào sáng:",
+      "options": {
+        "A": "Khối màu vàng, chia thùy, giàu mạch máu, thường xuất huyết và hoại tử, xâm lấn tĩnh mạch",
+        "B": "Có xơ và giả nang, thường có hoại tử và xuất huyết",
+        "C": "Khối đồng nhất, giàu mạch máu, mặt cắt màu nâu",
+        "D": "Khối màu trắng, có xơ và giả nang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Giải phẫu bệnh đại thể ung thư tế bào thận tế bào nhú:",
+      "options": {
+        "A": "Khối màu vàng, chia thùy, giàu mạch máu, thường xuất huyết và hoại tử, xâm lấn tĩnh mạch",
+        "B": "Có xơ và giả nang, thường có hoại tử và xuất huyết",
+        "C": "Khối đồng nhất, giàu mạch máu, mặt cắt màu nâu",
+        "D": "Khối màu trắng, có xơ và giả nang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Giải phẫu bệnh đại thể ung thư tế bào thận tế bào ưa chrôm:",
+      "options": {
+        "A": "Khối màu vàng, chia thùy, giàu mạch máu, thường xuất huyết và hoại tử, xâm lấn tĩnh mạch",
+        "B": "Có xơ và giả nang, thường có hoại tử và xuất huyết",
+        "C": "Khối đồng nhất, giàu mạch máu, mặt cắt màu nâu",
+        "D": "Khối màu trắng, có xơ và giả nang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn I:",
+      "options": {
+        "A": "Nang đơn giản, vách mỏng không vôi hóa, dịch trong nang mật độ nước, không bắt thuốc cản quang",
+        "B": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách Tổn thương đồng dạng, giới hạn rõ và bắt thuốc cản quang",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày Không bắt thuốc cản quang, bờ giới hạn rõ",
+        "D": "Thành và vách nang dày không đều, khó xác định Tăng cản quang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn II:",
+      "options": {
+        "A": "Nang đơn giản, vách mỏng không vôi hóa, dịch trong nang mật độ nước, không bắt thuốc cản quang",
+        "B": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách Tổn thương đồng dạng giới hạn rõ và bắt thuốc cản quang",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày Không bắt thuốc cản quang, bờ giới hạn rõ",
+        "D": "Thành và vách nang dày không đều, khó xác định Tăng cản quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn IIF:",
+      "options": {
+        "A": "Nang đơn giản, vách mỏng không vôi hóa, dịch trong nang mật độ nước, không bắt thuốc cản quang",
+        "B": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách Tổn thương đồng dạng giới hạn rõ và bắt thuốc cản quang",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày Không bắt thuốc cản quang, bờ giới hạn rõ",
+        "D": "Thành và vách nang dày không đều, khó xác định Tăng cản quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn III:",
+      "options": {
+        "A": "Nang đơn giản, vách mỏng không vôi hóa, dịch trong nang mật độ nước, không bắt thuốc cản quang",
+        "B": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách Tổn thương đồng dạng giới hạn rõ và bắt thuốc cản quang",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày Không bắt thuốc cản quang, bờ giới hạn rõ",
+        "D": "Thành và vách nang dày không đều, khó xác định Tăng cản quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Phân loại Bosniak, hình ảnh học của giai đoạn IV:",
+      "options": {
+        "A": "Nang đơn giản, vách mỏng không vôi hóa, dịch trong nang mật độ nước, không bắt thuốc cản quang",
+        "B": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày Không bắt thuốc cản quang, bờ giới hạn rõ",
+        "C": "Thành và vách nang dày không đều, khó xác định Tăng cản quang",
+        "D": "Nang gần như ác tính, gồm loại III + tăng cản quang mô mềm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Phân loại Bosniak, tỉ lệ ung thư ở giai đoạn I:",
+      "options": {
+        "A": "0.017",
+        "B": "0.185",
+        "C": "0.33",
+        "D": "0.925"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Phân loại Bosniak, tỉ lệ ung thư ở giai đoạn II:",
+      "options": {
+        "A": "0.017",
+        "B": "0.185",
+        "C": "0.33",
+        "D": "0.925"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Phân loại Bosniak, tỉ lệ ung thư ở giai đoạn IIF:",
+      "options": {
+        "A": "0.017",
+        "B": "0.185",
+        "C": "0.33",
+        "D": "0.925"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Phân loại Bosniak, tỉ lệ ung thư ở giai đoạn III:",
+      "options": {
+        "A": "0.017",
+        "B": "0.185",
+        "C": "0.33",
+        "D": "0.925"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Phân loại Bosniak, tỉ lệ ung thư ở giai đoạn IV:",
+      "options": {
+        "A": "0.017",
+        "B": "0.185",
+        "C": "0.33",
+        "D": "0.925"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nang thận là tổn thương thận lành tính thường ít nhất",
+        "B": "Hơn 70% các khối ở thận không có triệu chứng",
+        "C": "Các nang có thể đơn độc hay nhiều nang",
+        "D": "1 bên hoặc 2 bên thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nang thận là tổn thương thận lành tính thường thường nhất",
+        "B": "Hơn 50% các khối ở thận không có triệu chứng",
+        "C": "Các nang có thể đơn độc hay nhiều nang",
+        "D": "1 bên hoặc 2 bên thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nang thận là tổn thương thận lành tính thường thường nhất",
+        "B": "Hơn 70% các khối ở thận không có triệu chứng",
+        "C": "Các nang có thể đơn độc hay nhiều nang",
+        "D": "Chỉ có 1 bên thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Nang thận là tổn thương thận lành tính thường ít nhất",
+        "B": "Hơn 50% các khối ở thận không có triệu chứng",
+        "C": "Các nang có thể đơn độc hay nhiều nang",
+        "D": "Chỉ có 1 bên thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh thận đa nang là một chứng bệnh không di truyền",
+        "B": "Chiếm từ 0,07 – 0, 20% trong dân số",
+        "C": "Bệnh thận đa nang di truyền trên nhiễm sắc thể thường theo gen trội hoặc lặn",
+        "D": "Là nguyên nhân gây suy chức năng thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh thận đa nang là một chứng bệnh di truyền",
+        "B": "Chiếm từ 0,7 – 2% trong dân số",
+        "C": "Bệnh thận đa nang di truyền trên nhiễm sắc thể thường theo gen trội hoặc lặn",
+        "D": "Là nguyên nhân gây suy chức năng thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh thận đa nang là một chứng bệnh di truyền",
+        "B": "Chiếm từ 0,07 – 0, 20% trong dân số",
+        "C": "Bệnh thận đa nang di truyền trên nhiễm sắc thể giới tính",
+        "D": "Là nguyên nhân gây suy chức năng thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Bệnh thận đa nang là một chứng bệnh không di truyền",
+        "B": "Chiếm từ 0,2 – 0,7% trong dân số",
+        "C": "Bệnh thận đa nang chỉ di truyền trên nhiễm sắc thể thường theo gen trội",
+        "D": "Là nguyên nhân gây suy chức năng thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Các yếu tố nguy cơ cho sự phát triển của nang gồm:",
+      "options": {
+        "A": "Tuổi",
+        "B": "Nam giới",
+        "C": "Tăng huyết áp",
+        "D": "Cả A, B, C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Các yếu tố nguy cơ cho sự phát triển của nang gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tuổi",
+        "B": "Nữ giới",
+        "C": "Tăng huyết áp",
+        "D": "Suy thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Các yếu tố nguy cơ cho sự phát triển của nang gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tuổi",
+        "B": "Nam giới",
+        "C": "Hút thuốc lá",
+        "D": "Suy thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Chỉ định chính để can thiệp phẫu thuật điều trị ở u mạch – mỡ - cơ:",
+      "options": {
+        "A": "Có triệu chứng đau",
+        "B": "Xuất huyết khối bướu sau phúc mạc",
+        "C": "Nghi ngờ ác tính",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Chỉ định điều trị phẫu thuật cắt toàn phần thận trong ung thư khu trú tại thận:",
+      "options": {
+        "A": "Khối u khu trú tại thận tiến triển",
+        "B": "Cắt bán phần không khả thi khi khối u ở vị trí không thuận lợi",
+        "C": "Sức khỏe chung của bệnh nhân suy giảm đáng kể",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Điều trị thay thế trong ung thư khu trú tại thận khi:",
+      "options": {
+        "A": "Khối u khu trú tại thận tiến triển",
+        "B": "Sức khỏe chung của bệnh nhân suy giảm đáng kể",
+        "C": "Bệnh nhân có u thận nhỏ và/hay tình trạng bệnh lý không thích hợp để phẫu thuật",
+        "D": "Thận đơn độc về chức năng và giải phẫu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Phương pháp điều trị ung thư thận di căn não:",
+      "options": {
+        "A": "Xạ trị khối di căn",
+        "B": "Hóa trị khối di căn",
+        "C": "Phẫu thuật cắt bỏ khối di căn",
+        "D": "Điều trị bảo tồn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Điều trị hệ thống đối với ung thư thận di căn:",
+      "options": {
+        "A": "Hóa trị",
+        "B": "Liệu pháp miễn dịch",
+        "C": "Câu A và B sai",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Điều trị các u mạch – cơ – mỡ không triệu chứng có thể được theo dõi bằng siêu âm nối tiếp nếu:",
+      "options": {
+        "A": "> 4cm",
+        "B": "< 4cm",
+        "C": "> 4cm, chảy máu",
+        "D": "Phụ nữ tuổi sinh đẻ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Xem xét điều trị (phẫu thuật, đốt nhiệt, tắc mạch chọn lọc) trong các u mạch – cơ – mỡ:",
+      "options": {
+        "A": "Bướu < 4cm",
+        "B": "Phụ nữ tuổi trung niên",
+        "C": "Bệnh nhân đang theo dõi bướu AML",
+        "D": "Tất cả đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Điều trị u mạch – cơ – mỡ, những khối bướu lớn ở những bệnh nhân không có triệu chứng nên:",
+      "options": {
+        "A": "Theo dõi với siêu âm mỗi 12 tháng",
+        "B": "Theo dõi với CT hoặc siêu âm bụng tổng quát được khuyến khích",
+        "C": "Làm tắc mạch chọn lọc hoặc cắt thận bán phần",
+        "D": "Làm tắc mạch chọn lọc hoặc cắt thận toàn phần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Điều trị u mạch – cơ – mỡ, bệnh nhân có triệu chứng với những khối bướu lớn hơn 4 cm, đặc biệt là những người có khối bướu đã bị xuất huyết nên:",
+      "options": {
+        "A": "Theo dõi với siêu âm mỗi 12 tháng",
+        "B": "Theo dõi với CT hoặc siêu âm bụng tổng quát được khuyến khích",
+        "C": "Làm tắc mạch chọn lọc hoặc cắt thận toàn phần",
+        "D": "Tắc mạch chọn lọc hoặc cắt thận bán phần thường được khuyến cáo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "U nào sau đây là u nhu mô thận ở trẻ em:",
+      "options": {
+        "A": "Nephroblastoma (U wilms)",
+        "B": "Fibroma",
+        "C": "Nang đơn độc",
+        "D": "U di căn thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Điều trị nang thận phân độ Bosniak I:",
+      "options": {
+        "A": "Không điều trị, theo dõi",
+        "B": "Chụp lại để theo dõi kích thước",
+        "C": "Cắt bỏ",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Điều trị nang thận phân độ Bosniak II:",
+      "options": {
+        "A": "Không điều trị, theo dõi",
+        "B": "Chụp lại để theo dõi kích thước",
+        "C": "Cắt bỏ",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Điều trị nang thận phân độ Bosniak III:",
+      "options": {
+        "A": "Không điều trị, theo dõi",
+        "B": "Chụp lại để theo dõi kích thước",
+        "C": "Cắt bỏ",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Điều trị nang thận phân độ Bosniak IV:",
+      "options": {
+        "A": "Không điều trị, theo dõi",
+        "B": "Chụp lại để theo dõi kích thước",
+        "C": "Cắt bỏ",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Điều trị các nang có thể tích lớn (> 80mm) hoặc xuất hiện các biến chứng",
+      "options": {
+        "A": "Không điều trị, theo dõi",
+        "B": "Chụp lại để theo dõi kích thước",
+        "C": "Điều trị ngoại khoa",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Điều trị các nang đơn giản: kích thước < 40mm, phân độ I, II, IIF chỉ nên",
+      "options": {
+        "A": "Theo dõi hàng năm bằng siêu âm",
+        "B": "Không cần theo dõi",
+        "C": "Điều trị ngoại khoa",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Liệu pháp miễn dịch trong điều trị u thận, CHỌN CÂU SAI",
+      "options": {
+        "A": "Đơn trị liệu interferon - alpha (IFN - alpha) và kết hợp với bevacizumab",
+        "B": "Interleukin - 2",
+        "C": "Thuốc ức chế hình thành mạch (angiogenesis inhibitor)",
+        "D": "5FU"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Bệnh nhân nam 75 tuổi, siêu âm bụng có phát hiện nang thận, trên phim CT, nang có nhiều nốt vôi hóa, vách dày, bờ giới hạn rõ, không bắt thuốc cản quang. Theo Bosniak (1986), nang được phân loại là:",
+      "options": {
+        "A": "Type I",
+        "B": "Type II",
+        "C": "Type IIF",
+        "D": "Type III"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Tam chứng cổ điển trong ung thư tế bào thận là:",
+      "options": {
+        "A": "Đau hông lưng, đái máu và chạm thận (+)",
+        "B": "Rối loạn chức năng gan, đau hông lưng và đại tiện máu",
+        "C": "Sụt cân, rối loạn chức năng gan và đau hông lưng",
+        "D": "Chạm thận (+), sụt cân và đại tiện máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trong ung thư tế bào thận, phương tiện nhằm mục đích xác định u ác tính, loại và độ của khối u là:",
+      "options": {
+        "A": "Sinh thiết thận",
+        "B": "Chụp CT scan bụng",
+        "C": "Siêu âm",
+        "D": "Chụp cộng hưởng từ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Trong phân loại Bosniak, tỉ lệ ung thư thận chiếm nhiều nhất:",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "IIF",
+        "D": "IV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Theo phân loại Bosniak, hình ảnh học của giai đoạn IIF:",
+      "options": {
+        "A": "Nang đơn giản, vách mỏng không vôi hóa, dịch trong nang đậm độ nước, không bắt thuốc cản quang",
+        "B": "Có thể có vài vách mỏng và ít vôi hóa trên thành hoặc vách, tổn thương đồng dạng, giới hạn rõ và bắt thuốc cản quang",
+        "C": "Có thể chứa nhiều nốt vôi hóa, vách mỏng, thành hoặc vách dày, không bắt thuốc cản quang, bờ giới hạn rõ",
+        "D": "Thành và vách nang dày không đều, khó xác định, tăng cản quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Yếu tố nguy cơ gây u thận, NGOẠI TRỪ:",
+      "options": {
+        "A": "Béo phì",
+        "B": "Hút thuốc lá",
+        "C": "Tăng huyết áp",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

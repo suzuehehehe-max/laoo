@@ -52,6 +52,11 @@ import ungThuTuyenTienLiet from './ung-thu-tuyen-tien-liet.json';
 import tangSinhLanhTinhTuyenTienLiet from './tang-sinh-lanh-tinh-tuyen-tien-liet.json';
 import chanThuongNieuDao from './chan-thuong-nieu-dao.json';
 import soiTietNieu from './soi-tiet-nieu.json';
+import uNao from './u-nao.json';
+import uThan from './u-than.json';
+import voBangQuang from './vo-bang-quang.json';
+import chanThuongDayThanKinhNgoaiBien from './chan-thuong-day-than-kinh-ngoai-bien.json';
+import chanThuongSoNao from './chan-thuong-so-nao.json';
 
 /**
  * Registry of all medical quiz datasets in the application.
@@ -111,13 +116,18 @@ export const QUIZ_SETS = [
   daiCuongUTuy,
   thoatViDiaDem,
   vetThuongSoNao,
+  chanThuongSoNao,
   chanThuongCotSong,
+  uNao,
+  chanThuongDayThanKinhNgoaiBien,
   diDangDuongTietNieu,
   chanThuongThanKin,
-  ungThuTuyenTienLiet,
-  tangSinhLanhTinhTuyenTienLiet,
+  uThan,
+  voBangQuang,
   chanThuongNieuDao,
   soiTietNieu,
+  tangSinhLanhTinhTuyenTienLiet,
+  ungThuTuyenTienLiet,
 ];
 
 /**

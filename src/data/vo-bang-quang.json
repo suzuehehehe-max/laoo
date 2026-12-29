@@ -1,0 +1,1281 @@
+{
+  "id": "vo-bang-quang",
+  "title": "Vỡ bàng quang",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/VÕ_BÀNG_QUANG_Ngoại_bệnh_lý_III_106_câu_hỏi.pdf",
+  "totalQuestions": 106,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Nguyên nhân trong chấn thương bàng quang:",
+      "options": {
+        "A": "Do chấn thương trực tiếp vào vùng dưới rốn khi bàng quang đang căng đầy nước tiểu",
+        "B": "Do vỡ các ngành xương chậu",
+        "C": "A, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Nguyên nhân nào sau đây do chấn thương trực tiếp vào vùng dưới rốn khi bàng quang đang căng đầy nước tiểu trong chấn thương bàng quang:",
+      "options": {
+        "A": "Bệnh nhân bị đá",
+        "B": "Vùng bụng dưới rốn bị nghiền ép bởi bánh xe máy",
+        "C": "Tường đổ đè vào vùng xương chậu",
+        "D": "Hầm sập đè vào vùng xương chậu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "CHỌN CÂU SAI Nguyên nhân nào sau đây do chấn thương trực tiếp vào vùng dưới rốn khi bàng quang đang căng đầy nước tiểu trong chấn thương bàng quang:",
+      "options": {
+        "A": "Bệnh nhân bị đá",
+        "B": "Ngã cầu thang đập vùng bụng dưới rốn vào vật cứng",
+        "C": "Tường đổ đè vào vùng xương chậu",
+        "D": "Bị đánh bằng gậy vào vùng dưới rốn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Nguyên nhân nào sau đây do vỡ các ngành xương chậu trong chấn thương bàng quang:",
+      "options": {
+        "A": "Bệnh nhân bị đá",
+        "B": "Vùng bụng dưới rốn bị nghiền ép bởi bánh xe máy",
+        "C": "Bị đánh bằng gậy vào vùng dưới rốn",
+        "D": "Ngã cầu thang đập vùng bụng dưới rốn vào vật cứng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "CHỌN CÂU SAI Nguyên nhân nào sau đây do vỡ các ngành xương chậu trong chấn thương bàng quang:",
+      "options": {
+        "A": "Tường đổ đè vào vùng xương chậu",
+        "B": "Vùng bụng dưới rốn bị nghiền ép bởi bánh xe máy",
+        "C": "Hầm sập đè vào vùng xương chậu",
+        "D": "Bị đánh bằng gậy vào vùng dưới rốn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Cơ chế vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Khi bàng quang căng ứ nước tiểu, thành mỏng đi ở vùng đáy",
+        "B": "Các cơ bịt và hoành niệu dục tạo nên một sàn cố định vào khung xương chậu",
+        "C": "Xương chậu gãy không vững làm đứt dây chằng mu – bàng quang",
+        "D": "Xương chậu gãy không vững, di lệch nhanh trong một thời điểm ngắn, đầu nhọn sắc của các đoạn xương gãy đâm vào thành bàng quang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Cơ chế vỡ bàng quang ngoài phúc mạc:",
+      "options": {
+        "A": "Khi bàng quang căng ứ nước tiểu, thành mỏng đi ở vùng đáy",
+        "B": "Khi bàng quang căng nước tiểu, túi cùng phúc mạc trước được nâng lên",
+        "C": "Xương chậu gãy không vững làm đứt dây chằng mu – bàng quang",
+        "D": "Phúc mạc bị xé rách một đoạn chồng khít với tổn thương và bàng quang mở thông vào trong ổ phúc mạc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Phân loại chấn thương bàng quang có:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Phân loại chấn thương bàng quang gồm:",
+      "options": {
+        "A": "Theo lực tác động",
+        "B": "Theo thương tổn bàng quang",
+        "C": "Theo vị trí chấn thương",
+        "D": "Theo lâm sàng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Phân loại chấn thương bàng quang gồm:",
+      "options": {
+        "A": "Theo lực tác động",
+        "B": "Theo vị trí chấn thương",
+        "C": "Theo vị trí của đường vỡ",
+        "D": "Theo lâm sàng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Phân loại chấn thương bàng quang nào sau đây theo thương tổn bàng quang:",
+      "options": {
+        "A": "Dập thành bàng quang",
+        "B": "Vỡ bàng quang trong phúc mạc",
+        "C": "Vỡ bàng quang ngoài phúc mạc",
+        "D": "Vỡ bàng quang thể hỗn hợp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Phân loại chấn thương bàng quang nào sau đây theo thương tổn bàng quang:",
+      "options": {
+        "A": "Vỡ bàng quang trong phúc mạc",
+        "B": "Vỡ bàng quang hoàn toàn",
+        "C": "Vỡ bàng quang ngoài phúc mạc",
+        "D": "Vỡ bàng quang thể hỗn hợp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Phân loại chấn thương bàng quang vị trí của đường vỡ gồm:",
+      "options": {
+        "A": "Vỡ bàng quang trong phúc mạc",
+        "B": "Vỡ bàng quang ngoài phúc mạc",
+        "C": "Vỡ bàng quang thể hỗn hợp",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Vỡ bàng quang hoàn toàn là:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "C": "Đường vỡ hay gặp ở phần trên sau của vùng đáy bàng quang",
+        "D": "Đường vỡ thường ở phía dưới của mặt trước bàng quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Vỡ bàng quang trong phúc mạc là:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "C": "Đường vỡ hay gặp ở phần trên sau của vùng đáy bàng quang",
+        "D": "Đường vỡ thường ở phía dưới của mặt trước bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Vỡ bàng quang ngoài phúc mạc là:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Đường vỡ thường ở phía dưới của mặt trước bàng quang",
+        "C": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "D": "Đường vỡ hay gặp ở phần trên sau của vùng đáy bàng quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Vỡ bàng quang thể hỗn hợp là:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "C": "Đường vỡ hay gặp ở phần trên sau của vùng đáy bàng quang",
+        "D": "Là loại vỡ bàng quang ngoài phúc mạc mà đường rách kéo dài lên vùng đáy của bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Dập thành bàng quang là:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "C": "Đường vỡ hay gặp ở phần trên sau của vùng đáy bàng quang",
+        "D": "Đường vỡ thường ở phía dưới của mặt trước bàng quang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Tổn thương dập thành bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Lớp niêm mạc bị rách, tụ máu xen kẽ trong các lớp cơ bàng quang",
+        "C": "Thương tổn luôn đi từ trong ra ngoài thành bàng quang",
+        "D": "Đây là loại thương tổn dễ chẩn đoán xác định"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Tổn thương dập thành bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Lớp niêm mạc bị rách, tụ máu xen kẽ trong các lớp cơ bàng quang",
+        "C": "Thương tổn luôn đi từ ngoài vào trong thành bàng quang",
+        "D": "Đây là loại thương tổn khó chẩn đoán xác định"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Tổn thương dập thành bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Lớp niêm mạc bị rách, tụ máu xen kẽ trong các lớp cơ bàng quang",
+        "C": "Dễ nhầm với đứt niệu đạo trước không hoàn toàn",
+        "D": "Đây là loại thương tổn khó chẩn đoán xác định"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Tổn thương dập thành bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "B": "Lớp niêm mạc bị rách, tụ máu xen kẽ trong các lớp cơ bàng quang",
+        "C": "Thương tổn luôn đi từ trong ra ngoài thành bàng quang",
+        "D": "Đây là loại thương tổn khó chẩn đoán xác định"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Tổn thương vỡ bàng quang hoàn toàn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thương tổn chỉ chiếm một phần chiều dài của thành bàng quang",
+        "B": "Bàng quang mở thông vào ổ phúc mạc (VBQNPM)",
+        "C": "Bàng quang mở ra tổ chức tế bào trong khoang hông chậu dưới phúc mạc (VBQNPM)",
+        "D": "Thông thường có một đường rách duy nhất, cũng có khi là một lỗ thủng hoặc rách hình chân chim, bờ vết rách nham nhở"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Tổn thương vỡ bàng quang hoàn toàn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường vỡ ở cả ba lớp cơ của bàng quang",
+        "B": "Bàng quang mở thông vào ổ phúc mạc (VBQNPM)",
+        "C": "Bàng quang mở ra tổ chức tế bào trong khoang hông chậu dưới phúc mạc (VBQNPM)",
+        "D": "Thông thường luôn luôn là một đường rách duy nhất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Vỡ bàng quang trong phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường vỡ thường ở phía dưới của mặt trước bàng quang",
+        "B": "Nước tiểu chảy vào trong ổ phúc mạc",
+        "C": "Máu chảy vào trong ổ phúc mạc",
+        "D": "Gây nên viêm phúc mạc toàn bộ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Vỡ bàng quang ngoài phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường vỡ thường ở phía dưới của mặt trước bàng quang",
+        "B": "Máu và nước tiểu chảy vào khoang tổ chức tế bào quanh bàng quang hoặc lan rộng ra toàn bộ khoang chậu hông dưới phúc mạc, lan xuống đáy chậu",
+        "C": "Ít gặp hơn đối với vỡ hai mặt bên và ít gặp nhất là vỡ mặt sau bàng quang",
+        "D": "Gây nên viêm phúc mạc toàn bộ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Triệu chứng lâm sàng nào sau đây là vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Đau bụng",
+        "B": "Vã mồ hôi, chân tay lạnh",
+        "C": "Thở nhanh, nông",
+        "D": "Da, niêm mạc nhợt, tái"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Triệu chứng của viêm phúc mạc toàn thể của vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Mạch nhanh, yếu trên 100 lần/phút",
+        "B": "HA dưới 90mmHg",
+        "C": "Bụng chướng, gõ đục vùng thấp",
+        "D": "Rối loạn tiểu tiện"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Đau bụng trong vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "ngay sau khi bị đấm, bị đá, bị đánh bằng gậy vào vùng trên rốn",
+        "B": "Đau dữ dội vùng hạ vị",
+        "C": "Đau liên tục, không thể dịu đi, tăng lên và lan ra khắp bụng",
+        "D": "Đau liên tục sau đó dịu đi và giảm xuống"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Đau bụng trong vỡ bàng quang trong phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau ngay sau khi bị đấm, đá, đánh bằng gậy vào vùng dưới rốn",
+        "B": "Đau dữ dội vùng hạ vị",
+        "C": "Đau liên tục, không dịu đi, sau tăng lên, lan khắp bụng",
+        "D": "Đau liên tục, dịu đi, sau tăng lên, lan khắp bụng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Rối loạn tiểu tiện trong vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Bệnh nhân thấy mót đi tiểu từng cơn, đi tiểu được nhưng lượng ít",
+        "B": "Bệnh nhân thấy mót đi tiểu liên tục, không tiểu được hoặc tiểu ít",
+        "C": "Bệnh nhân thấy mót tiểu liên tục, nước tiểu vài ml lẫn máu",
+        "D": "Bệnh nhân thấy mót tiểu liên tục, nước tiểu vài ml, đục, có mùi hôi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Triệu chứng viêm phúc mạc toàn thể trong vỡ bàng quang trong phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bụng chướng",
+        "B": "Gõ đục vùng thấp",
+        "C": "Phản ứng thành bụng (+)",
+        "D": "Khám thấy cầu bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Triệu chứng của vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Đau dữ dội vùng hạ vị, không dịu đi",
+        "B": "Nôn thức ăn và dịch tiêu hóa",
+        "C": "Buốt mót đi tiểu liên tục, không tiểu hoặc tiểu ít, lẫn chất nhầy đục",
+        "D": "Không có triệu chứng của viêm phúc mạc toàn thể"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Triệu chứng nào sau đây KHÔNG có trong vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Nôn ra thức ăn và dịch tiêu hóa",
+        "B": "Gõ đục vùng thấp",
+        "C": "Đau dữ dội vùng hạ vị",
+        "D": "Cảm ứng phúc mạc (-)"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Ý nào sau đây KHÔNG đúng trong vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Đau dữ dội vùng hạ vị",
+        "B": "Không có rối loạn về tiêu hóa",
+        "C": "Có rối loạn về tiểu tiện",
+        "D": "Có triệu chứng của viêm phúc mạc toàn thể."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Triệu chứng nào KHÔNG có trong vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Bụng không chướng",
+        "B": "Đau dữ dội vùng hạ vị, dịu đi, sau tăng lên, lan khắp bụng",
+        "C": "Có rối loạn tiểu tiện",
+        "D": "Có buồn nôn và nôn ra thức ăn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Vỡ bàng quang ngoài phúc mạc có, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Da, niêm mạc nhợt, tái",
+        "B": "Vã mồ hôi, chân tay lạnh",
+        "C": "Thở nhanh, nông",
+        "D": "Mạch nhanh, yếu trên 100 lần/phút, HA trên 90mmHg"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Bệnh nhân sốc nặng trong vỡ bàng quang ngoài phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "HA dưới 90mmHg",
+        "B": "Có nhiều trường hợp mạch không bắt được, huyết áp không đo được",
+        "C": "Đau bụng dữ dội vùng dưới rốn, đau lan ra bẹn, bìu, tầng sinh môn",
+        "D": "Vã mồ hôi, chân tay lạnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Bệnh nhân sốc nặng trong vỡ bàng quang ngoài phúc mạc:",
+      "options": {
+        "A": "Đau bụng dữ dội vùng dưới rốn, đau lan ra bẹn, bìu, tầng sinh môn",
+        "B": "Rối loạn tiểu tiện (như VBQTPM)",
+        "C": "Thở nhanh, sâu",
+        "D": "Vã mồ hôi, chân tay lạnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Khám bụng trong vỡ bàng quang ngoài phúc mạc:",
+      "options": {
+        "A": "Bụng chướng",
+        "B": "Vùng trên rốn cứng",
+        "C": "Khối máu tụ ở vùng trên xương mu, lan lên tới rốn, lan lệch sang một hoặc hai bên hố chậu",
+        "D": "Có cầu bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Triệu chứng của vỡ xương chậu trong vỡ bàng quang ngoài phúc mạc:",
+      "options": {
+        "A": "Dồn, ép nhẹ nhàng khung chậu, bệnh nhân đau",
+        "B": "Sờ không thấy các di lệch của khớp mu",
+        "C": "Không có điểm đau chói ở vùng ụ ngồi",
+        "D": "Chỉ gãy xương cánh chậu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Triệu chứng của vỡ bàng quang ngoài phúc mạc:",
+      "options": {
+        "A": "Có nhiều trường hợp mạch không bắt được, huyết áp không đo được, trường hợp không sốc nặng",
+        "B": "Đau bụng dữ dội vùng dưới rốn, đau lan ra bẹn, bìu, tầng sinh môn, trường hợp sốc nặng",
+        "C": "Vùng trên rốn cứng",
+        "D": "Không có cầu bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Ý nào sau đây đúng với vỡ bàng quang ngoài phúc mạc trong trường hợp sốc nặng:",
+      "options": {
+        "A": "Thở nhanh, nông",
+        "B": "Mạch nhanh, yếu dưới 100 lần/phút",
+        "C": "Vã mồ hôi, chân tay nóng",
+        "D": "HA trên 100 mmHg"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Nhiều bệnh nhân có triệu chứng của vỡ xương chậu, ý nào sau đây SAI:",
+      "options": {
+        "A": "Dồn, ép nhẹ nhàng khung chậu, bệnh nhân đau",
+        "B": "Sờ thấy các di lệch của khớp mu",
+        "C": "Có điểm đau chói ở vùng ụ ngồi",
+        "D": "Thở nhanh, nông"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Khám bụng trong vỡ bàng quang, Khám bụng:",
+      "options": {
+        "A": "Bụng chướng",
+        "B": "Vùng dưới rốn mềm",
+        "C": "Khối máu tụ ở vùng trên xương mu, lan lên tới rốn, lan lệch sang một hoặc hai bên hố chậu",
+        "D": "Có điểm đau chói ở vùng ụ ngồi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Ý nào sau đây đúng đối với vỡ bàng quang trong và ngoài phúc mạc:",
+      "options": {
+        "A": "Thăm khám trực tràng: túi cùng Douglas không đau",
+        "B": "Không cần khám âm hộ, âm đạo phối hợp",
+        "C": "Đặt thông tiểu cần được tiến hành nhẹ nhàng",
+        "D": "Đặt thông tiểu đảm bảo nguyên tắc vô trùng hay không cũng được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "CHỌN Ý ĐÚNG về vỡ bàng quang:",
+      "options": {
+        "A": "Không có chảy máu niệu đạo",
+        "B": "Không nghi ngờ có đứt niệu đạo",
+        "C": "Trong trường hợp vỡ bàng quang trong phúc mạc: đưa ống thông tiểu qua niệu đạo vào bàng quang dễ dàng",
+        "D": "Tất cả các ý trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Đặt thông tiểu trong trường hợp vỡ bàng quang trong phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đưa ống thông tiểu qua niệu đạo vào bàng quang dễ dàng",
+        "B": "Không có nước tiểu hoặc chỉ có vài ml nước tiểu đỏ lẫn máu cục nhỏ",
+        "C": "Không có “tia nước tiểu xoáy cuối bãi”",
+        "D": "Cả ba ý trên đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Trong vỡ bàng quang, siêu âm ổ bụng thấy các dấu hiệu sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Có dịch trong ổ bụng",
+        "B": "Có dịch ở dưới phúc mạc",
+        "C": "Thấy hình ảnh bàng quang xẹp",
+        "D": "Hình ảnh khối máu cục trong bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Trong vỡ bàng quang, siêu âm ổ bụng thấy các dấu hiệu nào chứng tỏ khối máu cục trong bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Một khối tăng đậm độ",
+        "B": "Không kèm bóng lưng",
+        "C": "Di chuyển trong bàng quang",
+        "D": "Một khối tăng giảm độ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Trong vỡ bàng quang, dấu hiệu có dịch trong ổ bụng trên chụp X quang bụng đứng không chuẩn bị, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ổ bụng mờ ở vùng thấp",
+        "B": "Ruột giãn hơi, có dịch xen kẽ các quai ruột",
+        "C": "Hình ảnh mực nước hơi",
+        "D": "Thành các quai ruột dày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong vỡ bàng quang, để thấy dấu hiệu vỡ xương chậu, cần cận lâm sàng nào:",
+      "options": {
+        "A": "X quang bụng đứng không chuẩn bị",
+        "B": "Siêu âm ổ bụng",
+        "C": "Chụp UCR",
+        "D": "Chụp UIV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Chụp X quang bàng quang – niệu đạo ngược dòng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chỉ tiến hành khi bệnh nhân không có sốc nặng",
+        "B": "Đã hỏi khám bệnh và làm các xét nghiệm cần thiết mà chưa khẳng định được vỡ bàng quang",
+        "C": "Không thấy hình ảnh bàng quang",
+        "D": "Chất cản quang tỏa ra vùng thấp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong vỡ bàng quang, hình ảnh bàng quang co lại và vồng lên, có hình giọt nước, quả lê, tam giác,. trong chụp X quang bàng quang – niệu đạo ngược dòng là do:",
+      "options": {
+        "A": "Bị khối máu tụ dưới phúc mạc và quanh bàng quang chèn ép",
+        "B": "Do ruột chèn ép",
+        "C": "Cả hai đều đúng",
+        "D": "Cả hai đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong vỡ bàng quang, chất cản quang tỏa ra vùng thấp, quanh bàng quang, dưới dạng hình vệt dài, không đều,. trong chụp X quang bàng quang – niệu đạo ngược dòng gặp trong:",
+      "options": {
+        "A": "Vỡ bàng quang trong phúc mạc",
+        "B": "Vỡ bàng quang ngoài phúc mạc",
+        "C": "Vỡ bàng quang hỗn hợp",
+        "D": "Cả 3 dạng trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong vỡ bàng quang ngoài phúc mạc, chụp X quang bàng quang – niệu đạo ngược dòng cho hình ảnh:",
+      "options": {
+        "A": "Chất cản quang tỏa ra khắp ổ bụng,",
+        "B": "Chất cản quang lan lên rãnh đại tràng hoặc",
+        "C": "Chất cản quang tỏa ra vùng thấp, quanh bàng quang",
+        "D": "Chất cản quang đổ khuôn các quai ruột"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trong vỡ bàng quang trong phúc mạc, chụp X quang bàng quang – niệu đạo ngược dòng cho hình ảnh, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chất cản quang tỏa ra khắp ổ bụng",
+        "B": "Chất cản quang lan lên rãnh đại tràng",
+        "C": "Chất cản quang tỏa ra vùng thấp, quanh bàng quang",
+        "D": "Chất cản quang đổ khuôn các quai ruột"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trong vỡ bàng quang hỗn hợp, chụp X quang bàng quang – niệu đạo ngược dòng cho hình ảnh, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chất cản quang tỏa ra khắp ổ bụng",
+        "B": "Chất cản quang lan lên rãnh đại tràng",
+        "C": "Chất cản quang đổ khuôn các quai ruột",
+        "D": "Chất cản quang tỏa ra vùng thấp, quanh bàng quang, dưới dạng hình vệt dài, không đều"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Trong vỡ bàng quang hỗn hợp, đối với hầu hết các trường hợp: urê và creatinin máu:",
+      "options": {
+        "A": "Tăng",
+        "B": "Giảm",
+        "C": "Trong giới hạn bình thường",
+        "D": "Lúc đầu tăng sau đó giảm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Thủ thuật giúp để chẩn đoán phân biệt giữa vỡ bàng quang và đứt niệu đạo:",
+      "options": {
+        "A": "Đặt thông tiểu",
+        "B": "Siêu âm",
+        "C": "Mở bàng quang",
+        "D": "Chụp CT"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Khi chưa chẩn đoán xác định vỡ bàng quang, cận lâm sàng có giá trị khẳng định chẩn đoán trong nhiều trường hợp:",
+      "options": {
+        "A": "Chụp KUB",
+        "B": "Chụp niệu đạo – bàng quang ngược dòng (UCR)",
+        "C": "Chụp UPR",
+        "D": "Siêu âm ổ bụng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Nếu trong mổ thăm dò ổ bụng mà trước cuộc mổ bệnh nhân chưa được đặt ống thông niệu đạo để đánh giá màu sắc nước tiểu, khi thấy tụ máu lớn ở phúc mạc, trên bệnh nhân có vỡ xương chậu thì ngoài việc thăm dò hai thận, phải kiểm tra tình trạng của:",
+      "options": {
+        "A": "Gan",
+        "B": "Lách",
+        "C": "Ruột",
+        "D": "Bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Câu nào sau đây ĐÚNG đối với vỡ bàng quang:",
+      "options": {
+        "A": "Nguyên nhân do vỡ xương chậu hoặc tách rời khớp mu",
+        "B": "Do chấn thương vào bàng quang đang căng đầy nước tiểu",
+        "C": "Có 2 loại: vỡ bàng quang trong và ngoài phúc mạc",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Triệu chứng nào sau đây ĐÚNG trong vỡ bàng quang trong phúc mạc:",
+      "options": {
+        "A": "Đau bụng vùng thượng vị sau chấn thương",
+        "B": "Rối loạn đại tiện",
+        "C": "Đặt thông tiểu không ra nước tiểu",
+        "D": "Có cầu bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Triệu chứng nào sau đây ĐÚNG trong vỡ bàng quang ngoài phúc mạc:",
+      "options": {
+        "A": "Bệnh nhân vào viện với tình trạng sốc mất máu do vỡ xương chậu",
+        "B": "Đau bụng dữ dội quanh rốn",
+        "C": "Đặt thông tiểu không ra nước tiểu",
+        "D": "Thường có tiểu máu nhiều"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Cận lâm sàng nào sau đây chẩn đoán sớm trong vỡ bàng quang:",
+      "options": {
+        "A": "Cắt lớp vi tính",
+        "B": "Siêu âm tổng quát",
+        "C": "X quang bụng không chuẩn bị",
+        "D": "Chụp bàng quang ngược dòng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Cận lâm sàng nào sau đây chẩn đoán chắc chắn vỡ bàng quang:",
+      "options": {
+        "A": "Siêu âm tổng quát",
+        "B": "X quang thận không chuẩn bị",
+        "C": "X quang bụng không chuẩn bị",
+        "D": "Chụp bàng quang ngược dòng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Trong trường hợp vỡ bàng quang trong phúc mạc, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đưa ống thông tiểu qua niệu đạo vào bàng quang dễ dàng",
+        "B": "Không có nước tiểu hoặc chỉ có vài ml nước tiểu đỏ lẫn máu cục nhỏ",
+        "C": "Không có “tia nước tiểu xoáy cuối bãi”",
+        "D": "Không đặt được thông tiểu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Biến chứng vỡ bàng quang:",
+      "options": {
+        "A": "Viêm phúc mạc nước tiểu toàn thể",
+        "B": "Viêm, áp xe khoang chậu hông dưới phúc mạc",
+        "C": "Áp xe hố ngồi – trực tràng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Biến chứng vỡ bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Viêm phúc mạc nước tiểu toàn thể",
+        "B": "Viêm, áp xe khoang chậu hông trong phúc mạc",
+        "C": "Áp xe hố ngồi – trực tràng",
+        "D": "Ổ áp xe có thể vỡ ra vùng bẹn, bìu, tầng sinh môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Biến chứng vỡ bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Viêm phúc mạc nước tiểu khu trú.",
+        "B": "Viêm, áp xe khoang chậu hông dưới phúc mạc",
+        "C": "Áp xe hố ngồi – trực tràng",
+        "D": "Viêm khớp mu, viêm các đoạn xương chậu bị gãy"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Biến chứng vỡ bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Viêm phúc mạc nước tiểu toàn thể",
+        "B": "Viêm, áp xe khoang chậu hông dưới phúc mạc",
+        "C": "Áp xe hậu môn – trực tràng",
+        "D": "Viêm khớp mu, viêm các đoạn xương chậu bị gãy"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Biến chứng vỡ bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Viêm phúc mạc nước tiểu toàn thể",
+        "B": "Viêm, áp xe khoang chậu hông dưới phúc mạc",
+        "C": "Áp xe hố ngồi – trực tràng",
+        "D": "Viêm khớp cùng chậu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Trong vỡ bàng quang, Sốc là do:",
+      "options": {
+        "A": "Mất máu",
+        "B": "Nhiễm trùng",
+        "C": "Cả A, B sai",
+        "D": "Cả A, B đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Trong vỡ bàng quang, Sốc là do:",
+      "options": {
+        "A": "Đau",
+        "B": "Mất máu",
+        "C": "Cả A, B sai",
+        "D": "Cả A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Trong vỡ bàng quang, Sốc là do, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau",
+        "B": "Mất thể tích tuần hoàn",
+        "C": "Nhiễm trùng",
+        "D": "Cả A, B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Trong vỡ bàng quang, đau và mất máu sẽ dẫn đến:",
+      "options": {
+        "A": "Sốc",
+        "B": "Nhiễm trùng huyết",
+        "C": "Cả A, B sai",
+        "D": "Cả A, B đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Trong vỡ bàng quang, _______ đe dọa trực tiếp đến tính mạng người bệnh. Điền vào chỗ trống:",
+      "options": {
+        "A": "Mất máu",
+        "B": "Sốc",
+        "C": "Viêm phúc mạc",
+        "D": "Nhiễm trùng huyết"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Trong vỡ bàng quang, phải nắm ngay các thông số sau:",
+      "options": {
+        "A": "Mạch",
+        "B": "Nhịp thở",
+        "C": "Huyết áp động mạch",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Trong vỡ bàng quang, phải nắm ngay các thông số sau, CHỌN CÂU SAI",
+      "options": {
+        "A": "Mạch",
+        "B": "Nhịp thở",
+        "C": "Huyết áp động mạch",
+        "D": "Số lượng bạch cầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Trong vỡ bàng quang, phải nắm ngay các thông số sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sinh hiệu",
+        "B": "Điện giải đồ",
+        "C": "Huyết áp động mạch",
+        "D": "Huyết áp tĩnh mạch trung tâm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Trong vỡ bàng quang, phải nắm ngay các thông số sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sinh hiệu",
+        "B": "Tỷ lệ hematocrit",
+        "C": "Huyết áp động mạch",
+        "D": "Số lượng tiểu cầu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Trong vỡ bàng quang, phải nắm ngay các thông số sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sinh hiệu",
+        "B": "Khí máu động mạch",
+        "C": "Huyết áp động mạch",
+        "D": "Lượng nước tiểu/1 giờ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Trong vỡ bàng quang, vấn đề chống sốc gồm:",
+      "options": {
+        "A": "Đảm bảo hô hấp",
+        "B": "Truyền máu và các dung dịch",
+        "C": "Bất động các chi gãy",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Xử trí các thương tổn vỡ bàng quang:",
+      "options": {
+        "A": "Chỉ định mổ cấp cứu bằng mổ mở",
+        "B": "Một số trường hợp vỡ bàng quang đơn thuần có thể mổ nội soi qua ổ bụng",
+        "C": "Cả A và B sai",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Loại chỉ khâu sử dụng trong khâu vết rách bàng quang:",
+      "options": {
+        "A": "Chỉ tan chậm",
+        "B": "Chỉ tan nhanh",
+        "C": "Chỉ không tan",
+        "D": "Chỉ thép"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Loại chỉ khâu sử dụng trong khâu vết rách bàng quang:",
+      "options": {
+        "A": "Chỉ Silk",
+        "B": "Chỉ Vicryl",
+        "C": "Chỉ Daolon",
+        "D": "Chỉ thép"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Loại chỉ khâu sử dụng trong khâu vết rách bàng quang:",
+      "options": {
+        "A": "Chỉ Silk",
+        "B": "Chỉ Daolon",
+        "C": "Chỉ Saol",
+        "D": "Chỉ thép"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Đối với vết thương ở sát cổ bàng quang, gần 2 lỗ niệu quản phải chú ý:",
+      "options": {
+        "A": "Tổn thương trực tràng kèm theo",
+        "B": "Bỏ sót tổn thương",
+        "C": "Đề phòng khâu phải 2 lỗ NQ",
+        "D": "Tổn thương niệu đạo kèm theo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, mở bàng quang ra da da trên xương mu:",
+      "options": {
+        "A": "Tránh được những thương tổn ở niệu đạo do đặt ống thông nhiều ngày",
+        "B": "Giảm tỷ lệ rò nước tiểu",
+        "C": "Tránh áp xe khoang Retzius",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, mở bàng quang ra da trên xương mu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tránh được những thương tổn ở niệu đạo do đặt ống thông nhiều ngày",
+        "B": "Tăng tỷ lệ rò nước tiểu",
+        "C": "Tránh áp xe khoang Retzius",
+        "D": "Giảm nhiễm trùng vết mổ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, mở bàng quang ra da trên xương mu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tránh được những thương tổn ở niệu đạo do đặt ống thông nhiều ngày",
+        "B": "Giảm tỷ lệ rò nước tiểu.",
+        "C": "Tránh áp xe khoang phúc mạc",
+        "D": "Giảm nhiễm trùng vết mổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, mở bàng quang ra da trên xương mu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Không phải là nguyên tắc",
+        "B": "Giảm tỷ lệ rò nước tiểu.",
+        "C": "Tránh áp xe khoang Retzius",
+        "D": "Giảm nhiễm trùng vết mổ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Dẫn lưu khoang Retzius, tốt nhất được nối với hệ thống hút liên tục dưới:",
+      "options": {
+        "A": "Áp lực dương",
+        "B": "Áp lực cao",
+        "C": "Áp lực thấp",
+        "D": "Không nên hút liên tục"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, dẫn lưu khoang Retzius, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tốt nhất không nên nối với hệ thống hút liên tục",
+        "B": "Khi có máu tụ dưới phúc mạc nhiều thì dùng 2 ống, mỗi bên một ống",
+        "C": "Ống dẫn lưu khoang Retzius không bị rút sớm",
+        "D": "Khi không còn dịch chảy ra nữa mới được rút"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, dẫn lưu khoang Retzius, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tốt nhất được nối với hệ thống hút liên tục dưới áp lực thấp",
+        "B": "Khi có máu tụ dưới phúc mạc nhiều thì dùng 2 ống, mỗi bên một ống",
+        "C": "Ống dẫn lưu khoang Retzius nên rút sớm",
+        "D": "Khi không còn dịch chảy ra nữa mới được rút"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, dẫn lưu khoang Retzius, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tốt nhất được nối với hệ thống hút liên tục dưới áp lực thấp",
+        "B": "Khi có máu tụ dưới phúc mạc nhiều thì dùng 2 ống, mỗi bên một ống",
+        "C": "Ống dẫn lưu khoang Retzius không rút sớm",
+        "D": "Khi dịch chảy ra giảm nhiều thì được rút"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trong phẫu thuật điều trị vỡ bàng quang, dẫn lưu khoang Retzius, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tốt nhất được nối với hệ thống hút liên tục dưới áp lực thấp",
+        "B": "Khi có máu tụ dưới phúc mạc ít thì chỉ cần dùng 2 ống",
+        "C": "Ống dẫn lưu khoang Retzius không rút sớm",
+        "D": "Khi không còn dịch chảy ra nữa mới được rút"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Dẫn lưu bàng quang không đúng kỹ thuật là nguyên nhân chủ yếu gây ra:",
+      "options": {
+        "A": "Nhiễm trùng",
+        "B": "Áp xe khoang Retzius",
+        "C": "Viêm phúc mạc nước tiểu toàn thể",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Dẫn lưu khoang Retzius bằng ống nhỏ và rút ống sớm là nguyên nhân chủ yếu gây ra:",
+      "options": {
+        "A": "Nhiễm trùng",
+        "B": "Áp xe khoang Retzius",
+        "C": "Viêm phúc mạc nước tiểu toàn thể",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân vào viện sau tai nạn giao thông, đã 6 tiếng chưa đi tiểu, cảm giác rất mắc tiểu, X quang ghi nhận vỡ khung chậu, mạch 120 l/ph, tay chân lạnh, vã mồ hôi, bụng không chướng. Đặt sonde tiểu dễ dàng, ra khoảng 10ml nước tiểu lẫn máu. Chẩn đoán phù hợp:",
+      "options": {
+        "A": "Vỡ niệu đạo",
+        "B": "Vỡ bàng quang",
+        "C": "Sốc chấn thương",
+        "D": "Suy thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Triệu chứng của vỡ bàng quang trong phúc mạc là:",
+      "options": {
+        "A": "Đau dữ dội vùng hạ vị, không dịu đi",
+        "B": "Nôn thức ăn và dịch tiêu hóa.",
+        "C": "Buốt mót đi tiểu liên tục, không tiểu hoặc tiểu ít, lẫn chất nhầy đục",
+        "D": "Không có triệu chứng viêm phúc mạc toàn thể."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Bệnh nhân nam chạy xe máy về sau tiệc rượu, va chạm với xe khác và bị bánh xe cán qua vùng hạ vị. Khi vào viện, bệnh nhân tiểu được một ít, kèm vài giọt máu ở miệng sáo. X - quang không ghi nhận gãy xương chậu. Khả năng cao nhất là bệnh nhân bị",
+      "options": {
+        "A": "Tổn thương niệu đạo sau",
+        "B": "Vỡ bàng quang ngoài phúc mạc",
+        "C": "Tổn thương niệu đạo trước",
+        "D": "Vỡ bàng quang trong phúc mạc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân vào viện sau tai nạn giao thông. Khám gõ đục hạ vị, bệnh nhân không tiểu được. Siêu âm bụng ghi nhận có khối máu tụ trong bàng quang. Bác sĩ trực chẩn đoán bệnh nhân bị vỡ bàng quang sau phúc mạc. Nhận định hợp lý nhất là",
+      "options": {
+        "A": "Chẩn đoán sai vì vỡ bàng quang không bao giờ có máu trong bàng quang",
+        "B": "Chẩn đoán phù hợp vì có bằng chứng tổn thương bàng quang trên siêu âm",
+        "C": "Chẩn đoán chưa đủ cơ sở, cần chụp bàng quang có cản quang để xác định vị trí vỡ",
+        "D": "Chẩn đoán đúng nếu bệnh nhân có cầu bàng quang và không tiểu được"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Bệnh nhân nghi ngờ vỡ bàng quang sau chấn thương. Để xác định vỡ trong phúc mạc hay ngoài phúc mạc, cận lâm sàng nào sau đây là chính xác nhất là",
+      "options": {
+        "A": "Khám thấy cầu bàng quang",
+        "B": "Chụp bàng quang có bơm thuốc cản quang",
+        "C": "MSCT",
+        "D": "Siêu âm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Bệnh nhân sau khi ngủ dậy, đi vệ sinh thì té cầu thang, sau đó đau nhiều hạ vị lan ra bìu, mót tiểu nhưng không tiểu được. Khám ghi nhận máu tụ trên xương mu, gõ trong khắp bụng.",
+      "options": {
+        "A": "Vô niệu đạo trước",
+        "B": "Vỡ bàng quang",
+        "C": "Tắc ruột",
+        "D": "Bướu tiền liệt tuyến"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

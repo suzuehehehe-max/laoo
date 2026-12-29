@@ -1,0 +1,1149 @@
+{
+  "id": "chan-thuong-day-than-kinh-ngoai-bien",
+  "title": "Chấn thương dây thần kinh ngoại biên",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/CHẤN_THƯƠNG_DÂY_THẦN_KINH_NGOẠI_BIÊN_Ngoại_bệnh_lý_III_95_câu_hỏi.pdf",
+  "totalQuestions": 95,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Trong chấn thương thần kinh ngoại biên, thần kinh nào thường gặp nhất:",
+      "options": {
+        "A": "Thần kinh quay",
+        "B": "Thần kinh trụ",
+        "C": "Thần kinh giữa",
+        "D": "Thần kinh tọa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Nguyên nhân gây chấn thương thần kinh ngoại biên có thể chia làm mấy loại:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Nguyên nhân trong chấn thương thần kinh ngoại biên kín gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương do thầy thuốc",
+        "B": "Dây thần kinh bị dập",
+        "C": "Tổn thương do chèn ép/ thiếu máu",
+        "D": "Tổn thương do nhiệt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Trong chấn thương thần kinh ngoại biên hở gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương xé rách",
+        "B": "Tổn thương do hỏa khí",
+        "C": "Tổn thương do thầy thuốc",
+        "D": "Tổn thương do bị dập"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Thần kinh ngoại biên bao gồm các sợi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Vận động",
+        "B": "Cảm giác",
+        "C": "Hỗn hợp",
+        "D": "Tự động"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thần kinh ngoại biên gồm các sợi vận động, cảm giác, tự động",
+        "B": "Thân tế bào vận động nằm ở sừng trước tủy sống",
+        "C": "Thân tế bào cảm giác nằm ở sừng sau của tủy sống",
+        "D": "Thân tế bào tự động nằm ở sừng bên tủy sống từ T1 - L12"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thần kinh ngoại biên gồm các sợi vận động, cảm giác, hỗn hợp",
+        "B": "Thân tế bào vận động nằm ở sừng trước tủy sống",
+        "C": "Thân tế bào cảm giác nằm ở sừng sau của tủy sống",
+        "D": "Thân tế bào tự động nằm ở sừng bên tủy sống từ T1 - L2"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Các dây thần kinh ngoại biên được cấp máu bởi bao nhiêu hệ tuần hoàn:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Các dây thần kinh được cấp máu bởi: hệ tuần hoàn ngoài, hệ tuần hoàn giữa và hệ tuần hoàn trong",
+        "B": "Trong dây thần kinh, các sợi trục được nhóm lại được nhóm lại theo chức năng hơn là theo giải phẫu",
+        "C": "Vị trí các dây thần kinh không có sự thay đổi đáng kể trong suốt chiều dài của dây thần kinh",
+        "D": "Trong các dây thần kinh hỗn hợp gồm các bó chi phối vận động, cảm giác và các chức năng khác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Theo phân loại của Seddon (1943) có bao nhiêu loại tổn thương thần kinh ngoại biên:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Theo phân loại Seddon, tổn thương thần kinh ngoại biên gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Axonapraxia",
+        "B": "Axonotmesis",
+        "C": "Axonepraxia",
+        "D": "Neurotmesis"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Theo phân loại Seddon, tổn thương thần kinh ngoại biên gồm:",
+      "options": {
+        "A": "Axonetmesis",
+        "B": "Axonapraxia",
+        "C": "Axonepraxia",
+        "D": "Neuropraxia"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Axonapraxia:",
+      "options": {
+        "A": "Sợi thần kinh mất khả năng dẫn truyền và bị đứt, gãy trên sợi trục hoặc bao dây thần kinh",
+        "B": "Tổn thương này do dập, máu tụ hoặc chèn ép từ bên ngoài",
+        "C": "Tổn thương sợi trục và bao myelin xung quanh, bảo tồn được lớp perieurium và epineurium",
+        "D": "Tổn thương nặng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Axonapraxia:",
+      "options": {
+        "A": "Sợi thần kinh mất khả năng dẫn truyền và không bị đứt gãy thật sự trên sợi trục hoặc bao dây thần kinh",
+        "B": "Tổn thương này do xé rách thần kinh",
+        "C": "Tổn thương sợi trục và bao myelin xung quanh, bảo tồn được lớp perieurium và epineurium",
+        "D": "Tổn thương nặng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Neurotmesis:",
+      "options": {
+        "A": "Sợi thần kinh mất khả năng dẫn truyền và không đứt, gãy thật sự trên sợi trục hoặc bao dây thần kinh",
+        "B": "Tổn thương này do xé rách thần kinh",
+        "C": "Tổn thương sợi trục và bao myelin xung quanh, bảo tồn được lớp perieurium và epineurium",
+        "D": "Tổn thương nặng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Axonotmesis:",
+      "options": {
+        "A": "Sợi thần kinh mất khả năng dẫn truyền và bị đứt, gãy thật sự trên sợi trục hoặc bao dây thần kinh",
+        "B": "Tổn thương này do thường do xé rách thần kinh",
+        "C": "Tổn thương sợi trục và bao myelin xung quanh, bảo tồn được lớp perieurium và epineurium",
+        "D": "Tổn thương nhẹ cũng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Neurotmesis:",
+      "options": {
+        "A": "Sợi thần kinh mất khả năng dẫn truyền nhưng không dứt, gãy thật sự trên sợi hoặc bao dây thần kinh",
+        "B": "Đứt hoàn toàn cả sợi trục, mô liên kết và các bao thần kinh trong dây thần kinh",
+        "C": "Tổn thương sợi trục và bao myelin xung quanh, bảo tồn được lớp perieurium và epineurium",
+        "D": "Tổn thương nặng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chèn ép mạn tính, dập, kéo căng hoặc rách dây thần kinh có thể làm tổn thương mạch máu, mô liên kết và gây phù, xuất huyết trong dây thần kinh từ đó làm tổn thương sợi trục",
+        "B": "Một tổn thương nặng do chèn ép, dập, kéo căng hoặc xé rách sẽ gây thoái hóa sợi trục cũng như bao myelin gây ra hiện tượng thoái hóa Walleria.",
+        "C": "Hiện tượng Walleria thường xuất hiện sau 24h",
+        "D": "Hiện tượng Walleria thường kéo dài từ 10 - 12 tuần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chèn ép mạn tính, dập, kéo căng hoặc rách dây thần kinh có thể làm tổn thương mạch máu, mô liên kết và gây phù, xuất huyết trong dây thần kinh nhưng không làm tổn thương sợi trục",
+        "B": "Một tổn thương nặng do chèn ép, dập, kéo căng hoặc xé rách sẽ gây thoái hóa sợi trục cũng như bao myelin gây ra hiện tượng thoái hóa Walleria.",
+        "C": "Hiện tượng Walleria thường xuất hiện sau 24h",
+        "D": "Hiện tượng Walleria thường kéo dài từ 2 - 3 tuần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chèn ép mạn tính, dập, kéo căng hoặc rách dây thần kinh có thể làm tổn thương mạch máu, mô liên kết và gây phù, xuất huyết trong dây thần kinh từ đó làm tổn thương sợi trục",
+        "B": "Một tổn thương nặng do chèn ép, dập, kéo căng hoặc xé rách sẽ gây thoái hóa sợi trục cũng như bao myelin gây ra hiện tượng thoái hóa Walleria.",
+        "C": "Hiện tượng Walleria thường xuất hiện sau 12h",
+        "D": "Hiện tượng Walleria thường kéo dài từ 2 - 3 tuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hiện tượng Walleria kéo dài 2 - 3 tuần và xuất hiện phản ứng nội bào ở các tế bào sừng trước tủy sống",
+        "B": "Nếu các tế bào sừng trước tủy sống không chết sẽ bắt đầu quá trình tái tạo sợi trục, sợi trục ở đầu gần thương tổn sẽ dài ra",
+        "C": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần các sợi trục được tái tạo cộng với quá trình xơ hóa tạo nên u thần kinh",
+        "D": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu xa, mô xơ của dây thần kinh sẽ phồng lên gọi là u thần kinh tiến triển"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hiện tượng Walleria kéo dài 10 - 12 tuần và xuất hiện phản ứng nội bào ở các tế bào sừng trước tủy sống",
+        "B": "Nếu các tế bào sừng trước tủy sống không chết sẽ bắt đầu quá trình tái tạo sợi trục, sợi trục ở đầu gần thương tổn sẽ dài ra",
+        "C": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần các sợi trục được tái tạo cộng với quá trình xơ hóa tạo nên glioma",
+        "D": "Nếu trường hợp sợi trục đứt không hoàn toàn, ở đầu xa, mô xơ của dây thần kinh sẽ phồng lên gọi là u thần kinh tiến triển"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Nếu các tế bào sừng trước tủy sống không chết sẽ bắt đầu quá trình tái tạo sợi trục, sợi trục ở đầu gần thương tổn sẽ dài ra",
+        "B": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần các sợi trục được tái tạo cộng với quá trình xơ hóa tạo nên u thần kinh tiến triển",
+        "C": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu xa, mô xơ của dây thần kinh sẽ phồng lên gọi là u thần kinh",
+        "D": "Nếu trường hợp sợi trục đứt không hoàn toàn, sẽ xuất hiện một glioma"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Theo Sunderland tổn thương dây thần kinh có mấy độ:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Theo Sunderland và Mackianin tổn thương dây thần kinh có mấy độ:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Theo Sunderland tổn thương dây thần kinh độ 3 có đặc điểm:",
+      "options": {
+        "A": "Mất liên tục sợi trục, bao endoneurium còn nguyên",
+        "B": "Đứt sợi trục và bao endoneurium, bao perineurium còn nguyên vẹn",
+        "C": "Đứt cả dây thần kinh",
+        "D": "Mất dẫn truyền thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Theo Sunderland tổn thương dây thần kinh độ 2 có đặc điểm:",
+      "options": {
+        "A": "Mất liên tục sợi trục, bao endoneurium còn nguyên",
+        "B": "Đứt sợi trục và bao endoneurium, bao perineurium còn nguyên vẹn",
+        "C": "Đứt cả dây thần kinh",
+        "D": "Mất dẫn truyền thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Nguyên nhân gây chấn thương thần kinh ngoại biên gồm:",
+      "options": {
+        "A": "Kín và hở",
+        "B": "Thầy thuốc và hỏa khí",
+        "C": "Xé rách và thầy thuốc",
+        "D": "Nhiệt và chèn ép"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Có mấy loại chấn thương thần kinh ngoại biên hở:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Các loại chấn thương thần kinh ngoại biên hở gồm:",
+      "options": {
+        "A": "Xé rách, hỏa khí và tai nạn giao thông",
+        "B": "Tai nạn giao thông, chèn ép và thầy thuốc",
+        "C": "Xé rách, hỏa khí và thầy thuốc",
+        "D": "Chèn ép, xé rách và do nhiệt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Trong chấn thương thần kinh ngoại biên, tổn thương xé rách là do:",
+      "options": {
+        "A": "Dao, mảnh thủy tinh, kim loại",
+        "B": "Tai biến do thủ thuật",
+        "C": "Gãy xương cánh tay",
+        "D": "Cả A và B"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Những thương tổn do thầy thuốc gây ra trong chấn thương thần kinh ngoại biên hở có đặc điểm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường gặp nhất do tiêm truyền trực tiếp lên thần kinh",
+        "B": "Tổn thương thần kinh tọa khi tiêm ở mông",
+        "C": "Tổn thương thần kinh quay khi tiêm ở trong trên cánh tay",
+        "D": "Tiến triển thành đau mạn tính và thương tổn này cần được khảo sát nếu không có bằng chứng cả thiện sau 3 tháng theo dõi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Những thương tổn do nhiệt gây ra trong chấn thương thần kinh ngoại biên kín gồm:",
+      "options": {
+        "A": "Tổn thương sau thời điểm bỏng, dẫn đến mất chức năng nhiều ngày sau đó",
+        "B": "Có hiện tượng xơ hóa co rút",
+        "C": "Các tổn thương thần kinh thường đi kèm phá hủy mô lan rộng và rất dễ điều trị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Những tổn thương do chèn ép trong chấn thương thần kinh ngoại biên kín gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương xuất hiện không chỉ ở dây thần kinh mà còn ở các mô nâng đỡ",
+        "B": "Xuất hiện cảm giác đau, dị cảm",
+        "C": "Mất chức năng tiến triển, sưng nề chi, thay đổi màu sắc da",
+        "D": "Những dấu hiệu thiếu máu ở ngọn chi có thể gợi ý hội chứng mất máu cấp cần phải phẫu thuật cấp cứu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Thần kinh ngoại biên có bao nhiêu sợi trục:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Thân tế bào neuron vận động nằm ở đâu của tủy sống:",
+      "options": {
+        "A": "Sừng trước",
+        "B": "Sừng sau",
+        "C": "Hạch rễ sau",
+        "D": "Cột gian giữa bên tủy sống từ T1 – L2."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Thần kinh ngoại biên không gồm các sợi vận động, cảm giác, tự động",
+        "B": "Thân tế bào cảm giác nằm ở sừng trước tủy sống",
+        "C": "Thân tế bào vận động nằm ở sừng sau của tủy sống",
+        "D": "Thân tế bào tự động nằm ở sừng bên tủy sống từ T1 - L2"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các dây thần kinh được cấp máu bởi 2 hệ tuần hoàn",
+        "B": "Hệ tuần hoàn bên ngoài là những mạch máu đi cùng với dây thần kinh",
+        "C": "Hệ tuần hoàn bên trong có mạch máu lớn và có các đám rối mao mạch trong lớp endoneurium",
+        "D": "Hệ tuần hoàn bên ngoài cho ra những mạch máu nhỏ chạy giữa lớp epineurium và perineurium"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các dây thần kinh được cấp máu bởi 2 hệ tuần hoàn",
+        "B": "Hệ tuần hoàn bên ngoài là những mạch máu đi cùng với dây thần kinh",
+        "C": "Trong các dây thần kinh hỗn hợp gồm các bó chi phối vận động, cảm giác",
+        "D": "Hệ tuần hoàn bên ngoài cho ra những mạch máu nhỏ chạy giữa lớp epineurium và perineurium"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Các dây thần kinh được cấp máu bởi: hệ tuần hoàn ngoài, hệ tuần hoàn giữa và hệ tuần hoàn trong",
+        "B": "Trong dây thần kinh, các sợi trục được nhóm lại được nhóm lại theo chức năng hơn là theo giải phẫu",
+        "C": "Vị trí các dây thần kinh có sự thay đổi đáng kể trong suốt chiều dài của dây thần kinh",
+        "D": "Trong các dây thần kinh hỗn hợp gồm các bó chi phối vận động, cảm giác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Thần kinh ngoại biên gồm các sợi vận động, cảm giác, hỗn hợp",
+        "B": "Thân tế bào vận động nằm ở sừng giữa tủy sống",
+        "C": "Thân tế bào cảm giác nằm ở sừng sau của tủy sống",
+        "D": "Thân tế bào tự động nằm ở sừng bên tủy sống từ T1 - L12"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các sợi thần kinh được cấu tạo bởi một sợi trục ở trung tâm và bao bọc bên ngoài bởi một lớp tế bào Schwann",
+        "B": "Khoảng 1/5 các sợi thần kinh được myelin hóa",
+        "C": "Điểm nối giữa các tế bào Schwann là nốt Ranvier",
+        "D": "Trong các sợi thần kinh không myelin thì nốt Ranvier là một đoạn ngắn không có myelin"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, phân loại nào sau đây là của Seddon:",
+      "options": {
+        "A": "Neurotmesis",
+        "B": "Neurotmetis",
+        "C": "Neurotmexis",
+        "D": "Neurotmesos"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, tổn thương Axonapraxia là do, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dập",
+        "B": "Máu tụ",
+        "C": "Chèn ép bên ngoài",
+        "D": "Chèn ép bên trong"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, Thoái hóa Wallerian xảy ra sau bao lâu sau chấn thương:",
+      "options": {
+        "A": "6 giờ",
+        "B": "12 giờ",
+        "C": "24 giờ",
+        "D": "36 giờ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Axonotmesis là:",
+      "options": {
+        "A": "Sợi thần kinh mất khả năng dẫn truyền nhưng không đứt, gãy thật sự trên sợi trục hoặc bao dây thần kinh",
+        "B": "Đứt hoàn toàn cả sợi trục, mô liên kết và các bao thần kinh trong dây thần kinh",
+        "C": "Tổn thương này thường do xé rách thần kinh",
+        "D": "Tổn thương nặng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của Neurotmesis là:",
+      "options": {
+        "A": "Tổn thương nặng có thể gây thoái hóa Wallerian do tổn thương mạng lưới mô liên kết trong dây thần kinh",
+        "B": "Tổn thương này do dập, máu tụ hoặc chèn ép từ bên ngoài",
+        "C": "Tổn thương sợi trục và bao myelin xung quanh, bảo tồn được lớp perineurium và epineurium",
+        "D": "Đứt hoàn toàn cả sợi trục, mô liên kết và các bao thần kinh trong dây thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, Sunderland phân loại axonapraxia thành độ mấy:",
+      "options": {
+        "A": "Độ 1",
+        "B": "Độ 2",
+        "C": "Độ 3",
+        "D": "Độ 4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Theo Sunderland tổn thương dây thần kinh độ 4 có đặc điểm:",
+      "options": {
+        "A": "Đứt sợi trục, bao endoneurium, bao perineurium nhưng bảo tồn được bao epineurium",
+        "B": "Tổn thương nhiều dây thần kinh",
+        "C": "Đứt sợi trục và bao endoneurium, bao perineurium còn nguyên vẹn",
+        "D": "Mất dẫn truyền sợi trục"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Theo Sunderland tổn thương dây thần kinh độ 5 có đặc điểm:",
+      "options": {
+        "A": "Đứt sợi trục và bao endoneurium, bao perineurium còn nguyên vẹn",
+        "B": "Đứt cả dây thần kinh",
+        "C": "Tổn thương nhiều dây thần kinh",
+        "D": "Mất liên tục sợi trục, bao endoneurium còn nguyên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Theo Sunderland tổn thương dây thần kinh độ 6 có đặc điểm:",
+      "options": {
+        "A": "Đứt cả dây thần kinh",
+        "B": "Mất dẫn truyền sợi trục",
+        "C": "Tổn thương nhiều dây thần kinh",
+        "D": "Đứt sợi trục, bao endoneurium, bao perineurium nhưng bảo tồn được bao epineurium"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Nếu các tế bào sừng trước tủy sống chết sẽ bắt đầu quá trình tái tạo sợi trục, sợi trục ở đầu gần thương tổn sẽ dài ra",
+        "B": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần các sợi trục được tái tạo cộng với quá trình xơ hóa tạo nên u thần kinh tiến triển",
+        "C": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần, mô xơ của dây thần kinh sẽ phồng lên gọi là u thần kinh",
+        "D": "Nếu trường hợp sợi trục đứt không hoàn toàn, sẽ xuất hiện một glioma"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Hiện tượng Walleria kéo dài 2 - 3 tuần và xuất hiện phản ứng nội bào ở các tế bào sừng trước tủy sống",
+        "B": "Nếu các tế bào sừng trước tủy sống không chết sẽ bắt đầu quá trình tái tạo sợi trục, sợi trục ở đầu xa thương tổn sẽ dài ra",
+        "C": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần các sợi trục được tái tạo cộng với quá trình xơ hóa tạo nên glioma",
+        "D": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu xa, mô xơ của dây thần kinh sẽ phồng lên gọi là u thần kinh tiến triển"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hiện tượng Walleria kéo dài 2 - 3 tuần và xuất hiện phản ứng nội bào ở các tế bào sừng trước tủy sống",
+        "B": "Nếu các tế bào sừng trước tủy sống không chết sẽ bắt đầu quá trình tái tạo sợi trục, sợi trục ở xa đầu gần thương tổn sẽ dài ra",
+        "C": "Nếu trường hợp sợi trục đứt hoàn toàn, ở đầu gần các sợi trục được tái tạo cộng với quá trình xơ hóa tạo nên u thần kinh",
+        "D": "Nếu trường hợp sợi trục đứt không hoàn toàn, ở đầu xa, mô xơ của dây thần kinh sẽ phồng lên gọi là u thần kinh tiến triển"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Chèn ép mạn tính, dập, kéo căng hoặc rách dây thần kinh có thể làm tổn thương mạch máu, mô liên kết và gây phù, xuất huyết trong dây thần kinh nhưng không làm tổn thương sợi trục",
+        "B": "Một tổn thương nặng do chèn ép, dập, kéo căng hoặc xé rách sẽ gây thoái hóa sợi trục cũng như bao myelin gây ra hiện tượng thoái hóa Walleria",
+        "C": "Hiện tượng Walleria thường xuất hiện sau 48h",
+        "D": "Hiện tượng Walleria thường kéo dài từ 10 - 12 tuần và xuất hiện phản ứng nội bào ở các tế bào sừng trước tủy sống"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chèn ép mạn tính, dập, kéo căng hoặc rách dây thần kinh có thể làm tổn thương mạch máu, mô liên kết và gây phù, xuất huyết trong dây thần kinh từ đó làm tổn thương sợi trục",
+        "B": "Một tổn thương nặng do chèn ép, dập, kéo căng hoặc xé rách sẽ gây thoái hóa sợi trục cũng như bao myelin gây ra hiện tượng thoái hóa Walleria.",
+        "C": "Hiện tượng Walleria thường xuất hiện sau 24h",
+        "D": "Hiện tượng Walleria thường kéo dài từ 2 - 3 tuần và xuất hiện phản ứng ngoại bào ở các tế bào sừng sau tủy sống"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, phân loại theo hệ thống Sunderland (1951), nhấn mạnh sự liên quan trong lĩnh vực gì:",
+      "options": {
+        "A": "Chăm sóc",
+        "B": "Mức độ nặng",
+        "C": "Phẫu thuật",
+        "D": "Tiêm thuốc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Các câu hỏi thường được dùng để khai thác bệnh tổn thương thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thời gian và cơ chế chấn thương",
+        "B": "Có kèm theo tổn thương khác: xương, mạch máu, cấu trúc mô mềm khác",
+        "C": "Tổn thương kín thì dây thần kinh có bị dập, xé rách hay không",
+        "D": "Mức độ lan rộng và độ nặng của tổn thương thần kinh ngoại biên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Đánh giá sức cơ theo hệ thống phân loại MRC có mấy độ:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Theo hệ thống phân loại MRC, sức cơ 3/5 là:",
+      "options": {
+        "A": "Vận động cơ có thể thấy được nhưng không cử động được khớp",
+        "B": "Vận động được khớp nhưng không thắng trọng lực",
+        "C": "Thắng được trọng lực, không thắng được lực cản",
+        "D": "Thắng được lực cản nhưng chưa đạt đến sức cơ bình thường"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Tiếp cận một bệnh nhân tổn thương thần kinh ngoại biên cần, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đánh giá sức cơ theo hệ thống phân loại MRC theo từng cơ hoặc nhóm cơ",
+        "B": "Khám cảm giác xúc giác, đau - nhiệt, và cảm giác sâu",
+        "C": "Tìm các rối loạn phản xạ",
+        "D": "Các tổn thương 2 - 3 tuần, teo cơ chưa xuất hiện nên khi khám thấy thay đổi về màu sắc và nhiệt độ thì chắc chắn chức năng thần kinh tự động rối loạn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Cận lâm sàng có vai trò chính yếu trong đánh giá tổn thương thần kinh ngoại biên:",
+      "options": {
+        "A": "CT scan",
+        "B": "MRI",
+        "C": "Chẩn đoán điện",
+        "D": "X quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Chẩn đoán điện nên được thực hiện 2 tuần sau phẫu thuật và lặp lại sau 2 - 3 tháng",
+        "B": "Chẩn đoán điện gồm: điện cơ đồ, tốc độ dẫn truyền thần kinh, sóng F",
+        "C": "Lâm sàng và chẩn đoán điện đều cải thiện thì nên theo dõi thêm ít nhất 3 tuần",
+        "D": "Các chẩn đoán điện sau mổ 2 - 4 tuần đánh giá sự hồi phục của thần kinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Chẩn đoán điện nên được thực hiện 2 tuần sau chấn thương và lặp lại sau 2 - 3 tháng",
+        "B": "Chẩn đoán điện sau mổ: kích thích trực tiếp lên dây thần kinh, điện thế gợi",
+        "C": "Lâm sàng và chẩn đoán điện đều cải thiện thì nên theo dõi thêm ít nhất 3 tuần",
+        "D": "Các chẩn đoán điện sau mổ 2 - 4 tuần đánh giá sự hồi phục của thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chẩn đoán điện nên được thực hiện 2 tuần sau chấn thương lặp lại sau 2 - 3 tháng",
+        "B": "Chẩn đoán điện gồm: điện cơ đồ, tốc độ dẫn truyền thần kinh, sóng F",
+        "C": "Lâm sàng và chẩn đoán điện đều cải thiện thì không cần phẫu thuật",
+        "D": "Các chẩn đoán điện sau mổ 2 - 4 tuần đánh giá sự hồi phục của thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chẩn đoán điện nên được thực hiện 2 tuần sau chấn thương và lặp lại sau 2 - 3 tháng",
+        "B": "Chẩn đoán điện gồm: điện cơ đồ, tốc độ dẫn truyền thần kinh, sóng F",
+        "C": "Lâm sàng và chẩn đoán điện đều cải thiện thì nên theo dõi thêm ít nhất 3 tuần",
+        "D": "Các chẩn đoán điện sau mổ 2 - 4 tháng đánh giá sự hồi phục của thần kinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Các câu hỏi thường được dùng để khai thác bệnh tổn thương thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thời gian chính xác và cơ chế chấn thương là gì:",
+        "B": "Có kèm theo tổn thương da, mạch máu và các cấu trúc mô mềm không:",
+        "C": "Mức độ lan rộng và độ nặng của tổn thương thần kinh ngoại biên:",
+        "D": "Tổn thương có tiến triển nặng thêm hay tự phục hồi không:"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Các câu hỏi thường được dùng để khai thác bệnh tổn thương thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Có kèm theo tổn thương xương, mạch máu và các cấu trúc mô mềm không:",
+        "B": "Nếu tổn thương hở thì dây thần kinh có bị xé rách, đứt không:",
+        "C": "Mức độ lan rộng và độ nặng của tổn thương thần kinh trung ương:",
+        "D": "Tổn thương có tiến triển nặng thêm hay tự phục hồi không:"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Vùng trung tâm cảm giác của dây thần kinh trụ: mặt lòng của 2 đốt xa ngón 2 và đốt xa ngón 3",
+        "B": "Vùng cảm giác trung tâm của thần kinh giữa: mặt lòng các đốt giữa và xa của ngón út",
+        "C": "Dấu Tinel: bệnh nhân sẽ tê, dị cảm khi gõ ngang theo đường đi của dây thần kinh cho phép định vị được tổn thương",
+        "D": "Nếu tổn thương đã 2 – 3 tuần, teo và cứng cơ có thể xuất hiện. Khám thấy có thay đổi màu sắc và nhiệt độ trên da"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, các xét nghiệm chẩn đoán điện gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Điện cơ đồ",
+        "B": "Điện não đồ",
+        "C": "Tốc dẫn truyền thần kinh,",
+        "D": "Sóng F để xác định tình trạng đầu gần của rễ thần kinh và hạch rễ lưng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương axonapraxia đặc trưng bởi mất khả năng dẫn truyền qua vị trí tổn thương bảo tồn dẫn truyền ở đầu gần mà không có mất phân bố thần kinh trên điện cơ kim",
+        "B": "Tổn thương axonotmesis và neurotmesis thì dẫn truyền ở đầu xa vẫn còn trong những ngày đầu, sau đó sẽ ngưng lại do xuất hiện quá trình thoái hóa Wallerian",
+        "C": "Phân biệt giữa axonotmesis và neurotmesis thường khó trên điện cơ",
+        "D": "Nếu không có sự cải thiện về dẫn truyền qua nhiều lần đánh giá thì có thể phải phẫu thuật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Chẩn đoán điện nên được thực hiện 2 tuần sau phẫu thuật và lặp lại sau 2 - 3 tháng",
+        "B": "Các xét nghiệm chẩn đoán điện gồm: điện não đồ, tốc dẫn truyền thần kinh, sóng F",
+        "C": "Chẩn đoán điện sau mổ gồm: kích thích trực tiếp lên dây thần kinh, điện thế gợi giúp phẫu thuật viên đánh giá tình trạng vi thể và đại thể dây thần kinh",
+        "D": "Sau 2 – 3 tuần, trên điện cơ thấy rõ mất phân bố thần kinh: hoạt động điện tự phát, sóng nhọn dương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các hình ảnh học chẩn đoán có vai trò quan trọng trong các quyết định điều trị đối với chấn thương thần kinh ngoại biên",
+        "B": "X – quang, CT scan giúp đánh giá các tổn thương phần mềm cũng như xương",
+        "C": "MRI cũng có thể phân biệt được dạng axonotmesis và neurotmesis dựa trên những thay đổi về cơ và thần kinh",
+        "D": "Tổn thương thần kinh ngoại biên cũng có thể thấy trên MRI"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Tổn thương axonapraxia đặc trưng bởi mất khả năng dẫn truyền qua vị trí tổn thương bảo tồn dẫn truyền ở đầu gần mà không có mất phân bố thần kinh trên điện cơ",
+        "B": "Tổn thương axonotmesis và neurotmesis thì dẫn truyền ở đầu xa vẫn còn trong những ngày đầu, sau đó sẽ ngưng lại do xuất hiện quá trình thoái hóa Wallerian",
+        "C": "Phân biệt giữa axonotmesis và neurotmesis thường khó trên điện cơ",
+        "D": "Nếu không có sự cải thiện về dẫn truyền qua nhiều lần đánh giá thì có thể phải làm lại xét nghiệm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Trong chấn thương dây thần kinh ngoại biên:",
+      "options": {
+        "A": "Tổn thương axonapraxia đặc trưng bởi mất khả năng dẫn truyền qua vị trí tổn thương bảo tồn dẫn truyền ở đầu gần mà không có mất phân bố thần kinh trên điện cơ",
+        "B": "Tổn thương axonotmesis và neurotmesis thì dẫn truyền ở đầu xa vẫn còn trong những ngày đầu, sau đó sẽ ngưng lại do xuất hiện quá trình thoái hóa Wallerian",
+        "C": "Phân biệt giữa axonotmesis và neurotmesis thường dễ trên điện cơ",
+        "D": "Nếu không có sự cải thiện về dẫn truyền qua nhiều lần đánh giá thì có thể phải làm lại phẫu thuật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Việc phẫu thuật chấn thương thần kinh ngoại biên có mấy mục đích:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, chỉ định phẫu thuật khi:",
+      "options": {
+        "A": "Tổn thương còn liên tục nhưng là tổn thương tiến triển (giảm chức năng vận động và cảm giác nặng thêm)",
+        "B": "Tổn thương còn liên tục nhưng không cải thiện sau 4 - 6 tuần",
+        "C": "Trường hợp rách, đứt dây thần kinh thì không thể phẫu thuật",
+        "D": "Trường hợp rách thì phẫu thuật được, còn đứt thì không phẫu thuật được"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, chỉ định phẫu thuật, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương còn liên tục nhưng là tổn thương tiến triển(giảm chức năng vận động và cảm giác nặng thêm)",
+        "B": "Tổn thương còn liên tục nhưng không cải thiện sau 4 - 6 tuần",
+        "C": "Trường hợp rách, đứt dây thần kinh thì có thể phẫu thuật",
+        "D": "Trường hợp rách, đứt dây thần kinh có thể phẫu thuật một hoặc hai thì"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, đặc điểm của phẫu thuật một thì, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thực hiện trong trường hợp phẫu thuật viên có kinh nghiệm",
+        "B": "Vết thương gọn, không dập nát thần kinh hay mô mềm nhiều",
+        "C": "Đầu tận dây thần kinh hơi khó tìm nên cần banh rộng vết thương để khảo sát",
+        "D": "Không có các phương tiện bất động chi khi mổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Yếu tố nào là quan trọng trong khâu nối dây thần kinh, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Giữ thẳng hai đầu dây thần kinh",
+        "B": "Không căng chỗ nối",
+        "C": "Chỗ nối sạch",
+        "D": "Sử dụng kính vi phẫu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Đối với tổn thương thần kinh ngoại biên dạng đứt lìa, kèm theo dập phức tạp 2 đầu tận của dây thần kinh, tổn thương mô mềm nhiều, đối với tổn thương này chúng ta nên:",
+      "options": {
+        "A": "Phẫu thuật cắt lọc cố gắng khâu kín thần kinh",
+        "B": "Điều trị bảo tồn",
+        "C": "Phẫu thuật đặt mảnh ghép",
+        "D": "Phẫu thuật cắt lọc thì 1, khâu kín thì 2"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Chăm sóc sau mổ một tổn thương thần kinh ngoại biên:",
+      "options": {
+        "A": "Chi được thả lỏng phù hợp với bệnh nhân",
+        "B": "Sử dụng gạc ép trong 48h đầu sau mổ",
+        "C": "Bất động chi với nẹp bột trong 3 tháng và tập vận động sớm",
+        "D": "Các chẩn đoán điện sau mổ 2 - 4 tháng nên được thực hiện để đánh giá độ phục hồi thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Thời gian khâu nối dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Vết thương ô nhiễm cao nên mổ 2 thì",
+        "B": "Vết thương đứt gọn, sạch nên khâu nối trong một thì",
+        "C": "Chấn thương kèm tổn thương phần mềm nhiều cần mổ 2 thì",
+        "D": "Các chấn thương chèn ép nên mổ trì hoãn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, phương pháp mở bao thần kinh gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các tổn thương còn liên tục có thể gây sẹo hóa mô bên trong và bên ngoài cần phải áp dụng kỹ thuật mở bao thần kinh",
+        "B": "Vết cắt trên bao thần kinh vừa đủ cho phép thấy được phần bình thường và phần tổn thương",
+        "C": "Sau khi mở bao thần kinh, các cấu trúc bên trong nên được quan sát dưới kính vi phẫu",
+        "D": "Sử dụng chẩn đoán điện lúc mổ ở trên và dưới vị trí tổn thương, trước và sau khi mở bao có giá trị tiên lượng sau mổ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Đặc điểm của khâu thần kinh, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phẫu thuật được thực hiện với gây mê toàn thân",
+        "B": "Mở rộng vết thương, bộc lộ thần kinh và phải di động tốt để tránh kéo căng sau mổ",
+        "C": "Dưới kính vi phẫu, cắt 2 đầu tận của dây thần kinh cho đến khi thấy được mô bình thường",
+        "D": "Sau đó nối tận - tận lớp perineurium và epineurium"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, phẫu thuật một thì trong trường hợp nào, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phẫu thuật viên có kinh nghiệm trong phẫu thuật chấn thương thần kinh ngoại biên",
+        "B": "Vết thương gọn, không dập nát thần kinh hay mô mềm nhiều",
+        "C": "Đầu tận dây thần kinh dễ tìm, phải banh rộng vết thương",
+        "D": "Vết thương sạch, không nhiễm trùng; không có các phương tiện bất động chi khi mổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, chỉ định phẫu thuật khi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương còn liên tục nhưng là tổn thương tiến triển (mất chức năng vận động và cảm giác nặng thêm)",
+        "B": "Tổn thương còn liên tục nhưng không cải thiện sau 4 - 6 tuần",
+        "C": "Tổn thương còn liên tục như: dập, chèn ép hoặc do tiêm chích",
+        "D": "Trường hợp rách, đứt dây thần kinh có thể phẫu thuật một hoặc hai thì"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, phẫu thuật hai thì trong trường hợp nào:",
+      "options": {
+        "A": "Phẫu thuật viên có kinh nghiệm trong phẫu thuật chấn thương thần kinh ngoại biên",
+        "B": "Vết thương gọn, không dập nát thần kinh hay mô mềm nhiều",
+        "C": "Đầu tận dây thần kinh dễ tìm, phải banh rộng vết thương",
+        "D": "Vết thương sạch, không nhiễm trùng; không có các phương tiện bất động chi khi mổ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Trường hợp rách, đứt dây thần kinh có thể phẫu thuật một hoặc hai thì",
+        "B": "Nếu vết thương gây dập nát, rách thần kinh hoặc mô mềm nhiều thì mổ cắt lọc, cắt gọn đầu tận dây thần kinh ở thì đầu và mổ thì hai sau",
+        "C": "Trong phẫu thuật thì hai sẽ được thực hiện sau 6 - 8 tuần",
+        "D": "Phẫu thuật chấn thương thần kinh ngoại biên có 2 mục đích: xác định vị trí tổn thương bằng đại thể, vi thể hoặc chẩn đoán điện lúc phẫu thuật và tối ưu hóa việc tái tạo của sợi trục"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Chăm sóc sau mổ một tổn thương thần kinh ngoại biên:",
+      "options": {
+        "A": "Chi được thả lỏng phù hợp với bệnh nhân",
+        "B": "Sử dụng gạc ép trong 48h đầu sau mổ",
+        "C": "Bất động chi với nẹp bột trong 3 tuần và tập vận động sớm",
+        "D": "Các chẩn đoán điện lúc mổ 2 - 4 tháng nên được thực hiện để đánh giá độ phục hồi thần kinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Trong chấn thương dây thần kinh ngoại biên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Trường hợp rách, đứt dây thần kinh có thể phẫu thuật một hoặc hai thì",
+        "B": "Nếu vết thương gây dập nát, rách thần kinh hoặc mô mềm nhiều thì mổ cắt lọc, cắt gọn đầu tận dây thần kinh và mổ ở thì đầu",
+        "C": "Trong phẫu thuật thì hai sẽ được thực hiện sau 4 - 6 tuần",
+        "D": "Phẫu thuật chấn thương thần kinh ngoại biên có 2 mục đích: xác định vị trí tổn thương bằng đại thể, vi thể hoặc chẩn đoán điện lúc phẫu thuật và tối ưu hóa việc tái tạo của sợi trục"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Nguyên nhân của chấn thương thần kinh ngoại biên kín là:",
+      "options": {
+        "A": "Tổn thương xé rách",
+        "B": "Tổn thương do hóa chất",
+        "C": "Tổn thương do thay thuốc",
+        "D": "Tổn thương do điện"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Theo Sunderland, tổn thương dây thần kinh độ 5 có đặc điểm:",
+      "options": {
+        "A": "Mất liên tục sợi trục, bao endoneurium còn nguyên",
+        "B": "Đứt sợi trục và bao endoneurium, bao perineurium còn nguyên vẹn",
+        "C": "Đứt cả dây thần kinh",
+        "D": "Mất dẫn truyền thần kinh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Neurotmesis là dạng tổn thương dây thần kinh có đặc điểm là",
+      "options": {
+        "A": "Có thể tự hồi phục hoàn toàn nếu được điều trị nội khoa",
+        "B": "Thường cần phẫu thuật vì dây thần kinh bị đứt hoàn toàn",
+        "C": "Không gây thoái hóa Wallerian ở đoạn xa",
+        "D": "Chỉ ảnh hưởng đến chức năng cảm giác, không ảnh hưởng vận động"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Vết thương dập nát, rách thần kinh và mô mềm nhiều thì điều trị:",
+      "options": {
+        "A": "Phẫu thuật một thì",
+        "B": "Phẫu thuật hai thì",
+        "C": "Phẫu thuật rõ hoàn",
+        "D": "Điều trị nội khoa"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

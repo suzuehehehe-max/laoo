@@ -1,0 +1,1365 @@
+{
+  "id": "u-nao",
+  "title": "U não",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/U_NÃO_Ngoại_bệnh_lý_III_113_câu_hỏi.pdf",
+  "totalQuestions": 113,
+  "questions": [
+    {
+      "id": 1,
+      "question": "U não chiếm tỷ lệ mắc bệnh và tử vong trong tất cả các bệnh lý ung thư lần lượt khoảng:",
+      "options": {
+        "A": "20% và 30%",
+        "B": "5% và 10%",
+        "C": "15% và 20%",
+        "D": "1% và 3%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "U não là loại u đặc thường gặp nhất, gây tử vong đứng hàng thứ 5 trong tất cả các bệnh lý ung thư ở:",
+      "options": {
+        "A": "Phụ nữ",
+        "B": "Phụ nữ 20 – 39 tuổi",
+        "C": "Nam giới dưới 40 tuổi",
+        "D": "Người trẻ < 20 tuổi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "U não là loại u đặc thường gặp nhất, gây tử vong đứng hàng thứ 2 trong tất cả các bệnh lý ung thư ở:",
+      "options": {
+        "A": "Phụ nữ",
+        "B": "Phụ nữ 20 – 39 tuổi",
+        "C": "Nam giới dưới 40 tuổi",
+        "D": "Người trẻ < 20 tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Phát biểu về tần suất các khối u ở hệ thần kinh trung ương cả lành tính và ác tính:",
+      "options": {
+        "A": "Tần suất u ác tính cao hơn so với u lành tính",
+        "B": "Tần suất u ác tính thấp hơn so với u lành tính",
+        "C": "Tần suất u ác tính và lành tính gần như tương đương nhau",
+        "D": "Hầu hết là u ác tính, chỉ một phần là u lành tính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "U não có tiên lượng sống 5 năm thấp nhất ở những bệnh nhân:",
+      "options": {
+        "A": "Người trẻ < 20 tuổi",
+        "B": "Nam giới tuổi 45 – 54",
+        "C": "Nữ giới tuổi 45 – 54",
+        "D": "Lớn tuổi ≥ 75"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "U não có tiên lượng sống 5 năm cao nhất ở những bệnh nhân:",
+      "options": {
+        "A": "Người trẻ < 20 tuổi",
+        "B": "Nam giới tuổi 45 – 54",
+        "C": "Nữ giới tuổi 45 – 54",
+        "D": "Lớn tuổi ≥ 75"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Phát biểu về tiên lượng sống 5 năm ở những bệnh nhân u não:",
+      "options": {
+        "A": "Thấp nhất ở người lớn vì phần nhiều u não là di căn",
+        "B": "Nữ giới có tiên lượng sống 5 năm thấp hơn nam giới",
+        "C": "Thấp ở người trẻ < 20 tuổi vì phần lớn là u có nguồn gốc phôi thai",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Lứa tuổi trung bình của những bệnh nhân u não là:",
+      "options": {
+        "A": "43",
+        "B": "48",
+        "C": "53",
+        "D": "62"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Tuổi trung bình của hai loại u não nguyên phát thường gặp nhất (u màng não, u thần kinh đệm) là:",
+      "options": {
+        "A": "43",
+        "B": "48",
+        "C": "53",
+        "D": "62"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Đặc điểm của u não xuất hiện ở trẻ em:",
+      "options": {
+        "A": "U thường gặp nhất là u ngoại bì thần kinh nguyên thủy (PNET)",
+        "B": "U thường xuất hiện ở trên lều",
+        "C": "Có tiên lượng sống sau 5 năm tốt hơn người lớn",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Đặc điểm của u não xuất hiện ở trẻ em:",
+      "options": {
+        "A": "U thường xuất hiện ở trên lều",
+        "B": "U thường xuất hiện ở dưới lều",
+        "C": "U thường xuất hiện ở bán cầu đại não",
+        "D": "U thường xuất hiện ở gần đường giữa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Hai loại u não thường gặp nhất ở trẻ em là:",
+      "options": {
+        "A": "U nguyên tủy bào và u nguyên bào hình sao",
+        "B": "U ngoại bì thần kinh nguyên thủy và u sao bào",
+        "C": "U nguyên tủy bào và u sao bào",
+        "D": "U ngoại bì thần kinh nguyên thủy và u nguyên bào hình sao"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Hai loại u não thường gặp nhất ở người lớn là:",
+      "options": {
+        "A": "U nguyên tủy bào và u tuyến yên",
+        "B": "U màng não và u tuyến yên",
+        "C": "U thần kinh đệm và u tuyến yên",
+        "D": "U màng não và u thần kinh đệm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Trong các loại u não sau đây, u não thường gặp nhất ở nam giới là:",
+      "options": {
+        "A": "U thần kinh đệm",
+        "B": "U tuyến yên",
+        "C": "U màng não",
+        "D": "U nguyên tủy bào"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trong các loại u não sau đây, u não thường gặp nhất ở nữ giới là:",
+      "options": {
+        "A": "U thần kinh đệm",
+        "B": "U tuyến yên",
+        "C": "U màng não",
+        "D": "U nguyên tủy bào"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Trong các loại u não sau đây, loại nào có tỷ lệ lành tính về mặt mô học cao nhất:",
+      "options": {
+        "A": "U sao bào",
+        "B": "U tế bào lympho",
+        "C": "U màng não",
+        "D": "U tế bào thần kinh đệm ít nhánh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trong các loại u não sau đây, loại nào là u giàu mạch máu nuôi nhất:",
+      "options": {
+        "A": "U sao bào",
+        "B": "U tế bào lympho",
+        "C": "U màng não",
+        "D": "U tế bào thần kinh đệm ít nhánh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Trong các loại u não sau đây, loại nào là u giàu mạch máu nuôi nhất:",
+      "options": {
+        "A": "U nguyên tủy bào",
+        "B": "U nguyên bào thần kinh đệm",
+        "C": "U nguyên bào mạch máu",
+        "D": "U nguyên bào tuyến tùng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Theo phân loại của WHO năm 2007, u tế bào thần kinh đệm ít nhánh được xếp vào loại:",
+      "options": {
+        "A": "U mô đệm thần kinh",
+        "B": "U dây thần kinh sọ, cột sống và ngoại biên",
+        "C": "U tế bào mầm",
+        "D": "U màng não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Theo phân loại của WHO năm 2007, u tế bào hình sao được xếp vào loại:",
+      "options": {
+        "A": "U mô đệm thần kinh",
+        "B": "U dây thần kinh sọ, cột sống và ngoại biên",
+        "C": "U tế bào mầm",
+        "D": "U màng não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Theo phân loại của WHO năm 2007, u nguyên bào mạch máu được xếp vào loại:",
+      "options": {
+        "A": "U mô đệm thần kinh",
+        "B": "U dây thần kinh sọ, cột sống và ngoại biên",
+        "C": "U tế bào mầm",
+        "D": "U màng não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Theo phân loại của WHO năm 2007, u tuyến được xếp vào loại:",
+      "options": {
+        "A": "U mô đệm thần kinh",
+        "B": "U dây thần kinh sọ, cột sống và ngoại biên",
+        "C": "U tế bào mầm",
+        "D": "U màng não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Trong các loại u não sau đây, loại nào được xếp vào loại u vùng tuyến yên theo bảng phân loại của WHO năm 2007:",
+      "options": {
+        "A": "U sọ hầu",
+        "B": "U nguyên sống",
+        "C": "U cận hạch",
+        "D": "Nang thượng bì"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Trong các loại u não sau đây, loại nào được xếp vào loại u mô đệm thần kinh theo bảng phân loại của WHO năm 2007:",
+      "options": {
+        "A": "U sao bào",
+        "B": "U tế bào thần kinh đệm ít nhánh",
+        "C": "U nguyên tủy bào",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Trong u não, chiếu xạ liều cao sẽ làm tăng nguy cơ xuất hiện:",
+      "options": {
+        "A": "U thần kinh đệm, u màng não và u bao dây thần kinh",
+        "B": "U tuyến yên, u thần kinh đệm và u màng não",
+        "C": "U màng não, u tuyến yên và u bao dây thần kinh",
+        "D": "U tuyến yên, u thần kinh đệm và bao dây thần kinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Trong u não, bệnh nhân suy giảm miễn dịch sẽ làm tăng nguy cơ xuất hiện:",
+      "options": {
+        "A": "U sao bào",
+        "B": "U tế bào lympho",
+        "C": "U màng não",
+        "D": "U tế bào thần kinh đệm ít nhánh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Trong u não, bệnh nhân mắc bệnh u sợi thần kinh type I (von Recklinghausen) sẽ làm tăng nguy cơ xuất hiện:",
+      "options": {
+        "A": "U thần kinh đệm",
+        "B": "U tuyến yên",
+        "C": "U màng não",
+        "D": "U tế bào lympho"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Trong u não, bệnh nhân mắc bệnh u sợi thần kinh type II sẽ làm tăng nguy cơ xuất hiện:",
+      "options": {
+        "A": "U thần kinh đệm",
+        "B": "U tuyến yên",
+        "C": "U màng não",
+        "D": "U tế bào lympho"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Trong u não, bệnh nhân mắc bệnh u sợi thần kinh type II sẽ làm tăng nguy cơ xuất hiện:",
+      "options": {
+        "A": "U thần kinh đệm",
+        "B": "U tuyến yên",
+        "C": "U bao dây thần kinh",
+        "D": "U tế bào lympho"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Trong u não, hội chứng von Hipple – Lindau liên quan đến:",
+      "options": {
+        "A": "U nguyên tủy bào",
+        "B": "U nguyên bào thần kinh đệm",
+        "C": "U nguyên bào mạch máu",
+        "D": "U nguyên bào tuyến tùng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Trong các loại u não sau đây, u não thường gặp ở trẻ em NGOẠI TRỪ:",
+      "options": {
+        "A": "U nguyên tủy bào",
+        "B": "U sọ hầu",
+        "C": "U tuyến tùng",
+        "D": "U cuộn cảnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Trong các loại u não sau đây, loại nào nằm trong phân loại u mô đệm thần kinh theo WHO 2007. NGOẠI TRỪ:",
+      "options": {
+        "A": "U tế bào hình sao",
+        "B": "U màng não thất",
+        "C": "U tuyến tùng",
+        "D": "U tuyến yên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Trong các loại u não sau đây, loại nào thường xuất hiện ở dưới lều tiểu não CHỌN CÂU SAI:",
+      "options": {
+        "A": "U nguyên tủy bào",
+        "B": "U nguyên bào mạch máu",
+        "C": "U màng não thất",
+        "D": "U thần kinh đệm ít nhánh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong các loại u não sau đây, loại nào có thể xuất hiện ở góc cầu tiểu não CHỌN CÂU SAI:",
+      "options": {
+        "A": "U tế bào schwann dây VIII",
+        "B": "U cuộn cảnh",
+        "C": "U màng não",
+        "D": "Nang Rathke"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Trong u não, u nguyên bào mạch máu (hemagioblastoma) thường nằm trong bệnh cảnh:",
+      "options": {
+        "A": "Neurofibromatosis (u sợi thần kinh) type II",
+        "B": "Hội chứng von Hippel - Lindau",
+        "C": "Hội chứng Turcot",
+        "D": "Hội chứng Cowden"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong u não, u tế bào lympho thường liên quan đến bệnh cảnh:",
+      "options": {
+        "A": "Suy giảm miễn dịch",
+        "B": "Hội chứng von Hippel - Lindau",
+        "C": "Hội chứng Turcot",
+        "D": "Hội chứng Cowden"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong u não, u màng não đa ổ thường liên quan đến bệnh cảnh:",
+      "options": {
+        "A": "Neurofibromatosis (u sợi thần kinh) type II",
+        "B": "Hội chứng von Hippel - Lindau",
+        "C": "Hội chứng Turcot",
+        "D": "Hội chứng Cowden"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong u não, dấu thần kinh trú thường do:",
+      "options": {
+        "A": "U xâm lấn và phá hủy các cấu trúc thần kinh",
+        "B": "Do khối u tạo hiệu ứng choán chỗ",
+        "C": "Phù quanh u gây tăng áp lực nội sọ",
+        "D": "Tăng áp lực nội sọ mất bù gây thoát vị não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Phù não xuất hiện trong trong u não là loại phù:",
+      "options": {
+        "A": "Phù độc tế bào do tổn thương màng tế bào",
+        "B": "Phù vận mạch do tổn thương hàng rào máu não",
+        "C": "Phù mô kẽ do tăng áp lực dịch não tủy trong não thất",
+        "D": "Phù não thẩm thấu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Cơ chế gây tăng áp lực nội sọ do u não:",
+      "options": {
+        "A": "Do khối choán chỗ",
+        "B": "Do tắc dòng chảy dịch não tủy",
+        "C": "Phù não quanh khối u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Thoát vị não do khối choán chỗ đẩy lệch hồi đai sang ngăn khác gọi là:",
+      "options": {
+        "A": "Thoát vị qua lều hướng xuống",
+        "B": "Thoát vị qua lều hướng lên",
+        "C": "Thoát vị dưới liềm",
+        "D": "Thoát vị trung tâm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Loại thoát vị não đi qua khuyết lều tiểu não:",
+      "options": {
+        "A": "Thoát vị hồi hải mã",
+        "B": "Thoát vị thùy giun tiểu não hướng lên",
+        "C": "Thoát vị trung tâm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "U não gây ra những triệu chứng lâm sàng là do:",
+      "options": {
+        "A": "U xâm lấn vào các cấu trúc thần kinh",
+        "B": "Tăng áp lực nội sọ",
+        "C": "Đẩy lệch các cấu trúc não từ ngăn này sang ngăn khác",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Triệu chứng nào sau đây thường gặp nhất ở bệnh nhân u não:",
+      "options": {
+        "A": "Đau đầu",
+        "B": "Khiếm khuyết thần kinh",
+        "C": "Động kinh",
+        "D": "Thay đổi hành vi, nhận thức"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Triệu chứng đau đầu trong u não là do, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xâm lấn vào các cấu trúc cảm giác",
+        "B": "Tăng áp lực nội sọ",
+        "C": "Chèn ép các dây thần kinh sọ",
+        "D": "Tăng áp lực tĩnh mạch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Đặc điểm của khiếm khuyết thần kinh trong u não:",
+      "options": {
+        "A": "Là triệu chứng thường gặp nhất trong u não",
+        "B": "Tùy theo vị trí của u mà biểu hiện lâm sàng sẽ khác nhau",
+        "C": "Triệu chứng thường là yếu nửa người",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Nên nghĩ đến u não (vùng trên lều) khi:",
+      "options": {
+        "A": "< 20 tuổi + động kinh tự phát đầu tiên",
+        "B": "> 20 tuổi + động kinh tự phát đầu tiên",
+        "C": "> 20 tuổi + động kinh thứ phát",
+        "D": "< 20 tuổi + động kinh thứ phát"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Phát biểu về triệu chứng động kinh ở bệnh nhân u não:",
+      "options": {
+        "A": "Thường không phải là triệu chứng khởi phát đầu tiên",
+        "B": "U dưới lều thường gây động kinh nhiều hơn",
+        "C": "U trên lều thường ít gây động kinh",
+        "D": "U ở vùng trán thường gây động kinh tâm thần – vận động"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Đặc điểm của u vùng trên lều, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ít gây động kinh",
+        "B": "Tăng áp lực nội sọ xuất hiện muộn",
+        "C": "Thường xuất hiệu dấu thần kinh khu trú.",
+        "D": "Có thể thay đổi về tâm thần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Đặc điểm của u vùng dưới lều, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường gây động kinh",
+        "B": "Tăng áp lực nội sọ xuất hiện sớm",
+        "C": "Thường xuất hiệu các dấu hiệu của tiểu não",
+        "D": "Tổn thương các dây thần kinh sọ thấp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "U ở vùng nào của thùy trán sẽ gây yếu chân nhiều hơn so với tay và mặt:",
+      "options": {
+        "A": "Hồi trước trung tâm vùng ngoại vi",
+        "B": "Hồi trước trung tâm vùng gần đường giữa.",
+        "C": "Vùng trán trước",
+        "D": "Vùng rãnh khứu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "U ở vùng nào của thùy trán sẽ gây yếu tay và mặt nhiều hơn so với chân:",
+      "options": {
+        "A": "Hồi trước trung tâm vùng ngoại vi",
+        "B": "Hồi trước trung tâm vùng gần đường giữa.",
+        "C": "Hồi trán dưới",
+        "D": "Vùng rãnh khứu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "U ở vùng nào của thùy trán sẽ gây mất ngôn ngữ Broca:",
+      "options": {
+        "A": "Hồi trước trung tâm",
+        "B": "Hồi trán trên bán cầu ưu thế.",
+        "C": "Hồi trán dưới bán cầu ưu thế.",
+        "D": "Vùng rãnh khứu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "U ở vùng nào của thùy trán sẽ gây hội chứng Foster Kenedy:",
+      "options": {
+        "A": "Hồi trước trung tâm",
+        "B": "Hồi trán trên bán cầu ưu thế.",
+        "C": "Hồi trán dưới bán cầu ưu thế.",
+        "D": "Vùng rãnh khứu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "U hồi trước trung tâm của thùy trán sẽ gây triệu chứng:",
+      "options": {
+        "A": "Khiếm khuyết vận động",
+        "B": "Mất ngôn ngữ.",
+        "C": "Mất mùi",
+        "D": "Thay đổi trạng thái tâm thần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "U vùng trán trước của thùy trán sẽ gây triệu chứng:",
+      "options": {
+        "A": "Khiếm khuyết vận động",
+        "B": "Teo gai thị.",
+        "C": "Mất mùi",
+        "D": "Thay đổi trạng thái tâm thần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "U hồi trán dưới của thùy trán có thể gây triệu chứng:",
+      "options": {
+        "A": "Khiếm khuyết vận động",
+        "B": "Mất ngôn ngữ.",
+        "C": "Mất mùi",
+        "D": "Thay đổi trạng thái tâm thần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "U hồi trán dưới của thùy trán ở bán cầu ưu thế có thể gây nên loại mất ngôn ngữ sau đây:",
+      "options": {
+        "A": "Mất ngôn ngữ Wernick.",
+        "B": "Mất ngôn ngữ Broca.",
+        "C": "Mất ngôn ngữ toàn bộ",
+        "D": "Mất ngôn ngữ định danh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "U thùy trán ở bán cầu ưu thế có thể gây nên loại mất ngôn ngữ sau đây:",
+      "options": {
+        "A": "Mất ngôn ngữ Wernick.",
+        "B": "Mất ngôn ngữ Broca.",
+        "C": "Mất ngôn ngữ toàn bộ",
+        "D": "Mất ngôn ngữ định danh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "U thùy đỉnh ở bán cầu ưu thế có thể gây nên loại mất ngôn ngữ sau đây:",
+      "options": {
+        "A": "Mất ngôn ngữ Wernick",
+        "B": "Mất ngôn ngữ Broca",
+        "C": "Mất ngôn ngữ toàn bộ",
+        "D": "Mất ngôn ngữ định danh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Đặc điểm của hội chứng Foster Kenedy:",
+      "options": {
+        "A": "Teo gai thị đối bên khối u",
+        "B": "Teo gai thị cùng bên khối u",
+        "C": "Mất mùi bên khối u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "U vùng rãnh khứu của thùy trán sẽ gây triệu chứng:",
+      "options": {
+        "A": "Khiếm khuyết vận động",
+        "B": "Mất ngôn ngữ vận động",
+        "C": "Teo gai thị.",
+        "D": "Thay đổi trạng thái tâm thần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Đặc điểm triệu chứng bán manh, u tuyến yên chèn ép giao thoa thị giác sẽ gây:",
+      "options": {
+        "A": "Bán manh thái dương hai bên",
+        "B": "Bán manh phần tư thị trường trên thái dương hai bên",
+        "C": "Bán manh thị trường mũi hai bên",
+        "D": "Bán manh phần tư thị trường dưới thái dương hai bên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Đặc điểm triệu chứng bán manh, u ở thùy thái dương sẽ gây:",
+      "options": {
+        "A": "Bán manh đồng danh cùng bên tổn thương",
+        "B": "Bán manh phần tư thị trường trên đối bên tổn thương",
+        "C": "Bán manh đồng danh đối bên tổn thương",
+        "D": "Bán manh phần tư thị trường dưới đối bên tổn thương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Đặc điểm triệu chứng bán manh, u ở thùy đỉnh sẽ gây:",
+      "options": {
+        "A": "Bán manh đồng danh cùng bên tổn thương",
+        "B": "Bán manh phần tư thị trường trên đối bên tổn thương",
+        "C": "Bán manh đồng danh đối bên tổn thương",
+        "D": "Bán manh phần tư thị trường dưới đối bên tổn thương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Đặc điểm triệu chứng bán manh, u ở thùy chẩm sẽ gây:",
+      "options": {
+        "A": "Bán manh đồng danh cùng bên tổn thương",
+        "B": "Bán manh phần tư thị trường trên đối bên tổn thương",
+        "C": "Bán manh đồng danh đối bên tổn thương",
+        "D": "Bán manh phần tư thị trường dưới đối bên tổn thương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Bệnh nhân u não, có triệu chứng bán manh thái dương hai bên thì vị trí khối u có thể ở:",
+      "options": {
+        "A": "Tuyến yên chèn ép giao thoa thị giác",
+        "B": "Thùy chẩm một bên",
+        "C": "Thái dương một bên",
+        "D": "Đỉnh một bên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Bệnh nhân u não, có triệu chứng bán manh phần tư thị trường trên đối bên khối u thì vị trí khối u có thể ở:",
+      "options": {
+        "A": "Tuyến yên chèn ép giao thoa thị giác",
+        "B": "Thùy chẩm một bên",
+        "C": "Thái dương một bên",
+        "D": "Đỉnh một bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Bệnh nhân u não, có triệu chứng bán manh phần tư thị trường dưới đối bên khối u thì vị trí khối u có thể ở:",
+      "options": {
+        "A": "Tuyến yên chèn ép giao thoa thị giác",
+        "B": "Thùy chẩm một bên",
+        "C": "Thái dương một bên",
+        "D": "Đỉnh một bên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Bệnh nhân u não, có triệu chứng bán manh đồng danh đối bên khối u thì vị trí khối u có thể ở:",
+      "options": {
+        "A": "Tuyến yên chèn ép giao thoa thị giác",
+        "B": "Thùy chẩm một bên",
+        "C": "Thái dương một bên",
+        "D": "Đỉnh một bên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Đặc điểm lâm sàng của hội chứng Grestmann, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Mất khả năng tính toán",
+        "B": "Mất khả năng phân biệt phải – trái",
+        "C": "Mất khả năng viết",
+        "D": "Mất ngôn ngữ định danh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Đặc điểm lâm sàng của hội chứng Grestmann:",
+      "options": {
+        "A": "Mất khả năng tính toán",
+        "B": "Mất nhận biết mặt người thân",
+        "C": "Mất khả năng đọc",
+        "D": "Mất định danh đồ vật"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "U não vùng thái dương có đặc điểm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường gây động kinh tâm thần vận động (cục bộ phức tạp)",
+        "B": "Hội chứng Gerstmann nếu xuất hiện ở bán cầu ưu thế",
+        "C": "Nếu ở bán cầu không ưu thế thường biểu hiện muộn bằng hội chứng tăng áp lực nội sọ",
+        "D": "Bán manh phần tư trên thị trường đối bên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Bệnh nhân u não, có hội chứng Cushing, vô kinh – chảy sữa do tăng tiết prolactine nên nghĩ đến:",
+      "options": {
+        "A": "U màng não vùng củ yên",
+        "B": "U sọ hầu",
+        "C": "U ademona tuyến yên",
+        "D": "U nguyên tủy bào"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Bệnh nhân u màng não vùng tuyến yên xâm lấn vào xoang hang, có thể gây nên các triệu chứng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Liệt dây III",
+        "B": "Liệt dây IV",
+        "C": "Liệt dây VI",
+        "D": "Liệt dây VII"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "U não vùng tuyến yên có thể:",
+      "options": {
+        "A": "Gây tăng bài tiết hormone.",
+        "B": "Gây giảm bài tiết hormone.",
+        "C": "Chèn ép não thất III gây giãn não thất",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "U não ở vùng nào có thể gây rung giật nhãn cầu:",
+      "options": {
+        "A": "U thân não",
+        "B": "U tuyến yên",
+        "C": "U tuyến tùng",
+        "D": "U bán cầu đại não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "U não ở vùng nào có thể gây hội chứng Parinaud:",
+      "options": {
+        "A": "U thân não",
+        "B": "U tuyến yên",
+        "C": "U tuyến tùng",
+        "D": "U bán cầu tiểu não"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "U não ở vùng nào có thể gây rung giật nhãn cầu:",
+      "options": {
+        "A": "U thân não",
+        "B": "U góc cầu tiểu não",
+        "C": "U bán cầu tiểu não",
+        "D": "Tất đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Bệnh nhân u não có triệu chứng liệt VII ngoại biên một bên, mất thính lực và mất cảm giác da một bên mặt U não có thể nằm ở vùng nào sau đây:",
+      "options": {
+        "A": "U tuyến yên",
+        "B": "U tuyến góc cầu tiểu não",
+        "C": "U bán cầu tiểu não",
+        "D": "U tuyến tùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Các triệu chứng có thể có ở bệnh nhân có khối u vùng tuyến tùng:",
+      "options": {
+        "A": "Liệt chức năng nhìn lên",
+        "B": "Liệt dây VII",
+        "C": "Rung giật nhãn cầu",
+        "D": "Rối loạn cảm giác vùng mặt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Các triệu chứng có thể có ở bệnh nhân có khối u vùng thân não:",
+      "options": {
+        "A": "Yếu/liệt nửa người",
+        "B": "Liệt các dây thần kinh sọ thấp",
+        "C": "Rung giật nhãn cầu",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Các triệu chứng có thể có ở bệnh nhân có khối u vùng góc cầu tiểu não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Rung giật nhãn cầu",
+        "B": "Tổn thương các dây thần kinh sọ V; VI; VII; VIII",
+        "C": "Thất điều",
+        "D": "Tăng áp lực nội sọ xuất hiện muộn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Các triệu chứng ở bệnh nhân có khối u ở bán cầu tiểu não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chóng mặt",
+        "B": "Rung giật nhãn cầu",
+        "C": "Rối tầm và quá tầm",
+        "D": "Römberg (-)."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Bệnh nhân vào viện vì chóng mặt, khám thấy bệnh nhân có thất điều, Romberg (+). CT scan có khối u thì khối u sẽ nằm ở vị trí:",
+      "options": {
+        "A": "Thùy thái dương",
+        "B": "Tiểu não",
+        "C": "Thùy trán",
+        "D": "Thùy chẩm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Cận lâm sàng được xem là đầu tay cho những bệnh nhân u não:",
+      "options": {
+        "A": "CT scan",
+        "B": "MRI không cản từ.",
+        "C": "MRI có cản từ.",
+        "D": "Chụp mạch máu não xóa nền"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Cận lâm sàng được xem là tiêu chuẩn vàng trong chẩn đoán u não:",
+      "options": {
+        "A": "CT scan không cản quang",
+        "B": "CT scan có cản quang",
+        "C": "MRI có cản từ.",
+        "D": "Chụp mạch máu não xóa nền"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Bệnh nhân vào viện vì hôn mê, khám lâm sàng thấy GCS 8 điểm, liệt nửa người, đồng tử đều 2 bên Tiền sử có u não, cận lâm sàng nào nên được lựa chọn trong trường hợp này:",
+      "options": {
+        "A": "Chụp mạch máu não xóa nền",
+        "B": "CT scan có cản quang",
+        "C": "MRI có cản từ.",
+        "D": "MRI không cản từ."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Bệnh nhân vào viện vì đột ngột giảm tri giác, liệt nửa người Khám thấy: bệnh lơ mơ, GCS 10đ, thở đều, không ghi nhận hội chứng tăng áp lực nội sọ, đồng tử 2 bên đều 3mm PXAS (+). Một sinh viên y nhận định tình trạng của bệnh nhân là do u não Bạn nhận xét như thế nào về nhận định trên:",
+      "options": {
+        "A": "Đồng ý.",
+        "B": "Không đồng ý.",
+        "C": "Không có ý kiến",
+        "D": "Không đủ dữ liệu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Bệnh nhân vào viện vì đau đầu, yếu nhẹ nửa người đã gần một tuần nhưng không thuyên giảm Được chụp CT scan không cản quang, phát hiện một khối choán chỗ trong hộp sọ, nghi ngờ u não, cận lâm sàng gì nên thực hiện tiếp theo:",
+      "options": {
+        "A": "Chụp mạch máu não xóa nền",
+        "B": "CT scan có cản quang",
+        "C": "MRI có cản từ.",
+        "D": "MRI không cản từ."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Vai trò của MRI trong chẩn đoán u não:",
+      "options": {
+        "A": "Xác định vị trí khối u",
+        "B": "Đưa ra chẩn đoán sơ bộ mức độ lành tính và ác tính của khối u",
+        "C": "Phân biệt với các tổn thương không phải u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Vai trò của CT scan không cản quang trong u não:",
+      "options": {
+        "A": "Là tiêu chuẩn vàng trong chẩn đoán u não",
+        "B": "Là cận lâm sàng nên được thực hiện đầu tiên cho những tình huống cấp cứu",
+        "C": "Phân biệt với các tổn thương không phải u",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Vai trò của chụp mạch máu não xóa nền trong u não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xác định u não",
+        "B": "Loại trừ bệnh lý mạch máu não",
+        "C": "Có thể can thiệp gây tắc u hỗ trợ sau chụp",
+        "D": "Có vai trò trong những khối u giàu mạch máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Đặc điểm u ngoài trục trên hình ảnh học, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ranh giới xám – trắng xa xương",
+        "B": "Dấu hiệu liên tục màng cứng",
+        "C": "Tăng quang màng cứng",
+        "D": "Khoang dịch não tủy cạnh bên hẹp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Đặc điểm u ngoài trục trên hình ảnh học, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ranh giới xám – trắng xa xương",
+        "B": "Dấu hiệu liên tục màng cứng",
+        "C": "Phù dữ dội quanh u",
+        "D": "Có tổn thương hộp sọ và ngoại sọ kèm theo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Các u sau đây là ngoài trục, CHỌN CÂU SAI:",
+      "options": {
+        "A": "U dây VIII",
+        "B": "U tế bào lympho",
+        "C": "U cuộn cảnh",
+        "D": "U sọ hầu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Các u sau đây là u trong trục, CHỌN CÂU SAI:",
+      "options": {
+        "A": "U thần kinh đệm",
+        "B": "U nguyên tủy bào",
+        "C": "U nguyên bào mạch máu",
+        "D": "U tuyến yên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Điều trị corticosteroids đối với u não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thường sử dụng tác nhân dexamethason",
+        "B": "Có tác dụng chống phù não do u",
+        "C": "Chỉ định trên những bệnh nhân u não có triệu chứng",
+        "D": "Chỉ định ngay đối những trường hợp u tế bào lympho"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Điều trị mannitol cho những bệnh nhân u não:",
+      "options": {
+        "A": "Được lựa chọn đầu tay trong chống phù não do u",
+        "B": "Nên sử dụng ngay từ đầu",
+        "C": "Chỉ định trên những bệnh nhân u não có triệu chứng",
+        "D": "Nên chỉ định trong những hợp bệnh nhân hôn mê hoặc có dấu hiệu tụt não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Sử dụng các tác nhân chống động kinh cho những bệnh nhân u não, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nên sử dụng sau khi mổ",
+        "B": "Nên sử dụng ngay từ đầu",
+        "C": "Thời gian sử dụng chống động kinh khoảng 7 ngày",
+        "D": "Chỉ định cho những bệnh nhân có động kinh do u"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Mục đích của phẫu thuật trong u não:",
+      "options": {
+        "A": "Lấy trọn u nếu có thể.",
+        "B": "Sinh thiết chẩn đoán",
+        "C": "Mở sọ giải áp",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Mục đích của xạ trị trong u não:",
+      "options": {
+        "A": "Sau mổ, để tiêu diệt các tế bào ung thư còn sót lại",
+        "B": "Là phương thức điều trị chính nếu mổ không phải là lựa chọn tối ưu",
+        "C": "Làm giảm triệu chứng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Hóa trị trị trong u não:",
+      "options": {
+        "A": "Nhược điểm là không qua được hàng rào máu não",
+        "B": "Chiến lược khác bơm thuốc vào dịch não tủy thắt lưng",
+        "C": "Tưới rửa khoang u đã cắt khi phẫu thuật",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân vào viện vì đột ngột giảm tri giác, liệt nửa người Khám thấy: bệnh lơ mơ, GCS 10đ, thở đều, không ghi nhận hội chứng tăng áp lực nội sọ, đồng tử 2 bên đều 3mm PXAS (+). Cận lâm sàng nào nên được lựa chọn trong trường hợp này:",
+      "options": {
+        "A": "CT scan không cản quang",
+        "B": "CT scan có cản quang",
+        "C": "MRI có cản từ",
+        "D": "MRI không cản từ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Trong các vai trò sau, mục đích phổ biến nhất của xạ trị trong điều trị u não là",
+      "options": {
+        "A": "Tiêu diệt tế bào ung thư còn sót sau phẫu thuật",
+        "B": "Ngăn ngừa di căn xa đến các cơ quan khác",
+        "C": "Điều trị triệt căn hay cho phẫu thuật ở mọi trường hợp",
+        "D": "Làm giảm triệu chứng như đau đầu hoặc phù não"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "U não tuyến yên gây ra những triệu chứng nào?",
+      "options": {
+        "A": "Gây rối loạn thị trường (bán manh hai thái dương)",
+        "B": "Giảm bài tiết hormone",
+        "C": "Chèn ép não thất III gây giãn não thất",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Một bệnh nhân nam 60 tuổi tiền sử ung thư phổi không tế bào nhỏ đến khám vì đau đầu và buồn nôn kéo dài. Chụp MRI phát hiện một khối u đơn độc ở hợp lưu xoang tĩnh mạch đọc trên, tín hiệu giảm trên T1, tăng trên T2, bắt thuốc mạnh đồng nhất, có dấu hiệu đuôi màng cứng. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U lympho hệ thần kinh trung ương",
+        "B": "U thần kinh đệm",
+        "C": "Di căn não",
+        "D": "U màng não vùng liềm não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Một bệnh nhân nam 55 tuổi nhập viện vì đau đầu kéo dài, nhìn đôi, và khó nuốt. MRI phát hiện một khối u lớn ở vùng xương bướm nền sọ, lan ra nền hố sau, xâm lấn thân nền xương bướm. Mô bệnh học cho thấy tế bào đa nhân dạng dây. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U sọ hầu",
+        "B": "U màng não nền sọ",
+        "C": "U tuyến yên không chế tiết",
+        "D": "U chordoma"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Một bệnh nhân nữ 48 tuổi nhập viện vì đau đầu kéo dài, buồn nôn, nhìn mờ, và yếu chân trái tiến triển dần. Khám có phù gai thị hai bên. MRI não phát hiện một khối u lớn ở cạnh đường giữa, tín hiệu đẳng hoặc tăng nhẹ trên T1, tăng rõ trên T2, bắt thuốc mạnh, có bám vào màng cứng và tạo góc tù với nhu mô não, không có phù não lan rộng. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U thần kinh đệm lan toả",
+        "B": "U tế bào thần kinh đệm dạng ít nhánh",
+        "C": "U nguyên bào thần kinh đệm",
+        "D": "U màng não"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Một bệnh nhân nam 62 tuổi đến khám vì mất thăng băng, ù tai phải, và yếu nhẹ cơ mặt phải. MRI não phát hiện một khối u góc cầu tiểu não, tín hiệu đẳng trên T1, tăng trên T2, bắt thuốc mạnh, ranh giới rõ, không xâm lấn nhu mô não, có hiệu ứng khối chèn ép tiểu não và thân não. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U tế bào thần kinh đệm dạng ít nhánh",
+        "B": "U màng não",
+        "C": "U thần kinh đệm thân não",
+        "D": "U dây thần kinh tiền đình"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Một bệnh nhân nam 38 tuổi nhập viện vì co giật cục bộ vùng mặt phải. MRI phát hiện một khối u tổn thương ở thùy đảo trái, không hoại tử, không bắt thuốc rõ. Cộng huởng từ khuếch tán sức căng cho thấy cầu trúc sợi trục của bó cung nguyên vẹn nhưng có di lệch, chỉ số FA map không giảm rõ rệt. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U thần kinh đệm bậc thấp không ảnh hưởng đến đường dẫn truyền ngôn ngữ",
+        "B": "U thần kinh đệm bậc cao không ảnh hướng đường ngôn ngữ",
+        "C": "U thần kinh đệm bậc thấp đè đẩy đường dẫn truyền ngôn ngữ",
+        "D": "U thần kinh đệm bậc cao thâm nhiễm đường dẫn truyền ngôn ngữ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Một phụ nữ 38 tuổi vào viện do nhìn đôi và yếu nhẹ nửa người phải trong 2 tháng qua. MRI não phát hiện một khối tổn thương thân não ranh giới không rõ, tín hiệu giảm trên T1, tăng trên T2/ FLAIR, không bắt thuốc mạnh sau tiêm, không có hoại tử hay xuất huyết, không gây hiệu ứng khối rõ. Xét nghiệm sinh học phân tử cho thấy IDH đột biến (+), 1p/19q còn nguyên vẹn. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U tế bào hình sao bậc thấp không đột biến IDH",
+        "B": "U nguyên bào thần kinh đệm",
+        "C": "U màng não",
+        "D": "U thần kinh đệm lan tỏa, bậc thấp IDH đột biến"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Một bệnh nhân nữ 48 tuổi nhập viện vì đau đầu kéo dài, buồn nôn, nhìn mờ, và yếu chân trái tiến triển dần. Khám có phù gai thị hai bên. MRI não phát hiện một khối u lớn ở cạnh đường giữa, tín hiệu đăng hoặc tăng nhẹ trên T1, tăng rõ trên T2, bắt thuốc mạnh, có bám vào màng cứng và tạo góc tù với nhu mô não, không có phù não lan rộng. Chẩn đoán nào phù hợp nhất?",
+      "options": {
+        "A": "U thần kinh đệm lan tỏa",
+        "B": "U nguyên bào thần kinh đệm",
+        "C": "U tế bào thần kinh đệm dạng ít nhánh",
+        "D": "U màng não vòm đại não"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}
