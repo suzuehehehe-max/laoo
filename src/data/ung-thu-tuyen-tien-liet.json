@@ -1,0 +1,1221 @@
+{
+  "id": "ung-thu-tuyen-tien-liet",
+  "title": "Ung thư tuyến tiền liệt",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/UNG_THƯ_TUYẾN_TIỀN_LIỆT_Ngoại_bệnh_lý_III_101c.pdf",
+  "totalQuestions": 101,
+  "questions": [
+    {
+      "id": 1,
+      "question": "CHỌN CÂU ĐÚNG khi nói về ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Ngày nay được xem như là một vấn đề sức khỏe quan trọng đối với người cao tuổi",
+        "B": "Ung thư tuyến tiền liệt là nguyên nhân gây tử vong đứng hàng thứ 2 ở Mỹ, bệnh đứng hàng thứ 5 trong các ung thư trên thế giới",
+        "C": "Một số yếu tố được ghi nhận là có liên quan đến ung thư tuyến tiền liệt bao gồm: di truyền trong phạm vi gia đình, tuổi già, yếu tố chủng tộc, chế độ ăn nhiều mỡ, phơi nhiễm với hóa chất trong thuốc lá và các kỹ nghệ đúc kim loại nặng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Câu nào sau đây ĐÚNG:",
+      "options": {
+        "A": "95 % ung thư tuyến tiền liệt là Adenocarcinoma",
+        "B": "H - PIN được xem như là tổn thương tiền ung thư",
+        "C": "70% trường hợp CaP có nguồn gốc từ vùng ngoại vi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Về phương diện thực hành, Mc Neal chia tiền liệt tuyến thành mấy vùng:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Vùng nào là nơi xuất phát của ung thư tiền liệt tuyến nhiều nhất:",
+      "options": {
+        "A": "Vùng chuyển tiếp",
+        "B": "Vùng ngoại vi",
+        "C": "Vùng trung tâm",
+        "D": "Vùng mô đệm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Mạng bạch huyết quanh tiền liệt tuyến đổ về:",
+      "options": {
+        "A": "Các hạch chậu trong",
+        "B": "Các hạch chậu ngoài",
+        "C": "Các hạch trước xương cùng",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Tiền liệt tuyến được cố định bởi:",
+      "options": {
+        "A": "Bàng quang và hoành niệu dục",
+        "B": "Cân Denonviliers",
+        "C": "Dây chằng mu – tiền liệt tuyến",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Vùng nào có tỉ lệ mắc bệnh mắc bệnh ung thư tiền liệt tuyến thấp nhất:",
+      "options": {
+        "A": "Châu Á",
+        "B": "Bắc Mỹ",
+        "C": "Châu Phi",
+        "D": "Vùng Scandinavi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Theo Ries và cs (2004), độ tuổi mắc bệnh ung thư tiền liệt tuyến nhiều nhất là:",
+      "options": {
+        "A": "Dưới 60 tuổi",
+        "B": "60 – 64 tuổi",
+        "C": "65 – 69 tuổi",
+        "D": "70 – 74 tuổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Các yếu tố nguy cơ của ung thư tuyến tiền liệt bao gồm yếu tố nào sau đây:",
+      "options": {
+        "A": "Thiến trước 40 tuổi",
+        "B": "Chủng tộc da đen",
+        "C": "Chủng tộc châu Á",
+        "D": "Tuổi trẻ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Điều nào sau đây là đúng về bệnh ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "10% đàn ông Mỹ bị",
+        "B": "Đây là nguyên nhân phổ biến nhất gây tử vong do ung thư ở nam giới",
+        "C": "Tỷ lệ mắc bệnh đang giảm",
+        "D": "Nó chiếm khoảng 30% tất cả các bệnh ung thư ở nam giới Mỹ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Phát biểu nào sau đây là đúng với bệnh ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Điểm Gleason 3 + 3 mô tả một khối u biệt hóa kém",
+        "B": "65% bệnh nhân có điểm Gleason 5 - 7 sẽ chết vì ung thư tuyến tiền liệt trong vòng 15 năm",
+        "C": "PSA> 50ng / ml thường liên quan đến di căn xương xa",
+        "D": "T2 mô tả một khối u đã kéo dài qua nang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đánh giá giai đoạn ung thư tuyến tiền liệt theo UICC 2002 TMN:",
+      "options": {
+        "A": "T2b là u còn trong tuyến tiền liệt, lan hơn ½ thùy, chưa lan 2 thùy",
+        "B": "T3b là u lan ra ngoài vỏ bao",
+        "C": "T1c là ung thư tuyến tiền liệt phát hiện bằng sinh thiết",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Thang điểm Gleason thường dùng để đánh giá độ biệt hóa của ung thư tuyến tiền liệt",
+        "B": "Thường ung thư tuyến tiền liệt hay di căn vào hạch và xương",
+        "C": "Xương bị di căn theo thứ tự gồm cột sống, xương chậu, xương đùi, cột sống ngực, xương sườn, xương ức, xương sọ và xương cánh tay",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Hệ thống phân độ Gleason, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Được ưa chuộng và sử dụng rộng rãi nhất hiện nay trong việc phân độ mô học carcinôm tuyến của tiền liệt tuyến",
+        "B": "Thang điểm Gleason được tính bằng cách cộng hai độ mô học chiếm tỉ lệ nhiều nhất với nhau",
+        "C": "Thang điểm có giá trị từ 2 – 10 điểm",
+        "D": "Dựa vào đặc điểm nhân tế bào để phân độ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Một bệnh nhân thăm khám trực tràng không nghi ngờ ung thư, chẩn đoán hình ảnh bình thường, tình cờ phát hiện ung thư tiền liệt tuyến qua cắt đốt nội soi với hơn 5% các mảnh cắt là ung thư, theo phân loại TNM bệnh nhân này thuộc giai đoạn:",
+      "options": {
+        "A": "T1a",
+        "B": "T1b",
+        "C": "T2a",
+        "D": "T2b"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "FPSA – PSA tự do trong máu người bị ung thư TLT so với người bình thường:",
+      "options": {
+        "A": "Cao hơn",
+        "B": "Thấp hơn",
+        "C": "Không có giá trị lâm sàng",
+        "D": "Chọn B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "PSA khi thử máu thường là loại kết hợp, < 4ng/mL là bình thường:",
+      "options": {
+        "A": "PSA tăng sau giao hợp",
+        "B": "PSA > 10 nên chụp MRI",
+        "C": "Tất cả đúng",
+        "D": "Nên thử cho tất cả nam > 50 tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Mục tiêu chính của khám trực tràng trong đánh giá người đàn ông với LUTS nghi do TLT là:",
+      "options": {
+        "A": "Ước tính thể tích tuyến tiền liệt",
+        "B": "Đánh giá sự tiết dịch tuyến tiền liệt.",
+        "C": "Xác định nốt cứng TLT xem có cần làm MRI loại trừ ung thư.",
+        "D": "Xác định trương lực trực tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "CHỌN CÂU ĐÚNG về PSA:",
+      "options": {
+        "A": "Chẩn đoán bệnh ung thư tuyến tiền liệt hoàn toàn dựa vào PSA/máu",
+        "B": "PSA tự do nằm trong khoảng từ 15 - 25% là có khả năng bị ung thư tuyến tiền liệt",
+        "C": "PSA có nhiệm vụ làm đặc tinh dịch lúc phóng tinh",
+        "D": "Nhịp độ tăng PSA (PSA velocity) tăng > 0. 75mg/ml/năm là chắc chắn có ung thư tuyến tiền liệt"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "CHỌN CÂU ĐÚNG về ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Sinh thiết qua trực tràng hoặc tầng sinh môn cho độ chính xác cao mà không cần sự hướng dẫn của siêu âm trực tràng (TRUS)",
+        "B": "Việc chẩn đoán bệnh bao gồm bệnh sử, DRE, PSA, sinh thiết dưới hướng dẫn siêu âm trực tràng",
+        "C": "Chẩn đoán giai đoạn bệnh và độ xâm lấn dựa vào CT, MRI",
+        "D": "Điểm Gleason từ 8 - 9 là ung thư biệt hóa vừa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "PSA > 100ng/ml thì hầu như chắc chắn là ung thư tuyến tiền liệt và phải can thiệp khẩn",
+        "B": "Sinh thiết tuyến tiền liệt bằng kim qua trực tràng ra kết quả lành tính là chắc chắn không có bệnh ung thư tuyến tiền liệt",
+        "C": "Siêu âm trực tràng đánh giá xâm lấn tại chỗ kém hơn siêu âm thông thường",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Các xét nghiệm dùng để chẩn đoán sớm ung thư tiền liệt tuyến:",
+      "options": {
+        "A": "Thăm khám trực tràng bằng tay, siêu âm ngả trực tràng, xạ hình xương",
+        "B": "PSA, sinh thiết tiền liệt tuyến, chụp cắt lớp điện toán",
+        "C": "Thăm khám trực tràng bằng tay, PSA, chụp cộng hưởng từ",
+        "D": "Thăm khám trực tràng bằng tay, PSA, sinh thiết tiền liệt tuyến dưới hướng dẫn của siêu âm ngả trực tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Tầm soát ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Nên tầm soát bệnh từ 50 tuổi trở lên, lưu ý người da đen, tiền căn gia đình bị ung thư tuyến tiền liệt",
+        "B": "Có thể ngưng tầm soát ở bệnh nhân > 75 tuổi",
+        "C": "Chiến lược tầm soát bao gồm PSA. máu và DRE định kỳ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Câu nào sau đây ĐÚNG:",
+      "options": {
+        "A": "95 % ung thư tuyến tiền liệt là Adenocarcinoma",
+        "B": "H - PIN được xem như là tổn thương tiền ung thư",
+        "C": "70% trường hợp CaP có nguồn gốc từ vùng ngoại vi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Khi sinh thiết tuyến tiền liệt qua trực tràng dưới hướng dẫn siêu âm:",
+      "options": {
+        "A": "Chỉ nên sinh thiết tổn thương tăng âm",
+        "B": "Sinh thiết sáu mẫu (Sextant biopsy) là phương pháp chuẩn trong chẩn đoán ung thư tuyến tiền liệt",
+        "C": "Sinh thiết ban đầu nên bao gồm cả vùng chuyển tiếp trong mọi trường hợp vì vùng này có tỷ lệ cao ung thư",
+        "D": "Sinh thiết hệ thống tối thiểu 12 mẫu đang được khuyến cáo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Câu nào ĐÚNG về sinh thiết TRUS/MRI fusion:",
+      "options": {
+        "A": "Phải thực hiện trong buồng MRI (in - bore MRI)",
+        "B": "Phải chụp MRI 24 giờ sau sinh thiết tuyến tiền liệt",
+        "C": "Sinh thiết TRUS/MRI fusion dựa vào hình ảnh kết hợp của MRI và TRUS tại thời điểm sinh thiết",
+        "D": "Dựa vào phương pháp được gọi là “kết hợp nhận thức”"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "CHỌN CÂU ĐÚNG về PSA:",
+      "options": {
+        "A": "Chẩn đoán bệnh ung thư tuyến tiền liệt hoàn toàn dựa vào PSA/máu",
+        "B": "PSA có nhiệm vụ làm đặc tinh dịch lúc phóng tinh",
+        "C": "Khi PSA > 10 thì nên chụp MRI.",
+        "D": "Khi PSA > 10 thì chắc là BN đã bị K TLt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Công thức chuẩn để chẩn đoán K TLT đang tiến triển:",
+      "options": {
+        "A": "PSA + MRI + Gleason > 7",
+        "B": "PSA + Echo + xạ hình xương",
+        "C": "PSA + Echo + sinh thiết TLT qua siêu âm ngả trực tràng",
+        "D": "PSA + MRI + Gleason < 6"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Thăm trực tràng (DRE) sẽ đẩy PSA từ các tuyến vào máu, làm PSA tăng giả tạo Do đó nên xét nghiệm nồng độ PSA vào lúc:",
+      "options": {
+        "A": "Trước khi thử nước tiểu",
+        "B": "Không quan hệ tình dục 2 - 3 ngày trước thử",
+        "C": "Trước khi thực hiện DRE",
+        "D": "Chọn B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Thử PSA cho các ông > 50 tuổi, ta chọn:",
+      "options": {
+        "A": "Total PSA",
+        "B": "Free PSA",
+        "C": "Conjugated or Complex PSA",
+        "D": "PSA velocity"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Dấu ấn sinh học nào sau đây có độ đặc hiệu cao nhất trong phát hiện sự hiện của ung thư tuyến tiền liệt ở bệnh nhân có tăng PSA:",
+      "options": {
+        "A": "PCA3",
+        "B": "TMPRSS2:ERG",
+        "C": "fPSA",
+        "D": "PHI"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Điền vào chỗ trống: Sau khi điều trị bằng enasteride, PSA huyết thanh ____ và % PSA tự do nên ___:",
+      "options": {
+        "A": "Tăng – không đổi",
+        "B": "Tăng – tăng",
+        "C": "Giảm – không đổi",
+        "D": "Giảm – giảm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "PSA đặc hiệu cho tình trạng nào của tuyến tiền liệt:",
+      "options": {
+        "A": "Bệnh lý chung",
+        "B": "Ung thư",
+        "C": "Tăng sinh",
+        "D": "Không tình trạng nào ở trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "So với lượng PSA trong mô tuyến tiền liệt; lượng hK2 trong mô tuyến tiền liệt:",
+      "options": {
+        "A": "Tăng trong mô ung thư tuyến tiền liệt biệt hóa tốt",
+        "B": "Tăng trong mô ung thư tuyến tiền liệt biệt hóa kém",
+        "C": "Giảm trong mô ung thư tuyến tiền liệt biệt hóa tốt",
+        "D": "Giảm trong mô ung thư tuyến tiền liệt biệt hóa kém"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Tổn thương tăng âm trong tuyến tiền liệt do tình trạng nào sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Viêm tuyến tiền liệt hạt (granulomatous prostatitis)",
+        "B": "Vùng chuyển tiếp, nốt của tăng sinh lành tính tuyến tiền liệt",
+        "C": "Ung thư tuyến tiền liệt",
+        "D": "Bệnh lý máu ác tính"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Những phương thức nào hiện nay đang được sử dụng để đánh giá mức độ bệnh của bệnh nhân ung thư tuyến tiền liệt gồm:",
+      "options": {
+        "A": "DRE",
+        "B": "PSA huyết thanh",
+        "C": "Xạ hình xương",
+        "D": "Tất cả các phương thức trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Phương pháp nào sau đây có giá trị tiên đoán dương tính cao nhất trong chẩn đoán ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "PSA",
+        "B": "Digital rectal exam (DRE)",
+        "C": "Transrectal ultrasonography (TRUS)",
+        "D": "Combination of DRE and TRUS"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Điều nào sau đây được khuyến cáo về khi xét nghiệm PSA tăng:",
+      "options": {
+        "A": "Xét nghiệm lại sau soi bàng quang",
+        "B": "Điều trị 2 tuần vuoroquinolones, sau đó xét nghiệm lại PSA",
+        "C": "Điều trị 4 tuần doxycyclin, sau đó xét nghiệm lại PSA",
+        "D": "Xét nghiệm lại PSA sau theo dõi một thời gian"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Ở nam giới bị ung thư tuyến tiền liệt nguy cơ thấp được theo dõi tích cực:",
+      "options": {
+        "A": "Theo dõi lâu dài, tiến triển cục bộ của bệnh dẫn đến bế tắc dòng ra, bí tiểu và thận ứ nước là thường gặp",
+        "B": "Điều trị chậm trễ ít có khả năng hiệu quả",
+        "C": "Khoảng 40% sẽ có dấu hiệu cho điều trị trước 10 nhiều năm",
+        "D": "Khả năng di căn của ung thư tuyến tiền liệt cấp thấp là 0, 5% đến 5% sau 15 năm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Dấu hiệu nào sau đây được xem là TLT nghi ung thư khi thăm trực tràng:",
+      "options": {
+        "A": "Tiền liệt tuyến mật độ như sụn cánh mũi",
+        "B": "TLT có nhân cứng",
+        "C": "TLT đau, phập phều",
+        "D": "Tất cả đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Trong chẩn đoán ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Hầu hết bệnh nhân có PSA> 4ng / ml sẽ bị ung thư tuyến tiền liệt",
+        "B": "Các triệu chứng tắc nghẽn đường tiết niệu rất gợi ý",
+        "C": "Sinh thiết thường bằng chọc hút kim nhỏ qua siêu âm ngả trực tràng",
+        "D": "Tất cả bệnh nhân nên khám trực tràng bằng tay (DRE)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "PSA 20 ng/mL ở BN nam 70 tuổi có TLT 80g:",
+      "options": {
+        "A": "Có thể bình thường",
+        "B": "Nên chụp MRI",
+        "C": "Nên sinh thiết qua siêu âm ngả trực tràng dù chưa làm MRI",
+        "D": "Nên thử CRP"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "CHỌN CÂU ĐÚNG về điều trị ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Chỉ có phẫu thuật mới là phương pháp điều trị khỏi bệnh",
+        "B": "Với các loại ung thư đã quá chỉ định điều trị thì phương pháp hỗ trợ duy nhất là cắt 2 tinh hoàn (castration)",
+        "C": "Với các trường hợp đau xương do ung thư tuyến tiền liệt di căn xương thì chỉ có thể can thiệp giảm đau như: xạ trị, thuốc,.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Hướng dẫn điều trị ung thư tuyến tiền liệt theo Guidelines 2006:",
+      "options": {
+        "A": "Hướng dẫn này chỉ dựa vào Guideline là chủ yếu dựa vào TMN",
+        "B": "Với bệnh nhân bị ung thư tuyến tiền liệt mà PSA > 30 mg/ml thì phải xạ hình xương cho dù không có đau xương",
+        "C": "Với bướu tuyến tiền liệt có TMN giai đoạn M2 thì xạ trị là lựa chọn ưu tiên",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Tầm soát ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Nên tầm soát bệnh từ 50 tuổi trở lên, lưu ý người da đen, tiền căn gia đình bị ung thư tuyến tiền liệt",
+        "B": "Có thể ngưng tầm soát ở bệnh nhân > 75 tuổi",
+        "C": "Chiến lược tầm soát bao gồm PSA. máu và DRE định kỳ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Theo dõi sau điều trị triệt để ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Nồng độ PSA > 0, 2ng/ml là dấu hiệu của tái phát tại chỗ hoặc thất bại điều trị",
+        "B": "Sờ thấy hạch kèm tăng PSA là dấu hiệu tái phát tại chỗ",
+        "C": "Việc xác định tái phát tại chỗ bằng siêu âm trực tràng chỉ thực hiệu khi kết quả có khả năng làm thay đổi phương án điều trị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Biến chứng thường hay gặp nhất sau sinh thiết tiền liệt tuyến:",
+      "options": {
+        "A": "Nhiễm trùng",
+        "B": "Bí tiểu",
+        "C": "Tiểu máu",
+        "D": "Xuất tinh máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Phương pháp điều trị hợp lý đối với ung thư tiền liệt tuyến còn khu trú CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xạ trị",
+        "B": "Theo dõi và chờ đợi",
+        "C": "Cắt tiền liệt tuyến toàn bộ",
+        "D": "Hóa trị"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Biến chứng sau phẫu thuật cắt tiền liệt tuyến toàn bộ:",
+      "options": {
+        "A": "Viêm tắc tĩnh mạch sâu",
+        "B": "Nhiễm trùng vết mổ",
+        "C": "Tiểu không kiểm soát",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Theo dõi sau điều trị triệt để ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Nồng độ PSA > 0, 2ng/ml là dấu hiệu của tái phát tại chỗ hoặc thất bại điều trị",
+        "B": "Sờ thấy hạch kèm tăng PSA là dấu hiệu tái phát tại chỗ",
+        "C": "Việc xác định tái phát tại chỗ bằng siêu âm trực tràng chỉ thực hiệu khi kết quả có khả năng làm thay đổi phương án điều trị",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Việc chuyển đổi từ giám sát chủ động sang theo dõi chờ đợi phải được dựa trên:",
+      "options": {
+        "A": "Hơn 10 năm ổn định về mặt giám sát",
+        "B": "Hơn 2 lần sinh thiết âm tính kế tiếp và MRI âm tính",
+        "C": "Tuổi thọ ước tính khoảng < 5 đến 7 năm",
+        "D": "Có đồng bệnh tim mạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Đối với những bệnh nhân đang theo dõi, yếu tố kích hoạt can thiệp nên là:",
+      "options": {
+        "A": "Thời gian nhân đôi PSA ngắn (< 3 năm) hoặc vận tốc PSA > 2.0 / năm",
+        "B": "Tiến triển về kích thước tổn thương hoặc độ dễ thấy trên MRI",
+        "C": "Tiến triển mức độ mô học",
+        "D": "Tiến triển thể tích của GG 1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Vị trí thường gặp nhất cho biên phẫu thuật dương tính là gì và khi nào điều này xảy ra:",
+      "options": {
+        "A": "Mặt bên sau; trong quá trình giải phóng bó mạch thần kinh",
+        "B": "Sau; khi tuyến tiền liệt được tách ra khỏi trực tràng",
+        "C": "Vùng đỉnh; trong quá trình phân tách cơ thắt ngoài niệu đạo - phức hợp tĩnh mạch lưng dương vật",
+        "D": "Cổ bàng quang; trong quá trình tách tuyến tiền liệt khỏi bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Với phẫu thuật nội soi cắt tuyến tiền liệt / phẫu thuật nội soi cắt tuyến tiền liệt có hỗ trợ robot, một mũi khâu liên tục cho nối tận tận bàng quang niệu đạo:",
+      "options": {
+        "A": "Tránh tiểu tiện không tự chủ",
+        "B": "Có tỷ lệ co thắt cổ bàng quang cao",
+        "C": "Có thể được thực hiện chỉ với một nút duy nhất",
+        "D": "Yêu cầu một ống thông trong ít nhất 2 tuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Với phẫu thuật nội soi cắt tuyến tiền liệt / phẫu thuật nội soi cắt tuyến tiền liệt có hỗ trợ robot, tỉ lệ margin dương tính không bị ảnh hưởng bởi:",
+      "options": {
+        "A": "Kỹ thuật phẫu thuật",
+        "B": "Lựa chọn bệnh nhân",
+        "C": "Phương pháp phân tích bệnh học",
+        "D": "Phơi nhiễm trong phúc mạc so với ngoài phúc mạc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Khi được điều trị bằng xạ trị đơn thuần, bệnh nhân ung thư tuyến tiền liệt nguy cơ cao có PSA - 5 năm không tăng thì tỷ lệ sống còn khoảng:",
+      "options": {
+        "A": "0.75",
+        "B": "0.6",
+        "C": "0.33",
+        "D": "0.1"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Trong hai thử nghiệm lớn chọn ngẫu nhiên những bệnh nhân có nguy cơ cao và ung thư tuyến tiền liệt tiến triển tại chỗ với ADT so với không xạ trị, việc bổ sung xạ trị cải thiện kết quả gì tuyệt đối từ 8% đến 10%:",
+      "options": {
+        "A": "Tỷ lệ sống không tái phát sinh hóa",
+        "B": "Tỷ lệ sống không tái phát lâm sàng",
+        "C": "Sống sót không di căn",
+        "D": "Sống còn chung"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Làm chết tế bào tiền liệt tuyến có khả năng xảy ra hoàn toàn trong một lần đông lạnh chu kỳ khi nhiệt độ mô đạt:",
+      "options": {
+        "A": "20°C",
+        "B": "0°C",
+        "C": "−20°C",
+        "D": "−40°C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Siêu âm hội tụ cường độ cao (HIFU) có tác dụng gì lên mô tuyến tiền liệt:",
+      "options": {
+        "A": "Sự phân mảnh mô với sự phá vỡ cấu trúc mạch máu",
+        "B": "Đông máu hoại tử",
+        "C": "Tổn thương hạt nhân",
+        "D": "Xâm thực"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Ở nam giới bị ung thư tuyến tiền liệt tiến triển tại chỗ/ nguy cơ cao, hầu hết điều trị hiệu quả trong số các lựa chọn sau là:",
+      "options": {
+        "A": "Cận xạ trị + xạ trị ngoài",
+        "B": "Triệt androgen tân hỗ trợ + xạ trị ngoài",
+        "C": "Triệt androgen tân hỗ trợ + xạ trị ngoài + triệt androgen hỗ trợ",
+        "D": "Triệt androgen đồng thời cộng với xạ trị ngoài"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "CHỌN CÂU ĐÚNG về ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Khi Gleason ≤ 6 thì chỉ thử lại PSA mỗi 3 tháng",
+        "B": "Khi Gleason > 7 thì phải can thiệp tối ưu",
+        "C": "Khi bướu T4 thì cần xạ bổ trợ.",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Tương quan mạnh giữa thể tích tuyến tiền liệt và:",
+      "options": {
+        "A": "PSA",
+        "B": "IPSS.",
+        "C": "Đỉnh tốc độ dòng chảy nước tiểu Qmax.",
+        "D": "Lượng nước tiểu tồn lưu (PVR)."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Biến chứng sau phẫu thuật cắt TLT tận gốc do K TLT:",
+      "options": {
+        "A": "Viêm tắc tĩnh mạch sâu",
+        "B": "Tiểu không kiểm soát",
+        "C": "Rối loạn cương",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Vú lớn khi điều trị ung thư tiền liệt tuyến do:",
+      "options": {
+        "A": "Điều trị bằng ~nastreride",
+        "B": "Điều trị bằng estrogen",
+        "C": "Điều trị bằng các thuốc kháng androgen",
+        "D": "Chọn a&b"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Tiểu không tự chủ sau cắt tuyến tiền liệt tận gốc:",
+      "options": {
+        "A": "Tổn thương cơ thắt trong",
+        "B": "Mất ổn định detrusor",
+        "C": "Tổn thương thần kinh cương",
+        "D": "Tổn thương cơ thắt trơn trên ụ núi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "K TLT, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gleason 3 + 3 là ung thư đang tiến triển",
+        "B": "Gleason 3 + 3 là ung thư đang ngủ yên",
+        "C": "T3a bướu 80g thì xạ không hiệu quả",
+        "D": "Tiên lượng sống cho Gleason 3 + 3 là xấu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "K TLT, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Gleason 3 + 3 là ung thư đang ngủ yên",
+        "B": "T3a bướu 80g thì xạ không hiệu quả",
+        "C": "Tiên lượng sống cho Gleason 3 + 3 là xấu",
+        "D": "Tất cả đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Phát biểu nào sau đây là SAI trong điều trị ung thư tuyến tiền liệt:",
+      "options": {
+        "A": "Theo dõi bằng PSA hàng tháng là tích cực",
+        "B": "Cắt tuyến tiền liệt đã được chứng minh là vượt trội hơn so với xạ trị ở bước T3b",
+        "C": "Xạ trị gây liệt dương ở 50% bệnh nhân",
+        "D": "Cắt tuyến tiền liệt dẫn đến tiểu tiện không tự chủ trong thời gian dài ở 5% bệnh nhân"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Tác dụng phụ của điều trị bằng hormone hiếm khi bao gồm tác dụng nào sau đây:",
+      "options": {
+        "A": "Nóng bừng mặt",
+        "B": "Mất ham muốn tình dục",
+        "C": "Loãng xương",
+        "D": "Ức chế tủy"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Triệu chứng nào sau đây hiếm gặp ở bệnh nhân ung thư tuyến tiền liệt đang tiến triển:",
+      "options": {
+        "A": "Thiếu máu có triệu chứng",
+        "B": "Bí tiểu",
+        "C": "Rối loạn chức năng tình dục",
+        "D": "Ói ra máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Ung thư TLT có thể gây:",
+      "options": {
+        "A": "Đái máu",
+        "B": "Tiểu khó",
+        "C": "Đau lưng",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Ung thư TLT có thể gây:",
+      "options": {
+        "A": "Vô niệu",
+        "B": "Tiểu khó",
+        "C": "Bí tiểu",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "PSA > 10 cần chụp MRI và hội chẩn làm sinh thiết Thuốc nào sau đây làm giảm nồng độ PSA nếu dùng 6 - 12 tháng:",
+      "options": {
+        "A": "Dutasteride",
+        "B": "Finasteride",
+        "C": "Avodart",
+        "D": "Tadenan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "PSA > 10ng/mL cần chụp MRI và hội chẩn làm sinh thiết Thuốc nào sau đây làm giảm nồng độ PSA nếu dùng 6 - 12 tháng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dutasteride",
+        "B": "Finasteride",
+        "C": "Avodart",
+        "D": "Chọn A và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "BN có PSA 20 ng/mL, nhưng MRI không thấy tổn thương nghi ung thư và sinh thiết (-). Ta gọi PSA tăng này là:",
+      "options": {
+        "A": "Dương tính thật",
+        "B": "Dương tính giả",
+        "C": "Âm tính thật",
+        "D": "Âm tính giả"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Một khi PSA < 4ng/mL, ta tin tưởng là BN 95% không có ung thư TLT đang tiến triển Ta gọi đây là:",
+      "options": {
+        "A": "Tính nhạy cao",
+        "B": "Tính đặc hiệu cao",
+        "C": "Tính nhạy thấp",
+        "D": "Tính đặc hiệu thấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Khi Bn ung thư TLT được xếp vào nhóm theo dõi - watchful, nghĩa là:",
+      "options": {
+        "A": "Thử PSA mỗi 3 tháng",
+        "B": "Siêu âm mỗi 3 tháng",
+        "C": "Hospice",
+        "D": "Palliative"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Khi BN ung thư TLT được BS chỉ định mổ cắt tận gốc, nghĩa là:",
+      "options": {
+        "A": "Bệnh giai đoạn sớm",
+        "B": "Bệnh còn tiên lượng tốt",
+        "C": "Khả năng bệnh sống 10 năm nữa",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Xạ cứu trợ trong ung thư TLT là:",
+      "options": {
+        "A": "Xạ trước mổ",
+        "B": "Xạ sau mổ",
+        "C": "Xạ khi phát hiện bướu tái phát sau mổ",
+        "D": "Tất cả sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Điều trị Hospice trong ung thư TLT nghĩa là:",
+      "options": {
+        "A": "Ung thư đã di căn",
+        "B": "Ung thư những ngày cuối đời",
+        "C": "Ung thư di căn xương chỉ còn xạ trị triệu chứng",
+        "D": "Ung thư T4N1M1"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Hóa tân bổ trợ trong ung thư TLT là:",
+      "options": {
+        "A": "Cho thuốc hóa trị ung thư trước mổ",
+        "B": "Cho thuốc hóa trị ung thư sau mổ",
+        "C": "Chỉ cho thuốc hóa trị không làm gì thêm",
+        "D": "Cho thuốc hormone trị ung thư"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Xạ trị liệu trong ung thư TLT là:",
+      "options": {
+        "A": "Ung thư giai đoạn sớm",
+        "B": "Ung thư giai đoạn muộn",
+        "C": "Ung thư có Gleason > 7 giai đoạn sớm nhưng thể trạng quá xấu",
+        "D": "Chọn B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Xạ trị liệu trong ung thư TLT là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ung thư giai đoạn sớm",
+        "B": "Ung thư giai đoạn muộn",
+        "C": "Ung thư có Gleason > 7 giai đoạn sớm nhưng thể trạng quá xấu",
+        "D": "Ung thư đã di căn xa"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Xạ trị liệu trong ung thư TLT được chọn cho bệnh:",
+      "options": {
+        "A": "Ung thư giai đoạn sớm",
+        "B": "Ung thư giai đoạn muộn",
+        "C": "Ung thư T2a có Gleason 9, thể trạng tốt",
+        "D": "Ung thư T2a có Gleason 6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Xạ trị liệu trong ung thư TLT là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ung thư giai đoạn sớm, thể trạng tốt",
+        "B": "Ung thư T2a có Gleason 9, thể trạng tốt",
+        "C": "Ung thư T2a có Gleason 6",
+        "D": "Chọn A, B, C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Hormon liệu pháp:",
+      "options": {
+        "A": "Chỉ dùng cho ung thư TLT",
+        "B": "Cắt 2 tinh hoàn cũng là hormone liệu pháp",
+        "C": "Ung thư TLT uống estrogen gọi là thiến nội khoa",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Cắt 2 tinh hoàn + xạ trị điều trị ung thư TLT:",
+      "options": {
+        "A": "Bắt buộc phải làm trước khi xạ trị",
+        "B": "Có thể cắt 2 tinh hoàn phẫu thuật vẫn xạ được",
+        "C": "Có thể cắt 2 tinh hoàn không phẫu thuật vẫn xạ được",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Cắt 2 tinh hoàn trong ung thư TLT, CHỌN CÂU SAI",
+      "options": {
+        "A": "Có thể cắt nội khoa",
+        "B": "Có thể cắt ngoại khoa",
+        "C": "Có thể không cắt",
+        "D": "Nên làm cho tất cả ung thư TLT"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Các PP Cắt 2 tinh hoàn trong ung thư TLT:",
+      "options": {
+        "A": "Cắt cổ điển",
+        "B": "Nạo chủ mô 2 bên (bitesticular pulpectomy)",
+        "C": "Uống Estrogen",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Thiến nội khoa trong ung thư TLT là:",
+      "options": {
+        "A": "Dùng hormone sinh dục nữ",
+        "B": "Dùng thuốc anti - androgen",
+        "C": "Dùng thuốc đối kháng LHRH",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Bệnh nhân nam, 59 tuổi, không triệu chứng, PSA/máu:29 ng/ml, siêu âm thấy khối giảm đậm độ trong tuyến tiền liệt quá ½ thùy phải, không lan ra ngoài. Sinh thiết ra adenocarcinoma tuyến tiền liệt Gleason 6 (3 + 3), phương pháp điều trị tốt nhất cho bệnh nhân này là:",
+      "options": {
+        "A": "Theo dõi và chờ đợi do bệnh nhân lớn tuổi",
+        "B": "Cắt 2 tinh hoàn do ung thư biệt hóa kém, PSA máu quá cao",
+        "C": "Cắt toàn phần tuyến tiền liệt",
+        "D": "Dùng hormon liệu pháp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Bệnh nhân nam,78 tuổi, không triệu chứng, PSA/máu:30 ng/ml, siêu âm thấy khối giảm đậm độ trong tuyến tiền liệt xâm lấn vỏ bao đến túi tinh. Sinh thiết ra adenocarcinoma tuyến tiền liệt Gleason 8 (5 + 3), phương pháp điều trị tốt nhất cho bệnh nhân này là:",
+      "options": {
+        "A": "Theo dõi và chờ đợi do bệnh nhân lớn tuổi",
+        "B": "Cắt 2 tinh hoàn do ung thư biệt hóa kém, PSA máu quá cao",
+        "C": "Cắt toàn phần tuyến tiền liệt",
+        "D": "Dùng hormon liệu pháp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Ung thư TLT T2a là:",
+      "options": {
+        "A": "Khối u < 2cm ở 1 thùy",
+        "B": "Khối u < 2cm ở 2 thùy",
+        "C": "Khối u > 2cm",
+        "D": "Khối u ăn ra túi tinh 1 bên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Ung thư TLT T3b là:",
+      "options": {
+        "A": "Khối u > 2cm ở 1 thùy",
+        "B": "Khối u > 2cm ở 2 thùy",
+        "C": "Khối u ăn ra túi tinh 2 bên",
+        "D": "Khối u ăn ra túi tinh 1 bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Gleason 3 + 4 là:",
+      "options": {
+        "A": "Ung thư tiến triển",
+        "B": "Ung thư đang ngủ",
+        "C": "Ung thư đã di căn",
+        "D": "Tất cả sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Phương án tốt nhất ở BN này là:",
+      "options": {
+        "A": "Chờ đợi không làm gì, chỉ thử PSA mỗi tháng",
+        "B": "Mổ mở cắt TLT tận gốc",
+        "C": "Mổ nội soi laparoscopic cắt TLT tận gốc",
+        "D": "Chọn B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Phương án tốt nhất ở BN này là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chờ đợi không làm gì, chỉ thử PSA mỗi tháng",
+        "B": "Mổ mở cắt TLT tận gốc",
+        "C": "Mổ nội soi laparoscopic cắt TLT tận gốc",
+        "D": "Mổ Robot cắt TLT tận gốc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Biến chứng có thể có ở BN này:",
+      "options": {
+        "A": "Tiểu không kiểm soát",
+        "B": "Liệt dương",
+        "C": "Viêm mào tinh hoàn - tinh hoàn",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "BN nam 65 tuổi, TLT 50g được chẩn đoán K TLT T2aN0Mx. PSA trước mổ 14ng/mL. Gleason 3 + 4. ASA 1. BN được mổ mở cắt TLT tận gốc bảo tồn thần kinh cương. Hai năm sau BN bị tăng PSA lên 6ng/mL. Siêu âm ngả trực tràng và MRI thấy u tái phát BN được chỉ định xạ trị:",
+      "options": {
+        "A": "Đây là xạ điều trị.",
+        "B": "Đây là xạ cứu vớt",
+        "C": "Đây là xạ bổ trợ",
+        "D": "Đây là xạ giảm nhẹ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Bệnh nhân vào viện vì tiểu nhiều lần cả ngày lẫn đêm, phải rặn mới tiểu được, thăm trực tràng ghi nhận vị trí 12 giờ có khối to, bề mặt sần sùi, cứng như đá. Kết quả PSA là 270ng/mL. Để khẳng định chẩn đoán, cận lâm sàng nên được lựa chọn là:",
+      "options": {
+        "A": "Sinh thiết tiền liệt tuyến",
+        "B": "PET scan",
+        "C": "Siêu âm qua ngã trực tràng",
+        "D": "Xạ hình xương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân nam 68 tuổi đến khám vì tiểu khó kéo dài. PSA toàn phần là 12 ng/mL, tỷ lệ PSA tự do/ toàn phần là 10%. Khám trực tràng ghi nhận tuyến tiền liệt to, ranh giới không rõ, mật độ cứng. Cận lâm sàng phù hợp nhất cần thực hiện tiếp theo để chẩn đoán xác định là",
+      "options": {
+        "A": "Theo dõi PSA sau 6 tháng và tái khám",
+        "B": "Chụp MRI tuyến tiền liệt không cần sinh thiết",
+        "C": "Siêu âm bụng tổng quát",
+        "D": "Sinh thiết tuyến tiền liệt qua trực tràng dưới hướng dẫn siêu âm"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

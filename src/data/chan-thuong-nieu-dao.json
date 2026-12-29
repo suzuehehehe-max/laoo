@@ -1,0 +1,1269 @@
+{
+  "id": "chan-thuong-nieu-dao",
+  "title": "Chấn thương niệu đạo",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/CHẤN_THƯƠNG_NIỆU_ĐẠO_Ngoại_bệnh_lý_III_105_câu_hỏi.pdf",
+  "totalQuestions": 105,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Ý nào sau đây sai về niệu đạo trước:",
+      "options": {
+        "A": "Đi từ lỗ sáo niệu đạo hành, ở phía sau hậu môn",
+        "B": "Có vật xốp bao bọc",
+        "C": "Khi bị thương tổn thường chảy nhiều máu",
+        "D": "Niệu đạo trước chia 2 phần"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Niệu đạo trước gồm:",
+      "options": {
+        "A": "Niệu đạo tầng sinh môn đi từ gốc dương vật đến phía trước hậu môn, là phần di động",
+        "B": "Niệu đạo dương vật: phần cố định nên dễ tổn thương",
+        "C": "Niệu đạo dương vật: phần di động nên ít bị tổn thương",
+        "D": "Niệu đạo tầng sinh môn là phần ít gây tổn thương nhất"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Đặc điểm niệu đạo sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đi từ cổ bàng quang đến hành niệu đạo",
+        "B": "Được vật xốp bao bọc",
+        "C": "Có hai phần",
+        "D": "A và C đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Đặc điểm niệu đạo tuyến tiền liệt:",
+      "options": {
+        "A": "Có tuyến tiền liệt bao bọc xung quanh",
+        "B": "Có một cơ thắt trơn bao bọc",
+        "C": "Tất cả đều sai",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Ý nào sau đây đúng về cơ thắt trơn trên ụ núi:",
+      "options": {
+        "A": "Còn được gọi là cơ thắt trong cổ bàng quang",
+        "B": "Không có tác dụng giữ nước tiểu",
+        "C": "Giãn ra khi xuất tinh",
+        "D": "A và C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Cơ thắt nào có tác dụng rất quan trọng giúp tiểu có kiểm soát:",
+      "options": {
+        "A": "Cơ thắt trên ụ núi",
+        "B": "Cơ thắt dưới ụ núi",
+        "C": "Cơ thắt trong bàng quang",
+        "D": "A và C đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Đặc điểm niệu đạo màng:",
+      "options": {
+        "A": "Rất mỏng",
+        "B": "Có cơ thắt vân bao bọc",
+        "C": "Chui qua cân đáy chậu giữa",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Có mấy nguyên nhân gây chấn thương niệu đạo:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Chấn thương niệu đạo trước từ bên ngoài:",
+      "options": {
+        "A": "Do bệnh nhân ngã trên vật cứng",
+        "B": "Niệu đạo dương vật ít khi bị vỡ",
+        "C": "Không bị dập vùng tầng sinh môn",
+        "D": "Không có câu nào đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Chấn thương niệu đạo trước do chấn thương từ bên trong do, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hay gặp do đặt thông tiểu bị lạc đường nhất là các ống thông mềm",
+        "B": "Niệu đạo bị viêm loét, bị thủng",
+        "C": "Niệu đạo bị xơ hóa và hẹp,.",
+        "D": "Niệu đạo bị nhiễm trùng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Ý nào sau đây đúng về dập niệu đạo trước không hoàn toàn:",
+      "options": {
+        "A": "Bị dập ở phần bên trong, không dập ở phần vật xốp",
+        "B": "Dập phần bên trong do đặt ống thông tiểu lạc đường",
+        "C": "Có máu tụ ở tầng sinh môn",
+        "D": "Không có máu ra ở lỗ sáo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "CHỌN CÂU SAI về dập niệu đạo trước không hoàn toàn:",
+      "options": {
+        "A": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, có ra máu ở niệu đạo",
+        "B": "Dập phần trong, bệnh nhân có máu ra ở lỗ sáo, không có máu tụ ở tầng sinh môn",
+        "C": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, không có ra máu ở niệu đạo",
+        "D": "Có thể dập phần trong hoặc dập phần xốp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Nguyên nhân thường gặp chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Tai nạn giao thông",
+        "B": "Tai nạn lao động",
+        "C": "Câu A và B sai",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp thông thường:",
+      "options": {
+        "A": "Xương chậu gãy ở ngành chậu mu và ngồi mu một bên hoặc cả hai bên",
+        "B": "Chấn thương kín gây di lệch xương chậu",
+        "C": "Niệu đạo bị đứt đôi",
+        "D": "Mặt trước trực tràng bị rách"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp thông thường:",
+      "options": {
+        "A": "Chấn thương kín gây di lệch xương chậu",
+        "B": "Khối máu tụ ở vùng xương gãy, dưới phúc mạc lan ra quanh tuyến tiền liệt",
+        "C": "Niệu đạo bị đứt đôi",
+        "D": "Mặt trước trực tràng bị rách"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp thông thường:",
+      "options": {
+        "A": "Chấn thương kín gây di lệch xương chậu",
+        "B": "Niệu đạo bị đứt đôi",
+        "C": "Chấn thương niệu đạo không hoàn toàn còn một phần niệu đạo nối 2 đầu vỡ của niệu đạo và tuyến tiền liệt nếu ít bị di lệch",
+        "D": "Mặt trước trực tràng bị rách"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp thông thường:",
+      "options": {
+        "A": "Chấn thương kín gây di lệch xương chậu",
+        "B": "Niệu đạo bị đứt đôi",
+        "C": "Mặt trước trực tràng bị rách",
+        "D": "Vỡ niệu đạo hoàn toàn gây di lệch 2 đầu niệu đạo xa nhau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp chấn thương niệu đạo kết hợp với vỡ trực tràng phần dưới phúc mạc:",
+      "options": {
+        "A": "Xương chậu gãy ở ngành chậu mu và ngồi mu một bên hoặc cả hai bên",
+        "B": "Chấn thương kín gây di lệch xương chậu",
+        "C": "Khối máu tụ ở vùng xương gãy, dưới phúc mạc lan ra quanh tuyến tiền liệt",
+        "D": "Vỡ niệu đạo hoàn toàn gây di lệch 2 đầu niệu đạo xa nhau"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp chấn thương niệu đạo kết hợp với vỡ trực tràng phần dưới phúc mạc:",
+      "options": {
+        "A": "Xương chậu gãy ở ngành chậu mu và ngồi mu một bên hoặc cả hai bên",
+        "B": "Khối máu tụ ở vùng xương gãy, dưới phúc mạc lan ra quanh tuyến tiền liệt",
+        "C": "Niệu đạo bị đứt đôi",
+        "D": "Vỡ niệu đạo hoàn toàn gây di lệch 2 đầu niệu đạo xa nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp chấn thương niệu đạo kết hợp với vỡ trực tràng phần dưới phúc mạc:",
+      "options": {
+        "A": "Xương chậu gãy ở ngành chậu mu và ngồi mu một bên hoặc cả hai bên",
+        "B": "Khối máu tụ ở vùng xương gãy, dưới phúc mạc lan ra quanh tuyến tiền liệt",
+        "C": "Vỡ niệu đạo hoàn toàn gây di lệch 2 đầu niệu đạo xa nhau",
+        "D": "Mặt trước trực tràng bị rách"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Giải phẫu bệnh chấn thương niệu đạo sau trường hợp chấn thương niệu đạo kết hợp với vỡ trực tràng phần dưới phúc mạc:",
+      "options": {
+        "A": "Vỡ bàng quang, rách cơ vòng hậu môn",
+        "B": "Xương chậu gãy ở ngành chậu mu và ngồi mu một bên hoặc cả hai bên",
+        "C": "Khối máu tụ ở vùng xương gãy, dưới phúc mạc lan ra quanh tuyến tiền liệt",
+        "D": "Vỡ niệu đạo hoàn toàn gây di lệch 2 đầu niệu đạo xa nhau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Cơ thắt trơn trên ụ núi có tác dụng:",
+      "options": {
+        "A": "Giãn ra khi xuất tinh",
+        "B": "Co thắt lại khi xuất tinh",
+        "C": "Không hoạt động khi xuất tinh",
+        "D": "Co thắt lại khi đi tiểu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Cơ nào gây tiểu không kiểm soát khi bị tổn thương:",
+      "options": {
+        "A": "Cơ thắt trơn trên ụ núi",
+        "B": "Cơ thắt trơn dưới ụ núi",
+        "C": "Cơ thắt bên ụ núi",
+        "D": "Cơ nâng hậu môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Có mấy cơ chế chấn thương niệu đạo:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Ý nào sau đây sai về niệu đạo trước:",
+      "options": {
+        "A": "Đi từ lỗ sáo niệu đạo hành, ở phía trước hậu môn",
+        "B": "Có vật xốp bao bọc",
+        "C": "Khi bị thương tổn thường chảy nhiều máu",
+        "D": "Niệu đạo trước chia 3 phần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Ý nào sau đây sai về niệu đạo trước:",
+      "options": {
+        "A": "Đi từ lỗ sáo niệu đạo hành, ở phía trước hậu môn",
+        "B": "Có vật xốp bao bọc",
+        "C": "Khi bị thương tổn thường không chảy máu",
+        "D": "Niệu đạo trước chia 2 phần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Ý nào sau đây sai về niệu đạo trước:",
+      "options": {
+        "A": "Đi từ lỗ sáo niệu đạo hành, ở phía trước hậu môn",
+        "B": "Có vật hang bao bọc",
+        "C": "Khi bị thương tổn thường chảy nhiều máu",
+        "D": "Niệu đạo trước chia 2 phần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "CHỌN CÂU ĐÚNG về dập niệu đạo trước không hoàn toàn:",
+      "options": {
+        "A": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, có ra máu ở niệu đạo",
+        "B": "Dập phần trong, bệnh nhân có máu ra ở lỗ sáo, không có máu tụ ở tầng sinh môn",
+        "C": "Dập phần xốp, bệnh nhân không có khối máu tụ ở tầng sinh môn, không có ra máu ở niệu đạo",
+        "D": "Chỉ có dập phần trong"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "CHỌN CÂU ĐÚNG về dập niệu đạo trước không hoàn toàn:",
+      "options": {
+        "A": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, có ra máu ở niệu đạo",
+        "B": "Dập phần trong, bệnh nhân có máu ra ở lỗ sáo và có máu tụ ở tầng sinh môn",
+        "C": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, không có ra máu ở niệu đạo",
+        "D": "Chỉ có dập phần xốp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "CHỌN CÂU ĐÚNG về dập niệu đạo trước không hoàn toàn:",
+      "options": {
+        "A": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, có ra máu ở niệu đạo",
+        "B": "Dập phần trong, bệnh nhân có máu ra ở lỗ sáo và có máu tụ ở tầng sinh môn",
+        "C": "Dập phần xốp, bệnh nhân có khối máu tụ ở tầng sinh môn, và có ra máu ở niệu đạo",
+        "D": "Có thể dập phần trong hoặc dập phần xốp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Niệu đạo trước dập hoàn toàn, máu tụ ở tầng sinh môn quá nhiều sẽ lan đến:",
+      "options": {
+        "A": "Mặt ngoài hai đùi",
+        "B": "Mặt trong hai đùi",
+        "C": "1/3 trên mặt ngoài hai đùi",
+        "D": "1/3 giữa mặt ngoài hai đùi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Tụ máu tầng sinh môn quá nhiều, lan đến mặt trong hai đùi, hình thành:",
+      "options": {
+        "A": "Mảng máu tụ hình cánh chim",
+        "B": "Mảng máu tụ hình cánh bướm",
+        "C": "Mảng máu tụ hình cánh hoa",
+        "D": "Mảng máu tụ có hình dạng tùy thuộc vào vị trí và lượng máu lan đến"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Ý nào sau đây đúng về dập niệu đạo trước hoàn toàn:",
+      "options": {
+        "A": "Máu ra ở niệu đạo, có mảng máu tụ ở tầng sinh môn",
+        "B": "Nếu tụ máu nhiều sẽ lan đến mặt ngoài hai bên đùi",
+        "C": "Hình thành mảng máu tụ hình cánh bướm nếu máu tụ nhiều, bìu không căng to, không bầm tím",
+        "D": "Tất cả các câu trên đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Dập niệu đạo trước hoàn toàn kèm bí tiểu, bàng quang căng, nước tiểu rò rỉ thoát vào ổ máu tụ, sau 48h có mùi thối như:",
+      "options": {
+        "A": "Mùi rắn chết",
+        "B": "Mùi cá chết",
+        "C": "Mùi cóc chết",
+        "D": "Mùi tanh như trứng sống"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Lâm sàng điển hình của chấn thương niệu đạo trước:",
+      "options": {
+        "A": "Trường hợp điển hình, sau thấy đau chói tầng sinh môn, không có máu ra ở lỗ sáo",
+        "B": "Sau chấn thương bệnh nhân tiểu được nhưng rát buốt",
+        "C": "Thăm khám có máu ra ở miệng sáo",
+        "D": "Không có câu nào đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Thăm khám chấn thương niệu đạo trước điển hình, ta thấy:",
+      "options": {
+        "A": "Miệng sáo không có máu ra",
+        "B": "Tầng sinh môn có mảng máu bầm hình cánh bướm",
+        "C": "Miệng sáo có máu ra, tầng sinh môn không có mảng bầm",
+        "D": "Bìu sưng to, bầm tím nhưng không thấy mảng máu bầm hình cánh bướm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Dấu hiệu nào sau đây là triệu chứng chắc chắn có chấn thương niệu đạo trước:",
+      "options": {
+        "A": "Bìu sưng to bầm tím",
+        "B": "Bệnh nhân có ra máu ở lỗ sáo",
+        "C": "Dấu hiệu hình cánh bướm",
+        "D": "A và C đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Khám lâm sàng của chấn thương niệu đạo trước, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tầng sinh môn có mảng máu bầm tím hình cánh bướm",
+        "B": "Có thể có bìu sưng to bầm tím do tụ máu",
+        "C": "Lấy ngón tay ấn nhẹ vào điểm niệu đạo tầng sinh môn, bệnh nhân thấy đau nhói và có máu chảy ra ở niệu đạo",
+        "D": "Khám bàng quang không có cầu bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Lâm sàng chấn thương niệu đạo trước:",
+      "options": {
+        "A": "Thăm khám có máu ra ở miệng sáo",
+        "B": "Tầng sinh môn có mảng máu bầm tím hình cánh bướm",
+        "C": "Khám bàng quang sẽ có cầu bàng quang",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Triệu chứng lâm sàng chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Gãy cung trước xương chậu",
+        "B": "Đau và choáng (sốc)",
+        "C": "Bí tiểu",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Triệu chứng toàn thân chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Mạch nhanh",
+        "B": "Bí tiểu",
+        "C": "Khó thở",
+        "D": "Tăng huyết áp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Triệu chứng toàn thân chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Bí tiểu",
+        "B": "Huyết áp hạ",
+        "C": "Khó thở",
+        "D": "Mạch chậm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Triệu chứng toàn thân chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Bí tiểu",
+        "B": "Tăng huyết áp",
+        "C": "Mất máu và đau",
+        "D": "Đau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Dấu hiệu gãy xương chậu trong chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Đau chói ở ổ gãy xương khi ấn vào khớp mu",
+        "B": "Gấp và duỗi khung chậu thì bệnh nhân rất đau",
+        "C": "Có thể có máu tụ ở vùng tầng sinh môn",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Dấu hiệu gãy xương chậu trong chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Đau chói ở ổ gãy xương khi ấn vào khớp mu",
+        "B": "Dạng và khép khung chậu thì bệnh nhân rất đau",
+        "C": "Có thể có máu tụ ở vùng tầng sinh môn",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Dấu hiệu gãy xương chậu trong chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Đau chói ở ổ gãy xương khi ấn vào khớp cùng mu",
+        "B": "Gấp và duỗi khung chậu thì bệnh nhân rất đau",
+        "C": "Có thể có máu tụ ở vùng bẹn – bìu",
+        "D": "Tất cả sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Lâm sàng chấn thương niệu đạo trước, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thăm khám có máu ra ở miệng sáo",
+        "B": "Tầng sinh môn có mảng máu bầm tím hình cánh bướm",
+        "C": "Khám bàng quang sẽ có cầu bàng quang",
+        "D": "Bầm máu 2 bên đùi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Dấu hiệu gãy xương chậu trong chấn thương niệu đạo sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau chói ở ổ gãy xương khi ấn vào khớp mu",
+        "B": "Dang và khép khung chậu thì bệnh nhân rất đau",
+        "C": "Có thể có máu tụ ở vùng bẹn – bìu",
+        "D": "Tất cả sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Dấu hiệu gãy xương chậu trong chấn thương niệu đạo sau, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau chói ở ổ gãy xương khi ấn vào khớp cùng mu",
+        "B": "duỗi và khép khung chậu thì bệnh nhân rất đau",
+        "C": "Có thể có máu tụ ở vùng đùi",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Lâm sàng chấn thương niệu đạo trước, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thăm khám không có máu ra ở miệng sáo",
+        "B": "Tầng sinh môn không bầm tím",
+        "C": "Khám bàng quang bình thường",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Các triệu chứng không điển hình chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Vết máu còn đọng ở lỗ sáo",
+        "B": "Gãy cung trước xương chậu",
+        "C": "Đau và choáng (sốc)",
+        "D": "Bí tiểu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Các triệu chứng không điển hình chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Gãy cung trước xương chậu",
+        "B": "Thăm trực tràng, ấn mỏm tuyến tiền liệt thấy đau chói",
+        "C": "Đau và choáng (sốc)",
+        "D": "Bí tiểu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Các triệu chứng không điển hình chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Gãy cung trước xương chậu",
+        "B": "Đau và choáng (sốc)",
+        "C": "Cầu bàng quang (+)",
+        "D": "Bí tiểu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trường hợp có thể xảy ra trong gãy cung chậu trước ở chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Không có thương tổn ở niệu đạo mà chỉ có bí tiểu do phản xạ",
+        "B": "Vỡ niệu đạo hoàn toàn, di lệch ít",
+        "C": "Vỡ niệu đạo không hoàn toàn, di lệch nhiều",
+        "D": "Vỡ niệu đạo kèm vỡ manh tràng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trường hợp có thể xảy ra trong gãy cung chậu trước ở chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Có thương tổn ở niệu đạo mà chỉ có bí tiểu do phản xạ",
+        "B": "Vỡ niệu đạo không hoàn toàn, di lệch ít",
+        "C": "Vỡ niệu đạo không hoàn toàn, di lệch nhiều",
+        "D": "Vỡ niệu đạo kèm vỡ manh tràng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trường hợp có thể xảy ra trong gãy cung chậu trước ở chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Có thương tổn ở niệu đạo mà chỉ có bí tiểu do phản xạ",
+        "B": "Vỡ niệu đạo hoàn toàn, di lệch ít",
+        "C": "Vỡ niệu đạo không hoàn toàn, di lệch nhiều",
+        "D": "Vỡ niệu đạo kèm vỡ trực tràng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Phương tiện chẩn đoán xác định mức độ gãy, di lệch của đầu xương gãy, vị trí gãy xương chậu trong chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Chụp X quang xương chậu",
+        "B": "Siêu âm",
+        "C": "Chụp X quang bàng quang – niệu đạo ngược dòng",
+        "D": "Chụp X quang niệu đạo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Phương tiện chẩn đoán phát hiện khối máu tụ quanh tuyến tiền liệt hoặc quanh bàng quang, phát hiện cầu bàng quang trong chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Chụp X quang xương chậu",
+        "B": "Siêu âm",
+        "C": "Chụp X quang bàng quang – niệu đạo ngược dòng",
+        "D": "Chụp X quang niệu đạo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Phương tiện chẩn đoán nào không nên chụp trong cấp cứu mà phải chụp trì hoãn từ 4 – 6 ngày sau chấn thương:",
+      "options": {
+        "A": "Chụp X quang xương chậu",
+        "B": "Siêu âm",
+        "C": "Chụp X quang bàng quang – niệu đạo ngược dòng",
+        "D": "Chụp X quang niệu đạo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "CHỌN CÂU SAI, Phương tiện chẩn đoán ở chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Chụp X quang xương chậu",
+        "B": "Siêu âm",
+        "C": "Chụp X quang bàng quang – niệu đạo ngược dòng",
+        "D": "Chụp X quang niệu đạo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Trường hợp có thể xảy ra trong gãy cung chậu trước ở chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Có thương tổn ở niệu đạo mà chỉ có bí tiểu do phản xạ",
+        "B": "Vỡ niệu đạo hoàn toàn, di lệch ít",
+        "C": "Vỡ niệu đạo hoàn toàn, di lệch nhiều",
+        "D": "Vỡ niệu đạo kèm vỡ manh tràng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Khi chấn thương, phần niệu đạo nào thường ít bị tổn thương:",
+      "options": {
+        "A": "Niệu đạo màng",
+        "B": "Niệu đạo tuyến tiền liệt",
+        "C": "Niệu đạo tầng sinh môn",
+        "D": "Niệu đạo dương vật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Nước tiểu rò rỉ thoát vào ổ máu tụ gây viêm tấy tầng sinh môn, gây hoại tử mô và sau …. giờ có mùi hôi thối như “mùi cóc chết”. Điền vào dấu …:",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "24",
+        "D": "48"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Trong vỡ niệu đạo không hoàn toàn, bệnh nhân không có bí tiểu, niệu đạo ra máu trong…giờ tự hết, sau đó tiểu lại bình thường Điền vào dấu …:",
+      "options": {
+        "A": "6 – 8",
+        "B": "8 – 12",
+        "C": "12 – 24",
+        "D": "24 – 36"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Khi chấn thương, phần niệu đạo nào thường ít bị tổn thương:",
+      "options": {
+        "A": "Niệu đạo màng",
+        "B": "Niệu đạo tuyến tiền liệt",
+        "C": "Niệu đạo tầng sinh môn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Cấp cứu chấn thương niệu đạo trước với niệu đạo vỡ hoàn toàn:",
+      "options": {
+        "A": "Mở bàng quang ra da sớm hoặc đặt thông tiểu",
+        "B": "Đặt thông tiểu ngay cho bệnh nhân và theo dõi tính chất nước tiểu",
+        "C": "Mở bàng quang ra da sớm và không đặt thông tiểu",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Khi nào niệu đạo hết ra máu, khối máu tụ tầng sinh môn tan biến trong vỡ hoàn toàn niệu đạo trước:",
+      "options": {
+        "A": "3 - 4 ngày",
+        "B": "4 - 6 ngày",
+        "C": "5 - 7 ngày",
+        "D": "7 - 10 ngày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Trường hợp nặng của một chấn thương niệu đạo trước với niệu đạo vỡ hoàn toàn:",
+      "options": {
+        "A": "Chụp UCR",
+        "B": "Thuốc cản quang không vào được thì mổ nối tận – tận kiểu Marion vào ngày 7 – 14",
+        "C": "Nếu không khâu nối tận – tận được thì tái tạo niệu đạo 2 thì",
+        "D": "Cả ba đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Tái tạo niệu đạo hai thì:",
+      "options": {
+        "A": "Thì I: cuốn da làm thành niệu đạo bằng da bìu hay da tầng sinh môn",
+        "B": "Thì II: đưa 2 đầu niệu đạo ra da",
+        "C": "Thì I: đưa 2 đầu niệu đạo ra da",
+        "D": "Thì II: cuốn da làm thành niệu đạo chỉ bằng da bìu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Tái tạo niệu đạo gồm mấy thì:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Niệu đạo trước vỡ không hoàn toàn, niệu đạo ra máu sau bao lâu thì hết:",
+      "options": {
+        "A": "3 - 4 giờ",
+        "B": "5 - 7 giờ",
+        "C": "6 - 8 giờ",
+        "D": "8 - 10 giờ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Điều trị chấn thương niệu đạo trước trong trường hợp cấp cứu cần:",
+      "options": {
+        "A": "Mở bàng quang ra da sớm, không đặt thông tiểu",
+        "B": "Niệu đạo ra máu trong 6 – 8 giờ tự hết",
+        "C": "Đưa 2 đầu niệu đạo ra da",
+        "D": "Cuốn làm thành niệu đạo bằng da bìu hay da tầng sinh môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "CHỌN CÂU SAI Điều trị chấn thương niệu đạo trước vỡ hoàn toàn, trường hợp nhiễm trùng ở tầng sinh môn:",
+      "options": {
+        "A": "Cho kháng sinh liều cao, phổ hẹp",
+        "B": "Mở bàng quang ra da, đặt Pezzer dẫn lưu khoang Retzius",
+        "C": "Xẻ rộng tầng sinh môn để dẫn lưu vào tới niệu đạo và lấy đi máu cục, dịch hoại tử",
+        "D": "Dẫn lưu tốt"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường, trường hợp mổ sớm, khối máu tụ chưa bị nhiễm trùng, cần xử trí cấp cứu:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "B": "Đặt thông tiểu",
+        "C": "Chỉnh lại sự di lệch của xương mu",
+        "D": "Cố định bệnh nhân nằm trên giường"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường, trường hợp mổ sớm, khối máu tụ chưa bị nhiễm trùng, cần xử trí cấp cứu:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (< 90 mmHg)",
+        "B": "Mở bàng quang để dẫn lưu nước tiểu",
+        "C": "Chỉnh lại sự di lệch của xương mu",
+        "D": "Cố định bệnh nhân nằm trên giường"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường, trường hợp mổ sớm, khối máu tụ chưa bị nhiễm trùng, cần xử trí cấp cứu:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (< 90 mmHg)",
+        "B": "Đặt thông tiểu",
+        "C": "Chỉnh lại sự di lệch của xương chậu",
+        "D": "Cố định bệnh nhân nằm trên giường"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường, trường hợp mổ sớm, khối máu tụ chưa bị nhiễm trùng, cần xử trí cấp cứu:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (< 90 mmHg)",
+        "B": "Đặt thông tiểu",
+        "C": "Chỉnh lại sự di lệch của xương mu",
+        "D": "Cố định bệnh nhân nằm trên ván cứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "CHỌN CÂU SAI, Xử trí trường hợp chấn thương niệu đạo sau thông thường, trường hợp mổ sớm, khối máu tụ chưa bị nhiễm trùng, cần xử trí cấp cứu:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (< 90 mmHg)",
+        "B": "Mở bàng quang để dẫn lưu nước tiểu",
+        "C": "Chỉnh lại sự di lệch của xương chậu",
+        "D": "Cố định bệnh nhân nằm trên ván cứng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường trường hợp mổ muộn, khối máu tụ quanh tuyến tiền liệt đã bị nhiễm trùng:",
+      "options": {
+        "A": "Nếu mới bị nhiễm trùng, có thể bóc tách vùng Retzius cho đến ổ máu tụ, hút sạch",
+        "B": "Nếu nhiễm trùng nhiều, có mùi hôi,. cần dẫn lưu ra chỗ thấp nhất (TSM), dẫn lưu kiểu Fullerton",
+        "C": "Sau đó mở bàng quang ra da rồi đặt ống dẫn lưu khoang trước bàng quang và không giải quyết gì với niệu đạo",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Chấn thương niệu đạo sau phức tạp, đa thương điều trị phức tạp, tử vong cao, dễ có nhiều di chứng cần:",
+      "options": {
+        "A": "Hồi sức chống sốc tích cực",
+        "B": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "C": "Cần làm đối với niệu đạo giai đoạn cấp cứu này",
+        "D": "Cố định bệnh nhân nằm trên ván cứng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Chấn thương niệu đạo sau phức tạp, đa thương điều trị phức tạp, tử vong cao, dễ có nhiều di chứng cần:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "B": "Mở bụng thám sát và điều trị các thương tổn kết hợp như vỡ ruột non, vỡ gan, vỡ bàng quang và mỡ bàng quang ra da",
+        "C": "Cần làm đối với niệu đạo giai đoạn cấp cứu này",
+        "D": "Cố định bệnh nhân nằm trên ván cứng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Chấn thương niệu đạo sau phức tạp, đa thương điều trị phức tạp, tử vong cao, dễ có nhiều di chứng cần:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "B": "Cần làm đối với niệu đạo giai đoạn cấp cứu này",
+        "C": "Chỉnh lại các di lệch của xương chậu",
+        "D": "Cố định bệnh nhân nằm trên ván cứng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Chấn thương niệu đạo sau phức tạp, đa thương điều trị phức tạp, tử vong cao, dễ có nhiều di chứng cần:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "B": "Cần làm đối với niệu đạo giai đoạn cấp cứu này",
+        "C": "Cố định bệnh nhân nằm trên ván cứng",
+        "D": "Hút sạch ổ máu tụ quanh bàng quang, dẫn lưu chỗ thấp nhất theo kiểu Fullerton"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Chấn thương niệu đạo sau phức tạp, đa thương điều trị phức tạp, tử vong cao, dễ có nhiều di chứng cần:",
+      "options": {
+        "A": "Nếu vỡ trực tràng, cần làm hậu môn nhân tạo ở đại tràng chậu hông",
+        "B": "Cần làm đối với niệu đạo giai đoạn cấp cứu này",
+        "C": "Cố định bệnh nhân nằm trên ván cứng",
+        "D": "Hồi sức chống sốc cho huyết áp (> 90mmHg)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Chấn thương niệu đạo sau phức tạp, đa thương điều trị phức tạp, tử vong cao, dễ có nhiều di chứng cần:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "B": "Không cần làm gì đối với niệu đạo giai đoạn cấp cứu này",
+        "C": "Cố định bệnh nhân nằm trên ván cứng",
+        "D": "Bóc tách vùng Retzius cho đến ổ máu tụ, hút sạch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Trong phẫu thuật giải quyết niệu đạo khâu nối trực tiếp bằng chỉ:",
+      "options": {
+        "A": "Chromic 3.0",
+        "B": "Chromic 4.0",
+        "C": "Vicryl 3.0",
+        "D": "Vicryl 4.0"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "CHỌN CÂU SAI, Phẫu thuật giải quyết niệu đạo gồm:",
+      "options": {
+        "A": "Mổ tầng sinh môn, bóc tách niệu đạo hành cho đến niệu đạo màng bị đứt, phía dưới tới góc bìu dương vật",
+        "B": "Lấy hết khối máu tụ, đồng thời mổ đường giữa trên xương mu",
+        "C": "Dùng ống nong Béniqué từ trong bàng quang sẽ thấy đầu gần của niệu",
+        "D": "Khâu nối trực tiếp bằng 4 – 6 mũi chỉ Chromic 4.0"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Giải quyết chấn thương niệu đạo đến muộn trong chấn thương niệu đạo sau:",
+      "options": {
+        "A": "Bệnh nhân chuyển đến muộn sau 14 ngày",
+        "B": "Bệnh nhân đã được mổ thông bàng quang ra da",
+        "C": "Cần chờ cho khối máu tụ tan hết, xương chậu lành tốt mới mổ được",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Xử trí cấp cứu vỡ niệu đạo hoàn toàn:",
+      "options": {
+        "A": "Đặt thông tiểu",
+        "B": "Mở bàng quang ra da",
+        "C": "Chụp UCR",
+        "D": "Phẫu thuật tạo hình niệu đạo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Nếu vỡ niệu đạo kèm theo vỡ trực tràng thì:",
+      "options": {
+        "A": "Mở hậu môn nhân tạo đại tràng chậu hông",
+        "B": "Mở hồi tràng ra da",
+        "C": "Mở hậu môn nhân tạo đại tràng chậu ngang",
+        "D": "Phẫu thuật khâu chỗ vỡ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Trong chấn thương niệu đạo sau thông thường, mổ sớm, khối máu tụ chưa bị nhiễm trùng, cần xử trí cấp cứu gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hồi sức chống sốc cho huyết áp (> 90mmHg)",
+        "B": "Mở hậu môn nhân tạo đại tràng chậu hông",
+        "C": "Mở bàng quang để dẫn lưu nước tiểu",
+        "D": "Chỉnh lại sự di lệch của xương chậu (nên cố định ngoài) và cố định bệnh nhân nằm trên ván cứng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Xử trí cấp cứu vỡ niệu đạo hoàn toàn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đặt thông tiểu",
+        "B": "Chụp UCR",
+        "C": "Phẫu thuật tạo hình niệu đạo",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Nếu vỡ niệu đạo kèm theo vỡ trực tràng thì, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Mở hậu môn nhân tạo đại tràng chậu ngang",
+        "B": "Mở hồi tràng ra da",
+        "C": "Mở hậu môn nhân tạo đại tràng chậu hông",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường trường hợp mổ muộn, khối máu tụ quanh tuyến tiền liệt đã bị nhiễm trùng CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nếu mới bị nhiễm trùng, có thể bóc tách vùng Retzius cho đến ổ máu tụ, hút sạch",
+        "B": "Nếu nhiễm trùng nhiều, có mùi hôi,. cần dẫn lưu ra chỗ thấp nhất (TSM), dẫn lưu kiểu Fullerton",
+        "C": "Sau đó mở bàng quang ra da rồi đặt ống dẫn lưu khoang trước bàng quang và không giải quyết gì với niệu đạo",
+        "D": "Tất cả sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường trường hợp mổ muộn, khối máu tụ quanh tuyến tiền liệt đã bị nhiễm trùng CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nếu mới bị nhiễm trùng, có thể bóc tách vùng Retzius cho đến ổ máu tụ, hút sạch",
+        "B": "Nếu nhiễm trùng nhiều, có mùi hôi,. cần dẫn lưu ra chỗ thấp nhất (TSM), dẫn lưu kiểu Fullerton",
+        "C": "Sau đó mở bàng quang ra da rồi đặt ống dẫn lưu khoang trước bàng quang",
+        "D": "Khâu niệu đạo đứt ngay"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Xử trí trường hợp chấn thương niệu đạo sau thông thường trường hợp mổ muộn, khối máu tụ quanh tuyến tiền liệt đã bị nhiễm trùng CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nếu mới bị nhiễm trùng, có thể bóc tách vùng Retzius cho đến ổ máu tụ, hút sạch",
+        "B": "Nếu nhiễm trùng nhiều, có mùi hôi,. cần dẫn lưu ra chỗ thấp nhất (TSM), dẫn lưu kiểu Fullerton",
+        "C": "Không cần mở bàng quang ra da",
+        "D": "Không giải quyết gì với niệu đạo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Xử trí cấp cứu vỡ niệu đạo hoàn toàn:",
+      "options": {
+        "A": "Đặt thông tiểu",
+        "B": "Mở bàng quang ra da",
+        "C": "Chụp UCR",
+        "D": "Câu A và B sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trường hợp nặng của một chấn thương niệu đạo trước với niệu đạo vỡ hoàn toàn CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chụp UCR",
+        "B": "Thuốc cản quang không vào được thì mổ nối tận – tận kiểu Marion vào ngày 7 – 14",
+        "C": "Nếu không khâu nối tận – tận được thì tái tạo niệu đạo 2 thì",
+        "D": "Cả ba đáp án trên đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Trường hợp nặng của một chấn thương niệu đạo trước với niệu đạo vỡ hoàn toàn CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chụp UPR",
+        "B": "Thuốc cản quang không vào được thì mổ nối tận – tận kiểu Marion vào ngày 7 – 14",
+        "C": "Nếu không khâu nối tận – tận được thì tái tạo niệu đạo 2 thì",
+        "D": "Câu B và C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Trường hợp nặng của một chấn thương niệu đạo trước với niệu đạo vỡ hoàn toàn CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chụp UCR",
+        "B": "Thuốc cản quang không vào được thì mổ nối tận – tận kiểu Marion vào ngày 28",
+        "C": "Nếu không khâu nối tận – tận được thì tái tạo niệu đạo 2 thì",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Dấu hiệu chấn thương niệu đạo trên bệnh nhân khi khám lâm sàng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Máu ra miệng sáo.",
+        "B": "Mảng bầm tầng sinh môn.",
+        "C": "Tinh hoàn nằm cao, lệch trục.",
+        "D": "Tiểu máu."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Bệnh nhân nam, 28 tuổi, té cầu thang vào viện vì bí tiểu. Khám thấy vùng tầng sinh môn có mảng máu tụ hình cánh bướm, có mùi hôi như \"cóc chết\". Xử trí phù hợp trong trường hợp này là:",
+      "options": {
+        "A": "Đặt thông tiểu.",
+        "B": "Mở bàng quang ra da.",
+        "C": "Chụp UCR.",
+        "D": "Phẫu thuật tạo hình niệu đạo."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Bệnh nhân nam bị tai nạn giao thông, khám ghi nhận màng máu tụ hình cánh bướm lan rộng vùng tầng sinh môn và mặt trong hai đùi. Dấu hiệu này gợi ý nhiều nhất đến tổn thương cơ quan",
+      "options": {
+        "A": "Bàng quang",
+        "B": "Niệu đạo sau",
+        "C": "Xương chậu",
+        "D": "Niệu đạo trước"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Một bệnh nhân nam bị tai nạn giao thông được đưa vào viện. X – quang cho thấy gãy xương chậu. Khám lâm sàng ghi nhận cầu bàng quang rõ, không tự đi tiểu được. Khả năng cơ quan bệnh nhân bị tổn thương thêm là",
+      "options": {
+        "A": "Niệu đạo trước",
+        "B": "Niệu quản",
+        "C": "Bàng quang",
+        "D": "Niệu đạo sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Xử trí cấp cứu vỡ niệu đạo hoàn toàn:",
+      "options": {
+        "A": "Đặt thông tiểu",
+        "B": "Mở bàng quang ra da",
+        "C": "Chụp UCR",
+        "D": "Tất cả sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

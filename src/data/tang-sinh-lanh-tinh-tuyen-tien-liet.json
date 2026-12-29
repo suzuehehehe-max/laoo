@@ -1,0 +1,1294 @@
+{
+  "id": "tang-sinh-lanh-tinh-tuyen-tien-liet",
+  "title": "Tăng sinh lành tính tuyến tiền liệt",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/TĂNG_SINH_LÀNH_TÍNH_TUYẾN_TIỀN_LIỆT_Ngoại_bệnh_lý_III_107c.pdf",
+  "totalQuestions": 107,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Theo Berrry, nghiên cứu trên giải phẫu tử thi, tỉ lệ tăng sinh lành tính tuyến tiền liệt ở nam giới tuổi từ 41 - 50 là:",
+      "options": {
+        "A": "< 20%",
+        "B": "0.2",
+        "C": "0.5",
+        "D": "0.7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Nguyên nhân của tăng sinh lành tính tuyến tiền liệt:",
+      "options": {
+        "A": "Vai trò của hormones: androgen và estrogen",
+        "B": "Tăng sinh tế bào tuyến và mô đệm tuyến tiền liệt",
+        "C": "Vi chấn thương vùng niệu đạo tuyến tiền liệt",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Liên quan giữa tỉ lệ tổ chức mô bướu lành tuyến tiền liệt và đáp ứng điều trị nội khoa:",
+      "options": {
+        "A": "Mô sợi càng nhiều đáp ứng điều trị nội càng kém",
+        "B": "Mô tuyến càng nhiều đáp ứng tốt với thuốc ức chế alpha",
+        "C": "Mô cơ càng nhiều đáp ứng tốt với thuốc ức chế 5α - reductase",
+        "D": "Câu A, B và C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Câu nào sau đây ĐÚNG về vai trò của nội tiết tố nam trong nguyên nhân của bướu lành TTL:",
+      "options": {
+        "A": "Testosterone và dihydrotestosterone là nguyên nhân duy nhất của tăng sản tiền liệt sau tuổi 40",
+        "B": "Khối lượng thụ thể androgen trong tuyến tiền liệt làm giảm theo tuổi, dẫn đến đáp ứng kém hơn với các kích thích của androgen",
+        "C": "Dihydrotestosterone được xem là mạnh hơn gấp 10 lần các hormone steroid androgenic",
+        "D": "Trong hai đồng dạng 5α - reductase, loại 1 thường được tìm thấy trong tuyến tiền liệt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Nhóm thụ thể α1 nào sau đây liên quan đến sự co cơ trơn Tuyến tiền liệt:",
+      "options": {
+        "A": "α1a",
+        "B": "α1b",
+        "C": "α1c",
+        "D": "α1d"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "BPH bắt nguồn từ:",
+      "options": {
+        "A": "Vùng chuyển tiếp",
+        "B": "Khu vực ngoại vi",
+        "C": "Quanh niệu đạo",
+        "D": "Vùng chuyển tiếp và quanh niệu đạo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Tương quan mạnh giữa thể tích tuyến tiền liệt và:",
+      "options": {
+        "A": "Lượng nước tiểu tồn lưu (residual)",
+        "B": "PSA",
+        "C": "IPSS",
+        "D": "Đỉnh tốc độ dòng chảy nước tiểu Qmax"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Vùng nào có tỉ lệ mắc bệnh mắc K TLT thấp nhất:",
+      "options": {
+        "A": "Châu Á",
+        "B": "Châu Âu",
+        "C": "Châu Mỹ",
+        "D": "Châu Úc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Các phát biểu sau đây về điểm triệu chứng TLT quốc tế (IPSS) là đúng:",
+      "options": {
+        "A": "Triệu chứng được cho là mức độ nghiêm trọng khi có số điểm từ 10 đến 20 điểm",
+        "B": "Đánh giá IPSS trong BPH không khách quan bằng đo niệu dòng đồ",
+        "C": "Bảng Điểm IPSS được sử dụng ở nhiều quốc gia để đánh giá LUTS do TLT",
+        "D": "Tất cả đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Ở phụ nữ, tuyến tương ứng TLT là:",
+      "options": {
+        "A": "Bartholin",
+        "B": "Skène",
+        "C": "Clitoris",
+        "D": "Labia minora"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Về phương diện giải phẫu ứng dụng, McNeal phân chia tiền liệt tuyến ra làm mấy phần:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Các yếu tố quan trọng trong quá trình tăng sản tiền liệt tuyến là:",
+      "options": {
+        "A": "Androgen",
+        "B": "Estrogen",
+        "C": "Yếu tố tăng trưởng",
+        "D": "Cả 3 yếu tố trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Các yếu tố có liên quan đến BPH đã được chứng minh là:",
+      "options": {
+        "A": "Tôn giáo",
+        "B": "Rượu và xơ gan",
+        "C": "Tăng huyết áp",
+        "D": "Yếu tố kinh tế xã hội"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Nếu BN bí tiểu do bướu lành TLT thì thủ phạm là:",
+      "options": {
+        "A": "Thùy giữa",
+        "B": "Thùy bên",
+        "C": "Tuyến TLT toàn bộ",
+        "D": "Thùy sau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Hormone nào sau đây góp phần tăng trưởng TLT:",
+      "options": {
+        "A": "Testosterone.",
+        "B": "Dihydrotestosterone.",
+        "C": "Prolactin",
+        "D": "TSH"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Ở người lớn tuổi với LUTS, XN nào phải được thực hiện thường xuyên:",
+      "options": {
+        "A": "Tổng phân tích nước tiểu",
+        "B": "PSA",
+        "C": "Siêu âm",
+        "D": "Niệu dòng đồ"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "PSA khi thử máu thường là loại kết hợp, < 4ng/mL là bình thường:",
+      "options": {
+        "A": "PSA tăng sau giao hợp",
+        "B": "PSA > 10 nên chụp MRI",
+        "C": "Tất cả đúng",
+        "D": "Nên thử cho tất cả nam > 50 tuổi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Đo niệu dòng đồ trong bướu lành tuyến tiền liệt:",
+      "options": {
+        "A": "Đánh giá chức năng của cơ chóp bàng quang và sự thông suốt của dòng ra nước tiểu từ bàng quang",
+        "B": "Lưu lượng dòng tiểu trung bình là thông số quan trọng nhất",
+        "C": "Phân biệt được tình trạng giảm chức năng cơ chóp bàng quang và tắc nghẽn dòng ra nước tiểu",
+        "D": "Câu A, B và C đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Các phương pháp đo thể tích nước tiểu tồn lưu (RUV):",
+      "options": {
+        "A": "Đo qua siêu âm bụng",
+        "B": "Đo qua X quang hệ niệu có cản quang nội tĩnh mạch",
+        "C": "Đặt thông niệu đạo bàng quang",
+        "D": "Câu A, B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Tỉ lệ bệnh nhân có Tăng sinh lành tính tuyến tiền liệt có PSA> 4ng/ml:",
+      "options": {
+        "A": "0",
+        "B": "0.15",
+        "C": "0.25",
+        "D": "0.35"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Thể tích bướu lành tuyến tiền liệt có liên quan chặt chẽ với:",
+      "options": {
+        "A": "Nồng độ PSA máu",
+        "B": "Thang điểm triệu chứng IPSS",
+        "C": "Lưu lượng dòng tiểu",
+        "D": "Thể tích nước tiểu tồn lưu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "LUTS do TLT có những triệu chứng khó phân biệt LUTS khác, cái nào dưới đây không phải LUTS:",
+      "options": {
+        "A": "OAB (bàng quang tăng hoạt)",
+        "B": "Bướu bàng quang",
+        "C": "Sỏi niệu quản nội thành",
+        "D": "Sỏi niệu quản lưng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Mục đích chính của việc thăm khám hậu môn bằng ngón tay trong đánh giá bệnh nhân nam có triệu chứng đường tiết niệu dưới (LUTS):",
+      "options": {
+        "A": "Đánh giá thể tích TTL",
+        "B": "Phát hiện nhân cứng tuyến tiền liệt",
+        "C": "Đánh giá trương lực cơ thắt hậu môn",
+        "D": "Khám cảm giác vùng tầng sinh môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Tắc nghẽn dòng ra nước tiểu từ bàng quang có thể được dự đoán bởi:",
+      "options": {
+        "A": "Giá trị creatinine huyết thanh",
+        "B": "Kết quả nuôi cấy nước tiểu",
+        "C": "Tốc độ dòng chảy nước tiểu tối đa",
+        "D": "Nội soi niệu đạo bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Hình ảnh học đường tiết niệu trên được chỉ định trong trường hợp:",
+      "options": {
+        "A": "Kích thước bướu TTL > 50ml",
+        "B": "TPTNT có tiểu máu",
+        "C": "LUTS mức độ nặng",
+        "D": "PSA > 1. 5ng/ml"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Đứng trước BN bị LUTS nghi do TLt CHỌN CÂU SAI:",
+      "options": {
+        "A": "Siêu âm chỉ cần khảo sát đường tiểu dưới",
+        "B": "Phải siêu âm lại sau khi BN đi tiểu xong để đánh giá thể tích tồn lưu",
+        "C": "Không thể đánh giá độ dày thành bàng quang nếu nước tiểu trong BQ < 250mL",
+        "D": "Thăm trực tràng bằng tay có thể loại trừ 90% ung thư TLT"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Đứng trước BN bị LUTS nghi do TLT, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phải đánh giá nước tiểu tồn lưu sau đi đái",
+        "B": "Đặt thông tiểu thì đánh giá nước tiểu tồn lưu chính xác hơn siêu âm",
+        "C": "Nước tiểu tồn lưu > 100mL là 1 yếu tố chỉ định can thiệp",
+        "D": "Nước tiểu tồn lưu > 100mL là 1 yếu tố nghi có nhiễm trùng tiểu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Mục tiêu chính của khám trực tràng trong đánh giá người đàn ông với LUTS nghi do TLT là:",
+      "options": {
+        "A": "Xác định trương lực trực tràng",
+        "B": "Ước tính thể tích tuyến tiền liệt",
+        "C": "Đánh giá sự tiết dịch tuyến tiền liệt",
+        "D": "Xác định nốt cứng TLT xem có cần làm MRI loại trừ ung thư"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Mục tiêu chính của khám trực tràng trong đánh giá người đàn ông với LUTS nghi do TLT là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Xác định trương lực cơ thắt ngoài hậu môn",
+        "B": "Xác định trương lực cơ thắt trong hậu môn",
+        "C": "Ước tính thể tích tuyến tiền liệt",
+        "D": "Xác định nốt cứng TLT xem có cần làm MRI loại trừ ung thư"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Đứng trước BN bị LUTS nghi do TLT:",
+      "options": {
+        "A": "Echo phải đánh giá cả đường tiểu dưới và đường tiểu trên",
+        "B": "Nước tiểu trong BQ 100cc mà Echo nói thành BQ 6mm là không tin",
+        "C": "Có kết quả nước tiểu BC âm thì hãy đánh giá tiếp",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Thăm trực tràng (DRE) sẽ đẩy PSA từ các tuyến vào máu, làm PSA tăng giả tạo Do đó nên xét nghiệm nồng độ PSA vào lúc:",
+      "options": {
+        "A": "Không quan hệ tình dục 2 - 3 ngày trước thử",
+        "B": "Trước khi thực hiện DRE",
+        "C": "Trước khi thử nước tiểu",
+        "D": "Chọn a&b"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Thử PSA cho các ông > 50 tuổi, ta chọn:",
+      "options": {
+        "A": "Free PSA",
+        "B": "Conjugated or Complex PSA",
+        "C": "PSA velocity",
+        "D": "Total PSA"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Triệu chứng nào sau đây thuộc nhóm kích thích của LUTS do TLT:",
+      "options": {
+        "A": "Đái ngập ngừng",
+        "B": "Khởi động chậm, tia yếu không văng xa",
+        "C": "Mắc tiểu không nhịn được",
+        "D": "Nhỏ giọt cuối bãi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Triệu chứng nào sau đây thuộc nhóm BOO của LUTS do TLT:",
+      "options": {
+        "A": "Đái ngập ngừng",
+        "B": "Khởi động chậm, tia yếu không văng xa",
+        "C": "Nhỏ giọt cuối bãi",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Tỷ trọng TLT = 1. Cách nào sau đây tính nhanh trọng lượng TLT (V là thể tích tính bằng cm³, M là trọng lượng tính bằng gram, D là kích thước tính bằng mm): CHỌN CÂU ĐÚNG",
+      "options": {
+        "A": "V = M = (D1 x D2 x D3)/2",
+        "B": "V = M = (D1 x D2 x D3) x 0. 5",
+        "C": "V = M = (D1 x D2 x D3) x pi/6",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Tỷ trọng TLT = 1. Cách nào sau đây tính nhanh trọng lượng TLT (V là thể tích tính bằng cm³, M là trọng lượng tính bằng gram, D là kích thước tính bằng mm): CHỌN CÂU SAI",
+      "options": {
+        "A": "V = M = (D1 x D2 x D3)/2",
+        "B": "V = M = (D1 x D2 x D3) x 2",
+        "C": "V = M = (D1 x D2 x D3) x pi/6",
+        "D": "A, C đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Tỷ trọng TLT = 1. Cách nào sau đây tính nhanh trọng lượng TLT (V là thể tích tính bằng cm³, M là trọng lượng tính bằng gram, D là kích thước tính bằng mm): CHỌN CÂU ĐÚNG",
+      "options": {
+        "A": "V = M = (D1 x D2 x D3)/2",
+        "B": "V = M = (D1 x D2 x D3) x pi",
+        "C": "V = M = (D1 x D2 x D3) x pi/6",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "BN nam 80 tuổi, TLT 80g, Qmax 6mL/s, nước tiểu tồn lưu 200mL. creatinine máu 300 µmol/L. Siêu âm 2 thận ứ nước độ 2. BN có thể bị:",
+      "options": {
+        "A": "Suy thận do bọng đái tràn đầy",
+        "B": "Suy thận do bí đái trường diễn",
+        "C": "Suy thận do biến chứng của tiền liệt tuyến",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "BN nam 70 tuổi đi khám bệnh vì tiểu đêm 6 lần nghi do TLT, cần loại trừ:",
+      "options": {
+        "A": "Tiểu đêm do ngủ không được",
+        "B": "Tiểu đêm do uống nhiều nước",
+        "C": "Tiểu đêm do thiếu ADH",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "BN nam 75 tuổi đi khám bệnh vì tiểu đêm 4 lần nghi do TLT, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tiểu đêm do ngủ không được",
+        "B": "Tiểu đêm do uống nhiều nước",
+        "C": "Tiểu đêm do thiếu ADH",
+        "D": "Tiểu đêm bướu TLT gây tắc ngõ ra cổ BQ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "BN nam 65 tuổi đi khám bệnh vì tiểu đêm 4 lần nghi do TLT, có thể do:",
+      "options": {
+        "A": "Tiểu đêm tăng BNP vì cao huyết áp có dày thất trái",
+        "B": "Tiểu đêm do tăng ANP vì tăng gánh tâm nhĩ",
+        "C": "Tiểu đêm do thiếu ADH",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "BN nam 75 tuổi đi khám bệnh vì tiểu đêm 4 lần nghi do TLT, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tiểu đêm tăng BNP vì cao huyết áp có dày thất trái",
+        "B": "Tiểu đêm do tang ANP vì tăng gánh tâm nhĩ",
+        "C": "Tiểu đêm do thiếu ADH",
+        "D": "Bướu TLT to gây cản trở đường tiểu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Biến chứng thường gặp nhất của Cắt đốt nội soi bướu tuyến tiền liệt qua ngả niệu đạo (TURP):",
+      "options": {
+        "A": "Chảy máu",
+        "B": "Tiểu không kiểm soát",
+        "C": "Hẹp cổ bàng quang",
+        "D": "Xuất tinh ngược dòng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "CĐ tuyệt đối của điều trị ngoại khoa cho bướu lành TTL là:",
+      "options": {
+        "A": "Triệu chứng nặng",
+        "B": "Thể tích tồn lưu nước tiểu 300ml hoặc nhiều hơn",
+        "C": "Bí tiểu cấp tính lần đầu",
+        "D": "Tiểu máu thứ phát do BPH"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Nhóm thuốc có thể làm trầm trọng thêm các triệu chứng đường tiểu dưới (LUTS):",
+      "options": {
+        "A": "Đối vận α – adrenergic",
+        "B": "Đồng vận α - adrenergic",
+        "C": "Đồng vận β – adrenergic",
+        "D": "Đồng vận vận muscarinic"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Phát biểu nào sau đây là đúng về Xẻ rãnh TTL qua ngả niệu đạo (TUIP):",
+      "options": {
+        "A": "Thích hợp cho TTL lớn",
+        "B": "Tỷ lệ biến chứng cao",
+        "C": "Gây ra xuất tinh ngược dòng trong lên đến 37 % trường hợp",
+        "D": "Thường dẫn đến hội chứng sau cắt đốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Các phát biểu sau đây về điểm triệu chứng tiền liệt tuyến quốc tế (IPSS) là đúng:",
+      "options": {
+        "A": "Triệu chứng được cho là mức độ nghiêm trọng khi có số điểm từ 10 đến 20 điểm",
+        "B": "Điểm số IPSS đề cập đến các triệu chứng kích thích, tắc nghẽn đường tiểu, và tiểu không kiểm soát. Đánh giá điểm triệu chứng trong BPH là không quan trọng bằng những biện pháp khách quan như đo niệu dòng đồ",
+        "C": "Điểm số IPSS đã được dịch và sử dụng ở nhiều quốc gia",
+        "D": "Bác sĩ và y tá có thể điền số điểm IPSS cho bệnh nhân sau khi hỏi bệnh."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Nhóm bệnh nhân có triệu chứng LUTS mức độ nào (theo thang điểm IPSS) là đối tượng phù hợp nhất cho điều trị nội khoa theo các nghiên cứu:",
+      "options": {
+        "A": "Nhẹ",
+        "B": "Trung bình",
+        "C": "Nặng",
+        "D": "Có biến chứng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Câu nào sau đây SAI:",
+      "options": {
+        "A": "Sau cắt đốt nội soi BN bị rối loạn cương 30%",
+        "B": "Sau cắt đốt nội soi BN bị xuất tinh ngược dòng 80%",
+        "C": "Sau cắt đốt nội soi BN KHÔNG bị rối loạn cương",
+        "D": "Sau cắt đốt nội soi BN KHÔNG bị mất sex drive"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "CĐ tuyệt đối cho phẫu thuật CĐNS TLT:",
+      "options": {
+        "A": "Điều trị nội thất bại",
+        "B": "Có sỏi BQ mà BN > 70 tuổi",
+        "C": "Tiểu máu tái đi tái lại",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Biến chứng thường gặp nhất sau TURP là (CĐNS TLT ngả niệu đạo):",
+      "options": {
+        "A": "Bí tiểu sau rút thông",
+        "B": "Mất máu phải truyền máu",
+        "C": "Nhiễm trùng niệu nặng",
+        "D": "Hẹp niệu đạo"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Biến chứng thường gặp nhất của Cắt đốt nội soi bướu tuyến tiền liệt qua ngả niệu đạo (TURP), CHỌN CÂU SAI:",
+      "options": {
+        "A": "Chảy máu",
+        "B": "Tiểu không kiểm soát",
+        "C": "Đi tiểu ra máu",
+        "D": "Rối loạn cương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong lúc CĐNS TLT ngả niệu đạo bằng dao đơn cực thì dịch ròng rửa thường dùng nhất là:",
+      "options": {
+        "A": "NaCl 0. 9%",
+        "B": "Lactate ringer",
+        "C": "Sorbitol 5%",
+        "D": "Nước cất"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Trong lúc CĐNS TLT ngả niệu đạo bằng dao đơn cực thì dịch ròng rửa có thể dùng là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "NaCl 0. 9 %",
+        "B": "Glycine 2. 2%",
+        "C": "Sorbitol 5%",
+        "D": "Nước cất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong lúc CĐNS TLT ngả niệu đạo bằng dao đơn cực thì dịch ròng rửa có thể dùng là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Lactate Ringer",
+        "B": "Glycine 2. 2%",
+        "C": "Mannitol 5%",
+        "D": "Nước cất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong lúc CĐNS TLT ngả niệu đạo bằng dao đơn cực thì dịch ròng rửa có thể dùng là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "NaCl 0. 9 %",
+        "B": "Lactate Ringer",
+        "C": "Mannitol 5%",
+        "D": "Chọn A, B, C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Nước cất ít được dùng làm dung dịch ròng rửa lúc CĐNS TLT vì:",
+      "options": {
+        "A": "Dễ bị nhiễm trùng",
+        "B": "Dễ bị ngộ độc nước",
+        "C": "Dễ dẫn điện",
+        "D": "Tất cả sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Dung dịch Mannitol ít được dùng làm dung dịch ròng rửa lúc CĐNS TLT vì",
+      "options": {
+        "A": "Dễ bị nhiễm trùng",
+        "B": "Dễ bị ngộ độc nước",
+        "C": "Dễ dẫn điện",
+        "D": "Giá thành cao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Sau khi CĐNS TLT xong, BN được ròng rửa bằng dung dịch:",
+      "options": {
+        "A": "NaCl 0. 9 %",
+        "B": "Lactate Ringer",
+        "C": "Mannitol 5%",
+        "D": "Nước cất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Sau khi CĐNS TLT xong, BN được ròng rửa bằng dung dịch, CHỌN CÂU SAI:",
+      "options": {
+        "A": "NaCl 0. 9 %",
+        "B": "Lactate Ringer",
+        "C": "Mannitol 5%",
+        "D": "Dextrose 5%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Sau khi CĐNS TLT xong, BN được ròng rửa bằng dung dịch:",
+      "options": {
+        "A": "NaCl 0. 9%",
+        "B": "Nước cất",
+        "C": "Sorbitol - Mannitol 2. 5%",
+        "D": "Tất cả các dung dịch trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Xuất tinh ngược dòng thường thấy nhất với:",
+      "options": {
+        "A": "Terazosin",
+        "B": "Alfuzosin",
+        "C": "Tamsulosin",
+        "D": "Prazosin"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Tỷ lệ xuất tinh ngược chiều sau CĐNS TLT là:",
+      "options": {
+        "A": "0.2",
+        "B": "0.4",
+        "C": "0.6",
+        "D": "0.8"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "CĐNS TLT Ngả niệu đạo có thể bằng:",
+      "options": {
+        "A": "Nguồn điện xoay chiều 220v, Dao monopolar",
+        "B": "Nguồn điện xoay chiều 220v, Dao Bipolar",
+        "C": "Nguồn Năng lượng Holmium",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Hẹp niệu đạo do CĐNS TLT tiêu chuẩn chiếm 5%, chủ yếu là hẹp:",
+      "options": {
+        "A": "Niệu đạo dương vật",
+        "B": "Niệu đạo màng",
+        "C": "Niệu đạo TLT",
+        "D": "Lỗ sáo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Biến chứng thường gặp nhất sau TURP là:",
+      "options": {
+        "A": "Mất máu phải truyền máu",
+        "B": "Bí tiểu sau rút thông",
+        "C": "Hẹp niệu đạo",
+        "D": "Nhiễm trùng tiểu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Liệt dương sau CĐNS TLT tiêu chuẩn chiếm:",
+      "options": {
+        "A": "0.1",
+        "B": "0.2",
+        "C": "0.3",
+        "D": "0.4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "BN LUTS do bướu lành TLT, CĐNS ngả niệu đạo tiêu chuẩn khi:",
+      "options": {
+        "A": "Điều trị nội thất bại",
+        "B": "Ưu tiên 1 khi IPSS 25đ",
+        "C": "Bướu 100g không nên CĐNS",
+        "D": "BN đang dùng Aspirin 81mg vì thiếu máu cơ tim"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Triệu chứng của ngộ độc nước sau CĐNS TLT, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nhức đầu",
+        "B": "Natri máu cao",
+        "C": "Cổ trướng",
+        "D": "Nhịp tim chậm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "BN LUTS do bướu lành TLT, CĐNS ngả niệu đạo tiêu chuẩn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "BN đang dùng aspirin 81mg vì thiếu máu cơ tim",
+        "B": "Phải ngưng aspirin ít nhất 5 - 7 ngày mới CĐNS",
+        "C": "BN 70 tuổi, ASA 2, TLT 40g và sỏi BQ 2cm",
+        "D": "QoL = 5 điều trị nội 1 tháng không cải thiện"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Ưu điểm của Terazosin khi so sánh với Prazosin:",
+      "options": {
+        "A": "Tính chọn lọc thụ thể α1",
+        "B": "Hấp thu tốt hơn",
+        "C": "Thời gian bán hủy dài hơn",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Tác dụng phụ chóng mặt mệt mỏi khi sử dụng thuốc ức chế alpha là thông qua cơ chế:",
+      "options": {
+        "A": "Mạch máu",
+        "B": "Thần kinh trung ương",
+        "C": "Thụ thể xoang cảnh",
+        "D": "Không câu nào đúng."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Tăng sinh lành tính tiền liệt tuyến có thể đưa đến các biến chứng sau đây, TRỪ:",
+      "options": {
+        "A": "Suy thận",
+        "B": "Ung thư TLT",
+        "C": "Liệt bàng quang gây ứ nước tiểu",
+        "D": "Thận ứ nước"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Theo dõi lâu dài BN cắt đốt nội soi tiền liệt tuyến, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "50% BN cải thiện Qmax rõ",
+        "B": "5 - 10% BN phải cắt lại lần 2",
+        "C": "30% BN không cải thiện về đái đêm sau CĐNS",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Thuốc ức chế 5 alpha reductase trong điều trị LUTS do TLT có thể:",
+      "options": {
+        "A": "Trị hói đầu các ông lớn tuổi",
+        "B": "Làm giảm thèm muốn tình dục nam",
+        "C": "Làm giảm thể tích bướu lành TLT",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Thuốc ức chế 5 alpha reductase (Avodart) trong điều trị LUTS do TLT có thể:",
+      "options": {
+        "A": "Làm giảm PSA",
+        "B": "Đái tia lớn hơn và văng xa hơn",
+        "C": "Cải thiện IPSS tốt hơn",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Bệnh nhân bị BOO cả nam hay nữ đều có thể cho thuốc:",
+      "options": {
+        "A": "Alpha - 1 blockers",
+        "B": "Beta blockers",
+        "C": "Xatral 5mg hoặc 10mg",
+        "D": "Chọn A và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Thuốc ức chế alpha1 - blockers trong điều trị LUTS do TLT có thể:",
+      "options": {
+        "A": "Gây xuất tinh ngược chiều",
+        "B": "Gây tụt huyết áp",
+        "C": "Ngất",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Yếu tố nào sau đây làm điều trị bằng ức chế alpha1 thất bại:",
+      "options": {
+        "A": "Bướu 60g",
+        "B": "Qmax < 15 mL/s",
+        "C": "PSA 4ng/mL",
+        "D": "Tất cả sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Thông Foley nào đặt lưu 2 tuần dễ gây hẹp niệu đạo sau này:",
+      "options": {
+        "A": "Foley 16F",
+        "B": "Foley 18F",
+        "C": "Foley 20F",
+        "D": "Foley 22F"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Thông Foley đặt niệu đạo loại silicon hoặc latex có tác dụng:",
+      "options": {
+        "A": "Giảm kích thích niệu đạo",
+        "B": "Giảm biến chứng hẹp niệu đạo",
+        "C": "Trơn láng hơn, dễ đặt và dễ rút",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Nếu BN LUTS do TLT đi khám chỉ có triệu chứng nhóm BOO, ta chỉ cần cho thuốc:",
+      "options": {
+        "A": "Ức chế alpha1",
+        "B": "α - blocker",
+        "C": "Đối vận alpha",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": "",
+      "image": "/images/tang-sinh-lanh-tinh-tuyen-tien-liet/cau-82.png"
+    },
+    {
+      "id": 83,
+      "question": "Triệu chứng của BOO (tắc ngõ ra cổ bàng quang):",
+      "options": {
+        "A": "Tiểu Ngập ngừng",
+        "B": "Tiểu không nhịn được",
+        "C": "Tiểu tia yếu không văng xa",
+        "D": "Chọn A và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Triệu chứng của BOO (tắc ngõ ra cổ bàng quang), CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tiểu Ngập ngừng",
+        "B": "Tiểu không nhịn được",
+        "C": "Tiểu tia yếu không văng xa",
+        "D": "Chọn A và C"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Triệu chứng của ngộ độc nước sau TURP (CĐNS TLT):",
+      "options": {
+        "A": "Natri máu tăng",
+        "B": "Natri máu giảm",
+        "C": "Nhức đầu",
+        "D": "Chọn B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Triệu chứng của ngộ độc nước sau TURP (CĐNS TLT), CHỌN CÂU SAI:",
+      "options": {
+        "A": "Natri máu tăng",
+        "B": "Natri máu giảm",
+        "C": "Nhức đầu",
+        "D": "Siêu âm bụng có dịch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Triệu chứng của ngộ độc nước sau TURP (CĐNS TLT):",
+      "options": {
+        "A": "Natri máu giảm",
+        "B": "Nhức đầu",
+        "C": "Siêu âm bụng có dịch",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Viêm mào tinh hoàn - tinh hoàn sau TURP (CĐNS TLT) 1 tháng:",
+      "options": {
+        "A": "Là tai biến",
+        "B": "Là biến chứng",
+        "C": "Là bệnh khác không liên quan",
+        "D": "Là bệnh lây theo đường tình dục"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "BN nam 85 tuổi có BHYT vào cấp cứu trung tâm y tế huyện lúc 22h vì bí đái nghi do tiền liệt tuyến, ASA 3. Việc nên làm là:",
+      "options": {
+        "A": "Đặt thông tiểu cho toa và cho về nhà khuyên hôm sau đi khám khoa niệu ở tuyến trên",
+        "B": "Đặt thông tiểu và cho nhập viện",
+        "C": "Đặt thông tiểu và chuyển tuyến trên",
+        "D": "B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "BN nam 70 tuổi, ASA 2, đái đêm 4 lần do TLT to 80g, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "CĐNS là ưu tiên số 1",
+        "B": "Cho thuốc avodart và xatral là chọn lựa đầu tiên",
+        "C": "CĐNS là chọn lựa 2 nếu điều trị nội thất bại",
+        "D": "Câu đúng là B và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Một bệnh nhân nam, 80 tuổi, đi khám bệnh vì bí đái hoàn toàn, tiểu tia nhỏ 1 năm nay, ta cần loại trừ gì trước tiên:",
+      "options": {
+        "A": "Bướu lành TLT",
+        "B": "Ung thư TLT",
+        "C": "Hẹp niệu đạo",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "BN nam 70 tuổi đi khám bệnh vì LUTS nghi do TLT HA 110/70, M70, BMI 25, BSA 1. 70m2. Tiểu đêm 3 lần, tia nước tiểu yếu không văng xa. IPSS 25, QoL 4, Qmax 15ml/s, Echo ngả trực tràng TLT 60ml không nhân, không có vùng nghi ngờ ung thư, nước tiểu tồn lưu 20ml. PSA 4ng/mL, HbA1C 5. 5%. Nước tiểu BC (-). Sẽ chuẩn bị làm gì tiếp:",
+      "options": {
+        "A": "Niệu dòng đồ (Uro|ow)",
+        "B": "Soi niệu đạo - Bàng quang",
+        "C": "Thử ADH",
+        "D": "Cho thuốc Alpha - 1 blockers + avodart + Minirin"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "BN nam 80 tuổi, TLT 80g, Qmax 6mL/s, nước tiểu tồn lưu 200mL. creatinine máu 300 µmol/L. Siêu âm 2 thận ứ nước độ 2. Thái độ điều trị:",
+      "options": {
+        "A": "Đặt thông tiểu lưu bằng Foley",
+        "B": "Đặt thông tiểu lưu bằng Nelaton",
+        "C": "Mở bàng quang ra da",
+        "D": "Chọn A và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "BN nam 80 tuổi, TLT 80g, Qmax 6mL/s, nước tiểu tồn lưu 200mL. creatinine máu 300 µmol/L. Siêu âm 2 thận ứ nước độ 2. BN được đặt thông Foley lưu 2 tuần. Ống thông nào sau đây gây rò rỉ nước tiểu nhiều nhất",
+      "options": {
+        "A": "Foley 14F",
+        "B": "Foley 16F",
+        "C": "Foley 18F",
+        "D": "Foley 20F"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Nếu BN LUTS do TLT 30g đi khám vì BOO + có tiểu đêm, ta cho:",
+      "options": {
+        "A": "Ức chế alpha + Minirin",
+        "B": "Ức chế alpha + Ức chế 5 α reductase + Minirin",
+        "C": "Xatral + avodart + Minirin",
+        "D": "Tất cả đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Bệnh nhân vào viện vì tiểu nhiều lần cả ngày lẫn đêm, phải rặn mới tiểu được, thăm trực tràng ghi nhận vị trí 12 giờ có khối to, giới hạn rõ, cứng như sống mũi. Chẩn đoán lâm sàng phù hợp là:",
+      "options": {
+        "A": "Bướu lành tuyến tiền liệt",
+        "B": "Ung thư trực tràng",
+        "C": "Ung thư tiền liệt tuyến",
+        "D": "Sỏi bàng quang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Bệnh nhân được chẩn đoán bướu tiền liệt tuyến, bàng quang ứ đọng nước tiểu. Bệnh nhân thường xuyên tiểu nhiều lần, mỗi lần đều cách nhau 3 giờ, nhịn tiểu được, thỉnh thoảng có cảm giác tiểu không hết, luôn có tiểu đêm, hơn phân nửa số lần đi tiểu là tia yếu và phải rặn mới tiểu được. Thang điểm IPSS trên bệnh nhân này là:",
+      "options": {
+        "A": "17",
+        "B": "19",
+        "C": "23",
+        "D": "25"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Bệnh nhân được chẩn đoán bướu tiền liệt tuyến, không sụt cân, không ăn uống kém, siêu âm ghi nhận tiền liệt tuyến dài 60mm, rộng 40mm, ngang 40mm. Nếu kích thước bình thường của tiền liệt tuyến bệnh nhân này là 20gram thì kết quả PSA (kháng nguyên đặc hiệu tiền liệt tuyến) của bệnh nhân dự đoán sẽ là:",
+      "options": {
+        "A": "2-4ng/ml",
+        "B": "1,5-3,5ng/mL",
+        "C": "2,1-4,9ng/mL",
+        "D": "4,2-9,8ng/ml."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Bệnh nhân sau khi được chẩn đoán bướu tiền liệt tuyến, siêu âm sau khi đo lượng nước tiểu tồn lưu kết luận là tắc nghẽn vừa phải nghĩa là lượng nước tiểu tồn lưu trong bàng quang là:",
+      "options": {
+        "A": "30-100mL",
+        "B": "< 30mL",
+        "C": "70-100mL",
+        "D": ">100mL"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Một bệnh nhân nam 65 tuổi đến khám vì tiểu đêm 3 - 4 lần, tiểu yếu, khó khởi đầu, và cảm giác tiểu không hết. Theo bảng đánh giá triệu chứng tiền liệt tuyến quốc tế (IPSS), tổng số điểm của bệnh nhân này ước tính là bao nhiêu?",
+      "options": {
+        "A": "Khoảng 5 - 7 điểm",
+        "B": "Khoảng 10 - 12 điểm",
+        "C": "Khoảng 18 - 20 điểm",
+        "D": "Trên 25 điểm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân nam 65 tuổi than phiền tiểu khó, tiểu ngắt quãng, cảm giác tiểu không hết. Khám trực tràng phát hiện tuyến tiền liệt to độ II, PSA bình thường. Bác sĩ muốn đánh giá thêm chức năng đi tiểu để hỗ trợ chẩn đoán và theo dõi điều trị. Cận lâm sàng phù hợp nhất nên được chỉ định lúc này là",
+      "options": {
+        "A": "Đo niệu dòng đồ (uro|owmetry)",
+        "B": "Siêu âm qua ngả trực tràng (TRUS)",
+        "C": "Chụp MRI tiền liệt tuyến",
+        "D": "Chụp niệu đồ tĩnh mạch (UIV)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Một bệnh nhân nam 70 tuổi, tiền sử khỏe mạnh (ASA 2), đến khám vì tiểu đêm 4 lần mỗi đêm, cảm giác tiểu không hết. Siêu âm đo thể tích tuyến tiền liệt khoảng 80 g. Hướng xử trí phù hợp nhất lúc này là",
+      "options": {
+        "A": "Điều trị nội khoa kết hợp ức chế 5 – alpha – reductase và chẹn alpha",
+        "B": "Đặt ống thông tiểu dài hạn để theo dõi triệu chứng",
+        "C": "Chỉ theo dõi và tái khám sau 6 tháng",
+        "D": "Chỉ định cắt đốt nội soi tuyến tiền liệt ngay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Bệnh nhân nam lớn tuổi có tiền sử tăng sản lành tính tuyến tiền liệt, nay nhập viện vì bí tiểu cấp tính. Siêu âm cho thấy có nhiều cấu trúc hồi âm kém có bóng lưng ở bàng quang. Nguyên nhân giải thích hợp lý nhất tình trạng bí tiểu cấp ở bệnh nhân này là",
+      "options": {
+        "A": "Tăng sản tuyến tiền liệt gây chèn ép niệu đạo",
+        "B": "Sỏi bàng quang kẹt tại cổ bàng quang",
+        "C": "Viêm tuyến tiền liệt gây phù nề chèn ép cổ bàng quang",
+        "D": "Viêm bàng quang gây co thắt cơ chóp bàng quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Bệnh nhân nam 75 tuổi đi khám bệnh vì tiểu đêm 4 lần nghi do TLT, chọn câu sai:",
+      "options": {
+        "A": "Tiểu đêm do ngủ không được",
+        "B": "Tiểu đêm do uống nhiều nước",
+        "C": "Tiểu đêm do thiếu ADH",
+        "D": "Tiểu đêm do bướu TLT gây tắc ngõ ra cổ bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Bệnh nhân nam 80 tuổi, TLT 80g, Qmax 6 mL/s, nước tiểu tồn lưu 200 mL, creatinin máu 300 µmol/L, siêu âm 2 thận ứ nước độ 2. Thái độ điều trị:",
+      "options": {
+        "A": "Đặt thông tiểu lưu bằng Foley",
+        "B": "Đặt thông tiểu lưu bằng Nelaton",
+        "C": "Mở bàng quang ra da",
+        "D": "Chọn A và C"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Nhóm thụ thể α1 nào sau đây liên quan đến sự co cơ trơn tuyến tiền liệt:",
+      "options": {
+        "A": "αld",
+        "B": "αlb",
+        "C": "αla",
+        "D": "αlc"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Nhóm thụ thể a1 nào sau đây liên quan đến sự co cơ trơn tuyến tiền liệt:",
+      "options": {
+        "A": "ala",
+        "B": "ald",
+        "C": "alb",
+        "D": "alc"
+      },
+      "answer": "A",
+      "explanation": ""
+    }
+  ]
+}

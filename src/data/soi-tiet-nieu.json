@@ -1,0 +1,2469 @@
+{
+  "id": "soi-tiet-nieu",
+  "title": "Sỏi tiết niệu",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/SỎI_TIẾT_NIỆU_Ngoại_bệnh_lý_III_205_câu_hỏi.pdf",
+  "totalQuestions": 205,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Sỏi đóng khuôn sát vào bể thận và các đài thận, ta gọi nó là:",
+      "options": {
+        "A": "Nephrocalcinose",
+        "B": "Sỏi cơ quan",
+        "C": "Sỏi san hô",
+        "D": "Sỏi cystine"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Sỏi san hô là:",
+      "options": {
+        "A": "Sỏi đóng khuôn vào bể thận",
+        "B": "Sỏi đóng khuôn vào đài thận bé",
+        "C": "Sỏi đóng khuôn vào đài thận lớn",
+        "D": "Sỏi đóng khuôn vào bể thận và đài thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Tỷ lệ sỏi niệu ở Hoa Kỳ là:",
+      "options": {
+        "A": "5 - 10%",
+        "B": "10 - 15%",
+        "C": "20 - 35%",
+        "D": "30 - 35%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Nguyên nhân làm tăng nồng độ calci nước tiểu:",
+      "options": {
+        "A": "Suy giáp",
+        "B": "Gãy xương lớn và bất động lâu ngày",
+        "C": "Thiếu vitamin D",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Nguyên nhân nào không làm tăng nồng độ calci nước tiểu:",
+      "options": {
+        "A": "Suy giáp",
+        "B": "Thừa vitamin D",
+        "C": "Gãy xương lớn và bất động lâu ngày",
+        "D": "Sử dụng corticoid"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Nguyên nhân làm tăng nồng độ calci nước tiểu:",
+      "options": {
+        "A": "Suy giáp",
+        "B": "Sử dụng corticoid",
+        "C": "Thiếu vitamin D",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Nguyên nhân nào không làm tăng nồng độ calci nước tiểu:",
+      "options": {
+        "A": "Cường giáp",
+        "B": "Thiếu vitamin D",
+        "C": "Gãy xương lớn và bất động lâu ngày",
+        "D": "Sử dụng corticoid"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Nguyên nhân làm tăng nồng độ calci nước tiểu:",
+      "options": {
+        "A": "Cường giáp",
+        "B": "Sử dụng corticoid",
+        "C": "Thừa vitamin D",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Lý thuyết hình thành sỏi đang được sử dụng hiện nay là:",
+      "options": {
+        "A": "Lý thuyết tạo nhân",
+        "B": "Lý thuyết ức chế tinh thể",
+        "C": "Thuyết Genome SLC26A6",
+        "D": "Tất cả các thuyết trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Chất nào sau đây không phải là chất tạo sỏi:",
+      "options": {
+        "A": "Canxi",
+        "B": "Oxalat",
+        "C": "Nephrocalcin",
+        "D": "Cystin"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Chất nào sau đây là chất tạo sỏi:",
+      "options": {
+        "A": "Canxi",
+        "B": "Oxalat",
+        "C": "Cystin",
+        "D": "Cả 3 chất trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Những nguyên nhân nào làm sỏi niệu bị vướng lại:",
+      "options": {
+        "A": "Hình dạng viên sỏi",
+        "B": "Những chỗ hẹp trên đường tiết niệu",
+        "C": "Cả A và B sai",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Những nguyên nhân nào làm sỏi niệu bị vướng lại:",
+      "options": {
+        "A": "Độ cứng viên sỏi",
+        "B": "Những chỗ hẹp trên đường tiết niệu",
+        "C": "Cả A và B sai",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Những nguyên nhân nào làm sỏi niệu bị vướng lại:",
+      "options": {
+        "A": "Độ cứng viên sỏi",
+        "B": "Hình dạng viên sỏi",
+        "C": "Cả A và B sai",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Sỏi niệu hiếm khi xảy ra trước bao nhiêu tuổi:",
+      "options": {
+        "A": "20",
+        "B": "25",
+        "C": "30",
+        "D": "35"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Giảm số lượng vi khuẩn Oxalobacter fomigens làm tăng nguy cơ sỏi niệu. Nguyên nhân là:",
+      "options": {
+        "A": "Vi khuẩn làm giảm hấp thu Oxalat",
+        "B": "Vi khuẩn làm acid hóa nước tiểu",
+        "C": "Cả A, B đều sai",
+        "D": "Cả A, B đều đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Chất chủ yếu hình thành nên sỏi cản quang:",
+      "options": {
+        "A": "Oxalat",
+        "B": "Acid uric",
+        "C": "Calci",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Chất chủ yếu hình thành nên sỏi không cản quang:",
+      "options": {
+        "A": "Oxalat",
+        "B": "Acid uric",
+        "C": "Calci",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Vòng xoắn bệnh lý của sỏi niệu:",
+      "options": {
+        "A": "Sỏi → Tắc nghẽn → Nhiễm trùng",
+        "B": "Sỏi → Nhiễm trùng → Tắc nghẽn",
+        "C": "Nhiễm trùng → Tắc nghẽn → Sỏi",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Yếu tố nguy cơ hình thành sỏi niệu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Thừa nắng thiếu nước",
+        "B": "Vận động nhiều",
+        "C": "Bất thường giải phẫu",
+        "D": "Có thai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Tỷ lệ calci chiếm trong các trường hợp sỏi niệu:",
+      "options": {
+        "A": "50 - 60%",
+        "B": "60 - 70%",
+        "C": "70 - 80%",
+        "D": "80 - 90%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Chọn nhận định đúng:",
+      "options": {
+        "A": "Nguyên nhân hình thành sỏi niệu cản quang là do tăng acid uric máu",
+        "B": "Sỏi Calci chiếm khoảng 20 – 30% sỏi tiết niệu",
+        "C": "Thừa nắng, thiếu nước là một yếu tố nguy cơ hình thành sỏi tiết niệu",
+        "D": "Sử dụng rượu bia không phải nguyên nhân gây sỏi tiết niệu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Một số yếu tố trong hình thành sỏi tiết niệu:",
+      "options": {
+        "A": "Thừa nắng, thiếu nước",
+        "B": "Ngồi nhiều, bất động lâu",
+        "C": "Bất thường giải phẫu học",
+        "D": "Tất cả các yếu tố trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Một số bất thường giải phẫu học dẫn tới hình thành sỏi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thận xoay dang dở",
+        "B": "Thận móng ngựa",
+        "C": "Có thai",
+        "D": "Thận độc nhất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Các loại sỏi tiết niệu:",
+      "options": {
+        "A": "Sỏi canxi và sỏi phospho",
+        "B": "Sỏi canxi và sỏi acid uric",
+        "C": "Sỏi cản quang và không cản quang",
+        "D": "Sỏi nhiễm trùng và sỏi không nhiễm trùng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Độ tuổi mắc sỏi niệu trung bình của nam giới là:",
+      "options": {
+        "A": "30 - 69",
+        "B": "40 - 69",
+        "C": "50 - 79",
+        "D": "60 - 79"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Độ tuổi mắc sỏi niệu trung bình của nữ giới là:",
+      "options": {
+        "A": "30 - 69",
+        "B": "40 - 69",
+        "C": "50 - 79",
+        "D": "60 - 79"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Sỏi thận tạo thành do nhiễm khuẩn có các đặc điểm sau, TRỪ MỘT:",
+      "options": {
+        "A": "Thành phần gồm Phosphate, Amoniac, Magnesie.",
+        "B": "Do các vi khuẩn Proteus, Pseudomonas, Klebsiella gây ra",
+        "C": "Tạo thành trong môi trường kiềm",
+        "D": "Tạo thành trong môi trường acid"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Thợ máy, đầu bếp là những nghề có tỷ lệ sỏi niệu cao hơn các ngành khác vì:",
+      "options": {
+        "A": "Độ tuổi trung bình của những người làm nghề nghiệp này cao",
+        "B": "Do hầu hết công nhân là nam",
+        "C": "Do sắc tộc của nhóm nghề này hầu hết là Mỹ da trắng",
+        "D": "Do môi trường làm việc có nhiệt độ cao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Đâu KHÔNG phải là yếu tố nguy cơ hình thành sỏi niệu:",
+      "options": {
+        "A": "Thận móng ngựa",
+        "B": "Nang thận",
+        "C": "Thận xoay dang dở",
+        "D": "Hẹp niệu quản"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Sỏi urat tiết niệu hình thành do:",
+      "options": {
+        "A": "Tăng chuyển hóa purine từ protein động vật",
+        "B": "Uống nhiều rượu bia",
+        "C": "A, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Các nguyên nhân hình thành sỏi bàng quang, NGOẠI TRỪ:",
+      "options": {
+        "A": "Bàng quang thần kinh",
+        "B": "Tăng sản tuyến tiền liệt",
+        "C": "Đặt thông tiểu lâu ngày",
+        "D": "Bàng quang tăng hoạt"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Sỏi acid uric có những đặc tính sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Cản quang",
+        "B": "Dễ tan trong môi trường kiềm",
+        "C": "Dễ kết tinh trong môi trường acid",
+        "D": "Dễ xuất hiện khi tăng chuyển hóa purine trong cơ thể"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Sỏi niệu quản có những đặc tính sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "80% là từ thận rơi xuống",
+        "B": "Sỏi cả 2 bên rất nguy hiểm vì có thể gây vô niệu",
+        "C": "Sỏi cả 2 bên rất nguy hiểm vì có thể gây bí tiểu",
+        "D": "Có thể dẫn tới hư hại chức năng thận cùng bên bị sỏi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Hypocitraturia là tình trạng giảm nồng độ citrate trong nước tiểu Các bệnh nhân mắc rối loạn này được xem là có nguy cơ mắc sỏi niệu Các tác giả đã dựa vào thuyết nào để giải thích cho mối liên quan trên:",
+      "options": {
+        "A": "Lý thuyết tạo nhân",
+        "B": "Lý thuyết ức chế tinh thể",
+        "C": "Lý thuyết genome SLC26A6",
+        "D": "Cả 3 lý thuyết đều không thể giải thích được"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Lý thuyết giải thích hiện tượng một số bệnh nhân khi thiếu một số chất thì bị sỏi niệu Đó là thuyết nào:",
+      "options": {
+        "A": "Lý thuyết tạo nhân",
+        "B": "Lý thuyết ức chế tinh thể",
+        "C": "Thuyết gen SLC26A6",
+        "D": "Không thuyết nào giải thích được vì sao bị sỏi niệu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Độ tuổi mắc Sỏi Niệu trung bình là:",
+      "options": {
+        "A": "20 - 40",
+        "B": "30 - 50",
+        "C": "40 - 60",
+        "D": "50 - 70"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Đâu là những yếu tố thuận lợi cho sự hình thành sỏi tiết niệu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiền sử chấn thương thận",
+        "B": "Ứ đọng nước tiểu",
+        "C": "Nhiễm trùng đường tiểu",
+        "D": "Dị dạng đường tiểu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Dùng nhiều vitamin D làm tăng nguy cơ sỏi niệu, nguyên nhân là:",
+      "options": {
+        "A": "Tăng nồng độ phosphat",
+        "B": "Tăng nồng độ canxi",
+        "C": "Tăng nồng độ oxalat",
+        "D": "Tăng nồng độ acid uric"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Mối liên quan giữa kích thước viên sỏi đường tiết niệu trên và cơn đau quặn thận:",
+      "options": {
+        "A": "Sỏi càng to càng dễ đau quặn thận",
+        "B": "Sỏi càng nhỏ càng dễ đau quặn thận",
+        "C": "Không có mối liên quan",
+        "D": "Cơn đau quặn thận có thể gây ra với 1 viên sỏi có kích thước bất kỳ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Sỏi thận do nhiễm trùng có đặc điểm:",
+      "options": {
+        "A": "Có dạng hình san hô",
+        "B": "Thành phần gồm Phosphate, Amoniac và Magie",
+        "C": "Tạo thành trong môi trường kiềm",
+        "D": "Cả 3 câu trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Biến chứng của sỏi thận là:",
+      "options": {
+        "A": "Ứ nước thượng nguồn",
+        "B": "Nhiễm khuẩn",
+        "C": "Phát sinh thêm sỏi khác",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Biến chứng của sỏi thận là:",
+      "options": {
+        "A": "Đau quặn thận",
+        "B": "Bí tiểu",
+        "C": "Phát sinh thêm sỏi khác",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Biến chứng của sỏi thận là:",
+      "options": {
+        "A": "Đau quặn thận",
+        "B": "Bí tiểu",
+        "C": "Nhiễm khuẩn",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Biến chứng của sỏi thận là:",
+      "options": {
+        "A": "Đau quặn thận",
+        "B": "Bí tiểu",
+        "C": "Ứ nước thượng nguồn",
+        "D": "Tất cả các ý trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Biến chứng của sỏi thận, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nhiễm khuẩn",
+        "B": "Ứ nước thượng nguồn",
+        "C": "Phát sinh thêm sỏi khác",
+        "D": "Bí tiểu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Biến chứng của sỏi thận, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nhiễm khuẩn",
+        "B": "Phá hủy thận phát sinh ra nó",
+        "C": "Phát sinh thêm sỏi khác",
+        "D": "Đau quặn thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Bệnh cảnh sỏi thận có thể diễn tiến theo tình huống nào sau đây:",
+      "options": {
+        "A": "Diễn tiến âm thầm - bệnh nhân không hay mình mắc bệnh",
+        "B": "Diễn tiến từ từ - bệnh nhân đau âm ỉ vùng hông lưng",
+        "C": "Diễn tiến rầm rộ - biểu hiện qua cơn đau quặn thận",
+        "D": "Cả 3 trường hợp trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Loại sỏi nào sau đây gây biến chứng nhanh và nặng trên thận:",
+      "options": {
+        "A": "Sỏi thận",
+        "B": "Sỏi niệu quản",
+        "C": "Sỏi bàng quang",
+        "D": "Cả 3 loại sỏi trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Trong các loại sỏi thận sau đây, loại sỏi khó di chuyển nhất xuống niệu quản là:",
+      "options": {
+        "A": "Sỏi đài trên",
+        "B": "Sỏi đài dưới",
+        "C": "Sỏi đài giữa",
+        "D": "Sỏi bể thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Sỏi niệu quản có 80% khả năng đào thải tự nhiên ra ngoài khi có kích thước:",
+      "options": {
+        "A": "< 0, 8cm",
+        "B": "< 0, 6cm",
+        "C": "< 0, 4cm",
+        "D": "< 1cm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Biến chứng nào sau đây của sỏi niệu quản có triệu chứng sốt cao, rét run:",
+      "options": {
+        "A": "Thận ứ nước",
+        "B": "Thận ứ mủ",
+        "C": "Vô niệu",
+        "D": "Thận mất chức năng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Vô niệu có thể xảy ra trong các trường hợp sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sỏi niệu quản hai bên",
+        "B": "Sỏi niệu quản bên này, sỏi thận bên kia",
+        "C": "Sỏi niệu quản một bên, sỏi bàng quang",
+        "D": "Sỏi thận hai bên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Abscess thận do sỏi niệu thuộc giai đoạn nào:",
+      "options": {
+        "A": "Giai đoạn chống đối",
+        "B": "Giai đoạn giãn nở",
+        "C": "Giai đoạn biến chứng",
+        "D": "Không thuộc vào bất kỳ giai đoạn nào"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Giai đoạn chống đối, NGOẠI TRỪ:",
+      "options": {
+        "A": "Phù nề niêm mạc đường niệu",
+        "B": "Gây đau quặn thận",
+        "C": "Giảm chức năng thận",
+        "D": "Có thể điều trị nội"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Sỏi niệu quản có các đặc tính sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "80% là do từ thận rơi xuống",
+        "B": "75% các trường hợp nằm ở đoạn 1/3 dưới của niệu quản",
+        "C": "Khi bị hai bên thì rất nguy hiểm vì có thể gây vô niệu",
+        "D": "Khi bị hai bên thì rất nguy hiểm vì có thể gây bí tiểu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Sỏi bàng quang là một trong những nguyên nhân gây ra các biến chứng sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nhiễm trùng niệu",
+        "B": "Xơ hẹp cổ bàng quang",
+        "C": "Rối loạn tiểu tiện",
+        "D": "Bí tiểu cấp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Sỏi tắc lâu ngày sẽ gây những biến chứng:",
+      "options": {
+        "A": "Ứ nước thượng nguồn trên sỏi",
+        "B": "Nhiễm khuẩn",
+        "C": "Phát sinh thêm các sỏi khác",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Những yếu tố làm viên sỏi vướng lại trên đường tiết niệu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hình dạng viên sỏi",
+        "B": "Các chỗ hẹp trên đường tiết niệu",
+        "C": "Kích thước viên sỏi",
+        "D": "Thành phần sỏi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Sỏi tắc lâu ngày sẽ gây biến chứng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ứ nước thượng nguồn trên sỏi",
+        "B": "Nhiễm khuẩn",
+        "C": "Hẹp niệu quản phía trên sỏi",
+        "D": "Suy thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Sỏi tắc lâu ngày sẽ gây biến chứng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Ứ nước vị trí dưới sỏi",
+        "B": "Nhiễm khuẩn",
+        "C": "Phát sinh sỏi thứ phát",
+        "D": "Suy thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Những chỗ hẹp trên đường tiết niệu, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cổ đài thận",
+        "B": "Khúc nối bể thận – niệu quản",
+        "C": "Niệu đạo xốp",
+        "D": "Cổ bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Những nguyên nhân nào làm sỏi niệu bị vướng lại:",
+      "options": {
+        "A": "Hình dạng viên sỏi",
+        "B": "Kích thước viên sỏi",
+        "C": "Những chỗ hẹp trên đường tiết niệu",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Vòng xoắn bệnh lý trong sỏi tiết niệu:",
+      "options": {
+        "A": "Sỏi – Tắc nghẽn – Nhiễm trùng",
+        "B": "Sỏi – Thận ứ nước – Nhiễm trùng",
+        "C": "Sỏi – Tắc nghẽn – Thận ứ nước",
+        "D": "Sỏi – Nhiễm trùng – Sốc"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Những biến chứng do sỏi tắc nghẽn, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ứ nước thượng nguồn trên sỏi",
+        "B": "Nhiễm khuẩn",
+        "C": "Phát sinh thêm sỏi khác",
+        "D": "Teo thận do bị phá hủy dần"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Nguyên nhân làm sỏi bị vướng lại trên đường đi:",
+      "options": {
+        "A": "Do kích thước quá to",
+        "B": "Do hình dạng viên sỏi sần sùi",
+        "C": "Do niệu quản quá hẹp",
+        "D": "Do nhu động niệu quản yếu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Đài thận, bể thận, niệu quản sẽ giãn nở nếu hòn sỏi không di chuyển xuống được sau bao lâu:",
+      "options": {
+        "A": "1 tháng",
+        "B": "3 tháng",
+        "C": "6 tháng",
+        "D": "12 tháng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Những chỗ hẹp của niệu quản, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Khúc nối bể thận – niệu quản",
+        "B": "Đoạn bụng",
+        "C": "Đoạn bắt chéo động mạch chậu",
+        "D": "Đoạn nội thành bàng quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Những giai đoạn sẽ xảy ra khi có sỏi niệu gây tắc nghẽn:",
+      "options": {
+        "A": "Giai đoạn biến chứng → Giai đoạn giãn nở → Giai đoạn chống đối",
+        "B": "Giai đoạn chống đối → Giai đoạn giãn nở → Giai đoạn biến chứng",
+        "C": "Giai đoạn giãn nở → Giai đoạn chống đối → Giai đoạn biến chứng",
+        "D": "Giai đoạn chống đối → Giai đoạn biến chứng → Giai đoạn giãn nở"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Giai đoạn tắc nghẽn nào có thể điều trị nội khoa:",
+      "options": {
+        "A": "Giai đoạn biến chứng",
+        "B": "Giai đoạn giãn nở",
+        "C": "Giai đoạn chống đối",
+        "D": "Cả ba giai đoạn trên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Trong giai đoạn biến chứng xảy ra hiện tượng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Suy thận",
+        "B": "Nhiễm khuẩn",
+        "C": "Áp xe thận",
+        "D": "Cơn đau quặn thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Áp xe thận do sỏi niệu thuộc giai đoạn nào",
+      "options": {
+        "A": "Giai đoạn biến chứng",
+        "B": "Giai đoạn giãn nở",
+        "C": "Giai đoạn chống đối",
+        "D": "Cả ba giai đoạn trên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Khi sỏi tiết niệu kẹt lại ở những vị trí hẹp của niệu quản sẽ xảy ra các hiện tượng sau:",
+      "options": {
+        "A": "Giảm nhu động niệu quản phía dưới sỏi",
+        "B": "Tăng nhu động niệu quản phía dưới sỏi",
+        "C": "Giảm nhu động niệu quản phía trên sỏi",
+        "D": "Tăng nhu động niệu quản phía trên sỏi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Bình thường nhu động của niệu quản theo trình tự:",
+      "options": {
+        "A": "Sự giãn nở cơ vòng phía trước – Sự co bóp cơ vòng phía sau – Sự co bóp các thớ cơ dọc",
+        "B": "Sự co bóp cơ vòng phía trước – Sự giãn nở cơ vòng phía sau – Sự co bóp các thớ cơ dọc",
+        "C": "Sự co bóp các thớ cơ dọc – Sự co bóp của cả cơ vòng phía trước và sau",
+        "D": "Sự co bóp các thớ cơ dọc – Sự giãn nở của cả cơ vòng phía trước và sau"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Sỏi để lâu ngày sẽ gây xơ hóa niệu quản và là nguyên nhân:",
+      "options": {
+        "A": "Hẹp niệu quản sau lấy sỏi",
+        "B": "Thận ứ nước",
+        "C": "Thận ứ mủ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Nếu có sỏi niệu sẽ gây sự tắc nghẽn và ảnh hưởng tới đường niệu qua những giai đoạn nào:",
+      "options": {
+        "A": "Giai đoạn chống đối",
+        "B": "Giai đoạn giãn nở",
+        "C": "Giai đoạn biến chứng",
+        "D": "Cả 3 giai đoạn trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Sỏi niệu hay bị mắc lại ở, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Cổ đài thận",
+        "B": "Bể thận",
+        "C": "Cổ bàng quang",
+        "D": "Niệu quản nội thành bàng quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Chỉ định điều trị ngoại khoa sỏi niệu:",
+      "options": {
+        "A": "Điều trị nội thất bại",
+        "B": "Sỏi niệu có biến chứng",
+        "C": "Có bất thường giải phẫu học của hệ niệu",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Mục tiêu trong điều trị sỏi niệu:",
+      "options": {
+        "A": "Lấy hay phá hoàn toàn viên sỏi",
+        "B": "Phục hồi chức năng thận",
+        "C": "Giải quyết các biến chứng do sỏi gây ra",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Người có BMI cao có nhiều nguy cơ sỏi niệu hơn Nguyên nhân do:",
+      "options": {
+        "A": "Người có BMI cao tiết nhiều oxalat, acid uric hơn",
+        "B": "Mức độ siêu bão hòa của acid uric tăng khi BMI tăng",
+        "C": "Câu A và B sai",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Bệnh nhân bị tăng sản tiền liệt tuyến và sỏi bàng quang bị bí tiểu cấp Nguyên nhân bí tiểu cấp là:",
+      "options": {
+        "A": "Sỏi bàng quang kẹt cổ bàng quang",
+        "B": "Tăng sản tiền liệt tuyến",
+        "C": "Viêm bàng quang",
+        "D": "Viêm tiền liệt tuyến"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Đánh giá tốt nhất tình trạng ứ nước của thận trên siêu âm dựa vào:",
+      "options": {
+        "A": "Độ giãn đài thận",
+        "B": "Độ giãn bể thận",
+        "C": "Độ giãn đài thận và độ dày nhu mô thận",
+        "D": "Độ giãn bể thận và đài thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Bệnh nhân bị sỏi thận, khi khám thận có nghiệm pháp rung thận (+) và phản ứng đau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thận ứ nước",
+        "B": "Thận ứ mủ",
+        "C": "Sỏi to",
+        "D": "Áp xe thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Khám thấy thận lớn, nguyên nhân hay gặp là:",
+      "options": {
+        "A": "Ung thư thận",
+        "B": "U tuyến thượng thận",
+        "C": "Thận ứ nước do sỏi",
+        "D": "Nang thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Trên phim chụp hệ tiết niệu không chuẩn bị, sỏi bàng quang dễ nhầm với, NGOẠI TRỪ:",
+      "options": {
+        "A": "Vôi hóa tĩnh mạch vùng chậu",
+        "B": "Vôi hóa buồng trứng",
+        "C": "Vôi hóa tiền liệt tuyến",
+        "D": "Sỏi niệu quản nội thành"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Chẩn đoán chính xác nhất tình trạng bị ảnh hưởng của thận do sỏi bằng:",
+      "options": {
+        "A": "Chụp MSCT hệ niệu có cản quang",
+        "B": "Siêu âm",
+        "C": "Chụp nhấp nháy thận (thận đồ)",
+        "D": "Chụp niệu quản bể thận ngược dòng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Vị trí hay gặp sỏi niệu quản là:",
+      "options": {
+        "A": "Mọi vị trí",
+        "B": "1/3 dưới",
+        "C": "1/3 giữa",
+        "D": "1/3 trên"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Triệu chứng lâm sàng của sỏi đường niệu là:",
+      "options": {
+        "A": "Cơn đau bão thận",
+        "B": "Buồn nôn, ói mửa",
+        "C": "Đau nhói ở hông lưng",
+        "D": "Tất cả các triệu chứng trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Dấu chạm sỏi là dấu hiệu phát hiện dựa trên:",
+      "options": {
+        "A": "Thăm khám",
+        "B": "Thăm dò bằng thông sắt",
+        "C": "X - quang",
+        "D": "Nội soi bàng quang"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Sỏi hay bị mắc lại ở những chỗ hẹp trên đường tiết niệu. Vậy sỏi thận hay bị mắc lại ở:",
+      "options": {
+        "A": "Cổ đài thận",
+        "B": "Cổ bàng quang",
+        "C": "Bể thận",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Xét nghiệm nào giúp đánh giá mức độ ứ nước của thận:",
+      "options": {
+        "A": "MSCT, UIV, siêu âm",
+        "B": "MSCT, UIV, soi bàng quang - niệu quản",
+        "C": "MSCT, soi bàng quang, KUB",
+        "D": "UIV, siêu âm, KUB"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Triệu chứng lâm sàng hay gặp nhất của sỏi đường tiết niệu trên:",
+      "options": {
+        "A": "Đái máu",
+        "B": "Đái máu cuối bãi",
+        "C": "Đau quặn thận",
+        "D": "Đau âm ỉ thắt lưng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Cơn đau quặn thận do sỏi:",
+      "options": {
+        "A": "Khởi phát đột ngột sau hoạt động mạnh",
+        "B": "Có cường độ dữ dội không có tư thế giảm đau",
+        "C": "Vị trí đau tùy theo vị trí sỏi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Cơn đau quặn thận do sỏi niệu quản xảy ra khi:",
+      "options": {
+        "A": "Tăng áp lực đột ngột tại bể thận - niệu quản",
+        "B": "Tăng áp lực từ từ tại bể thận - niệu quản",
+        "C": "Chức năng thận còn tốt mà tắc nghẽn niệu quản thì hoàn toàn",
+        "D": "Câu A và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Để chẩn đoán sỏi tiết niệu, xét nghiệm nào sau đây cần phải làm đầu tiên:",
+      "options": {
+        "A": "Định lượng calci máu",
+        "B": "Chụp hệ tiết niệu không chuẩn bị",
+        "C": "Siêu âm hệ tiết niệu",
+        "D": "Chụp niệu đồ tĩnh mạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Trong sỏi đường tiết niệu trên, siêu âm có các vai trò sau đây trừ:",
+      "options": {
+        "A": "Phát hiện được sỏi không cản quang",
+        "B": "Đánh giá phần nào chức năng thận thông qua đo độ dày nhu mô thận",
+        "C": "Chẩn đoán được nhiễm trùng thận",
+        "D": "Đánh giá mức độ ứ nước thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Chẩn đoán sỏi bàng quang chắc chắn nhất là bằng:",
+      "options": {
+        "A": "Chụp hệ tiết niệu không chuẩn bị",
+        "B": "Chụp niệu đồ tĩnh mạch",
+        "C": "Soi bàng quang",
+        "D": "Siêu âm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Sỏi niệu quản có thể gây ra các biến chứng sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Thận ứ nước",
+        "B": "Suy thận",
+        "C": "Vô niệu",
+        "D": "Bí tiểu cấp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Sỏi đường tiết niệu trên bao gồm:",
+      "options": {
+        "A": "Sỏi niệu quản",
+        "B": "Sỏi thận",
+        "C": "Sỏi bàng quang",
+        "D": "A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Sỏi đường tiết niệu dưới bao gồm:",
+      "options": {
+        "A": "Sỏi niệu quản",
+        "B": "Sỏi bàng quang",
+        "C": "Sỏi niệu đạo",
+        "D": "B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Đặc điểm của cơn đau quặn thận:",
+      "options": {
+        "A": "Xuất hiện đột ngột thường sau chơi thể thao, lao động nặng hoặc đi lại nhiều",
+        "B": "Cơn đau dữ dội, bệnh nhân phải lăn lộn, vã mồ hôi",
+        "C": "Đau xuất hiện ở thắt lưng lan ra trước xuống hạ vị, vùng bẹn bìu và mặt trong đùi cùng bên",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Phương tiện chẩn đoán sỏi bàng quang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Siêu âm",
+        "B": "KUB",
+        "C": "Nội soi bàng quang chẩn đoán",
+        "D": "Cặn lắng nước tiểu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Theo Guideline của hội niệu khoa Châu Âu, cận lâm sàng nào là tiêu chuẩn chẩn đoán cho cơn đau cấp tính vùng hông lưng:",
+      "options": {
+        "A": "KUB",
+        "B": "UIV",
+        "C": "MSCT",
+        "D": "MRI"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "question": "Triệu chứng lâm sàng hay gặp của sỏi đường tiết niệu trên:",
+      "options": {
+        "A": "Tiểu máu đầu dòng",
+        "B": "Tiểu máu cuối dòng",
+        "C": "Cơn đau quặn thận",
+        "D": "Tiểu máu toàn bãi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 105,
+      "question": "Triệu chứng lâm sàng hay gặp của sỏi đường tiết niệu dưới:",
+      "options": {
+        "A": "Đau âm ỉ vùng thắt lưng",
+        "B": "Tiểu máu",
+        "C": "Tiểu gắt",
+        "D": "Cơn đau quặn thận"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 106,
+      "question": "Chụp cộng hưởng từ đường tiết niệu có giá trị trong những trường hợp nào:",
+      "options": {
+        "A": "Phụ nữ mang thai 3 tháng đầu",
+        "B": "Bệnh nhân dị ứng iode",
+        "C": "Bệnh nhân suy thận",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "question": "Triệu chứng lâm sàng của sỏi bàng quang:",
+      "options": {
+        "A": "Tiểu buốt",
+        "B": "Tiểu lắt nhắt",
+        "C": "Tiểu tắc giữa dòng",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "question": "Chẩn đoán sỏi niệu đạo:",
+      "options": {
+        "A": "Khám tầng sinh môn, thăm trực tràng có thể sờ thấy sỏi nằm dọc đường đi niệu đạo",
+        "B": "Thăm dò bằng thông sắt thấy dấu hiệu chạm sỏi",
+        "C": "Bệnh nhân tiểu buốt, tiểu khó, đôi khi bí tiểu",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "question": "Chụp X quang hệ niệu không chuẩn bị giúp:",
+      "options": {
+        "A": "Cho biết hình thái đài bể thận và niệu quản",
+        "B": "Vị trí của sỏi",
+        "C": "Chức năng của thận",
+        "D": "Mức độ giãn nở đài bể thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "question": "Khả năng tự đào thải tự nhiên của sỏi kích thước < = 2mm qua niệu quản theo AUA 2016 là:",
+      "options": {
+        "A": "3 ngày",
+        "B": "5 ngày",
+        "C": "8 ngày",
+        "D": "10 ngày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "question": "Cận lâm sàng đơn giản nào có thể giúp chẩn đoán sỏi bàng quang",
+      "options": {
+        "A": "Chụp KUB",
+        "B": "Chụp UIV",
+        "C": "Nội soi bàng quang",
+        "D": "Chụp cắt lớp vi tính hệ tiết niệu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "question": "Một bệnh nhân vào viện vì đái máu toàn bãi và đau thắt lưng phải sau khi lao động nặng Chụp phim hệ tiết niệu không chuẩn bị thấy có sỏi thận phải:",
+      "options": {
+        "A": "Đây là một trường hợp sỏi thận đơn thuần",
+        "B": "Đây là một trường hợp chấn thương thận đơn thuần",
+        "C": "Đái máu là do sỏi cọ xát vào niêm mạc bể thận",
+        "D": "Đau thắt lưng là do sỏi di động"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "question": "Một bệnh vào viện vì chụp hệ tiết niệu không chuẩn bị có sỏi niệu quản hai bên, xét nghiệm cần làm khẩn là:",
+      "options": {
+        "A": "Siêu âm",
+        "B": "Chụp niệu đồ tĩnh mạch",
+        "C": "Định lượng créatinine niệu",
+        "D": "Định lượng créatinine máu và điện giải đồ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 114,
+      "question": "Một bệnh nhân nam 70 tuổi được chẩn đoán tăng sản tiền liệt tuyến và sỏi bàng quang, làm siêu âm thấy cả hai thận giãn:",
+      "options": {
+        "A": "Cả 2 thận giãn là do sỏi bàng quang",
+        "B": "Cả hai thận giãn là do tăng sản tiền liệt tuyến",
+        "C": "Ba yếu tố trên không có liên quan nhau",
+        "D": "Sỏi bàng quang và hai thận giãn thận là hai biến chứng của tăng sản tiền liệt tuyến tuyến"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "question": "Một thanh niên vào viện vì bí tiểu cấp, nguyên nhân nào sau đây hay gặp nhất:",
+      "options": {
+        "A": "Viêm tiền liệt tuyến cấp",
+        "B": "Giập niệu đạo sau chấn thương",
+        "C": "Sỏi niệu đạo",
+        "D": "Hẹp niệu đạo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "question": "Triệu chứng hay gặp nhất trong sỏi bàng quang là:",
+      "options": {
+        "A": "Đái máu cuối bãi",
+        "B": "Rối loạn tiểu tiện dạng tiểu rắt tiểu buốt",
+        "C": "Đái tắc giữa dòng",
+        "D": "Đái máu toàn bãi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 117,
+      "question": "Trên phim chụp hệ tiết niệu không chuẩn bị, trong những trường hợp nào sau đây khó phát hiện sỏi cản quang hệ tiết niệu, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sỏi có kích thước nhỏ (0, 3cm ở tiểu khung)",
+        "B": "Sỏi nằm chồng lên xương",
+        "C": "Thận ứ nước lớn",
+        "D": "Bệnh nhân béo"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "question": "Bệnh nhân vào cấp cứu vì lý do cơn đau quặn thận (P). Qua thăm khám lâm sàng, nghi ngờ sỏi niệu quản (P). Cận lâm sàng nào được chỉ định đầu tiên:",
+      "options": {
+        "A": "KUB",
+        "B": "Siêu âm và KUB",
+        "C": "Siêu âm",
+        "D": "MSCT"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "question": "Để chẩn đoán xác định sỏi bàng quang trong các trường hợp khó cần dựa vào:",
+      "options": {
+        "A": "Triệu chứng lâm sàng",
+        "B": "Siêu âm",
+        "C": "KUB",
+        "D": "Nội soi bàng quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "question": "Một bệnh nhân có tiền sử bị đau âm ỉ thắt lưng một bên, có lúc lên cơn đau quặn thận từ một năm nay, thời gian gần đây thấy hết đau lưng nhưng xuất hiện đái rắt, đái buốt, có lúc tắc tiểu giữa dòng đó là:",
+      "options": {
+        "A": "Sỏi niệu quản làm thận mất chức năng",
+        "B": "Sỏi thận biến chứng nhiễm trùng tiết niệu",
+        "C": "Sỏi niệu quản di chuyển rơi xuống bàng quang",
+        "D": "Sỏi niệu đạo kẹt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "question": "Đái máu trong sỏi đường tiết niệu trên là:",
+      "options": {
+        "A": "Đái máu tự nhiên",
+        "B": "Đái máu đầu bãi",
+        "C": "Đái máu cuối bãi",
+        "D": "Đái máu toàn bãi sau khi vận động mạnh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "question": "Một bệnh nhân lên cơn đau quặn thận kèm đi tiểu buốt tiểu rắt là do:",
+      "options": {
+        "A": "Nhiễm trùng tiết niệu",
+        "B": "Có sỏi bàng quang kèm theo",
+        "C": "Sỏi niệu quản đoạn chậu kích thích bàng quang",
+        "D": "Hai triệu chứng trên không có liên quan gì đến nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "question": "Trên phim hệ tiết niệu không chuẩn bị sỏi cản quang cần phân biệt với những hình vôi hóa bất thường nào sau đây:",
+      "options": {
+        "A": "Sỏi mật",
+        "B": "Sỏi tĩnh mạch (Phlebolith).",
+        "C": "Vôi hóa hạch mạc treo",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "question": "Triệu chứng lâm sàng của sỏi đường niệu là:",
+      "options": {
+        "A": "Cơn đau bão thận",
+        "B": "Buồn nôn, ói mửa.",
+        "C": "Đau âm ỉ ở góc sườn lưng",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 125,
+      "question": "Siêu âm là phương tiện, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Có thể thực hiện nhanh tại phòng cấp cứu",
+        "B": "Đánh giá được chức năng thận",
+        "C": "Đánh giá được mức độ ứ nước thận",
+        "D": "Phụ thuộc vào người siêu âm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 126,
+      "question": "X quang hệ niệu không chuẩn bị giúp ta xác định thông tin gì, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Số lượng sỏi",
+        "B": "Vị trí sỏi",
+        "C": "Mức độ tắc nghẽn",
+        "D": "Hình dạng sỏi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "question": "Sỏi bàng quang là một trong những nguyên nhân gây ra các biến chứng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nhiễm trùng tiết niệu",
+        "B": "Bí tiểu cấp",
+        "C": "Rối loạn tiểu tiện",
+        "D": "Đái máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "question": "Một bệnh nhân vào viện vì bí tiểu cấp, chẩn đoán được nghỉ tới nhiều nhất:",
+      "options": {
+        "A": "Viêm tuyến tiền liệt cấp",
+        "B": "Sỏi kẹt niệu đạo",
+        "C": "Bướu bàng quang",
+        "D": "Sỏi niệu quản"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "question": "Cơn đau quặn thận điển hình:",
+      "options": {
+        "A": "Xuất hiện đột ngột, cơn đau dữ dội",
+        "B": "Đau vùng thắt lưng lan ra trước xuống hạ vị, vùng bẹn bìu và mặt trong đùi cùng bên",
+        "C": "Cả A, B đều sai",
+        "D": "Cả A, B đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 130,
+      "question": "Cơn đau quặn thận do sỏi niệu quản xảy ra khi:",
+      "options": {
+        "A": "Tăng áp lực đột ngột tại bể thận – niệu quản",
+        "B": "Tăng áp lực từ từ tại bể thận – niệu quản",
+        "C": "Thận ứ nước nhiều",
+        "D": "Chỉ khi sỏi kẹt đoạn nội thành bàng quang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "question": "Trong cơn đau quặn thận có nôn mửa, chướng bụng và bí trung đại tiện Đây là:",
+      "options": {
+        "A": "Tắc ruột cơ học",
+        "B": "Tắc ruột cơ năng",
+        "C": "Tắc ruột cơ năng và không cần quan tâm",
+        "D": "Tắc ruột cơ năng và cần chẩn đoán phân biệt với các bệnh ngoại khoa khác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 132,
+      "question": "Bệnh nhân nam 40 tuổi, nghề nghiệp đầu bếp, nhập viện vì lý do đau vùng thắt lưng Đau đột ngột sau lao động nặng, đau rất mạnh, bệnh nhân phải lăn lộn và toát mồ hôi, phải gò lưng tôm cho bớt đau, đau xuất hiện ở thắt lưng lan xuống hạ vị, vùng bẹn bìu Kèm theo bệnh nhân có buồn nôn và ói mửa. Chẩn đoán được nghĩ đến nhiều nhất là:",
+      "options": {
+        "A": "Sỏi thận",
+        "B": "Sỏi niệu quản",
+        "C": "Sỏi bàng quang",
+        "D": "Sỏi niệu đạo"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "question": "Muốn phân biệt sỏi thận phải và sỏi mật khi đã thấy hình vôi hóa trên phim hệ tiết niệu không chuẩn bị, kỹ thuật nào sau đây là TỐT NHẤT cần tiến hành:",
+      "options": {
+        "A": "Chụp tư thế nghiêng",
+        "B": "Siêu âm bụng",
+        "C": "Chụp cắt lớp vi tính (MSCT)",
+        "D": "Chụp niệu đồ tĩnh mạch (UIV)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "question": "Kỹ thuật nào sau đây CHẨN ĐOÁN SỚM NHẤT dãn đài thận:",
+      "options": {
+        "A": "Chụp niệu đồ tĩnh mạch (UIV)",
+        "B": "Siêu âm",
+        "C": "Chụp cắt lớp vi tính với lớp cắt mỏng (1mm)",
+        "D": "Chụp niệu đồ tĩnh mạch kết hợp nghiệm pháp lợi tiểu (lasix)"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "question": "Trên phim không chuẩn bị ở vùng tiểu khung hình ảnh nào có thể nhầm với sỏi cản quang hệ tiết niệu:",
+      "options": {
+        "A": "Sỏi tĩnh mạch (Phlebolith).",
+        "B": "U quái buồng trứng có xương, răng",
+        "C": "Gai tọa.",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "question": "Bệnh nhân vào viện vì lý do đau hông lưng (P). Qua thăm khám lâm sàng, nghi ngờ sỏi niệu quản (P). Cận lâm sàng nào được chỉ định đầu tiên:",
+      "options": {
+        "A": "Siêu âm",
+        "B": "KUB",
+        "C": "MSCT",
+        "D": "Tổng phân tích nước tiểu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "question": "CHỌN CÂU SAI Một số thành tựu mới trong điều trị sỏi niệu là:",
+      "options": {
+        "A": "ESWL",
+        "B": "Lấy sỏi qua da",
+        "C": "Tán sỏi nội soi bằng laser",
+        "D": "Mổ hở"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 138,
+      "question": "Thành tựu mới trong điều trị sỏi niệu là:",
+      "options": {
+        "A": "ESWL",
+        "B": "Lấy sỏi qua da",
+        "C": "Tán sỏi nội soi bằng laser",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "question": "Phương pháp điều trị sỏi thận nào sau đây không xâm lấn:",
+      "options": {
+        "A": "Mổ hở lấy sỏi",
+        "B": "Tán sỏi qua da",
+        "C": "Tán sỏi ngoài cơ thể",
+        "D": "Phẫu thuật nội soi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "question": "Phương pháp điều trị sỏi niệu nào sau đây xâm lấn tối thiểu:",
+      "options": {
+        "A": "Mổ hở lấy sỏi",
+        "B": "Tán sỏi qua da",
+        "C": "Tán sỏi nội soi ngược dòng",
+        "D": "Phẫu thuật nội soi"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "question": "Thái độ xử trí của bệnh nhân bị tăng sản tiền liệt tuyến vì bí tiểu cấp, làm siêu âm có sỏi bàng quang:",
+      "options": {
+        "A": "Mổ lấy sỏi bàng quang cấp cứu",
+        "B": "Mổ dẫn lưu bàng quang cấp cứu",
+        "C": "Đặt sonde tiểu lưu",
+        "D": "Bóp sỏi bàng quang nội soi cấp cứu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "question": "Hiệu quả tán sỏi của phương pháp tán sỏi ngoài cơ thể phụ thuộc vào các yếu tố sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Kích thước sỏi",
+        "B": "Vị trí sỏi",
+        "C": "Độ cứng của sỏi",
+        "D": "Sỏi không cản quang hiệu quả hơn sỏi cản quang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "question": "Sỏi thận biến chứng nhiễm trùng CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Chống chỉ định tuyệt đối tán sỏi ngoài cơ thể",
+        "B": "Tán sỏi ngoài cơ thể vẫn chỉ định khi có nhiễm trùng",
+        "C": "Cho kháng sinh rồi tán sỏi ngoài cơ thể ngay",
+        "D": "Dùng kháng sinh đến hết sốt, cấy nước tiểu âm tính sau đó có thể tán sỏi ngoài cơ thể"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "question": "Chống chỉ định Tán sỏi nội soi ngược dòng CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nhiễm khuẩn đường tiết niệu chưa điều trị ổn định",
+        "B": "Chưa kiểm soát rối loạn đông máu",
+        "C": "Bất thường về giải phẫu học và hẹp niệu quản",
+        "D": "Sỏi niệu quản 1/3 trên có kích thước > 1, 5cm"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 145,
+      "question": "Biến chứng thường gặp sau tán sỏi ngoài cơ thể. NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiểu máu thoáng qua",
+        "B": "Đau quặn thận",
+        "C": "Chuỗi sỏi",
+        "D": "Vỡ thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 146,
+      "question": "Chỉ định điều trị nội khoa sỏi thận, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Sỏi có đường kính < 5mm và không ứ nước thượng nguồn",
+        "B": "Sỏi có đường kính < 5mm và có ứ nước thượng nguồn",
+        "C": "Sỏi có đường kính > 5mm và không ứ nước thượng nguồn",
+        "D": "Sỏi có đường kính > 5mm và có nước thượng nguồn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "question": "Chỉ định điều trị nội khoa sỏi niệu quản:",
+      "options": {
+        "A": "Sỏi có đường kính > 5mm",
+        "B": "Đau quặn thận nhiều lần",
+        "C": "Thận ứ nước độ II",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 148,
+      "question": "Chỉ định điều trị nội khoa sỏi niệu quản, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sỏi có đường kính < 5cm",
+        "B": "Đau quặn thận lần đầu",
+        "C": "Thận ứ nước độ I",
+        "D": "Trên XQ sỏi tương đối nhẵn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 149,
+      "question": "Chỉ định điều trị ngoại khoa sỏi đường tiết niệu trên, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Điều trị nội khoa thất bại",
+        "B": "Sỏi to không thể điều trị nội khoa được.",
+        "C": "Sỏi niệu chưa biến chứng",
+        "D": "Có bất thường giải phẫu của hệ niệu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 150,
+      "question": "Chống chỉ định của ESWL, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Trẻ em",
+        "B": "Phụ nữ mang thai",
+        "C": "Nhiễm khuẩn tiết niệu",
+        "D": "Creatinin < 1mg%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 151,
+      "question": "Chỉ định của PCNL, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sỏi thận có kích thước > 30mm hoặc nhiều sỏi",
+        "B": "Sỏi san hô hoặc bán san hô (thường loại nhỏ).",
+        "C": "Sỏi thận tái phát sau mổ hở hay nội soi hông lưng",
+        "D": "Sỏi trên người béo phì nặng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 152,
+      "question": "Chỉ định của phẫu thuật nội soi sau phúc mạc lấy sỏi, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sỏi NQ quá cao ở NQ 1/3 trên,",
+        "B": "Sỏi quá cứng và to ở 1/3 giữa.",
+        "C": "Sỏi thận đơn thuần, nằm ở bể thận ngoài xoang",
+        "D": "Sỏi trên ở bệnh nhân có vết mổ cũ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 153,
+      "question": "Chỉ định điều trị nội khoa sỏi thận:",
+      "options": {
+        "A": "Sỏi đường kính 7mm",
+        "B": "Có ứ nước thượng nguồn",
+        "C": "A, B đúng",
+        "D": "A, B sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 154,
+      "question": "Chỉ định điều trị nội khoa sỏi niệu quản:",
+      "options": {
+        "A": "Kích thước viên sỏi 7mm",
+        "B": "Thận ứ nước độ I",
+        "C": "Đau quặn thận nhiều lần",
+        "D": "Có biến chứng nhiễm trùng tiết niệu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 155,
+      "question": "Nguyên tắc chung trong điều trị nội khoa sỏi tiết niệu:",
+      "options": {
+        "A": "Giảm đau khi đã chẩn đoán cụ thể",
+        "B": "Ăn nhiều cua, ốc, cá",
+        "C": "Luôn luôn cho kháng sinh, kháng viêm",
+        "D": "Uống ít nước"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 156,
+      "question": "Mục đích điều trị nội khoa sỏi tiết niệu:",
+      "options": {
+        "A": "Giải quyết nguyên nhân và cơ chế tạo sỏi",
+        "B": "Hạn chế tái phát sỏi",
+        "C": "Tránh các biến chứng khác ngoài thận",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 157,
+      "question": "Nguyên tắc điều trị ngoại khoa sỏi tiết niệu:",
+      "options": {
+        "A": "Lấy hết sỏi",
+        "B": "Phục hồi lưu thông sau lấy sỏi",
+        "C": "Giải quyết các chỗ hẹp của niệu quản bằng cách tạo hình",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 158,
+      "question": "Chỉ định của tán sỏi ngoài cơ thể:",
+      "options": {
+        "A": "Sỏi thận đơn thuần < 20mm",
+        "B": "Sỏi đài trên, giữa và bể thận",
+        "C": "Sỏi niệu quản đoạn 1/3 trên dưới 10mm",
+        "D": "Cả 3 đáp án đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 159,
+      "question": "Chống chỉ định của tán sỏi ngoài cơ thể:",
+      "options": {
+        "A": "Trẻ em",
+        "B": "Phụ nữ có thai",
+        "C": "Nhiễm khuẩn hệ tiết niệu",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 160,
+      "question": "Tai biến của tán sỏi ngoài cơ thể:",
+      "options": {
+        "A": "Tụ dịch trong và quanh chủ mô thận",
+        "B": "Đứt niệu quản đối với đoạn 1/3 trên",
+        "C": "Nhiễm khuẩn tiết niệu",
+        "D": "Teo thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 161,
+      "question": "Di chứng của tán sỏi ngoài cơ thể:",
+      "options": {
+        "A": "Teo thận",
+        "B": "Sẹo xơ chủ mô thận",
+        "C": "A, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 162,
+      "question": "Chỉ định của tán sỏi thận qua da:",
+      "options": {
+        "A": "Sỏi thận > 30mm",
+        "B": "Sỏi bán san hô",
+        "C": "Sỏi san hô",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 163,
+      "question": "Tai biến, biến chứng của tán sỏi thận qua da:",
+      "options": {
+        "A": "Thủng đại tràng",
+        "B": "Thủng màng phổi",
+        "C": "Tiểu máu",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 164,
+      "question": "Chỉ định của tán sỏi nội soi ngược dòng:",
+      "options": {
+        "A": "Sỏi niệu quản 1/3 trên",
+        "B": "Sỏi niệu quản 1/3 giữa, dưới < 15mm",
+        "C": "Sỏi thận to",
+        "D": "Cả 3 đáp án đều sai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 165,
+      "question": "Chống chỉ định của tán sỏi nội soi ngược dòng:",
+      "options": {
+        "A": "Bất thường khớp háng",
+        "B": "Nhiễm khuẩn tiết niệu",
+        "C": "Cả A, B sai",
+        "D": "Cả A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 166,
+      "question": "Di chứng của tán sỏi nội soi ngược dòng:",
+      "options": {
+        "A": "Xơ hẹp niệu quản",
+        "B": "Thủng niệu quản",
+        "C": "Nhiễm khuẩn tiết niệu",
+        "D": "B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 167,
+      "question": "Chỉ định phẫu thuật nội soi sau phúc mạc lấy sỏi:",
+      "options": {
+        "A": "Sỏi niệu quản đoạn 1/3 trên",
+        "B": "Sỏi niệu quản cứng, to đoạn 1/3 giữa",
+        "C": "A, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 168,
+      "question": "Chống chỉ định phẫu thuật nội soi sau phúc mạc lấy sỏi:",
+      "options": {
+        "A": "Tiền căn mổ cũ, không tạo được khoang sau phúc mạc",
+        "B": "Bệnh lý nội khoa không ổn định",
+        "C": "Dị ứng CO₂",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 169,
+      "question": "Biến chứng phẫu thuật nội soi sau phúc mạc lấy sỏi:",
+      "options": {
+        "A": "Chảy máu do xâm lấn nhiều",
+        "B": "Sỏi chạy lên thận",
+        "C": "Tổn thương các cơ quan lân cận",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 170,
+      "question": "Nguyên tắc mổ hở lấy sỏi thận:",
+      "options": {
+        "A": "Lấy hết sỏi",
+        "B": "Bảo tồn thận tối đa",
+        "C": "Hạn chế tối đa tổn thương nhu mô thận",
+        "D": "Cả 3 đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 171,
+      "question": "Bệnh nhân có sỏi niệu quản đường kính 4 mm, không có ứ nước ngược dòng, mới đau lần đầu. Chỉ định điều trị của bệnh nhân là:",
+      "options": {
+        "A": "Điều trị nội",
+        "B": "Tán sỏi nội soi bằng laser",
+        "C": "Tán sỏi ngoài cơ thể",
+        "D": "PCNL"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 172,
+      "question": "Sau khi có đầy đủ cận lâm sàng, bệnh nhân được kết luận có sỏi niệu quản đoạn 1/3 trên, kích thước 15mm, có kèm theo nhiễm khuẩn đường tiết niệu và ứ nước độ II. Phương pháp điều trị thích hợp là:",
+      "options": {
+        "A": "Tán sỏi nội soi ngược dòng sau khi điều trị nhiễm khuẩn ổn định",
+        "B": "Tán sỏi ngoài cơ thể",
+        "C": "Nội soi hông lưng",
+        "D": "Mổ hở"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 173,
+      "question": "CHỌN CÂU ĐÚNG về theo dõi sau tán sỏi ngoài cơ thể theo hội tiết niệu thận học năm 2015:",
+      "options": {
+        "A": "Sau lần tán sỏi đầu tiên bệnh nhân được hẹn tái khám sau 1 - 2 tuần với phim KUB và và siêu âm để xác định sỏi đã tan và đào thải hết mảnh sỏi hoặc có cần tán bổ sung",
+        "B": "Sau lần tán sỏi đầu tiên bệnh nhân được hẹn tái khám sau 2 - 3 tuần với phim KUB và và siêu âm để xác định sỏi đã tan và đào thải hết mảnh sỏi hoặc có cần tán bổ sung",
+        "C": "Sau lần tán sỏi đầu tiên bệnh nhân được hẹn tái khám sau 3 - 4 tuần với phim KUB và và siêu âm để xác định sỏi đã tan và đào thải hết mảnh sỏi hoặc có cần tán bổ sung",
+        "D": "Sau lần tán sỏi đầu tiên bệnh nhân được hẹn tái khám sau 4 - 5 tuần với phim KUB và và siêu âm để xác định sỏi đã tan và đào thải hết mảnh sỏi hoặc có cần tán bổ sung"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 174,
+      "question": "Thái độ xử trí triệt để sỏi niệu đạo kẹt tại niệu đạo tiền liệt tuyến:",
+      "options": {
+        "A": "Đẩy sỏi vào bàng quang và đặt sonde tiểu giữ lại",
+        "B": "Đẩy sỏi vào bàng quang và mổ bàng quang lấy sỏi",
+        "C": "Đẩy sỏi vào bàng quang và bóp sỏi nội soi",
+        "D": "Gắp sỏi qua miệng sáo bằng pince"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 175,
+      "question": "Phương pháp được chọn lựa để điều trị cơn đau quặn thận do sỏi có nhiễm khuẩn là:",
+      "options": {
+        "A": "Kháng sinh",
+        "B": "Giảm co thắt, kháng viêm và kết hợp kháng sinh, khi ổn định sẽ giải quyết sỏi sau",
+        "C": "Dẫn lưu thận qua da hoặc nội soi đặt thông JJ",
+        "D": "Mổ lấy sỏi cấp cứu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 176,
+      "question": "Kết quả điều trị sỏi niệu quản bằng phương pháp tán sỏi nội soi:",
+      "options": {
+        "A": "Tỉ lệ thành công cao nhất ở sỏi niệu quản 1/3 dưới",
+        "B": "Tỉ lệ thành công cao nhất ở sỏi niệu quản 1/3 giữa",
+        "C": "Tỉ lệ thành công cao nhất ở sỏi niệu quản 1/3 trên",
+        "D": "Tỉ lệ thành công cao hay thấp tùy thuộc vào kinh nghiệm phẫu thuật viên"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 177,
+      "question": "Thái độ xử trí cấp cứu sỏi niệu quản biến chứng thận ứ mủ dọa sốc nhiễm khuẩn:",
+      "options": {
+        "A": "Kháng sinh",
+        "B": "Mổ lấy sỏi",
+        "C": "Dẫn lưu thận mở",
+        "D": "Đặt dẫn lưu thận - niệu quản bằng nội soi (sonde niệu quản hoặc JJ)"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 178,
+      "question": "Thái độ xử trí sỏi niệu quản đoạn chậu biến chứng ứ nước độ III là:",
+      "options": {
+        "A": "Đặt thông JJ",
+        "B": "Mổ lấy sỏi",
+        "C": "Mở thận ra da",
+        "D": "Tán sỏi nội soi và đặt thông JJ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 179,
+      "question": "Thái độ xử trí cấp cứu thận ứ mủ do sỏi:",
+      "options": {
+        "A": "Dẫn lưu thận mở, sau đó làm thận đồ. Tuỳ theo kết quả thận đồ mà có thái độ xử trí thích hợp",
+        "B": "Mổ lấy sỏi",
+        "C": "Cắt thận",
+        "D": "Dẫn lưu thận - niệu quản nội soi (sonde niệu quản hoặc JJ)"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 180,
+      "question": "Bệnh nhân sỏi thận (T), sỏi cản quang, đường kính 3cm, cực dưới, không nhiễm trùng tiểu Phương pháp điều trị được lựa chọn là:",
+      "options": {
+        "A": "Điều trị nội",
+        "B": "ESWL",
+        "C": "PCNL",
+        "D": "Mổ hở"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 181,
+      "question": "Đứng trước một bệnh nhân bị sỏi niệu đạo đều cần làm là:",
+      "options": {
+        "A": "Xẻ niệu đạo lấy sỏi rồi khâu lại niệu đạo",
+        "B": "Xẻ niệu đạo lấy sỏi, đặt thông tiểu rồi khâu lại",
+        "C": "Đẩy sỏi niệu đạo vào bàng quang bằng áp lực nước rồi gắp sỏi bàng quang",
+        "D": "Mở bàng quang ra da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 182,
+      "question": "Bệnh nhân có sỏi khúc nối niệu quản - bể thận đường kính 5 mm, thận không ứ nước, mới đau lần đầu. Chỉ định điều trị của bệnh nhân là:",
+      "options": {
+        "A": "Điều trị nội",
+        "B": "Tán sỏi ngoài cơ thể.",
+        "C": "Tán sỏi nội soi ngả niệu đạo",
+        "D": "Tất cả đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 183,
+      "question": "Kỹ thuật mới nhất trong điều trị sỏi tiết niệu:",
+      "options": {
+        "A": "ESWL",
+        "B": "PCNL",
+        "C": "Tán sỏi nội soi ngược dòng",
+        "D": "Phẫu thuật nội soi sau phúc mạc lấy sỏi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 184,
+      "question": "Vì sao phải đặt JJ sau tán sỏi nội soi ngược dòng, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tránh hẹp niệu quản",
+        "B": "Tránh nhiễm khuẩn",
+        "C": "Giúp tiểu ra mảnh sỏi dễ dàng hơn",
+        "D": "Giảm nguy cơ hẹp niệu quản"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 185,
+      "question": "Di chứng của ESWL, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sẹo xơ chủ mô thận",
+        "B": "Teo thận",
+        "C": "Tiểu máu",
+        "D": "Tăng huyết áp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 186,
+      "question": "Điều trị nội khoa cho sỏi urat, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hạn chế ăn thịt",
+        "B": "Dùng loại muối lotin",
+        "C": "Hạn chế ăn trứng, sữa",
+        "D": "Làm nước tiểu kiềm tính bằng cách uống thêm bicarbonat"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 187,
+      "question": "Bệnh nhân nam 30 tuổi vào viện vì cơn đau quặn thận lần đầu. Siêu âm ổ bụng ghi nhận thận trái ứ nước độ I do sỏi niệu quản đoạn 1/3 trên kích thước 8mm. Phương pháp điều trị tối ưu được lựa chọn cho bệnh nhân này:",
+      "options": {
+        "A": "Theo dõi không làm gì thêm vì sỏi nhỏ, bệnh đau lần đầu",
+        "B": "Điều trị nội khoa",
+        "C": "Tán sỏi niệu quản trái ngoài cơ thể",
+        "D": "Tán sỏi niệu quản trái nội soi ngược dòng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 188,
+      "question": "Bệnh nhân nữ 50 tuổi vào viện vì đau âm ỉ vùng hông lưng phải. Siêu âm ổ bụng ghi nhận thận phải ứ nước cục bộ kèm sỏi san hô thận (P). Phương pháp điều trị ưu tiên lựa chọn trên bệnh nhân này:",
+      "options": {
+        "A": "Điều trị nội khoa",
+        "B": "Tán sỏi thận phải ngoài cơ thể",
+        "C": "Tán sỏi thận phải qua da",
+        "D": "Mổ hở lấy sỏi thận phải"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 189,
+      "question": "Bệnh nhân nữ 45 tuổi vào viện vì đau hông lưng phải, tiểu gắt. Siêu âm ổ bụng ghi nhân sỏi niệu quản phải đoạn 1/3 dưới kích thước 9mm, sỏi thận trái 19 mm, xét nghiệm nước tiểu BC 500/ul, nitrit dương tính. Hướng điều trị thích hợp cho bệnh nhân này là:",
+      "options": {
+        "A": "Cho kháng sinh điều trị nhiễm khuẩn tiết niệu ổn định sau đó tán sỏi niệu quản phải nội soi ngược dòng, tán sỏi thận trái ngoài cơ thể",
+        "B": "Tán sỏi niệu quản phải nội soi cấp cứu vì sỏi gây biến chứng nhiễm trùng",
+        "C": "Cho kháng sinh điều trị nhiễm khuẩn tiết niệu ổn định sau đó tán sỏi niệu quản phải nội soi ngược dòng, mổ hở lấy sỏi thận trái",
+        "D": "Cả 3 đáp án trên đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 190,
+      "question": "Có bao nhiêu phương pháp điều trị sỏi tiết niệu:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 191,
+      "question": "Có bao nhiêu phương pháp can thiệp ngoại khoa sỏi tiết niệu:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 192,
+      "question": "Bệnh nhân nữ 30 tuổi mang thai 12 tuần, vào viện vì cơn đau quặn thận phải, rung thận phải (+), siêu âm thận phải ứ nước độ II, dãn niệu quản phải. Cận lâm sàng sử dụng để chẩn đoán sỏi niệu quản là:",
+      "options": {
+        "A": "Chụp KUB",
+        "B": "MSCT Scan hệ niệu",
+        "C": "MRI",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 193,
+      "question": "Bệnh nhân nữ 30 tuổi mang thai 12 tuần, vào viện vì cơn đau quặn thận phải, rung thận phải (+), siêu âm thận phải ứ nước độ I, dãn niệu quản phải. Sau khi bệnh nhân trên đã được chẩn đoán xác định là sỏi niệu quản phải 1/3 trên/ thai 12 tuần, hướng điều trị đúng là:",
+      "options": {
+        "A": "Nội soi tán sỏi ngược dòng",
+        "B": "Điều trị nội",
+        "C": "Tán sỏi ngoài cơ thể được vì không xâm lấn",
+        "D": "Nếu sỏi nhỏ thì điều trị nội, sỏi to thì can thiệp ngoại khoa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 194,
+      "question": "Bệnh nhân nam 40 tuổi, nghề nghiệp đầu bếp, nhập viện vì lý do đau vùng thắt lưng. Sau khi có đầy đủ cận lâm sàng, bệnh nhân được kết luận có sỏi niệu quản đoạn 1/3 trên, kích thước 15 mm, có kèm theo nhiễm trùng tiểu và ứ nước độ II. Phương pháp điều trị thích hợp là:",
+      "options": {
+        "A": "Nội soi tán sỏi ngược dòng",
+        "B": "Nội soi sau phúc mạc lấy sỏi",
+        "C": "Tán sỏi qua da",
+        "D": "Tán sỏi ngoài cơ thể"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 195,
+      "question": "Bệnh nhân nữ 45 tuổi, nhập viện vì lý do đau vùng thắt lưng. Sau khi có đầy đủ cận lâm sàng, bệnh nhân được kết luận có sỏi niệu quản đoạn 1/3 giữa, kích thước 28 mm, có kèm theo nhiễm trùng tiểu và ứ nước độ III. Phương pháp điều trị thích hợp là:",
+      "options": {
+        "A": "Nội soi tán sỏi ngược dòng",
+        "B": "Nội soi sau phúc mạc lấy sỏi",
+        "C": "Tán sỏi qua da",
+        "D": "Tán sỏi ngoài cơ thể"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 196,
+      "question": "Bệnh nhân nữ 45 tuổi, nhập viện vì lý do đau vùng thắt lưng. Sau khi có đầy đủ cận lâm sàng, bệnh nhân được kết luận có sỏi bể thận, kích thước 12 mm, không kèm theo nhiễm trùng tiểu và ứ nước độ I. Phương pháp điều trị thích hợp là:",
+      "options": {
+        "A": "Nội soi tán sỏi ngược dòng",
+        "B": "Nội soi sau phúc mạc lấy sỏi",
+        "C": "Tán sỏi qua da",
+        "D": "Tán sỏi ngoài cơ thể"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 197,
+      "question": "Bệnh nhân nữ 52 tuổi, nhập viện vì lý do đau vùng thắt lưng, tiền căn phẫu thuật nội soi sau phúc mạc lấy sỏi niệu quản (T). Sau khi có đầy đủ cận lâm sàng, bệnh nhân được kết luận có sỏi niệu quản (T) 1/3 trên, kích thước 25 mm, không kèm theo nhiễm trùng tiểu và ứ nước độ III. Phương pháp điều trị thích hợp là:",
+      "options": {
+        "A": "Mổ mở",
+        "B": "Nội soi sau phúc mạc lấy sỏi",
+        "C": "Tán sỏi qua da",
+        "D": "Tán sỏi ngoài cơ thể"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 198,
+      "question": "Hầu hết sỏi đường tiết niệu được hình thành từ:",
+      "options": {
+        "A": "Acid uric.",
+        "B": "Cystine",
+        "C": "Calcium",
+        "D": "Hỗn hợp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 199,
+      "question": "Nhận định về sỏi đường tiết niệu KHÔNG ĐÚNG là:",
+      "options": {
+        "A": "Sỏi tiết niệu luôn luôn gây đau.",
+        "B": "Thay đổi chế độ ăn có thể ngừa sỏi tiết niệu.",
+        "C": "Sỏi tiết niệu có kích thước nhỏ có thể tiểu ra ngoài.",
+        "D": "Tổng phân tích nước tiểu có thể giúp chẩn đoán sỏi tiết niệu."
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 200,
+      "question": "Bệnh nhân 75 tuổi nhiễm trùng đường tiết niệu tái phát nhiều lần, cấy nước tiểu ra Proteus, CT scan phát hiện sỏi tiết niệu 5mm. Xử trí phù hợp trong trường hợp này:",
+      "options": {
+        "A": "Theo dõi sỏi tự tiểu ra ngoài.",
+        "B": "Điều trị nội khoa.",
+        "C": "Điều trị ngoại khoa.",
+        "D": "Điều chỉnh chế độ ăn."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 201,
+      "question": "Bệnh nhân nam, 32 tuổi được chẩn đoán sỏi thận đã 3 năm. Bệnh nhân đã mổ cắt đoạn hồi tràng do bệnh Crohn. Yếu tố nguy cơ gây sỏi tiết niệu trên bệnh nhân này là:",
+      "options": {
+        "A": "Giảm citrat niệu.",
+        "B": "Tăng oxalat niệu.",
+        "C": "Tăng calci niệu.",
+        "D": "Giảm calci niệu."
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 202,
+      "question": "Bệnh nhân nam 68 tuổi bị nhiễm trùng tiết niệu tái phát. Bệnh nhân có tiền sử tán sỏi qua da (PCNL) 3 lần. Hiện tại, bệnh nhân có sỏi bể thận phải 3mm, chức năng thận phải trên xạ hình thận là 5%. Xử trí tốt nhất trong trường hợp này là:",
+      "options": {
+        "A": "Tán sỏi qua da (PCNL).",
+        "B": "Điều trị nội khoa.",
+        "C": "Phẫu thuật cắt thận.",
+        "D": "Tán sỏi bằng ống soi mềm (FURS)."
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 203,
+      "question": "Bệnh nhân nam nhập viện vì đau vùng hông lưng, siêu âm gợi ý có tình trạng thận ứ nước. Cận lâm sàng tiếp theo có giá trị nhất trong việc đánh giá mức độ ứ nước thận?",
+      "options": {
+        "A": "Chụp niệu quản ngược dòng",
+        "B": "Xét nghiệm nước tiểu",
+        "C": "Chụp niệu đồ tĩnh mạch",
+        "D": "Soi bàng quang"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 204,
+      "question": "Bệnh nhân nam 35 tuổi, được phát hiện sỏi thận phải kích thước 7 mm trong lần khám sức khỏe định kỳ. Bệnh nhân không có triệu chứng, chức năng thận 2 bên bình thường, không có dị dạng đường tiết niệu. Phương pháp điều trị phù hợp nhất và ít xâm lấn nhất là",
+      "options": {
+        "A": "Phẫu thuật nội soi sau phúc mạc lấy sỏi",
+        "B": "Mổ hở lấy sỏi",
+        "C": "Tán sỏi ngoài cơ thể bằng sóng xung kích (ESWL)",
+        "D": "Tán sỏi qua da"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 205,
+      "question": "Bệnh nhân nam 45 tuổi nhập viện vì đau quặn thận phải kèm tiểu máu đại thể. Hình ảnh siêu âm và CT cho thấy sỏi 6 mm nằm ở đoạn niệu đạo nội thành bàng quang. Cơ chế giải thích phù hợp nhất cho việc sỏi kẹt tại vị trí này là",
+      "options": {
+        "A": "Niệu quản bên phải thường có nhu động yếu hơn bên trái",
+        "B": "Đây là một trong các vị trí hẹp sinh lý của đường tiết niệu",
+        "C": "Đường kính niệu quản ở nam giới hẹp nên dễ bị kẹt sỏi hơn",
+        "D": "Nhu động tại đoạn niệu quản nội thành yếu hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

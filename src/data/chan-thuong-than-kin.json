@@ -1,0 +1,1245 @@
+{
+  "id": "chan-thuong-than-kin",
+  "title": "Chấn thương thận kín",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/CHẤN_THƯƠNG_THẬN_KÍN_Ngoại_bệnh_lý_III_103_câu_hỏi.pdf",
+  "totalQuestions": 103,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Chấn thương thận kín, câu nào sau đây ĐÚNG:",
+      "options": {
+        "A": "Tổn thương thận và thành bụng hay thành lưng không bị thủng",
+        "B": "Tổn thương thận và thành bụng hay thành lưng bị thủng",
+        "C": "Tổn thương thận và xây xát thành bụng hay thành lưng",
+        "D": "Tổn thương thận và bầm tím thành bụng hay thành lưng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Vết thương thận, câu nào sau đây ĐÚNG:",
+      "options": {
+        "A": "Tổn thương thận và thành bụng hay thành lưng không bị thủng",
+        "B": "Tổn thương thận và thành bụng hay thành lưng bị thủng",
+        "C": "Tổn thương thận và xây xát thành bụng hay thành lưng",
+        "D": "Tổn thương thận và bầm tím thành bụng hay thành lưng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Vết thương thận khác chấn thương thận kín ở điểm nào:",
+      "options": {
+        "A": "Tổn thương nhu mô thận",
+        "B": "Có thể có tiểu máu toàn thể",
+        "C": "Đường hầm từ ngoài thông đến thận",
+        "D": "Tiên lượng nặng, nguy cơ sốc mất máu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Trong chấn thương thận, vết thương thận thường nặng hơn chấn thương thận kín, nguyên nhân là:",
+      "options": {
+        "A": "Thận xuất huyết nhiều hơn",
+        "B": "Khối máu tụ to hơn",
+        "C": "Thường kèm theo tổn thương cơ quan lân cận",
+        "D": "Tiên lượng nặng nề hơn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Chấn thương hệ tiết niệu, chấn thương nào chiếm tỷ lệ cao nhất:",
+      "options": {
+        "A": "Chấn thương thận kín",
+        "B": "Vết thương thận",
+        "C": "Vỡ bàng quang",
+        "D": "Chấn thương bìu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Chấn thương thận kín chiếm tỷ lệ bao nhiêu trong chấn thương bụng kín nói chung:",
+      "options": {
+        "A": "5 – 7%",
+        "B": "7 - 10%",
+        "C": "5 – 10%",
+        "D": "10 – 15%"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Trong chấn thương thận kín, nguyên nhân nào chiếm tỷ lệ cao nhất ở nước ta:",
+      "options": {
+        "A": "Tai nạn giao thông",
+        "B": "Tai nạn lao động",
+        "C": "Tai nạn sinh hoạt",
+        "D": "Tai nan thể thao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Trong chấn thương thận kín, nguyên nhân nào chiếm tỷ lệ cao nhất ở các nước phát triển:",
+      "options": {
+        "A": "Tai nạn giao thông",
+        "B": "Tai nạn lao động",
+        "C": "Tai nạn sinh hoạt",
+        "D": "Tai nan thể thao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Cơ chế chấn thương trực tiếp trong chấn thương thận kín chiếm tỷ lệ:",
+      "options": {
+        "A": "75 – 80%",
+        "B": "80 – 85%",
+        "C": "85 – 90%",
+        "D": "90 – 95%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Cơ chế chấn thương gián tiếp trong chấn thương thận kín chiếm tỷ lệ:",
+      "options": {
+        "A": "5 – 10%",
+        "B": "10 – 15%",
+        "C": "15 – 20%",
+        "D": "20 – 25%"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Tỷ lệ chấn thương thận kín gặp trong bệnh cảnh đa chấn thương chiếm tỷ lệ:",
+      "options": {
+        "A": "40 – 50%",
+        "B": "45 – 55%",
+        "C": "50 – 60%",
+        "D": "55 – 65%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Trong tai nạn giao thông thường chấn thương thận kín theo cơ chế nào:",
+      "options": {
+        "A": "Trực tiếp",
+        "B": "Gián tiếp",
+        "C": "Đa chấn thương",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Chấn thương thận kín có thể có các thương tổn của:",
+      "options": {
+        "A": "Nhu mô thận",
+        "B": "Mạch máu trong thận",
+        "C": "Cuống thận",
+        "D": "Câu A, B và C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Cơ chế chấn thương thận thường gặp là:",
+      "options": {
+        "A": "Chấn thương trực tiếp vào hông và thắt lưng",
+        "B": "Chấn thương trực tiếp vào bụng",
+        "C": "Cột sống cong quá mức làm thận bị kéo căng, bị ép",
+        "D": "Sự giảm tốc đột ngột"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trong chấn thương thận, niệu quản. CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Dễ bị thương tổn do nhu mô xé rách",
+        "B": "Hiếm khi bị thương tổn",
+        "C": "Thương tổn trong 50% trường hợp",
+        "D": "Không bao giờ bị thương tổn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Thương tổn niệu quản nếu có trong chấn thương thận kín, thường xảy ra ở vị trí:",
+      "options": {
+        "A": "Đoạn ngay dưới chỗ nối bể thận niệu quản",
+        "B": "Các vị trí hẹp của niệu quản",
+        "C": "Niệu quản 1/3 trên",
+        "D": "Có thể ở bất cứ vị trí nào của niệu quản"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Một bệnh nhân nam 34 tuổi vào viện vì tai nạn giao thông, bị gãy xương sườn 9 cung sau bên trái, vỡ xương cánh chậu trái và dập thận. Cơ chế chấn thương trong trường hợp này là:",
+      "options": {
+        "A": "Chấn thương gián tiếp",
+        "B": "Chấn thương trực tiếp",
+        "C": "Cơ chế đụng dội",
+        "D": "Giảm tốc đột ngột"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Cơ chế chấn thương thận trực tiếp xảy ra trong các trường hợp sau đây, NGOẠI TRỪ:",
+      "options": {
+        "A": "Ngã đập vùng thắt lưng vào vật cứng",
+        "B": "Bị đá vào vùng thắt lưng",
+        "C": "Té từ trên cao xuống",
+        "D": "Tán sỏi ngoài cơ thể"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Một bệnh nhân bị tai nạn giao thông ngã xe đập vùng hông vào bờ kè. Cơ chế chấn thương thận kín trong trường hợp này là:",
+      "options": {
+        "A": "Cơ chế va đập",
+        "B": "Giảm tốc đột ngột",
+        "C": "Cơ chế trực tiếp",
+        "D": "Cơ chế gián tiếp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Một công nhân bị té công trình từ độ cao tầng 3 xuống mặt đất theo dõi chấn thương thận kín Cơ chế chấn thương trong trường hợp này là:",
+      "options": {
+        "A": "Cơ chế va đập",
+        "B": "Giảm tốc đột ngột",
+        "C": "Cơ chế trực tiếp",
+        "D": "Cơ chế gián tiếp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Chấn thương thận độ I theo AAST đặc điểm nào KHÔNG có:",
+      "options": {
+        "A": "Tổn thương nhu mô thận nhẹ",
+        "B": "Đái máu toàn bãi",
+        "C": "Khối máu tụ dưới bao thận",
+        "D": "Chiếm tỷ lệ 65 - 75%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Chấn thương thận độ II theo AAST đặc điểm nào KHÔNG có:",
+      "options": {
+        "A": "Rách vỏ bao thận < 1cm",
+        "B": "Tụ máu quanh thận khu trú",
+        "C": "Vết rách thông với đường bài xuất nước tiểu",
+        "D": "Chiếm tỷ lệ 10 - 15%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Chấn thương thận độ III theo AAST đặc điểm nào KHÔNG có:",
+      "options": {
+        "A": "Rách vỏ bao thận > 1cm",
+        "B": "Tụ máu quanh thận và lan rộng",
+        "C": "Vết rách thông với đường bài xuất nước tiểu",
+        "D": "Chiếm tỷ lệ 7 - 10%"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Chấn thương thận độ IV theo AAST đặc điểm nào KHÔNG có:",
+      "options": {
+        "A": "Thận bị vỡ thành nhiều mảnh",
+        "B": "Tụ máu quanh thận và lan rộng khoang sau phúc mạc",
+        "C": "Vết rách thông với đường bài xuất nước tiểu",
+        "D": "Có tổn thương động mạch thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Chấn thương thận độ V theo AAST đặc điểm nào KHÔNG có:",
+      "options": {
+        "A": "Tổn thương rách động tĩnh mạch thận cuốn thận",
+        "B": "Thận vỡ nát thành nhiều mảnh tách rời",
+        "C": "Huyết khối động mạch thận",
+        "D": "Chỉ xảy ra trong chấn thương thận gián tiếp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Phân độ chấn thương thận của Chatelain chia làm mấy độ:",
+      "options": {
+        "A": "Độ 3",
+        "B": "Độ 4",
+        "C": "Độ 5",
+        "D": "Độ 6"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Phân độ chấn thương thận của AAST chia làm mấy độ:",
+      "options": {
+        "A": "Độ 3",
+        "B": "Độ 4",
+        "C": "Độ 5",
+        "D": "Độ 6"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Phân độ chấn thương thận kín của Chatelain chủ yếu dựa trên:",
+      "options": {
+        "A": "Khám lâm sàng và Siêu âm bụng",
+        "B": "Khám lâm sàng và UIV",
+        "C": "Khám lâm sàng và MRI",
+        "D": "Khám lâm sàng và CT Scan"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Phân độ chấn thương thận kín của AAST chủ yếu dựa trên:",
+      "options": {
+        "A": "Khám lâm sàng và Siêu âm bụng",
+        "B": "Khám lâm sàng và UIV",
+        "C": "Khám lâm sàng và MRI",
+        "D": "Khám lâm sàng và CT Scan"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Theo phân độ AAST trong Chấn thương thận kín, khối máu tụ không xuất hiện trong phân độ nào:",
+      "options": {
+        "A": "Độ 1",
+        "B": "Độ 2",
+        "C": "Độ 3",
+        "D": "Độ 4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Hình dáng thận không thay đổi, đường viền bao thận còn, tụ máu dưới bao đơn thuần, có hoặc không có máu tụ quanh thận khu trú. Đây là hình ảnh tổn thương thận độ mấy trên siêu âm:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Hình dáng thận thay đổi, bao thận vỡ, máu tụ sau phúc mạc khu trú hoặc lan rộng. Đây là hình ảnh tổn thương thận độ mấy trên siêu âm:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Hình dáng thận thay đổi, đụng dập nặng nhu mô thận, nhiều đường vỡ, máu tụ lớn sau phúc mạc. Đây là hình ảnh tổn thương thận độ mấy trên siêu âm:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Chụp XQ hệ niệu có thuốc cản quang được thực hiện trong giai đoạn nào trong Chấn thương thận kín:",
+      "options": {
+        "A": "Khi bệnh nhân mới nhập viện",
+        "B": "Sau khi bệnh nhân ổn định và không còn sốc",
+        "C": "Sau khi điều trị nội tạm ổn",
+        "D": "Trước khi xuất viện"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Trong XQ hệ niệu có thuốc cản quang, hình ảnh đài bể thận bình thường, ổ đọng thuốc ở vùng nông – vỏ thận, thuốc xuống NQ bình thường. Tổn thương thận ở mức độ mấy:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong XQ hệ niệu có thuốc cản quang, hình ảnh đài bể thận ngấm thuốc nhưng bị đè ép, ổ đọng thuốc ở nhu mô thận, bóng thận to, thuốc xuống NQ ít. Tổn thương thận ở mức độ mấy:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong XQ hệ niệu có thuốc cản quang, hình ảnh đài bể thận ngấm thuốc kém, chậm, có hình ảnh đài, cực thận bị tách rời, hình ảnh vỡ thận rõ, thoát thuốc lớn ra ngoài đường bài tiết NQ bị đầy hoặc kéo căng. Tổn thương thận ở mức độ mấy:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong XQ hệ niệu có thuốc cản quang, hình ảnh thận không ngấm thuốc. Tổn thương thận ở mức độ mấy:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ IV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Phân loại chấn thương thận của tác giả nào được ứng dụng rộng rãi hiện nay:",
+      "options": {
+        "A": "Chatelain",
+        "B": "E. Moore",
+        "C": "Carol PR",
+        "D": "Mc Aninch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Trong các thương tổn trong chấn thương thận kín độ I theo AAST, NGOẠI TRỪ:",
+      "options": {
+        "A": "Không rách bao thận",
+        "B": "Có khối máu tụ nhỏ trong nhu mô thận",
+        "C": "Dập nhu mô thận nhẹ",
+        "D": "Thoát nước tiểu ra quanh thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Thương tổn thận độ III do chấn thương thận kín theo AAST, các thương tổn bao gồm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dập nhu mô thận thông với đài bể thận",
+        "B": "Bao thận vẫn còn nguyên",
+        "C": "Máu tụ quanh thận nhiều",
+        "D": "Không tổn thương niệu quản"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Thương tổn thận độ IV do chấn thương thận kín theo AAST, các thương tổn có thể có, NGOẠI TRỪ:",
+      "options": {
+        "A": "Vết rách bao thận > 1cm với khối máu tụ to",
+        "B": "Huyết khối tĩnh mạch thận",
+        "C": "Huyết khối động mạch phân thùy thận",
+        "D": "Thận vỡ nhiều mảnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Chẩn đoán được một bệnh cảnh chấn thương thận kín Tam chứng lâm sàng gặp trong chấn thương thận kín bao gồm:",
+      "options": {
+        "A": "Sốc, đái máu, đau thắt lưng",
+        "B": "Đau hông lưng bên chấn thương, đái máu, khối máu tụ",
+        "C": "Đau hông lưng bên chấn thương, đái máu, thận to",
+        "D": "Sốc, đái máu, thận to"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Triệu chứng cơ năng nào sau đây là dấu hiệu khách quan trong chẩn đoán chấn thương thận kín:",
+      "options": {
+        "A": "Đau hông lưng bên chấn thương",
+        "B": "Dấu hiệu mất máu: da xanh, niêm nhợt",
+        "C": "Tiểu máu sau chấn thương",
+        "D": "Bụng chướng và nôn ói"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Triệu chứng nào sau đâu chẩn đoán shock mất máu cấp trong chấn thương thận kín:",
+      "options": {
+        "A": "Da xanh, niêm nhợt",
+        "B": "Mạch nhanh, khó bắt",
+        "C": "Huyết áp tụt",
+        "D": "Cả 3 triệu chứng trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Nghiệm pháp khám thận nào sau đây KHÔNG được làm trên bệnh nhân chấn thương thận kín:",
+      "options": {
+        "A": "Chạm thận",
+        "B": "Bập bềnh thận",
+        "C": "Rung thận",
+        "D": "Cả 3 nghiệm pháp trên"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Tiểu máu trong chấn thương thận kín thường là:",
+      "options": {
+        "A": "Tiểu máu đầu dòng",
+        "B": "Tiểu máu giữa dòng",
+        "C": "Tiểu máu cuối dòng",
+        "D": "Tiểu máu toàn thể"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Đau thắt lưng trong chấn thương thận kín chủ yếu là do:",
+      "options": {
+        "A": "Chấn thương các cơ vùng thắt lưng",
+        "B": "Rách nhu mô thận",
+        "C": "Bao thận hoặc cân Gerota bị căng do khối máu tụ - nước tiểu",
+        "D": "Tất cả các câu trên đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Thể lâm sàng trong chấn thương thận kín, câu nào sau đây ĐÚNG:",
+      "options": {
+        "A": "Chấn thương thận kín trên thận bình thường",
+        "B": "Chấn thương thận kín trên thận bệnh lý",
+        "C": "Chấn thương thận kín trong đa chấn thương",
+        "D": "Cả A, B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Khối máu tụ vùng thắt lưng:",
+      "options": {
+        "A": "Tỷ lệ thuận với mức độ chấn thương tại nhu mô thận",
+        "B": "Không tỷ lệ thuận với mức độ chấn thương tại thận",
+        "C": "Theo dõi diễn biến có ý nghĩa quan trọng khi chấn thương thận kín",
+        "D": "Không có ý nghĩa theo dõi vì khó đánh giá trên lâm sàng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Ngày nay, cận lâm sàng nào sau đây có giá trị cao để đánh giá mức độ chấn thương thận kín:",
+      "options": {
+        "A": "Chụp hệ tiết niệu không chuẩn bị",
+        "B": "Chụp niệu đồ tĩnh mạch",
+        "C": "Siêu âm hệ tiết niệu",
+        "D": "CT Scan niệu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Vai trò siêu âm trong chấn thương thận kín, câu nào sau đây KHÔNG đúng:",
+      "options": {
+        "A": "Chẩn đoán tốt chấn thương thận độ I, II",
+        "B": "Chẩn đoán tổn thương phối hợp ở các cơ quan khác",
+        "C": "Siêu âm Doppler màu có thể chẩn đoán tổn thương mạch máu thận",
+        "D": "A, B, C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Trong XQ hệ niệu có thuốc cản quang, hình ảnh tổn thương thận có thể là:",
+      "options": {
+        "A": "Thận chậm bài tiết, thận không ngấm thuốc",
+        "B": "Sự thoát thuốc cản quang đọng ở nhu mô thận hay tràn thuốc ra khoang quanh thận do vỡ thận",
+        "C": "Sự di lệch đường đi của NQ",
+        "D": "A, B, C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Siêu âm hệ tiết niệu trong chấn thương thận kín không thể phát hiện dấu hiệu:",
+      "options": {
+        "A": "Tổn thương nhu mô",
+        "B": "Máu tụ quanh thận",
+        "C": "Máu tụ dưới bao thận",
+        "D": "Đường nứt nhu mô thông với đường bài xuất nước tiểu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Trong chấn thương thận kín, chụp XQ ngực thẳng nhằm mục đích:",
+      "options": {
+        "A": "Xác định tràn khí màng phổi",
+        "B": "Xác định tràn máu màng phổi",
+        "C": "Xác định gãy xương sườn",
+        "D": "Xác định các tổn thương ngực phối hợp có thể có"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Trong chấn thương thận kín, chụp động mạch thận được chỉ định khi:",
+      "options": {
+        "A": "Siêu âm cho thấy tổn thương vùng rốn thận",
+        "B": "Thận không ngấm thuốc trên UIV",
+        "C": "Máu tụ quanh thận lớn",
+        "D": "Siêu âm Doppler mạch thận thấy có tổn thương mạch máu thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Sau chấn thương bụng, thông tiểu có máu. Điều này gợi ý:",
+      "options": {
+        "A": "Chấn thương thận",
+        "B": "Vỡ bàng quang",
+        "C": "Chấn thương niệu đạo",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Trong chấn thương thận tiểu máu luôn có đặc điểm:",
+      "options": {
+        "A": "Toàn thể, và nhiều dần lên",
+        "B": "Toàn thể và ít dần lại",
+        "C": "Toàn thể, xuất hiện và biến mất đột ngột",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Sau chấn thương bụng, triệu chứng nào sau đây gợi ý có chấn thương thận kín đi kèm:",
+      "options": {
+        "A": "Xây xát, bầm tím vùng hông lưng bên chấn thương",
+        "B": "Đau nhiều lan ra sau lưng cùng bên chấn thương",
+        "C": "Tiểu máu sau chấn thương",
+        "D": "Bí tiểu sau chấn thương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "Trong chấn thương thận, phần dễ bị thương tổn nhất ở thận là:",
+      "options": {
+        "A": "Bao thận",
+        "B": "Nhu mô thận",
+        "C": "Động mạch thận",
+        "D": "Tĩnh mạch thận"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "Trong chấn thương thận kín, vai trò xét nghiệm nước tiểu toàn phần trong chẩn đoán:",
+      "options": {
+        "A": "Tìm dấu hiệu tiểu máu",
+        "B": "Nhiễm khuẩn niệu",
+        "C": "A, B sai",
+        "D": "A, B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "Một bệnh nhân vào viện do chấn thương vào vùng hông phải, tiểu máu. Điều cần làm đầu tiên là:",
+      "options": {
+        "A": "Đặt thông tiểu",
+        "B": "Siêu âm bụng - niệu",
+        "C": "UIV",
+        "D": "X quang hệ tiết niệu không chuẩn bị"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "Một bệnh nhân đang được điều trị nội khoa bảo tồn chấn thương thận kín Sau 5 ngày, hết đái máu, khối máu tụ không to hơn Vùng hông đau quặn nhiều lên. Khả năng có thể là:",
+      "options": {
+        "A": "Bệnh đang tiến triển ổn dần",
+        "B": "Bệnh đang tiến triển xấu dần",
+        "C": "Biến chứng bế tắc đường tiết niệu",
+        "D": "Biến chứng nhiễm khuẩn khối máu tụ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "Trong diễn tiến tốt sau điều trị trong chấn thương thận kín, câu nào sau đây KHÔNG đúng:",
+      "options": {
+        "A": "Tình trạng toàn thân ổn định",
+        "B": "Đau có giảm nhưng không nhiều",
+        "C": "Khối máu tụ hố thắt lưng nhỏ lại",
+        "D": "Nước tiểu ra máu nhạt dần"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "Trong diễn tiến không tốt sau điều trị trong chấn thương thận kín, câu nào sau đây KHÔNG đúng:",
+      "options": {
+        "A": "Bệnh nhân tiểu máu tiếp diễn, ra nhiều máu cục và máu tươi",
+        "B": "Đau tăng lên",
+        "C": "Biến chứng nhiễm khuẩn niệu nặng",
+        "D": "Khối máu hố tụ thắt lưng nhỏ lại"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "Nguyên tắc cơ bản trong phẫu thuật chấn thương thận kín, câu nào sau đây SAI:",
+      "options": {
+        "A": "Lập lại lưu thông đường bài tiết",
+        "B": "Bảo tồn nhu mô thận một cách tối đa",
+        "C": "Dẫn lưu tốt khối máu tụ và nước tiểu khoang sau phúc mạc",
+        "D": "Khâu lại vết rách vỏ bao thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "Chỉ định mổ cấp cứu khẩn trong chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ III",
+        "B": "Độ IV",
+        "C": "Độ V",
+        "D": "Câu B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "Chỉ định mổ cấp cứu trong chấn thương thận kín, câu nào sau đây SAI:",
+      "options": {
+        "A": "Chấn thương thận kín phối hợp với chấn thương bụng",
+        "B": "Chấn thương thận kín mức độ nặng IV, V",
+        "C": "Chấn thương thận kín có kèm shock máu",
+        "D": "Chấn thương thận kín có nhiễm trùng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "Chỉ định mổ bán cấp trong chấn thương thận kín, câu nào sau đây SAI:",
+      "options": {
+        "A": "Điều trị nội khoa không ổn định",
+        "B": "Tiểu máu tái phát toàn thể và ngày càng nhiều",
+        "C": "Khối máu tụ tăng qua rốn",
+        "D": "Tình trạng toàn thân không thay đổi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "Chỉ định mổ bán cấp trong chấn thương thận kín, câu nào sau đây SAI:",
+      "options": {
+        "A": "Xuất hiện biến chứng suy thận cấp",
+        "B": "Xuất hiện biến chứng áp xe hóa sau phúc mạc",
+        "C": "Xuất hiện biến chứng nhiễm trùng khối máu tụ sau phúc mạc",
+        "D": "Xuất hiện biến chứng rò nước tiểu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "question": "Thời gian chỉ định mổ bán cấp trong chấn thương thận kín:",
+      "options": {
+        "A": "Ngày thứ 3 - 5",
+        "B": "Ngày thứ 5 - 7",
+        "C": "Ngày thứ 7 - 10",
+        "D": "Ngày thứ 10 - 14"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "question": "Chỉ định cắt thận trong mổ cấp cứu chấn thương thận kín, câu nào sau đây SAI:",
+      "options": {
+        "A": "Thận vỡ nhiều mảnh",
+        "B": "Có chấn thương nặng các cơ quan khác đi kèm",
+        "C": "Tổn thương cuống thận",
+        "D": "Huyết khối động mạch thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "question": "Chỉ định điều trị nội khoa trong chấn thương thận kín ở mức độ mấy:",
+      "options": {
+        "A": "Độ I, II",
+        "B": "Độ II, III",
+        "C": "Độ III, IV",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "question": "Cho bệnh nhân điều trị nội khoa, xuất viện về theo dõi tại nhà trong chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "question": "Cho bệnh nhân điều trị nội khoa, nhập viện theo dõi, hạn chế vận động trong chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "question": "Cho bệnh nhân điều trị nội khoa, nhập viện theo dõi, bất động tại giường, hồi sức truyền dịch và điện giải trong chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ II",
+        "B": "Độ III",
+        "C": "Độ IV",
+        "D": "Độ V"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "question": "Chăm sóc cấp 1 áp dụng trong điều trị nội chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "question": "Chăm sóc cấp 3 áp dụng trong điều trị nội chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ I",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Cả A và B đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "question": "Điều trị Ngoại khoa áp dụng trong chấn thương thận kín mức độ nào:",
+      "options": {
+        "A": "Độ II, III",
+        "B": "Độ III, IV",
+        "C": "Độ IV, V",
+        "D": "Câu A và B đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 80,
+      "question": "Chỉ khâu cột động tĩnh mạch thận trong cắt thận do Chấn thương thận kín thường dùng số mấy:",
+      "options": {
+        "A": "Silk 1.0",
+        "B": "Silk 2.0",
+        "C": "Silk 3.0",
+        "D": "Silk 4.0"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 81,
+      "question": "Sau 7 ngày điều trị bảo tồn chấn thương thận kín, hết đái máu, khối máu tụ không lớn hơn, vùng thắt lưng đau nhiều, phù nề, sốt. Điều cần làm trước hết là:",
+      "options": {
+        "A": "Kiểm tra công thức máu",
+        "B": "Siêu âm bụng",
+        "C": "X Quang hệ tiết niệu không chuẩn bị",
+        "D": "Chụp UIV"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 82,
+      "question": "Đau thắt lưng trong chấn thương thận kín có những tính chất sau, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau tăng theo tiến triển của thương tổn thận",
+        "B": "Đau lan lên góc sườn hoành",
+        "C": "Đau lan xuống hố chậu",
+        "D": "Đau không phụ thuộc vào khối máu tụ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 83,
+      "question": "Trong theo dõi bệnh nhân chấn thương thận kín, những xét nghiệm sau đây là cần thiết, NGOẠI TRỪ:",
+      "options": {
+        "A": "Hồng cầu",
+        "B": "Hct",
+        "C": "Hemoglobin",
+        "D": "Tốc độ lắng máu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "question": "Trong chấn thương thận kín, có thể chỉ định điều trị ngoại khoa lúc:",
+      "options": {
+        "A": "Khối máu tụ to lên nhưng đái máu không tăng",
+        "B": "Khối máu tụ không to nhưng đái máu tăng",
+        "C": "Khối máu tụ to quá rốn",
+        "D": "Khối máu tụ to kèm sốt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "question": "Một bệnh nhân vào viện do đa chấn thương, đang trong tình trạng sốc, siêu âm cho thấy có tổn thương thận trái, có khối máu tụ quanh thận trái. Xử trí tức thời là:",
+      "options": {
+        "A": "Phẫu thuật cắt bỏ thận trái",
+        "B": "Hồi sức chống choáng, rồi phẫu thuật cắt thận",
+        "C": "Hồi sức chống sốc và theo dõi, đánh giá tổn thương thận và cơ quan khác",
+        "D": "Chụp cắt lớp vi tính"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 86,
+      "question": "Hạn chế vận động trong điều trị nội chấn thương thận kín, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Bệnh nhân vận động đi lại bình thường, không vận động mạnh",
+        "B": "Bệnh nhân vận động nhẹ nhàng",
+        "C": "Nghỉ ngơi tại giường, có thể ngồi dậy tự vệ sinh cá nhân",
+        "D": "Nằm yên tại giường, hạn chế vận động tuyệt đối, vệ sinh cá nhân tại giường"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "question": "Nằm bất động tại giường trong điều trị nội chấn thương thận kín, CHỌN CÂU ĐÚNG:",
+      "options": {
+        "A": "Bệnh nhân vận động đi lại bình thường, không vận động mạnh",
+        "B": "Bệnh nhân vận động nhẹ nhàng",
+        "C": "Nghỉ ngơi tại giường, có thể ngồi dậy tự vệ sinh cá nhân",
+        "D": "Nằm yên tại giường, hạn chế vận động tuyệt đối, vệ sinh cá nhân tại giường"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "question": "Nghiệm pháp bập bềnh thận KHÔNG được làm trên bệnh nào dưới đây:",
+      "options": {
+        "A": "Sỏi thận",
+        "B": "Sỏi niệu quản",
+        "C": "Viêm đài bể thận cấp",
+        "D": "Chấn thương thận kín"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "question": "Nghiệm pháp rung thận không được làm trên bệnh nào dưới đây:",
+      "options": {
+        "A": "Chấn thương thận kín",
+        "B": "Sỏi thận",
+        "C": "Sỏi niệu quản",
+        "D": "Viêm đài bể thận cấp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "question": "Trong theo dõi điều trị nội bệnh nhân chấn thương thận kín, những xét nghiệm sau đây là cần thiết:",
+      "options": {
+        "A": "Tổng phân tích tế bào máu",
+        "B": "Tổng phân tích nước tiểu toàn phần",
+        "C": "APTT, Prothrombin Time, Fibrinogen",
+        "D": "Chức năng thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "question": "Trong theo dõi điều trị nội bệnh nhân chấn thương thận kín, những cận lâm sàng sau đây thường được sử dụng:",
+      "options": {
+        "A": "Chụp niệu đồ tĩnh mạch (UIV)",
+        "B": "Siêu âm tổng quát hệ tiết niệu",
+        "C": "CT Scan hệ tiết niệu",
+        "D": "MRI hệ tiết niệu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "question": "Vết thương thận so với chấn thương thận kín, câu nào sau đây SAI:",
+      "options": {
+        "A": "Thận xuất huyết nhiều hơn",
+        "B": "Khối máu tụ to hơn",
+        "C": "Thủng thành bụng hay thành lưng",
+        "D": "Tiên lượng nặng nề hơn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "question": "Chấn thương thận kín khác vết thương thận ở điểm nào, câu nào ĐÚNG:",
+      "options": {
+        "A": "Thành bụng và thành lưng không bị thủng",
+        "B": "Tổn thương nhu mô thận",
+        "C": "Có thể có tiểu máu toàn thể",
+        "D": "Tiên lượng nặng, nguy cơ sốc mất máu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "question": "Một bệnh nhân bị tai nạn giao thông vào trong tình trạng bất tỉnh, cách nào giúp xác định bệnh nhân có tiểu máu không:",
+      "options": {
+        "A": "Chờ bệnh nhân tỉnh dậy đi tiểu để lấy",
+        "B": "Đặt sonde tiểu và lấy nước tiểu qua sonde",
+        "C": "Hỏi người nhà về tình trạng đi tiểu của bệnh nhân trước nhập viện",
+        "D": "Cả A, B và C đều đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "question": "Phương pháp điều trị ít xâm lấn mới gần đây được áp dụng trong điều trị chấn thương thận kín là phương pháp nào:",
+      "options": {
+        "A": "Điều trị nội khoa",
+        "B": "Phẫu thuật cắt thận cấp cứu",
+        "C": "Phẫu thuật bảo tồn thận",
+        "D": "Can thiệp nội mạch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "question": "Trong chấn thương thận kín, không được cắt thận gặp trong tình huống nào sau đây:",
+      "options": {
+        "A": "Thận móng ngựa",
+        "B": "Thận độc nhất",
+        "C": "Thận ứ nước độ III",
+        "D": "Bệnh lý suy thận mạn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "question": "Trong chấn thương thận kín đang được điều trị nội khoa, chỉ định nào đúng khi khối máu tụ lan quá rốn:",
+      "options": {
+        "A": "Điều trị nội khoa tích cực",
+        "B": "Phẫu thuật cấp cứu",
+        "C": "Phẫu thuật bán cấp",
+        "D": "Phẫu thuật mổ phiên"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "question": "Trong điều trị chấn thương thận kín, bệnh nhân xuất viện cần tái khám kiểm tra chức năng thận, siêu âm thận sau bao lâu:",
+      "options": {
+        "A": "01 tháng",
+        "B": "03 tháng",
+        "C": "06 tháng",
+        "D": "Cả A, B và C đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "question": "Bệnh nhân nam, 23 tuổi, vào viện sau tai nạn giao thông, đau vùng hông lưng trái, khám thấy bầm tím vùng thắt lưng trái, tiểu vàng trong, mạch 120 l/ph, huyết áp 80/55mmHg. Siêu âm tại giường ghi nhận có dịch ở bụng, hình dáng thận bình thường. Xử trí phù hợp hiện tại là:",
+      "options": {
+        "A": "Phẫu thuật cấp cứu.",
+        "B": "Chụp động mạch thận.",
+        "C": "Chụp CT scan bụng.",
+        "D": "Hồi sức, truyền dịch, giảm đau."
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "question": "Bệnh nhân nam bị chấn thương thận phải do tai nạn giao thông. Hiện tại, bệnh nhân đau hông lưng phải nhiều và tiểu máu đại thể. Triệu chứng còn thiếu để hoàn chỉnh tam chứng lâm sàng thường gặp trong chấn thương thận kín là",
+      "options": {
+        "A": "Khối máu tụ",
+        "B": "Sốc",
+        "C": "Dấu hiệu Culen",
+        "D": "Thận to"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "question": "Bệnh nhân bị chấn thương thận được chụp MSCT, kết quả cho thấy tổn thương mạch máu phân thùy thận phải. Theo phân loại của Hiệp hội Phẫu thuật Chấn thương Hoa Kỳ (AAST), mức độ chấn thương thận trong trường hợp này là",
+      "options": {
+        "A": "Độ IV",
+        "B": "Độ II",
+        "C": "Độ III",
+        "D": "Độ V"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 102,
+      "question": "Một bệnh nhân đang được điều trị nội khoa bảo tồn chấn thương thận kín. Sau 5 ngày điều trị, bệnh nhân đã hết đái máu, khối máu tụ không tăng kích thước, nhưng bắt đầu xuất hiện đau quặn vùng hông lưng tăng dần. Khả năng cần được nghĩ đến là",
+      "options": {
+        "A": "Khối máu tụ đang được hấp thụ",
+        "B": "Khối máu tụ vỡ",
+        "C": "Nhiễm trùng khối máu tụ quanh thận",
+        "D": "Tắc nghẽn đường tiết niệu do cục máu đông"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "question": "Tam chứng lâm sàng gặp trong chấn thương thận kín gồm:",
+      "options": {
+        "A": "Sốc, đái máu, đau thắt lưng",
+        "B": "Đau hông lưng bên chấn thương, đái máu, khối máu tụ",
+        "C": "Đau hông lưng bên chấn thương, đái máu, thận to",
+        "D": "Sốc, đái máu, thận to"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

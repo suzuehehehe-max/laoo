@@ -1,0 +1,619 @@
+{
+  "id": "di-dang-duong-tiet-nieu",
+  "title": "Dị dạng đường tiết niệu",
+  "category": "Ngoại bệnh lý III",
+  "source": "raw_pdfs/DỊ_DẠNG_ĐƯỜNG_TIẾT_NIỆU_Ngoại_bệnh_lý_III_51_câu_hỏi.pdf",
+  "totalQuestions": 51,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Trong thời kỳ phôi thai, hai thận nguyên thủy nằm ở đâu:",
+      "options": {
+        "A": "Vùng hông lưng",
+        "B": "Vùng hạ sườn",
+        "C": "Vùng hạ vị",
+        "D": "Vùng hố chậu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Một số bất thường của thận thường gặp:",
+      "options": {
+        "A": "Thận xoay",
+        "B": "Thận lạc chỗ",
+        "C": "Thận móng ngựa",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Định nghĩa nào sau đây đúng trong Sa niệu quản:",
+      "options": {
+        "A": "Sa niệu quản là hiện tượng niêm mạc lồi qua khúc nối lên bể thận",
+        "B": "Sa NQ là hiện tượng niêm mạc NQ lồi qua lỗ NQ vào bàng quang",
+        "C": "Sa NQ là hiện tượng NQ sa vào khoang sau phúc mạc",
+        "D": "Sa NQ là hiện tượng NQ sa vào trong ổ phúc mạc"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Nguyên nhân thận lạc chỗ:",
+      "options": {
+        "A": "Bệnh lý di truyền",
+        "B": "Bệnh lý quá trình mang thai",
+        "C": "Bất thường trong quá trình phát triển của thận",
+        "D": "Bất thường trong quá trình di chuyển của thận"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Thận trong trường hợp nào sau đây là thận lạc chỗ:",
+      "options": {
+        "A": "Thận ở hố chậu",
+        "B": "Thận trong tiểu khung",
+        "C": "Thận ngực.",
+        "D": "Cả 3 đều đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Thận trong trường hợp nào sau đây là thận vị trí bình thường:",
+      "options": {
+        "A": "Thận ở hố chậu",
+        "B": "Thận trong tiểu khung",
+        "C": "Thận ngực.",
+        "D": "Thận vùng hông lưng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Thận móng ngựa thường dính nhau ở phần nào của hai thận:",
+      "options": {
+        "A": "Cực trên",
+        "B": "Cực giữa",
+        "C": "Cực dưới",
+        "D": "Dích cả 2 trái thận lại với nhau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Thận móng ngựa, phần nào của hai thận thường nằm tách xa nhau:",
+      "options": {
+        "A": "Cực trên",
+        "B": "Cực giữa",
+        "C": "Cực dưới",
+        "D": "Cả 3 đều sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Trục thận trong thận móng ngựa có hình nào sau đây:",
+      "options": {
+        "A": "Hình chữ U",
+        "B": "Hình chữ V",
+        "C": "Hình chữ Y",
+        "D": "Hình chữ H"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Hình thái thận móng ngựa có hình dạng nào sau đây:",
+      "options": {
+        "A": "Hình chữ U",
+        "B": "Hình chữ V",
+        "C": "Hình chữ Y",
+        "D": "Hình chữ H"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Dị tật nào sau đây là dị tật về hình thái của thận:",
+      "options": {
+        "A": "Thận xoay",
+        "B": "Thận lạc chỗ",
+        "C": "Thận móng ngựa",
+        "D": "Thận độc nhất"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Dị tật nào sau đây là dị tật về số lượng của thận:",
+      "options": {
+        "A": "Thận xoay",
+        "B": "Thận lạc chỗ",
+        "C": "Thận móng ngựa",
+        "D": "Thận độc nhất"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Dị tật nào sau đây là dị tật về trục của thận:",
+      "options": {
+        "A": "Thận xoay",
+        "B": "Thận lạc chỗ",
+        "C": "Thận móng ngựa",
+        "D": "Thận độc nhất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Dị tật nào sau đây là dị tật về vị trí của thận:",
+      "options": {
+        "A": "Thận xoay",
+        "B": "Thận lạc chỗ",
+        "C": "Thận móng ngựa",
+        "D": "Thận độc nhất"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Trong bệnh lý thận móng ngựa, câu nào sau đây sai:",
+      "options": {
+        "A": "Thận móng ngựa thường kết hợp với các dị tật khác",
+        "B": "Hai khoang sau phúc mạc ở hai bên không thông với nhau",
+        "C": "Đây là dị tật về hình thái của thận",
+        "D": "Cận lâm sàng chẩn đoán là UIV hoặc CT Scan"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Thận lạc chỗ vùng hạ vị hay tiểu khung sẽ ảnh hưởng nhiều trong:",
+      "options": {
+        "A": "Nam giới trẻ",
+        "B": "Nam lớn tuổi",
+        "C": "Phụ nữ",
+        "D": "Phụ nữ giai đoạn mang thai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Trong bệnh lý thận móng ngựa, hai khoang sau phúc mạc ở hai bên thông với nhau:",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Hội chứng khúc nối bể thận – niệu quản có nguyên nhân là:",
+      "options": {
+        "A": "Hẹp do các mô xơ tăng sinh collagen",
+        "B": "Hẹp do sỏi tắc nghẽn khúc nối",
+        "C": "Hẹp do can thiệp tại khúc nối",
+        "D": "Hẹp do bẩm sinh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Hội chứng khúc nối bể thận – niệu quản có nguyên nhân là:",
+      "options": {
+        "A": "Hẹp do các mô xơ tăng sinh mô sợi, mô xơ",
+        "B": "Hẹp do van hoặc mạch máu bất thường vắt ngang khúc nối",
+        "C": "Hẹp do bẩm sinh",
+        "D": "Hẹp do can thiệp tại khúc nối"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Hội chứng khúc nối bể thận – niệu quản có nguyên nhân hẹp cơ năng không rõ nguyên nhân chiếm tỷ lệ bao nhiêu:",
+      "options": {
+        "A": "0.1",
+        "B": "0.3",
+        "C": "0.5",
+        "D": "0.7"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Dị tật lỗ tiểu thấp là bệnh lý đặc trưng bởi:",
+      "options": {
+        "A": "Lỗ tiểu thay đổi vị trí",
+        "B": "Dương vật cong vẹo làm lỗ tiểu lệch",
+        "C": "Lỗ tiểu mở ra ở vị trí bụng dương vật",
+        "D": "Dị dạng dương vật và lỗ tiểu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Cận lâm sàng nào sau đây không hỗ trợ chẩn đoán thận lạc chỗ:",
+      "options": {
+        "A": "XQ thận không chuẩn bị",
+        "B": "Siêu âm hệ tiết niệu",
+        "C": "XQ niệu đồ tĩnh mạch",
+        "D": "CT Scan hệ tiết niệu"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Cận lâm sàng nào chẩn đoán Hẹp khúc nối bể thận – niệu quản:",
+      "options": {
+        "A": "KUB",
+        "B": "UIV",
+        "C": "Siêu âm",
+        "D": "Câu B và C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Hình ảnh dãn đài bể thận điển hình trên UIV trong bệnh lý hẹp khúc nối bể thận – niệu quản:",
+      "options": {
+        "A": "Đài thận dãn nhiều hơn bể thận",
+        "B": "Đài thận dãn bằng bể thận",
+        "C": "Đài thận dãn ít hơn bể thận",
+        "D": "Đài thận và bể thận không dãn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Dị tật lỗ tiểu thấp là bệnh lý:",
+      "options": {
+        "A": "Xảy ra ở bất cứ lứa tuổi nào",
+        "B": "Dị tật bẩm sinh",
+        "C": "Mắc phải",
+        "D": "Có thể mắc phải hoặc bẩm sinh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Dị tật lỗ tiểu thấp được chia dựa vào vị trí của lỗ miệng sáo thành:",
+      "options": {
+        "A": "2 thể",
+        "B": "3 thể",
+        "C": "4 thể",
+        "D": "5 thể"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Thời gian điều trị lỗ tiểu thấp khi nào:",
+      "options": {
+        "A": "Mổ sớm",
+        "B": "Mổ khi có biến chứng",
+        "C": "Khi nào cũng được",
+        "D": "Không cần điều trị"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "Tuổi mổ thích hợp trong bệnh lý lỗ tiểu thấp:",
+      "options": {
+        "A": "Tuổi 1 – 3",
+        "B": "Tuổi 2 – 5",
+        "C": "Tuổi 3 – 7",
+        "D": "Tuổi 4 – 8"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "Trong bệnh lý trào ngược bàng quang niệu quản, theo Lyon Marshall – Tanagho, Soi niệu đạo – bàng quang thấy Lỗ niệu quản hình nón gặp trong thể nào:",
+      "options": {
+        "A": "Thể 1",
+        "B": "Thể 2",
+        "C": "Thể 3",
+        "D": "Thể 4"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Trong bệnh lý trào ngược bàng quang niệu quản, theo Lyon Marshall – Tanagho, Soi niệu đạo – bàng quang thấy Lỗ niệu quản mở rộng thường xuyên gặp trong thể nào:",
+      "options": {
+        "A": "Thể 1",
+        "B": "Thể 2",
+        "C": "Thể 3",
+        "D": "Thể 4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Trong bệnh lý trào ngược bàng quang niệu quản, theo Lyon Marshall – Tanagho, Soi niệu đạo – bàng quang thấy Lỗ niệu quản hình móng ngựa gặp trong thể nào:",
+      "options": {
+        "A": "Thể 1",
+        "B": "Thể 2",
+        "C": "Thể 3",
+        "D": "Thể 4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "Trong bệnh lý trào ngược bàng quang niệu quản, theo Lyon Marshall – Tanagho, Soi niệu đạo – bàng quang thấy Lỗ niệu quản hình lỗ sáo gặp trong thể nào:",
+      "options": {
+        "A": "Thể 1",
+        "B": "Thể 2",
+        "C": "Thể 3",
+        "D": "Thể 4"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Niệu quản sau tĩnh mạch chủ là bệnh lý xảy ra ở bên nào:",
+      "options": {
+        "A": "Phải",
+        "B": "Trái",
+        "C": "Cả 2 bên",
+        "D": "Không bên nào hết"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong bệnh lý niệu quản sau tĩnh mạch chủ, niệu quản và tĩnh mạch chủ sẽ:",
+      "options": {
+        "A": "Niệu quản và tĩnh mạch chủ đi song song nhau",
+        "B": "Niệu quản đi trước tĩnh mạch chủ",
+        "C": "Niệu quản đi sau tĩnh mạch chủ",
+        "D": "Niệu quản vòng ra sau rồi đi ra trước tĩnh mạch chủ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Điều trị bệnh lý niệu quản sau tĩnh mạch chủ, câu nào sau đây ĐÚNG:",
+      "options": {
+        "A": "Cắt tĩnh mạch chuyển ra trước niệu quản",
+        "B": "Cắt tĩnh mạch chuyển ra sau niệu quản",
+        "C": "Cắt niệu quản chuyển ra trước tĩnh mạch",
+        "D": "Cắt niệu quản chuyển ra sau tĩnh mạch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong phân loại lỗ tiểu thấp, lỗ tiểu ở trước là:",
+      "options": {
+        "A": "Lỗ tiểu ở qui đầu, rãnh qui đầu dương vật",
+        "B": "Lỗ tiểu thân dương vật",
+        "C": "Lỗ tiểu gốc bìu",
+        "D": "Lỗ tiểu ở tầng sinh môn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Trong phân loại lỗ tiểu thấp, lỗ tiểu ở giữa là:",
+      "options": {
+        "A": "Lỗ tiểu ở qui đầu, rãnh qui đầu dương vật",
+        "B": "Lỗ tiểu thân dương vật",
+        "C": "Lỗ tiểu gốc bìu",
+        "D": "Lỗ tiểu ở tầng sinh môn"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Trong phân loại lỗ tiểu thấp, lỗ tiểu đổ sau là:",
+      "options": {
+        "A": "Lỗ tiểu ở qui đầu, rãnh qui đầu dương vật",
+        "B": "Lỗ tiểu thân dương vật",
+        "C": "Lỗ tiểu gốc bìu – tầng sinh môn",
+        "D": "Lỗ tiểu ở gần hậu môn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Biến chứng nào sau đây thường xảy ra trong dị tật thận – niệu quản:",
+      "options": {
+        "A": "Nhiễm khuẩn niệu",
+        "B": "Ứ nước thận",
+        "C": "Dãn niệu quản",
+        "D": "Suy thận"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Thận xoay thường phát hiện bằng cận lâm sàng nào:",
+      "options": {
+        "A": "Siêu âm",
+        "B": "XQ thận không chuẩn bị (KUB)",
+        "C": "XQ niệu đồ tĩnh mạch (UIV)",
+        "D": "Cả 3 đều sai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Khi khám bệnh nhân dị tật lỗ tiểu thấp cần xác định những đặc điểm quan trọng",
+      "options": {
+        "A": "Xác định độ lớn của dương vật",
+        "B": "Vị trí lỗ niệu đạo",
+        "C": "Độ lớn của lỗ niệu đạo",
+        "D": "Độ cong của dương vật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Sau đây là triệu chứng có thể khám được ở bệnh nhân dị tật lỗ tiểu thấp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dương vật cong vẹo",
+        "B": "Lỗ miệng sáo mở ra ở bụng dương vật",
+        "C": "Tia tiểu yếu",
+        "D": "Tinh hoàn có thể vẫn ở vị trí bình thường"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Những động tác sau đây khi khám bệnh nhân dị tật lỗ tiểu thấp cần làm, NGOẠI TRỪ:",
+      "options": {
+        "A": "Khám dương vật - bìu",
+        "B": "Khám tinh hoàn 2 bên",
+        "C": "Tìm vị trí lỗ miệng sáo",
+        "D": "Thông tiểu thử"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Đây là những mục tiêu của phẫu thuật điều trị dị tật lỗ tiểu thấp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dựng thẳng dương vật",
+        "B": "Đặt lại vị trí lỗ miệng sáo của đầu dương vật",
+        "C": "Làm cho việc đi tiểu trở lại bình thường",
+        "D": "Thay đổi kích thước dương vật"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Sau đây là các biến chứng của phẫu thuật điều trị dị tật lỗ tiểu thấp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Dò",
+        "B": "Hẹp niệu đạo",
+        "C": "Tiểu không tự chủ",
+        "D": "Nhiễm trùng đường niệu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Điều trị lỗ tiểu thấp ở rãnh quy đầu dương vật, phẫu thuật theo phương pháp nào sau đây:",
+      "options": {
+        "A": "Phương pháp MAGPI",
+        "B": "Phương pháp Flip Flap Devine Horto",
+        "C": "Phương pháp Hodgson",
+        "D": "Phương pháp Duckett"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Điều trị lỗ tiểu thấp ở giữa dương vật, phẫu thuật theo phương pháp nào sau đây:",
+      "options": {
+        "A": "Phương pháp MAGPI",
+        "B": "Phương pháp Flip Flap Devine Horto",
+        "C": "Phương pháp Hodgson",
+        "D": "Phương pháp Mathieu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Điều trị lỗ tiểu thấp ở sau vị trí gốc dương vật – tầng sinh môn, phẫu thuật theo phương pháp nào sau đây:",
+      "options": {
+        "A": "Phương pháp MAGPI",
+        "B": "Phương pháp Devine Horto",
+        "C": "Phương pháp Duckett",
+        "D": "Phương pháp Mathieu"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Một bất thường sau không liên quan đến dị tật lỗ tiểu thấp:",
+      "options": {
+        "A": "Cong vẹo dương vật",
+        "B": "Chít hẹp bẩm sinh lỗ miệng sáo bình thường",
+        "C": "Hẹp niệu đạo",
+        "D": "Tinh hoàn lạc chỗ"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Để chẩn đoán được dị tật lỗ tiểu thấp cần dựa vào:",
+      "options": {
+        "A": "Chụp niệu đạo ngược dòng",
+        "B": "Nội soi niệu đạo – bàng quang",
+        "C": "Khám lâm sàng",
+        "D": "Các câu trên đều đúng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Những xét nghiệm nào sau đây có giá trị chẩn đoán xác định dị tật lỗ tiểu thấp:",
+      "options": {
+        "A": "Chụp niệu đạo ngược dòng",
+        "B": "Nội soi niệu đạo – bàng quang",
+        "C": "CT Scanner hệ tiết niệu",
+        "D": "Tất cả trên đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}
