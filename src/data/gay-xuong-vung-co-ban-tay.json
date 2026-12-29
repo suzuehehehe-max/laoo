@@ -1,0 +1,249 @@
+{
+  "id": "gay-xuong-vung-co-ban-tay",
+  "title": "Gãy xương vùng cổ bàn tay",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_XƯƠNG_VÙNG_CỔ_BÀN_TAY_Ngoại_bệnh_lý_II_20_câu_hỏi.pdf",
+  "totalQuestions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Cơ chế té của kiểu gãy Goyrand - Smith:",
+      "options": {
+        "A": "Chống tay, cổ tay duỗi",
+        "B": "Chống tay, cổ tay gập",
+        "C": "Chống tay, cổ tay xoay",
+        "D": "Đập trực tiếp vào cổ tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Gãy xương vùng cổ tay thường dễ gây biến chứng chèn ép thần kinh nào nhất:",
+      "options": {
+        "A": "Thần kinh quay",
+        "B": "Thần kinh trụ",
+        "C": "Thần kinh giữa",
+        "D": "Thần kinh bì"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Di lệch điển hình trong gãy Pouteau colles:",
+      "options": {
+        "A": "Chồng ngắn, ra ngoài, ra sau",
+        "B": "Chồng ngắn, vào trong, ra sau",
+        "C": "Chồng ngắn, ra ngoài, ra trước",
+        "D": "Chồng ngắn vào trong, ra trước"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Dấu hiệu XQ trong gãy Goyrand – Smith, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường gãy ngang",
+        "B": "Không thấu khớp",
+        "C": "Di lệch chồng ngắn, ra ngoài, ra trước",
+        "D": "Chồng ngắn, vào trong, ra sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "CHỌN CÂU ĐÚNG. Để chẩn đoán gãy xương thuyền:",
+      "options": {
+        "A": "Ấn đau hố lào là dấu hiệu chắc chắn",
+        "B": "X quang thẳng - nghiêng cổ tay là đủ chẩn đoán",
+        "C": "Có khi chụp lại 2 tuần mới thấy đường gãy",
+        "D": "Di lệch thường rõ khi có gãy xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Dấu hiệu Laugier là dấu hiệu",
+      "options": {
+        "A": "Biến dạng hình lê",
+        "B": "Biến dạng hình nĩa",
+        "C": "Mỏm trâm trụ lên trên",
+        "D": "Mỏm trâm quay lên cao"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Phương tiện kết hợp xương phổ biến nhất áp dụng cho gãy xương bàn ngón tay kèm với vết thương bàn tay :",
+      "options": {
+        "A": "Kirschner",
+        "B": "Nẹp vít",
+        "C": "Khung cố định ngoài",
+        "D": "Vít"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Ở người lớn tuổi, gãy xương hay gặp nhất trong chấn thương cổ tay do té ngã chống tay là",
+      "options": {
+        "A": "Gãy đầu dưới xương quay",
+        "B": "Gãy mỏm trâm trụ",
+        "C": "Trật khớp quay trụ dưới",
+        "D": "Gãy cổ phẫu thuật xương cánh tay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Biến chứng dễ gặp của gãy xương thuyền",
+      "options": {
+        "A": "Cal lệch",
+        "B": "Khớp giả",
+        "C": "Hoại tử xương vô trùng",
+        "D": "Cứng khớp cổ tay do cầu cal xương thuyền và đầu dưới xương quay"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Dấu hiệu Bayonet",
+      "options": {
+        "A": "Còn gọi là dấu hiệu lưỡi lê",
+        "B": "Có thể thấy khi nhìn thẳng",
+        "C": "Trục cẳng tay lệch qua ngón 2",
+        "D": "Cả A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Cơ chế té của kiểu gãy Pouteau – Colles",
+      "options": {
+        "A": "Chống tay, cổ tay duỗi",
+        "B": "Chống tay, cổ tay gấp",
+        "C": "Chống tay, cổ tay xoay",
+        "D": "Đập trực tiếp vào cổ tay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đại diện cho gãy đầu dưới xương quay thể duỗi",
+      "options": {
+        "A": "Pouteau - Colles",
+        "B": "Goyrand - Smith",
+        "C": "Cả hai đúng",
+        "D": "Cả hai sai"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Di lệch điển hình trong gãy Pouteau – colles",
+      "options": {
+        "A": "Chồng ngắn, ra ngoài, ra sau",
+        "B": "Chồng ngắn, vào trong, ra sau",
+        "C": "Chồng ngắn, ra ngoài, ra trước",
+        "D": "Chồng ngắn, vào trong, ra trước"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Cơ chế té của kiểu gãy Smith:",
+      "options": {
+        "A": "Chống tay, cổ tay duỗi",
+        "B": "Chống tay, cổ tay gập",
+        "C": "Chống tay, cổ tay xoay",
+        "D": "Đập trực tiếp vào cổ tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Dấu hiệu X quang trong gãy Pouteau – colles, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đường gãy ngang",
+        "B": "Không thấu khớp",
+        "C": "Di lệch chồng ngắn, ra ngoài, ra sau",
+        "D": "Chồng ngắn, vào trong, ra sau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Cơ chế té của kiểu gãy Pouteau – Colles:",
+      "options": {
+        "A": "Chống tay – cổ tay duỗi",
+        "B": "Chống tay – cổ tay gập",
+        "C": "Chống tay – cổ tay xoay",
+        "D": "Đập trực tiếp vào cổ tay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Gãy đầu dưới xương quay",
+      "options": {
+        "A": "Chiếm 50% các gãy xương chi trên",
+        "B": "Chiếm 50% các gãy xương nói chung",
+        "C": "Chiếm 50% các gãy xương cẳng tay",
+        "D": "Cả A, B, C đúng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Biến chứng muộn ít gặp trong gãy đầu dưới xương quay",
+      "options": {
+        "A": "Cal lệch",
+        "B": "Khớp giả",
+        "C": "Hội chứng Sudeck",
+        "D": "Hội chứng vai – bàn tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Gãy Goyrand - Smith, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy gập",
+        "B": "Thường gặp",
+        "C": "Ít gặp",
+        "D": "Gãy ngoài khớp"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Tạo hình mỏm cụt nếu phần đứt rời không thể khâu nối được với nguyên tắc:",
+      "options": {
+        "A": "Bảo tồn tối thiểu phần xương còn lại của ngón tay",
+        "B": "Bảo tồn tối đa phần xương còn lại của ngón tay",
+        "C": "Bảo tồn tối thiểu phần da còn lại của ngón tay",
+        "D": "Bảo tồn tối đa phần da còn lại của ngón tay"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

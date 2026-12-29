@@ -1,0 +1,249 @@
+{
+  "id": "dai-cuong-gay-xuong",
+  "title": "Đại cương gãy xương",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/ĐẠI_CƯƠNG_GÃY_XƯƠNG_Ngoại_bệnh_lý_II.pdf",
+  "totalQuestions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Điểm Glasgow đánh giá là 12 điểm được xếp độ:",
+      "options": {
+        "A": "Trung bình",
+        "B": "Nặng",
+        "C": "Nhẹ",
+        "D": "Rất nặng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Nhận dạng các loại di lệch và tên của di lệch đó, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Các đoạn gãy di lệch dọc trục rời xa nhau, di lệch xa",
+        "B": "Trục hai đoạn gãy tạo nên một góc: di lệch gập góc",
+        "C": "Đoạn gãy di lệch thẳng góc với trục dọc của xương: di lệch chồng ngắn",
+        "D": "Đoạn gãy xa di lệch xoay quanh trục dọc của xương di lệch"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Khi gãy các xương lớn, chảy máu nhiều có thể gây biến chứng",
+      "options": {
+        "A": "Nhiễm trùng",
+        "B": "Choáng",
+        "C": "Can lệch",
+        "D": "Khớp giả"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Các thể di lệch có thể gặp trên một gãy xương, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Di lệch chồng ngắn, gập góc và sang bên",
+        "B": "Di lệch chồng ngắn, sang bên và xoay",
+        "C": "Di lệch chồng ngắn, gập góc và xoay",
+        "D": "Di lệch chồng ngắn, gập góc và xa nhau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Ý nghĩa của phân loại gãy xương hở theo Gustilo, NGOẠI TRỪ:",
+      "options": {
+        "A": "Tiên lượng nguy cơ nhiễm khuẩn",
+        "B": "Xác định tính phức tạp của tổn thương",
+        "C": "Định hướng điều trị",
+        "D": "Tiên lượng nguy cơ đoạn chi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Loại gãy kiểu dây đai “seat belt” thường do cơ chế",
+      "options": {
+        "A": "Gập",
+        "B": "Ép bên",
+        "C": "Giằng xé",
+        "D": "Gập căng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Các nguyên nhân có thể làm tử vong bệnh nhân gãy xương, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tắc mạch máu do mỡ",
+        "B": "Sốc chấn thương",
+        "C": "Đứt động mạch lớn",
+        "D": "Đứt thần kinh lớn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Khi đánh giá chỉ số MESS dựa vào mấy yếu tố:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Nguyên nhân gây gãy xương do chấn thương:",
+      "options": {
+        "A": "Tai nạn giao thông",
+        "B": "Tai nạn lao động",
+        "C": "Tai nạn sinh hoạt",
+        "D": "A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Bệnh nhân bị tai nạn giao thông có vết thương khoảng 1 cm mặt trước trong cẳng chân trái lộ xương gãy đơn giản, phần mềm xung quanh không bầm tím, không xây xát, vết thương dơ nhiều đất đá. Phân độ Gustilo hợp lý nhất là:",
+      "options": {
+        "A": "IIIB",
+        "B": "I",
+        "C": "IIIA",
+        "D": "II"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Nguyên tắc chính điều trị gãy xương:",
+      "options": {
+        "A": "Cắt lọc, nắn chỉnh bất động xương gãy, kháng sinh",
+        "B": "Cắt lọc, kháng sinh, giảm đau",
+        "C": "Cắt lọc, kháng sinh, kháng uốn ván",
+        "D": "Cắt lọc, nắn chỉnh bất động xương gãy, giảm đau"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Nguyên nhân di lệch trong gãy xương",
+      "options": {
+        "A": "Do lực chấn thương",
+        "B": "Do sự co cơ",
+        "C": "Do trọng lượng chi thể",
+        "D": "Cả A, B, C đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Theo phân loại gãy xương hở của Gustilo, khi xương gãy đơn giản, tổn thương phần mềm đơn giản (ngoại trừ có tổn thương mạch máu chính) là gãy độ:",
+      "options": {
+        "A": "I, II, IIIA",
+        "B": "I, II",
+        "C": "II",
+        "D": "I"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Gãy xương không hoàn toàn (gãy cành tươi) hay gặp ở:",
+      "options": {
+        "A": "Trẻ em",
+        "B": "Người trường thành",
+        "C": "Người cao tuổi",
+        "D": "Cả A, B, C"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Gọi là mất phân bố thần kinh khi hoạt động điện tự phát từ độ nào trở lên trong điện cơ",
+      "options": {
+        "A": "Độ 1",
+        "B": "Độ 2",
+        "C": "Độ 3",
+        "D": "Độ 4"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Gãy 1 xương kèm tổn thương dây chằng là loại gãy:",
+      "options": {
+        "A": "Gãy Dupuytren",
+        "B": "Gãy Pouteau - Colls",
+        "C": "Gãy Galeazzi",
+        "D": "Gãy Bartone"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "CHỌN CÂU SAI. Điều trị bảo tồn cho kết quả cao đối với:",
+      "options": {
+        "A": "Gãy ít di lệch",
+        "B": "Gãy 1/3 trên",
+        "C": "Gãy 2/3 dưới",
+        "D": "Gãy xương trẻ em"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Các nguyên tắc điều trị gãy xương, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Nắn hết các di lệch",
+        "B": "Bất động vững chắc vùng xương gãy",
+        "C": "Tập vận động chủ động sớm",
+        "D": "Phòng ngừa các biến chứng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Ba dấu hiệu không chắc chắn của gãy xương",
+      "options": {
+        "A": "Đau tiếng lạo xạo xương, mất cơ năng",
+        "B": "Đau, sưng bầm tím, biến dạng.",
+        "C": "Đau, sưng bầm tím, mất cơ năng",
+        "D": "Đau, sưng bầm tím, tiếng lạo xạo xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Phân loại gãy xương hở của Gustilo giúp, NGOẠI TRỪ",
+      "options": {
+        "A": "Xác định tính phức tạp của tổn thương",
+        "B": "Tiên lượng nguy cơ đoạn chi",
+        "C": "Tiên lượng nguy cơ nhiễm khuẩn",
+        "D": "Định hướng điều trị"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

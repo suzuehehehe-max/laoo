@@ -1,0 +1,273 @@
+{
+  "id": "gay-khop-vai",
+  "title": "Gãy khớp vai",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/GÃY_KHỚP_VAI_Ngoại_bệnh_lý_II_22_câu_hỏi.pdf",
+  "totalQuestions": 22,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Góc GPA (Glenopolar angel) bình thường:",
+      "options": {
+        "A": "15 – 30 độ",
+        "B": "30 – 45 độ",
+        "C": "45 – 60 độ",
+        "D": "60 – 75 độ"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Cơ chế thường gặp nhất gây gãy xương đòn là:",
+      "options": {
+        "A": "Chấn thương trực tiếp vào vai",
+        "B": "Gãy do co cơ",
+        "C": "Ngã chống tay ở tư thế duỗi",
+        "D": "Tai nạn giao thông tốc độ cao"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Bệnh nhân bị tai nạn giao thông, té đập vai phải xuống đường. Khám lâm sàng thấy trật khớp vai phải và liệt tay phải. Trong trường hợp này nghi ngờ",
+      "options": {
+        "A": "Kèm theo tổn thương tủy cổ",
+        "B": "Ổ trật khớp chèn ép các dây thần kinh chi phối ở cánh tay",
+        "C": "Lực kéo mạnh làm bật các rễ thần kinh ra khỏi tủy sống",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Điều trị gãy cổ phẫu thuật xương cánh tay:",
+      "options": {
+        "A": "Đa số điều trị phẫu thuật",
+        "B": "Nếu gãy xương gài, di lệch không đáng kể: Bất động khớp, sau 4 tuần mới tập vận động",
+        "C": "Nếu gãy có di lệch ít: nắn sửa gập góc, bất động và giữ 7 – 10 ngày, sau đó tập vận động",
+        "D": "Chỉ tập vận động khi hết đau"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Thành phần cấu tạo nên chóp xoay, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gân cơ tròn bé",
+        "B": "Gân cơ trên gai",
+        "C": "Gân cơ tròn lớn",
+        "D": "Gân cơ dưới vai"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Trong các trường hợp gãy cổ xương bả vai dưới đây, chỉ định phẫu thuật khi:",
+      "options": {
+        "A": "GPA = 20°",
+        "B": "Gãy di lệch 1cm",
+        "C": "Trong hầu hết trường hợp (trừ khi bệnh nhân có chống chỉ định phẫu thuật)",
+        "D": "GPA = 45°"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Lâm sàng gãy cổ xương bả vai, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Bệnh nhân thường khép vai bị tổn thương áp sát thân mình",
+        "B": "Vùng vai sưng nề",
+        "C": "Bệnh nhân thường khép dạng vai",
+        "D": "Hạn chế vận động vùng vai tổn thương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Dấu hiệu “bập bềnh vai” (floating shoulder) xuất hiện khi:",
+      "options": {
+        "A": "Gãy 1/3 giữa xương đòn không di lệch",
+        "B": "Gãy 1/3 ngoài xương đòn kèm trật khớp cùng - đòn",
+        "C": "Gãy thân xương cánh tay kèm gãy xương đòn",
+        "D": "Gãy xương đòn kèm gãy cổ xương bả vai di lệch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Nhận định đúng về điều trị bảo tồn gãy cổ phẫu thuật xương cánh tay:",
+      "options": {
+        "A": "Chỉ định cho các trường hợp gãy xương di lệch >1cm hoặc gập góc >45°",
+        "B": "Phương pháp có thể áp dụng trên lâm sàng là mang áo Desault",
+        "C": "Đa số cho tỉ lệ thất bại cao",
+        "D": "Nên bắt đầu tập vận động thụ động từ tuần thứ ba trở đi"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Chỉ định phẫu thuật kết hợp xương trong gãy cổ xương bả vai, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Góc GPA > 40°",
+        "B": "Di lệch vào trong > 1 cm",
+        "C": "Kèm gãy xương đòn di lệch",
+        "D": "Khi có di lệch"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Xương nào sau đây không thuộc 3 xương tạo nên đai vai:",
+      "options": {
+        "A": "Xương ức",
+        "B": "Xương bả vai",
+        "C": "Xương cánh tay",
+        "D": "Xương đòn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đặc điểm gãy đầu trên xương cánh tay",
+      "options": {
+        "A": "Xương gãy dễ liền",
+        "B": "Nguy cơ khớp giả cao",
+        "C": "Chậm liền xương",
+        "D": "Không lành xương"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Các tổn thương thường kèm theo trong gãy xương đòn. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy xương sườn",
+        "B": "Gãy xương bả vai",
+        "C": "Tràn máu màng phổi",
+        "D": "Vỡ tim"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Xương đòn gãy đoạn 1/3 ngoài chiếm:",
+      "options": {
+        "A": "0.05",
+        "B": "0.15",
+        "C": "0.25",
+        "D": "0.85"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Chỉ định phẫu thuật của gãy xương đòn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Di lệch > 2cm",
+        "B": "Chồng ngắn > 2cm",
+        "C": "Gãy phức tạp ≥ 2 mảnh",
+        "D": "Gãy nhiều đoạn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Đặc điểm lâm sàng KHÔNG PHÙ HỢP trong gãy xương đòn:",
+      "options": {
+        "A": "Bệnh nhân thường dùng tay lành đỡ tay đau ở tư thế khép trước ngực",
+        "B": "Đầu gần xương đòn nhô lên dưới da",
+        "C": "Các dấu hiệu chắc chắn gãy xương thường rõ ràng",
+        "D": "Tổn thương đơn thuần hiếm khi có tổn thương kèm theo"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Phân loại AO gãy xương đòn loại 15.2 tương ứng với:",
+      "options": {
+        "A": "Gãy đầu ngoài xương đòn",
+        "B": "Gãy có mảnh rời nhiều đoạn",
+        "C": "Gãy thân xương đòn",
+        "D": "Gãy đầu trong xương đòn"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Triệu chứng lâm sàng trong gãy cổ phẫu thuật xương cánh tay:",
+      "options": {
+        "A": "Biến dạng gập góc mở ra ngoài trong gãy khép",
+        "B": "Biến dạng gập góc mở vào trong trong gãy dạng",
+        "C": "Bầm tím Henequin",
+        "D": "Gõ dồn không có ý nghĩa trong thăm khám"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Các tổn thương thường kèm theo trong gãy xương đòn, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Gãy xương sườn",
+        "B": "Tràn khí màng phổi",
+        "C": "Tràn máu màng phổi",
+        "D": "Thủng tạng rỗng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Dấu hiệu bầm tím Hennequin trong gãy đầu trên xương cánh tay thường xuất hiện ở vị trí:",
+      "options": {
+        "A": "Mặt ngoài vai và cổ",
+        "B": "Mặt sau vai và lưng",
+        "C": "Mặt trong cánh tay và nách",
+        "D": "Mặt sau cánh tay đến cẳng tay"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đặc điểm gãy cổ phẫu thuật xương cánh tay, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hay gặp ở phụ nữ tuổi mạn kinh",
+        "B": "Gãy xương ở người nhiều tuổi thường là gãy không gài",
+        "C": "Gãy ở trẻ con có thể dạng hoặc khép",
+        "D": "Chấn thương nặng có thể làm gãy cổ phẫu thuật kèm theo trật khớp vai"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Bệnh nhân nam 35 tuổi, ngã xe máy, gãy 1/3 giữa xương đòn trái di lệch 2,5 cm, kèm gãy 3 xương sườn bên trái. Chỉ định điều trị thích hợp nhất là:",
+      "options": {
+        "A": "Mang đai xương đòn số 8",
+        "B": "Bảo tồn bằng bột số 8",
+        "C": "Treo tay",
+        "D": "Kết hợp xương bằng nẹp vít"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

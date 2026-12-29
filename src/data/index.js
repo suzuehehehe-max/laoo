@@ -34,6 +34,13 @@ import gayCoXuongDui from './gay-co-xuong-dui.json';
 import gayThanXuongDui from './gay-than-xuong-dui.json';
 import gayThanXuongCangChan from './gay-than-xuong-cang-chan.json';
 import gayXuongVungCoBanChan from './gay-xuong-vung-co-ban-chan.json';
+import daiCuongGayXuong from './dai-cuong-gay-xuong.json';
+import bienChungGayXuong from './bien-chung-gay-xuong.json';
+import gayKhopVai from './gay-khop-vai.json';
+import gayXuongVungCoBanTay from './gay-xuong-vung-co-ban-tay.json';
+import vetThuongBanTayVaNhiemKhuanBanTay from './vet-thuong-ban-tay-va-nhiem-khuan-ban-tay.json';
+import viemXuong from './viem-xuong.json';
+import daiCuongBuouXuong from './dai-cuong-buou-xuong.json';
 
 import daiCuongUTuy from './dai-cuong-u-tuy.json';
 import thoatViDiaDem from './thoat-vi-dia-dem.json';
@@ -78,14 +85,21 @@ export const QUIZ_SETS = [
   benhTriVaNutHauMon,
 
   // Môn: Ngoại bệnh lý II
+  daiCuongGayXuong,
+  bienChungGayXuong,
+  gayKhopVai,
   gayThanXuongCanhTay,
   gayXuongVungKhuyu,
   gayXuongVungCangTay,
+  gayXuongVungCoBanTay,
+  vetThuongBanTayVaNhiemKhuanBanTay,
   gayXuongChau,
   gayCoXuongDui,
   gayThanXuongDui,
   gayThanXuongCangChan,
   gayXuongVungCoBanChan,
+  viemXuong,
+  daiCuongBuouXuong,
 
   // Môn: Ngoại bệnh lý III
   daiCuongUTuy,

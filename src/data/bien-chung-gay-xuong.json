@@ -1,0 +1,237 @@
+{
+  "id": "bien-chung-gay-xuong",
+  "title": "Biến chứng gãy xương",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/BIẾN_CHỨNG_GÃY_XƯƠNG_Ngoại_bệnh_lý_II_19_câu_hỏi.pdf",
+  "totalQuestions": 19,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Giai đoạn chèn ép khoang cẳng chân có triệu chứng lâm sàng, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đau tự nhiên dữ dội tăng dần",
+        "B": "Da căng cứng, nổi bóng nước",
+        "C": "Mất mạch",
+        "D": "Rối loạn cảm giác"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Chèn ép khoang hay gặp trong:",
+      "options": {
+        "A": "Gãy kín 1/3 trên xương cẳng chân",
+        "B": "Gãy kín 1/3 dưới xương cẳng chân",
+        "C": "Gãy hở xương cẳng chân",
+        "D": "Gãy 1/3 giữa xương cẳng chân"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Xử trí dọa chèn ép khoang. NGOẠI TRỪ:",
+      "options": {
+        "A": "Tháo bỏ các nguyên nhân gây chèn ép",
+        "B": "Thuốc giảm sưng nề",
+        "C": "Phong bế gốc chi",
+        "D": "Thuốc vận mạch để tăng lưu lượng máu đến chi"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Xử trí dọa chèn ép khoang",
+      "options": {
+        "A": "Ngăn chặn chèn ép khoang thật sự",
+        "B": "Chủ động mổ sớm để hạn chế tổn thương mô mềm",
+        "C": "Không làm gì và chờ đợi",
+        "D": "Dẫn lưu để giảm áp lực khoang"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Biến chứng tổn thương mạch máu, thần kinh hay gặp trong gãy xương đùi ở vị trí",
+      "options": {
+        "A": "Gãy 1/3 giữa",
+        "B": "Gãy 1/3 trên",
+        "C": "Gãy 1/3 dưới",
+        "D": "Thân xương"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Thái độ xử trí chèn ép khoang, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đây là cấp cứu ngoại khoa",
+        "B": "Nên cân nhắc kỹ lưỡng việc đoạn chi hay cứu chi",
+        "C": "Có thể mổ trì hoãn",
+        "D": "Không nên kết hợp xương bên trong ngay khi rạch giải áp"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Triệu chứng lâm sàng nào không có trong giai đoạn dọa chèn ép khoang",
+      "options": {
+        "A": "Đau tự nhiên dữ dội tăng dần",
+        "B": "Đau khi sờ lên mặt da căng cứng",
+        "C": "Đau khi làm test căng cơ",
+        "D": "Rối loạn cảm giác"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Xử trí doạ chèn ép khoang, ngoại trừ:",
+      "options": {
+        "A": "Mổ cấp cứu",
+        "B": "Tháo bỏ các nguyên nhân gây chèn ép",
+        "C": "Phong bế gốc chi",
+        "D": "Kê cao chi"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Chi mất chức năng kéo dài do tổn thương thần kinh và xương khớp kèm theo sau khi phục hồi lưu thông mạch máu là vấn đề còn tổn tại chiếm tỷ lệ khoảng:",
+      "options": {
+        "A": "60–70%",
+        "B": "20–50%",
+        "C": "1–5%",
+        "D": "10–15%"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Biến chứng sớm trong điều trị gãy xương bằng bó bột. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Dị ứng bột",
+        "B": "Chèn ép bột",
+        "C": "Lỏng bột",
+        "D": "Di lệch thứ phát"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Biến chứng toàn thân hay gặp trong gãy thân xương đùi",
+      "options": {
+        "A": "Tổn thương mạch máu thần kinh",
+        "B": "Chèn ép khoang",
+        "C": "Sốc chấn thương",
+        "D": "Tắc mạch máu do mỡ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Khớp giả xương chày thường gặp ở vị trí nào:",
+      "options": {
+        "A": "Mâm chày",
+        "B": "Gãy 1/3 trên xương chày",
+        "C": "Gãy 1/3 dưới xương chày",
+        "D": "Gãy 1/3 giữa xương chày"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Đặc điểm hội chứng chèn ép khoang, NGOẠI TRỪ:",
+      "options": {
+        "A": "Đa số điều trị bảo tồn thành công bằng phong bế gốc chi",
+        "B": "Tiên lượng đoạn chi cao nếu không giải áp kịp thời",
+        "C": "Vẫn có nguy cơ chèn ép khoang khi gãy hở",
+        "D": "Đau là triệu chứng lâm sàng sớm và quan trọng nhất"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Xử trí dọa chèn ép khoang. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tháo bỏ các nguyên nhân gây chèn ép",
+        "B": "Kê cao chi",
+        "C": "Phong bế gốc chi",
+        "D": "Mổ cấp cứu"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Triệu chứng lâm sàng dọa chèn ép khoang, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Đau tự nhiên dữ dội tăng dần",
+        "B": "Đau khi sờ lên mặt da căng cứng",
+        "C": "Cảm giác tê bì, kiến bò",
+        "D": "Đau khi làm test căng cơ"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Các hoàn cảnh sau đây dễ tắc mạch máu do mỡ:",
+      "options": {
+        "A": "Đa chấn thương",
+        "B": "Đa gãy xương",
+        "C": "Choáng kéo dài do mất máu",
+        "D": "Tất cả đúng"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Biến chứng sớm của gãy xương, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tắc mạch máu do mỡ",
+        "B": "Sốc chấn thương",
+        "C": "Tổn thương mạch máu thần kinh",
+        "D": "Can lệch, khớp giả"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Biến chứng sớm đáng sợ nhất của trật khớp háng",
+      "options": {
+        "A": "Hoại tử chỏm",
+        "B": "Viêm khớp háng",
+        "C": "Tổn thương thần kinh tọa",
+        "D": "Tổn thương ĐM"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Biến chứng gãy xương đe dọa tính mạng bệnh nhân, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Tổn thương mạch máu lớn",
+        "B": "Shock chấn thương",
+        "C": "Tắc mạch máu do mỡ",
+        "D": "Tổn thương thần kinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}

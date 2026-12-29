@@ -1,0 +1,321 @@
+{
+  "id": "vet-thuong-ban-tay-va-nhiem-khuan-ban-tay",
+  "title": "Vết thương bàn tay & Nhiễm khuẩn bàn tay",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/VẾT_THƯƠNG_BÀN_TAY_&_NHIỄM_KHUẨN_BÀN_TAY_Ngoại_bệnh_lý_II_26_câu_hỏi.pdf",
+  "totalQuestions": 26,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vết thương bàn tay đứt gân gấp ở vị trí đốt gần được phân thành vùng nào theo Verdan:",
+      "options": {
+        "A": "Vùng IV",
+        "B": "Vùng II",
+        "C": "Vùng III",
+        "D": "Vùng I"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Bệnh nhân vết thương bàn tay, hiện tại teo cơ khép ngón cái. Đây là di chứng của tổn thương nào dưới đây:",
+      "options": {
+        "A": "Thần kinh trụ",
+        "B": "Thần kinh giữa",
+        "C": "Nhánh sâu thần kinh quay",
+        "D": "Nhánh nông thần kinh quay"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Bệnh nhân bị tổn thương bàn tay do máy ép tone gây ra, một số nguy cơ bệnh nhân có thể đối diện, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nguy cơ nhiễm trùng",
+        "B": "Nguy cơ hoại tử chi",
+        "C": "Nguy cơ chèn ép khoang",
+        "D": "Nguy cơ liệt hoàn toàn thần kinh giữa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Những điều không được làm khi cấp cứu bàn tay đứt lìa",
+      "options": {
+        "A": "Loại bỏ bớt dị vật",
+        "B": "Ngay tức khắc bỏ chỉ đứt lìa vào thùng đá để bảo quản",
+        "C": "Băng cầm máu",
+        "D": "Bất động khi có gãy xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Thời điểm tốt nhất có thể khảo sát chi tiết các tổn thương trong vết thương bàn tay:",
+      "options": {
+        "A": "Sau khi bị tổn thương",
+        "B": "Khi bệnh nhân vừa vào cấp cứu",
+        "C": "Khi thay băng",
+        "D": "Sau khi vô cảm"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Dựa vào cấu trúc giải phẫu của gân gấp, Verdan đề xuất gân gấp vùng bàn tay được phân làm:",
+      "options": {
+        "A": "3 vùng",
+        "B": "5 vùng",
+        "C": "4 vùng",
+        "D": "2 vùng"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Những điều không được làm khi cấp cứu bàn tay đứt lìa",
+      "options": {
+        "A": "Loại bỏ bớt dị vật",
+        "B": "Cột cầm máu",
+        "C": "Băng mỏm cụt",
+        "D": "Bất động"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "X quang bàn tay ở bệnh nhân bị vết thương bàn tay có thể phát hiện tổn thương, NGOẠI TRỪ:",
+      "options": {
+        "A": "Gãy xương bàn tay",
+        "B": "Trật khớp bàn ngón tay",
+        "C": "Bong điểm bám gân duỗi",
+        "D": "Đầu gân đứt"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Đặc điểm KHÔNG ĐÚNG khi xử trí da vùng vết thương bàn tay:",
+      "options": {
+        "A": "Cắt lọc cần phải hết sức tiết kiệm",
+        "B": "Mở rộng vết thương phải chọn đường mổ thích hợp tránh để lại sẹo",
+        "C": "Cắt lọc sạch tối đa",
+        "D": "Nếu mất da nhiều phải ghép da hoặc xoay da che"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Về kỹ thuật khâu gân gấp khó hơn gấm duỗi vì đòi hỏi chỗ nối. CHỌN CÂU SAI:",
+      "options": {
+        "A": "Vừa chắc",
+        "B": "Vừa khít",
+        "C": "Vừa lỏng",
+        "D": "Vừa không phình to"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Vết thương vị trí mặt lưng khớp liên đốt xa ngón IV bàn tay do bạch khí, thành phần nào sau đây có thể bị tổn thương:",
+      "options": {
+        "A": "Đứt gân gấp sâu",
+        "B": "Đứt gân gấp nông",
+        "C": "Đứt gân duỗi",
+        "D": "Đứt gân cơ giun"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Vị trí bám của gân gấp:",
+      "options": {
+        "A": "Gân gấp nông bám tận ở 2 bên chỏm đốt hai",
+        "B": "Gân gấp sâu bám tận vào đốt giữa",
+        "C": "Gân gấp nông bám tận ở 2 bên nền đốt hai",
+        "D": "Gân gấp sâu bám tận vào đốt gần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Bệnh nhân nhập viện với tình trạng bàn tay bị ép bởi máy dập khuôn. Nguy cơ cấp tính có khả năng xảy ra, NGOẠI TRỪ:",
+      "options": {
+        "A": "Nhiễm khuẩn cao",
+        "B": "Chèn ép khoang",
+        "C": "Tắc mạch máu do mỡ",
+        "D": "Di chứng co rút"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Khi khâu nối ngón đứt lìa, điều kiện tiên quyết là:",
+      "options": {
+        "A": "Nối thông được ít nhất 1 động mạch và 1 tĩnh mạch",
+        "B": "Nối thông được ít nhất 2 động mạch và 1 tĩnh mạch",
+        "C": "Nối thông được ít nhất 2 động mạch và 2 tĩnh mạch",
+        "D": "Nối thông được ít nhất 1 động mạch và 2 tĩnh mạch"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Bệnh nhân bị vết thương bàn tay có tổn thương thần kinh trụ sẽ biểu hiện rối loạn cảm giác vùng nào sau đây:",
+      "options": {
+        "A": "Tê ngón 1,2",
+        "B": "Tê ngón 4,5",
+        "C": "Tê ngón 2,3",
+        "D": "Tê ngón 3,4"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Cắt lọc vết thương bàn tay cần chú ý",
+      "options": {
+        "A": "Tiết kiệm da mặt gan tay tối đa",
+        "B": "Cắt lọc sạch, để hở vết thương",
+        "C": "Nên cắt cụt đối với vết thương ngón tay",
+        "D": "Có thể để hở gần sau khi cắt lọc sạch"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Đứt gân gấp vùng IV theo Verdan được giới hạn ở vị trí nào:",
+      "options": {
+        "A": "Ống cổ tay",
+        "B": "Lòng bàn tay",
+        "C": "Trên nếp gấp cổ tay",
+        "D": "Đoạn có ròng rọc gân gấp"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Vùng nào cho kết quả khâu nối gân kém nhất theo Bunnell:",
+      "options": {
+        "A": "Vùng II",
+        "B": "Vùng III",
+        "C": "Vùng IV",
+        "D": "Vùng V"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "Trong phẫu thuật nối chi đứt lìa, cần cố gắng nối lại ngón số:",
+      "options": {
+        "A": "II",
+        "B": "I",
+        "C": "IV",
+        "D": "III"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "Cần đóng kín da sau phẫu thuật vết thương bàn tay trong trường hợp, NGOẠI TRỪ:",
+      "options": {
+        "A": "Vết thương đứt gân",
+        "B": "Vết thương có gãy xương hở",
+        "C": "Vết thương thấu khớp",
+        "D": "Có chèn ép khoang"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đặc điểm mạch máu nuôi ở bàn tay:",
+      "options": {
+        "A": "Máu nuôi hạn chế do chỉ có 1 động mạch",
+        "B": "Động mạch quay là nhánh mạch máu chính nuôi bàn tay",
+        "C": "Động mạch trụ là nhánh mạch máu chính nuôi bàn tay",
+        "D": "Có 2 cung động mạch gan tay"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Môi trường bảo quản phần đứt lìa trong vết thương bàn tay:",
+      "options": {
+        "A": "Sạch và lạnh",
+        "B": "Vô khuẩn",
+        "C": "Sạch và ấm (37°C)",
+        "D": "Vô khuẩn và lạnh"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Vai trò của Xquang trong vết thương bàn tay :",
+      "options": {
+        "A": "Khảo sát tốt phần mềm",
+        "B": "Khảo sát cấu trúc xương bàn tay",
+        "C": "Đánh giá cấu trúc gân",
+        "D": "Giúp phát hiện tất cả dị vật"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Theo Bunnell, nơi khó khăn nhất trong điều trị tổn thương gân là:",
+      "options": {
+        "A": "Vùng I",
+        "B": "Vùng III",
+        "C": "Vùng II",
+        "D": "Vùng IV"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Vết thương nông ở ngón tay có thể tự cầm máu do, NGOẠI TRỪ:",
+      "options": {
+        "A": "Sự co mạch",
+        "B": "Khởi phát quá trình đông cầm máu",
+        "C": "Tạo fibrinolysin",
+        "D": "Kết tập tiểu cầu"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "Tiêu chuẩn vàng để đánh giá quá trình điều trị vết thương bàn tay:",
+      "options": {
+        "A": "Lành vết thương",
+        "B": "Thẩm mỹ",
+        "C": "Phục hồi chức năng",
+        "D": "Lành vết thương, thẩm mỹ và phục hồi chức năng"
+      },
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

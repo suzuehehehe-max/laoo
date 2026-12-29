@@ -1,0 +1,141 @@
+{
+  "id": "viem-xuong",
+  "title": "Viêm xương",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/VIÊM_XƯƠNG_Ngoại_bệnh_lý_II_11_câu_hỏi.pdf",
+  "totalQuestions": 11,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Bệnh sinh của viêm xương chấn thương có tính chất:",
+      "options": {
+        "A": "Lan rộng nhiều xương",
+        "B": "Khu trú",
+        "C": "Phá hủy toàn bộ cấu trúc xương",
+        "D": "Làm mất đoạn xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Bệnh sinh tổn thương viêm xương chấn thương có tình chất:",
+      "options": {
+        "A": "Lan rộng nhiều xương",
+        "B": "Khu trú",
+        "C": "Phá hủy toàn bộ cấu trúc xương",
+        "D": "Làm mất đoạn xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Cắt bỏ mô mềm xơ chai, lấy bỏ các ngóc ngách, để hở da được xử trí cho loại viêm xương nào:",
+      "options": {
+        "A": "Viêm xương chấn thương cấp",
+        "B": "Viêm xương chấn thương mãn",
+        "C": "Viêm xương chấn thương mãn có đường dò",
+        "D": "Viêm xương có xương chết"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Thời gian diễn tiến được gọi là viêm xương chấn thương cấp",
+      "options": {
+        "A": "1 - 2 tuần",
+        "B": "2 - 3 tuần",
+        "C": "3 - 4 tuần",
+        "D": "4 - 5 tuần"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Nếu có nhiễm trùng vết mổ: được xử trí cắt lọc dùng kháng sinh, bất động xương cách xử trí này được áp dụng cho loại viêm xương nào:",
+      "options": {
+        "A": "Viêm màng xương do loét xơ chai",
+        "B": "Viêm xương có đường dò",
+        "C": "Viêm xương chấn thương cấp",
+        "D": "Viêm xương có xương tù"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Nguyên nhân thường gặp trong viêm xương chấn thương",
+      "options": {
+        "A": "Gãy xương kín, kết hợp xương",
+        "B": "Gãy xương hở, kết hợp xương",
+        "C": "Gãy xương hở cắt lọc không đúng nguyên tắc",
+        "D": "Gãy xương hở đến muộn, cắt lọc không đúng nguyên tắc"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Điều trị viêm xương chấn thương cấp",
+      "options": {
+        "A": "Dùng kháng sinh theo dõi thêm",
+        "B": "Cắt lọc lại dẫn lưu",
+        "C": "Cắt lọc lại dẫn lưu, dùng kháng sinh",
+        "D": "Cắt lọc lại dẫn lưu, để hớ da dùng kháng sinh"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Viêm xương chấn thương là một nhiễm trùng:",
+      "options": {
+        "A": "Toàn thân",
+        "B": "Nội sinh",
+        "C": "Ngoại sinh",
+        "D": "Tụ cầu trùng vàng"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Viêm xương chấn thương mãn có mấy hình thái",
+      "options": {
+        "A": "2 hình thái",
+        "B": "3 hình thái",
+        "C": "4 hình thái",
+        "D": "5 hình thái"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Các hình thái viêm xương mãn tính là:",
+      "options": {
+        "A": "Viêm màng xương do sẹo xơ chai",
+        "B": "Viêm xương có lỗ dò",
+        "C": "Viêm xương có xương chết",
+        "D": "Viêm xương kéo dài, ác tính hóa"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Các hình thái viêm xương mã hình thái nào thường gặp nhất",
+      "options": {
+        "A": "Viêm màng xương do sẹo xơ chai",
+        "B": "Viêm xương có lỗ dò",
+        "C": "Viêm xương có xương chết",
+        "D": "Viêm xương kéo dài, ác tính hóa"
+      },
+      "answer": "B",
+      "explanation": ""
+    }
+  ]
+}

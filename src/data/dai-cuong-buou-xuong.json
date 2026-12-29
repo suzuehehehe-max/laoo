@@ -1,0 +1,189 @@
+{
+  "id": "dai-cuong-buou-xuong",
+  "title": "Đại cương bướu xương",
+  "category": "Ngoại bệnh lý II",
+  "source": "raw_pdfs/ĐẠI_CƯƠNG_BƯỚU_XƯƠNG_Ngoại_bệnh_lý_II_15_câu_hỏi.pdf",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tam giác chẩn đoán bướu xương theo Jaffe bao gồm",
+      "options": {
+        "A": "CTCH - Ung thư, sinh học phân tử, giải phẫu bệnh",
+        "B": "CTCH - Ung thư, hình ảnh học, giải phẫu bệnh",
+        "C": "CTCH - Ung thư, sinh học phân tử, di truyền học",
+        "D": "CTCH - Ung thư, di truyền học, giải phẫu bệnh"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Bướu ở đốt sống thường là, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Carcinom di căn",
+        "B": "Bướu tủy tương bào",
+        "C": "Bướu lành mạch máu",
+        "D": "Bướu sụn xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Tam giác chẩn đoán bướu xương theo Jaffe bao gồm, CHỌN CÂU SAI:",
+      "options": {
+        "A": "CTCH - ung thư",
+        "B": "Hình ảnh học",
+        "C": "Sinh học phân tử",
+        "D": "Giải phẫu bệnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Theo Lê Chí Dũng phân loại bướu xương thành các nhóm",
+      "options": {
+        "A": "Bướu lành, bướu lành đôi khi ác, bướu ác",
+        "B": "Bướu lành, bướu giáp biên ác, bướu ác",
+        "C": "Bướu lành không hóa ác, bướu lành đôi khi ác, bướu ác",
+        "D": "Bướu lành, bướu ác"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Phương tiện chẩn đoán hình ảnh có độ nhạy cao trong việc chẩn đoán và xếp giai đoạn của bướu xương",
+      "options": {
+        "A": "X quang",
+        "B": "CT - Scan",
+        "C": "MRI",
+        "D": "Xạ hình xương"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Chẩn đoán và phân loại bướu xương rất phức tạp do:",
+      "options": {
+        "A": "Không có tổn thương phối hợp",
+        "B": "Rất ít tổn thương phối hợp",
+        "C": "Tổn thương phối hợp không đa dạng",
+        "D": "Có nhiều tổn thương phối hợp"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Đặc điểm lâm sàng của bướu xương theo tuổi, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Hiếm gặp dưới 10 tuổi",
+        "B": "Giảm hẳn sau 40 tuổi",
+        "C": "Sau 40 tuổi thường gặp bướu lành",
+        "D": "Phát triển mạnh ở thời điểm xương tăng trưởng"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "Đặc điểm bướu xương lành:",
+      "options": {
+        "A": "Tiến triển chậm và ngừng sau một thời gian",
+        "B": "Tiến triển chậm và không ngừng",
+        "C": "Tiến triển nhanh và ngừng sau một thời gian",
+        "D": "Tiến triển từ từ sau đó ngừng hẳn"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Đặc điểm bướu xương giáp biên ác, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Phát triển từ từ và liên tục",
+        "B": "Có thể phá vỡ vỏ xương",
+        "C": "Không xâm lấn phần mềm",
+        "D": "Hiếm khi di căn xa"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Yếu tố thứ 4 trong chẩn đoán bướu xương theo Dorfmann",
+      "options": {
+        "A": "CTCH - Ung thư",
+        "B": "Hinh ảnh học",
+        "C": "Sinh học phân tử",
+        "D": "Giải phẫu bệnh"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Theo LODWICK, tổn thương gây hủy xương kiểu “khối\" kết hợp kiểu “mối ăn\" và/hoặc kiểu “thấm nhập, lan tỏa\"",
+      "options": {
+        "A": "IA",
+        "B": "IB",
+        "C": "IC",
+        "D": "II"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Theo Lê Chí Đông phân loại bướu xương thành các nhóm:",
+      "options": {
+        "A": "Bướu lành, bướu lành đôi khi ác, bướu ác",
+        "B": "Bướu lành, bướu giáp biên ác",
+        "C": "Bướu lành không hóa ác, bướu lành đôi khi ác, bướu ác",
+        "D": "Bướu lành, bướu ác"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Bướu xương nào sau đây là bướu giáp biên ác:",
+      "options": {
+        "A": "Bướu nguyên bào xương",
+        "B": "Bướu sụn sợi nhầy",
+        "C": "Sarcom tạo xương",
+        "D": "Bướu sụn xương"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Ba loại bướu xương thường gặp nhất, CHỌN CÂU SAI:",
+      "options": {
+        "A": "Sacrom tạo xương",
+        "B": "Bướu sụn xương",
+        "C": "Bướu đại bào",
+        "D": "Sacrom sụn"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Chẩn đoán bướu xương theo Dorfmann dựa trên:",
+      "options": {
+        "A": "1 chuyên ngành",
+        "B": "2 chuyên ngành",
+        "C": "3 chuyên ngành",
+        "D": "4 chuyên ngành"
+      },
+      "answer": "D",
+      "explanation": ""
+    }
+  ]
+}
