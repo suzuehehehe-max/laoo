@@ -22,8 +22,11 @@ import {
   ACCENT_KEY,
   FONT_SCALE_KEY,
   AUTO_NEXT_KEY,
+  AUTO_NEXT_DELAY_KEY,
+  VALID_AUTO_NEXT_DELAYS,
   sanitizeTheme,
   sanitizeAccent,
+  sanitizeAutoNextDelay,
   loadQuizProgress,
   saveQuizProgress,
   buildBackupPayload,
@@ -103,6 +106,9 @@ export default function App() {
   const [autoNext, setAutoNext] = useState(
     () => localStorage.getItem(AUTO_NEXT_KEY) === 'true'
   );
+  const [autoNextDelay, setAutoNextDelay] = useState(() =>
+    sanitizeAutoNextDelay(localStorage.getItem(AUTO_NEXT_DELAY_KEY))
+  );
 
   // Firebase Auth & real-time Firestore sync state
   const [user, setUser] = useState(null);
@@ -147,6 +153,14 @@ export default function App() {
       clearTimeout(autoNextTimerRef.current);
       autoNextTimerRef.current = null;
     }
+  }, []);
+
+  const handleCycleAutoNextDelay = useCallback(() => {
+    setAutoNextDelay((prev) => {
+      const idx = VALID_AUTO_NEXT_DELAYS.indexOf(prev);
+      const nextIdx = idx >= 0 ? (idx + 1) % VALID_AUTO_NEXT_DELAYS.length : 0;
+      return VALID_AUTO_NEXT_DELAYS[nextIdx];
+    });
   }, []);
 
   useEffect(() => () => cancelAutoNext(), [cancelAutoNext]);
@@ -221,6 +235,10 @@ export default function App() {
     localStorage.setItem(AUTO_NEXT_KEY, String(autoNext));
     if (!autoNext) cancelAutoNext();
   }, [autoNext, cancelAutoNext]);
+
+  useEffect(() => {
+    localStorage.setItem(AUTO_NEXT_DELAY_KEY, String(autoNextDelay));
+  }, [autoNextDelay]);
 
   useEffect(() => {
     cancelAutoNext();
@@ -574,19 +592,17 @@ export default function App() {
         const idx = visiblePracticeQuestions.findIndex((q) => q.id === qid);
         const nextQ = idx >= 0 ? visiblePracticeQuestions[idx + 1] : null;
         if (nextQ) {
-          const isCorrect = letter === qObj.answer;
-          const delayMs = isCorrect ? 600 : 1500;
           const nextId = nextQ.id;
           autoNextTimerRef.current = setTimeout(() => {
             autoNextTimerRef.current = null;
             if (currentQIdRef.current === qid) {
               setCurrentQId(nextId);
             }
-          }, delayMs);
+          }, autoNextDelay);
         }
       }
     },
-    [answers, questionMap, cancelAutoNext, autoNext, visiblePracticeQuestions]
+    [answers, questionMap, cancelAutoNext, autoNext, autoNextDelay, visiblePracticeQuestions]
   );
 
   const handleToggleBookmark = useCallback((qid) => {
@@ -861,7 +877,7 @@ export default function App() {
             }
             return { ...prev, currentIndex: idxAtAnswer + 1 };
           });
-        }, 350);
+        }, 300);
       }
     },
     [examState, cancelAutoNext, autoNext]
@@ -1011,21 +1027,35 @@ export default function App() {
           </nav>
 
           <div className="topbar-tools">
-            <button
-              type="button"
-              id="btn-toggle-auto-next"
-              className={`icon-btn auto-next-btn ${autoNext ? 'active' : ''}`}
-              onClick={() => setAutoNext((prev) => !prev)}
-              aria-pressed={autoNext}
-              title={
-                autoNext
-                  ? 'Đang BẬT Tự chuyển câu (Đúng: 0.6s · Sai: 1.5s · Thi thử: 0.35s)'
-                  : 'Bật Tự chuyển câu sau khi chọn đáp án'
-              }
-            >
-              <FastForward size={15} />
-              <span className="tool-label">Tự chuyển câu</span>
-            </button>
+            <div className="auto-next-group">
+              <button
+                type="button"
+                id="btn-toggle-auto-next"
+                className={`icon-btn auto-next-btn ${autoNext ? 'active' : ''}`}
+                onClick={() => setAutoNext((prev) => !prev)}
+                aria-pressed={autoNext}
+                title={
+                  autoNext
+                    ? `Đang BẬT Tự chuyển câu (Luyện tập: ${autoNextDelay / 1000}s · Thi thử: 0.3s)`
+                    : 'Bật Tự chuyển câu sau khi chọn đáp án'
+                }
+              >
+                <FastForward size={15} />
+                <span className="tool-label">Tự chuyển câu</span>
+              </button>
+              {autoNext && (
+                <button
+                  type="button"
+                  id="btn-auto-next-speed"
+                  className="auto-next-speed-pill"
+                  onClick={handleCycleAutoNextDelay}
+                  title={`Tốc độ chuyển câu Luyện tập: ${autoNextDelay / 1000}s (${autoNextDelay}ms) — Bấm để đổi 0.3s / 0.5s`}
+                  aria-label={`Tốc độ tự chuyển câu ${autoNextDelay / 1000} giây. Bấm để đổi tốc độ`}
+                >
+                  {autoNextDelay / 1000}s
+                </button>
+              )}
+            </div>
 
             <input
               ref={importInputRef}

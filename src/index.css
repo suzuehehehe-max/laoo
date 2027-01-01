@@ -2001,10 +2001,44 @@ button {
   color: var(--text-muted);
 }
 
+.auto-next-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+}
+
 .auto-next-btn.active {
   background-color: var(--accent-soft);
   border-color: var(--accent);
   color: var(--accent-text);
+}
+
+.auto-next-speed-pill {
+  height: 28px;
+  padding: 0 0.48rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent);
+  background-color: var(--accent-soft);
+  color: var(--accent-text);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease, transform 0.1s ease;
+}
+
+.auto-next-speed-pill:hover {
+  background-color: var(--accent);
+  color: var(--accent-on-solid);
+}
+
+.auto-next-speed-pill:active {
+  transform: scale(0.96);
 }
 
 

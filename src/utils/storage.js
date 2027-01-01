@@ -3,6 +3,10 @@ export const THEME_KEY = 'medquiz_theme';
 export const ACCENT_KEY = 'medquiz_accent';
 export const FONT_SCALE_KEY = 'medquiz_font_scale';
 export const AUTO_NEXT_KEY = 'medquiz_auto_next';
+export const AUTO_NEXT_DELAY_KEY = 'medquiz_auto_next_delay';
+
+export const VALID_AUTO_NEXT_DELAYS = [300, 500];
+export const DEFAULT_AUTO_NEXT_DELAY = 500;
 
 export const VALID_THEMES = [
   'light',
@@ -29,6 +33,11 @@ export function sanitizeTheme(value) {
 
 export function sanitizeAccent(value) {
   return VALID_ACCENTS.includes(value) ? value : 'teal';
+}
+
+export function sanitizeAutoNextDelay(value) {
+  const num = Number(value);
+  return VALID_AUTO_NEXT_DELAYS.includes(num) ? num : DEFAULT_AUTO_NEXT_DELAY;
 }
 
 /**
